@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-11-28T06:52:01.070Z",
+  "updated": "2026-11-28T16:00:33.000Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
+      "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html",
+      "summary": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these b…",
+      "ts": 1795881601000,
+      "publishedAt": "2026-11-28T16:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New agent framework facilitates biological database retrieval and integration",
+      "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
+      "summary": "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage. To retrieve and integrate data across databases, researchers need to select sui…",
+      "ts": 1795878004000,
+      "publishedAt": "2026-11-28T15:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
+      "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
+      "summary": "People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests.",
+      "ts": 1795874402000,
+      "publishedAt": "2026-11-28T14:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Why squeezing a rock can pull it apart",
+      "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+      "summary": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this ph…",
+      "ts": 1795869601000,
+      "publishedAt": "2026-11-28T12:40:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
@@ -46,6 +78,62 @@
       "source": "Nature Communications",
       "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
       "url": "https://www.nature.com/articles/s41467-026-79910-x",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "TransRBP unravels m<sup>6</sup>A-RBP interaction and reveals its disease implications",
+      "url": "https://www.nature.com/articles/s41467-026-79776-z",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+      "url": "https://www.nature.com/articles/s41467-026-79743-8",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+      "url": "https://www.nature.com/articles/s41467-026-79739-4",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "url": "https://www.nature.com/articles/s41467-026-79666-4",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+      "url": "https://www.nature.com/articles/s41467-026-79878-8",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+      "url": "https://www.nature.com/articles/s41467-026-79640-0",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
+      "url": "https://www.nature.com/articles/s41467-026-79716-x",
       "summary": "",
       "ts": 1795824000000,
       "publishedAt": "2026-11-28T00:00:00.000Z"
@@ -711,94 +799,6 @@
       "title": "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses",
       "url": "https://arxiv.org/abs/2611.33735",
       "summary": "arXiv:2611.33735v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) and LLM based agents have expanded the capabilities of AI glasses, enabling egocentric visual question answering, memory ret…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2611.33745",
-      "summary": "arXiv:2611.33745v1 Announce Type: new Abstract: World models predict what happens under an action, but choosing between actions requires comparing their outcomes in the same physical situation. Factual transitions alone …",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
-      "url": "https://arxiv.org/abs/2611.33748",
-      "summary": "arXiv:2611.33748v1 Announce Type: new Abstract: Large language models (LLMs) can write and repair RTL, but successful compilation or testbench execution does not establish defect removal, behavioral preservation, securit…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-      "url": "https://arxiv.org/abs/2611.33757",
-      "summary": "arXiv:2611.33757v1 Announce Type: new Abstract: Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning",
-      "url": "https://arxiv.org/abs/2611.33764",
-      "summary": "arXiv:2611.33764v1 Announce Type: new Abstract: Optimizing indoor climate systems plays a critical role in achieving the United Nations' Sustainable Development Goals 11 and 13. However, indoor delayed thermodynamic resp…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination",
-      "url": "https://arxiv.org/abs/2611.33775",
-      "summary": "arXiv:2611.33775v1 Announce Type: new Abstract: Diagnosis of congenital heart disease (CHD) requires understanding the spatial relationships between cardiac structures, which clinicians assess by scrolling through CT or …",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories",
-      "url": "https://arxiv.org/abs/2611.33788",
-      "summary": "arXiv:2611.33788v1 Announce Type: new Abstract: Objective: To develop and validate InterGenEHR$^+$, an interactive framework for natural language-conditioned generation of synthetic tabular electronic health records (EHR…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "ExtractBench Pro: The Long Tail of Document Extraction",
-      "url": "https://arxiv.org/abs/2611.33791",
-      "summary": "arXiv:2611.33791v1 Announce Type: new Abstract: We present ExtractBench Pro, a schema-guided document extraction benchmark that tests six challenging modes of extraction underrepresented in existing datasets. It is creat…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
-      "url": "https://arxiv.org/abs/2611.33794",
-      "summary": "arXiv:2611.33794v1 Announce Type: new Abstract: Self-improvement is now a practical recipe for embodied policies: a policy collects experience, is retrained, and is kept when a judge rates it higher. However, the judge i…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair",
-      "url": "https://arxiv.org/abs/2611.33813",
-      "summary": "arXiv:2611.33813v1 Announce Type: new Abstract: Barrier certificates provide formal safety guarantees for neural network controlled systems by ensuring that system trajectories avoid unsafe regions over time. However, af…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Spectral Optimal Transport for Dynamics-Aware Sign Language Generation",
-      "url": "https://arxiv.org/abs/2611.33818",
-      "summary": "arXiv:2611.33818v1 Announce Type: new Abstract: Sign language generation (SLG) translates spoken-language text into pose sequences that convey its meaning. Recently, flow-based models with optimal transport (OT) have bec…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization",
-      "url": "https://arxiv.org/abs/2611.33821",
-      "summary": "arXiv:2611.33821v1 Announce Type: new Abstract: AI dose-prediction models generate patient-specific 3D dose distributions from patient anatomy, providing an important intermediate representation for automated radiotherap…",
       "ts": 1795755600000,
       "publishedAt": "2026-11-27T05:00:00.000Z"
     }
