@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-11-28T16:00:33.000Z",
+  "updated": "2026-11-28T22:41:20.795Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+      "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to powe…",
+      "ts": 1795896001000,
+      "publishedAt": "2026-11-28T20:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+      "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+      "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these sp…",
+      "ts": 1795890001000,
+      "publishedAt": "2026-11-28T18:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How learning on the land is bringing back traditional food knowledge and healing",
+      "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html",
+      "summary": "A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results sti…",
+      "ts": 1795887601000,
+      "publishedAt": "2026-11-28T17:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+      "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+      "summary": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another a…",
+      "ts": 1795885201000,
+      "publishedAt": "2026-11-28T17:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
@@ -118,6 +150,14 @@
       "source": "Nature Communications",
       "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
       "url": "https://www.nature.com/articles/s41467-026-79878-8",
+      "summary": "",
+      "ts": 1795824000000,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+      "url": "https://www.nature.com/articles/s41467-026-79699-9",
       "summary": "",
       "ts": 1795824000000,
       "publishedAt": "2026-11-28T00:00:00.000Z"
@@ -759,46 +799,6 @@
       "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
       "url": "https://arxiv.org/abs/2611.33706",
       "summary": "arXiv:2611.33706v1 Announce Type: new Abstract: Hallucinations in multimodal large language models (MLLMs) often arise from visual assumptions that go unchecked. Self-reflection, multi-agent debate, and counterfactual ve…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "P-FedSkill: A Personalized Federated Skill Learning Framework under Task Heterogeneity",
-      "url": "https://arxiv.org/abs/2611.33707",
-      "summary": "arXiv:2611.33707v1 Announce Type: new Abstract: Skill learning has become an important way to improve agent performance. However, agent trajectories often contain sensitive information and cannot be shared across clients…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design",
-      "url": "https://arxiv.org/abs/2611.33712",
-      "summary": "arXiv:2611.33712v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly being explored for automated engineering design. However, repairing power-converter designs that fail engineering validat…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization",
-      "url": "https://arxiv.org/abs/2611.33715",
-      "summary": "arXiv:2611.33715v1 Announce Type: new Abstract: Multi-paper-to-slide generation (multi-PTSG) is the task of constructing a unified presentation from multiple research papers by selecting, organizing, and synthesizing inf…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction",
-      "url": "https://arxiv.org/abs/2611.33728",
-      "summary": "arXiv:2611.33728v1 Announce Type: new Abstract: A cart can follow its reference trajectory while its cargo floats above the deck. Asset4D-Bench tests whether coding agents recover objects, motion and interactions from vi…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses",
-      "url": "https://arxiv.org/abs/2611.33735",
-      "summary": "arXiv:2611.33735v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) and LLM based agents have expanded the capabilities of AI glasses, enabling egocentric visual question answering, memory ret…",
       "ts": 1795755600000,
       "publishedAt": "2026-11-27T05:00:00.000Z"
     }

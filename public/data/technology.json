@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-11-28T16:00:34.765Z",
+  "updated": "2026-11-28T22:41:23.003Z",
   "items": [
+    {
+      "source": "United Nations News",
+      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+      "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the disput…",
+      "ts": 1795867200000,
+      "publishedAt": "2026-11-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the …",
+      "ts": 1795867200000,
+      "publishedAt": "2026-11-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
@@ -91,6 +109,24 @@
       "ts": 1795784400000,
       "publishedAt": "2026-11-27T13:00:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+      "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the Worl…",
+      "ts": 1795780800000,
+      "publishedAt": "2026-11-27T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+      "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
+      "ts": 1795780800000,
+      "publishedAt": "2026-11-27T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -775,42 +811,6 @@
       "ts": 1795521600000,
       "publishedAt": "2026-11-24T12:00:00.000Z",
       "categoryId": "global-governance"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "ts": 1795518000000,
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Data centers are getting their own natural gas power plants",
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to …",
-      "ts": 1795518000000,
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Why medical students should keep going to class",
-      "url": "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss",
-      "summary": "“Attending lectures in person has become … the most powerful way I take care of my mental health,” medical student Brian Zhang writes.",
-      "ts": 1795512600000,
-      "publishedAt": "2026-11-24T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Genomic testing is too fragmented. Instead, we should test once and evaluate often",
-      "url": "https://www.statnews.com/2026/11/24/genomic-testing-sequenced-once-tested-often/?utm_campaign=rss",
-      "summary": "“It’s time to consolidate testing by sequencing genomes once and reevaluating them when needed,” a genetic counselor writes.",
-      "ts": 1795512600000,
-      "publishedAt": "2026-11-24T09:30:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
