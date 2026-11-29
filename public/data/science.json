@@ -1,7 +1,47 @@
 {
   "ok": true,
-  "updated": "2026-11-29T13:01:29.414Z",
+  "updated": "2026-11-29T21:35:47.195Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode …",
+      "ts": 1795982401000,
+      "publishedAt": "2026-11-29T20:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A distant galaxy may host two supermassive black holes merging into one",
+      "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+      "summary": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end …",
+      "ts": 1795976401000,
+      "publishedAt": "2026-11-29T18:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
+      "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
+      "summary": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were …",
+      "ts": 1795970401000,
+      "publishedAt": "2026-11-29T16:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Tiny black holes could have heated the early universe more quietly than expected",
+      "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+      "summary": "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The…",
+      "ts": 1795966202000,
+      "publishedAt": "2026-11-29T15:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
+      "url": "https://phys.org/news/2026-11-rare-year-iron-bars-germany.html",
+      "summary": "In the Early Iron Age, deep within a forest, someone dug a pit into the sandy soil. Then they took 20 iron bars, called ingots, each half a meter (1.6 feet) long and weighing around 5 kg (11 pounds), and left them there.…",
+      "ts": 1795964401000,
+      "publishedAt": "2026-11-29T15:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
@@ -25,6 +65,38 @@
       "summary": "Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.",
       "ts": 1795949437000,
       "publishedAt": "2026-11-29T10:50:37.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Genomic characterisation of <i>Mycoplasma genitalium</i> in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+      "url": "https://www.nature.com/articles/s41467-026-79847-1",
+      "summary": "",
+      "ts": 1795910400000,
+      "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
+      "url": "https://www.nature.com/articles/s41467-026-79385-w",
+      "summary": "",
+      "ts": 1795910400000,
+      "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
+      "url": "https://www.nature.com/articles/s41467-026-79778-x",
+      "summary": "",
+      "ts": 1795910400000,
+      "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+      "url": "https://www.nature.com/articles/s41467-026-79074-8",
+      "summary": "",
+      "ts": 1795910400000,
+      "publishedAt": "2026-11-29T00:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -727,78 +799,6 @@
       "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
       "url": "https://arxiv.org/abs/2611.33470",
       "summary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fus…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
-      "url": "https://arxiv.org/abs/2611.33497",
-      "summary": "arXiv:2611.33497v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Learning to Reason in Real-Time",
-      "url": "https://arxiv.org/abs/2611.33513",
-      "summary": "arXiv:2611.33513v1 Announce Type: new Abstract: AI agents that operate in the real world must reason correctly and on-time, yet they currently do not account for how time should alter their reasoning. Modern agents learn…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "PeerReveal: Learning to Generalize in AI Peer Review Detection",
-      "url": "https://arxiv.org/abs/2611.33555",
-      "summary": "arXiv:2611.33555v1 Announce Type: new Abstract: Can we distinguish fully AI-generated reviews from those using AI only to rewrite human judgement? Furthermore, can we do so reliably when reviews are generated from divers…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-      "url": "https://arxiv.org/abs/2611.33563",
-      "summary": "arXiv:2611.33563v1 Announce Type: new Abstract: Automated Scientific Hypothesis Generation (ASHG) leveraging large language models (LLMs) aims to harness their strengths in knowledge integration, logical reasoning, and t…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements",
-      "url": "https://arxiv.org/abs/2611.33594",
-      "summary": "arXiv:2611.33594v1 Announce Type: new Abstract: Embedding models increasingly inform how people search, recommend, and retrieve information, yet we lack credible ways to test whether these similarity judgments reflect ho…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Learning from Natural Images Untangles Number Sense",
-      "url": "https://arxiv.org/abs/2611.33615",
-      "summary": "arXiv:2611.33615v1 Announce Type: new Abstract: Numerical cognition is a simple yet fundamental ability that remains challenging for modern vision-language models. Meanwhile, number sense is already present in numericall…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
-      "url": "https://arxiv.org/abs/2611.33617",
-      "summary": "arXiv:2611.33617v1 Announce Type: new Abstract: Computer-aided design (CAD) provides the geometric foundation for rotors in fluid rotating machinery. However, creating models for different rotors requires different model…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches",
-      "url": "https://arxiv.org/abs/2611.33639",
-      "summary": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effort set…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "SlicePlanner: Logic-Guided Agentic AI for Online QoS-Aware Network Slicing in Open RAN",
-      "url": "https://arxiv.org/abs/2611.33664",
-      "summary": "arXiv:2611.33664v1 Announce Type: new Abstract: Adaptive network slicing in Open Radio Access Network (O-RAN) demands reconfiguration decisions that respond to live traffic conditions while remaining safe with respect to…",
       "ts": 1795755600000,
       "publishedAt": "2026-11-27T05:00:00.000Z"
     }
