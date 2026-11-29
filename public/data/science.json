@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-11-29T03:32:46.084Z",
+  "updated": "2026-11-29T13:01:29.414Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+      "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+      "summary": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reac…",
+      "ts": 1795957206000,
+      "publishedAt": "2026-11-29T13:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+      "summary": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
+      "ts": 1795949459000,
+      "publishedAt": "2026-11-29T10:50:59.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+      "url": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+      "summary": "Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.",
+      "ts": 1795949437000,
+      "publishedAt": "2026-11-29T10:50:37.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
@@ -775,30 +799,6 @@
       "title": "SlicePlanner: Logic-Guided Agentic AI for Online QoS-Aware Network Slicing in Open RAN",
       "url": "https://arxiv.org/abs/2611.33664",
       "summary": "arXiv:2611.33664v1 Announce Type: new Abstract: Adaptive network slicing in Open Radio Access Network (O-RAN) demands reconfiguration decisions that respond to live traffic conditions while remaining safe with respect to…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-      "url": "https://arxiv.org/abs/2611.33676",
-      "summary": "arXiv:2611.33676v1 Announce Type: new Abstract: Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents m…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token",
-      "url": "https://arxiv.org/abs/2611.33679",
-      "summary": "arXiv:2611.33679v1 Announce Type: new Abstract: When a large language model (LLM) evicts prompt keys and values at the end of prefill, it must decide what to keep before it sees the queries from subsequent decoding steps…",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning",
-      "url": "https://arxiv.org/abs/2611.33706",
-      "summary": "arXiv:2611.33706v1 Announce Type: new Abstract: Hallucinations in multimodal large language models (MLLMs) often arise from visual assumptions that go unchecked. Self-reflection, multi-agent debate, and counterfactual ve…",
       "ts": 1795755600000,
       "publishedAt": "2026-11-27T05:00:00.000Z"
     }
