@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-11-29T21:35:47.195Z",
+  "updated": "2026-11-30T03:11:52.785Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
+      "url": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html",
+      "summary": "A new study has revealed for the first time why light pollution is so harmful to bats, finding that it changes the way genes behave in the moment and in the longer term.",
+      "ts": 1796000402000,
+      "publishedAt": "2026-11-30T01:00:02.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
@@ -791,14 +799,6 @@
       "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
       "url": "https://arxiv.org/abs/2611.33411",
       "summary": "arXiv:2611.33411v1 Announce Type: new Abstract: Internet of Things (IoT) systems generate low-level sensor observations that are not directly suitable for process analysis and must first be transformed into semantically …",
-      "ts": 1795755600000,
-      "publishedAt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-      "url": "https://arxiv.org/abs/2611.33470",
-      "summary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fus…",
       "ts": 1795755600000,
       "publishedAt": "2026-11-27T05:00:00.000Z"
     }
