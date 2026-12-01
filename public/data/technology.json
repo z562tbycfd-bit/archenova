@@ -1,7 +1,106 @@
 {
   "ok": true,
-  "updated": "2026-11-30T14:59:32.609Z",
+  "updated": "2026-12-01T05:41:16.375Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+      "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
+      "ts": 1796085434000,
+      "publishedAt": "2026-12-01T00:37:14.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+      "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+      "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+      "ts": 1796079300000,
+      "publishedAt": "2026-11-30T22:55:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/drug-antidote-strategy-could-expand-antibiotic-discovery-by-making-toxic-drugs-safer/",
+      "summary": "Researchers developed a two-phase drug conjugate and antidote strategy to improving the safety of existing drugs that are otherwise too toxic to consider as antibiotics candidates. The post Drug-Antidote Strategy Could E…",
+      "ts": 1796065727000,
+      "publishedAt": "2026-11-30T19:08:47.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Joe Beechem’s Next Chapter: Barcodia Aims to Transform Spatial Proteomics",
+      "url": "https://www.genengnews.com/topics/omics/joe-beechems-next-chapter-barcodia-aims-to-transform-spatial-proteomics/",
+      "summary": "Spatial biology pioneer Joe Beechem, PhD, launches Barcodia, a startup developing next-generation spatial proteomics tools designed to dramatically expand protein measurement capabilities and uncover new biological insig…",
+      "ts": 1796065596000,
+      "publishedAt": "2026-11-30T19:06:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math…",
+      "ts": 1796062747000,
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+      "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+      "ts": 1796062038000,
+      "publishedAt": "2026-11-30T18:07:18.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to …",
+      "ts": 1796056830000,
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+      "summary": "At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation.",
+      "ts": 1796056216000,
+      "publishedAt": "2026-11-30T16:30:16.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-follow-up-mission-reviews-finlands-nuclear-and-radiation-safety-framework-and-radioactive-waste-management",
+      "summary": "",
+      "ts": 1796054747000,
+      "publishedAt": "2026-11-30T16:05:47.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "summary": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+      "ts": 1796051128000,
+      "publishedAt": "2026-11-30T15:05:28.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Points of Attack: Lilly, Stipple Bio Launch Up-to-$5.9B Cancer Collaboration, Using a Platform That Imitates Art",
+      "url": "https://www.genengnews.com/topics/cancer/points-of-attack-lilly-stipple-bio-launch-up-to-5-9b-cancer-collaboration-using-a-platform-that-imitates-art/",
+      "summary": "Stipple has agreed to apply its Pointillist platform and research expertise to discover tumor-specific cell surface epitope binders. Lilly in turn has agreed to combine its own oncology technologies with Stipple’s binder…",
+      "ts": 1796050772000,
+      "publishedAt": "2026-11-30T14:59:32.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "STAT",
       "title": "STAT+: Particle accelerator sales on the rise",
@@ -22,7 +121,7 @@
     },
     {
       "source": "SpaceNews",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
       "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
       "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfull…",
       "ts": 1796047200000,
@@ -67,6 +166,51 @@
     },
     {
       "source": "United Nations News",
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+      "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earl…",
+      "ts": 1796040000000,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Access is key to ending AIDS, UN warns, in call to action",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+      "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day i…",
+      "ts": 1796040000000,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries…",
+      "ts": 1796040000000,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+      "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new repo…",
+      "ts": 1796040000000,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas.…",
+      "ts": 1796040000000,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
       "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
       "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
@@ -78,7 +222,7 @@
       "source": "United Nations News",
       "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-      "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Friday.",
+      "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
       "ts": 1796040000000,
       "publishedAt": "2026-11-30T12:00:00.000Z",
       "categoryId": "global-governance"
@@ -127,6 +271,15 @@
       "ts": 1796031000000,
       "publishedAt": "2026-11-30T09:30:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "ts": 1796025600000,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "categoryId": "ai-compute"
     },
     {
       "source": "IAEA News",
@@ -657,159 +810,6 @@
       "summary": "arXiv:2501.07738v3 Announce Type: replace-cross Abstract: We study the mixing time and cutoff phenomenon for the continuous time susceptible--infected--susceptible (SIS) model with external sources of infection on genera…",
       "ts": 1796014800000,
       "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Evolutionarily Stable Stackelberg Equilibrium",
-      "url": "https://arxiv.org/abs/2603.18385",
-      "summary": "arXiv:2603.18385v5 Announce Type: replace-cross Abstract: We introduce evolutionarily stable Stackelberg equilibrium (SESS) for games in which a single leader interacts with a symmetric population of followers. The leade…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "ENSEMBITS: an alphabet of protein conformational ensembles",
-      "url": "https://arxiv.org/abs/2605.13789",
-      "summary": "arXiv:2605.13789v3 Announce Type: replace-cross Abstract: Protein structure tokenizers (PSTs) are workhorses in protein language modeling, function prediction, and evolutionary analysis. However, existing PSTs encode loc…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Interpretable MEG Decoding of Perceived Speech: Source-Space Patterns and the Stimulus Features That Drive Retrieval",
-      "url": "https://arxiv.org/abs/2608.01481",
-      "summary": "arXiv:2608.01481v2 Announce Type: replace-cross Abstract: Short segments of perceived speech can be retrieved from non-invasive magnetoencephalographic (MEG) recordings by deep networks trained with a CLIP-style objectiv…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity",
-      "url": "https://arxiv.org/abs/2608.07393",
-      "summary": "arXiv:2608.07393v2 Announce Type: replace-cross Abstract: Functional Magnetic Resonance Imaging (fMRI) data are often pooled into collaborative multi-site consortia, as deep learning models for analyses require large dat…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
-      "url": "https://arxiv.org/abs/2609.26940",
-      "summary": "arXiv:2609.26940v2 Announce Type: replace-cross Abstract: Biological sensory neurons have selective receptive fields organized along meaningful stimulus coordinates, such as frequency, motion direction, or retinotopic po…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model",
-      "url": "https://arxiv.org/abs/2609.34354",
-      "summary": "arXiv:2609.34354v2 Announce Type: replace-cross Abstract: Modeling resting-state functional magnetic resonance imaging (rs-fMRI) data is crucial for understanding brain-wide neural activity. However, traditional methods …",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "MolGPAO: Molecular Generative Pre-trained Autoregressive Octrees with Seamless Speculative Decoding",
-      "url": "https://arxiv.org/abs/2611.33985",
-      "summary": "arXiv:2611.33985v2 Announce Type: replace-cross Abstract: Autoregressive generation over adaptive three-dimensional octrees offers an intrinsic $\\mathcal{O}(N \\log N)$ spatial sparsity advantage over dense $\\mathcal{O}(N…",
-      "ts": 1796014800000,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Nature Energy",
-      "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
-      "url": "https://www.nature.com/articles/s41560-026-02167-7",
-      "summary": "",
-      "ts": 1795996800000,
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 2…",
-      "ts": 1795983459000,
-      "publishedAt": "2026-11-29T20:17:39.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-      "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories runn…",
-      "ts": 1795953600000,
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza Cit…",
-      "ts": 1795953600000,
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-      "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities la…",
-      "ts": 1795953600000,
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
-      "ts": 1795928700000,
-      "publishedAt": "2026-11-29T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the disput…",
-      "ts": 1795867200000,
-      "publishedAt": "2026-11-28T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-      "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the …",
-      "ts": 1795867200000,
-      "publishedAt": "2026-11-28T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-      "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
-      "ts": 1795842300000,
-      "publishedAt": "2026-11-28T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-      "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-      "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
-      "ts": 1795795254000,
-      "publishedAt": "2026-11-27T16:00:54.000Z",
       "categoryId": "bio"
     }
   ],
