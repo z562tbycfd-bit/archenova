@@ -83707,6 +83707,226 @@ main#civilizational-vision-top
 
 
 
+/* ==========================================================
+   ARCHENOVA / HOME
+
+   ORYVANTH CIVILIZATION
+   CIVILIZATION REPORTS — CENTER ALIGNMENT
+
+   Preserve:
+   - Existing glass frame
+   - Background image
+   - Hero typography
+   - Archive dimensions
+   - Expand / collapse behavior
+   - Manual report navigation
+========================================================== */
+
+
+/* ==========================================================
+   01 — BOTTOM CONTAINER
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__bottom {
+  width: 100% !important;
+
+  margin-inline: auto !important;
+
+  align-self: center !important;
+  justify-self: center !important;
+
+  align-items: center !important;
+  justify-items: center !important;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   02 — CIVILIZATION REPORTS ARCHIVE
+
+   Center the complete archive within the frame.
+   Preserve its existing maximum width.
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__archive {
+  margin-inline: auto !important;
+
+  align-self: center !important;
+  justify-self: center !important;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   END — CIVILIZATION REPORTS CENTER ALIGNMENT
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA / HOME
+
+   ORYVANTH CIVILIZATION
+   CIVILIZATION REPORTS — INTERNAL SCROLL
+
+   Preserve:
+   - Existing glass frame
+   - Existing center alignment
+   - Existing archive position
+   - Background image
+   - Expand / collapse behavior
+   - Manual report navigation
+
+   Scroll architecture:
+   - Header remains visible
+   - Report body scrolls internally
+   - Navigation remains visible
+========================================================== */
+
+
+/* ==========================================================
+   01 — ARCHIVE INNER LAYOUT
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__archive-inner {
+  display: flex !important;
+  flex-direction: column !important;
+
+  min-height: 0 !important;
+  min-width: 0 !important;
+}
+
+
+/* ==========================================================
+   02 — FIXED REPORT HEADER
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-heading {
+  flex: 0 0 auto !important;
+}
+
+
+/* ==========================================================
+   03 — INTERNALLY SCROLLABLE REPORT BODY
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-body {
+  flex: 0 1 auto !important;
+
+  min-height: 0 !important;
+  min-width: 0 !important;
+
+  max-height: min(28vh, 280px) !important;
+  max-height: min(28dvh, 280px) !important;
+
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  overscroll-behavior-y: contain;
+
+  -webkit-overflow-scrolling: touch;
+
+  touch-action: pan-y pinch-zoom;
+
+  scrollbar-width: thin;
+  scrollbar-color:
+    rgba(255, 255, 255, 0.22)
+    transparent;
+
+  scrollbar-gutter: stable;
+
+  padding-inline-end: 10px;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   04 — PREMIUM SCROLLBAR
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-body::-webkit-scrollbar {
+  width: 4px;
+}
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-body::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+}
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.42);
+}
+
+
+/* ==========================================================
+   05 — FIXED REPORT NAVIGATION
+========================================================== */
+
+main#home-top
+#oryvanth-civilization
+.ov-reports__report-controls {
+  flex: 0 0 auto !important;
+}
+
+
+/* ==========================================================
+   06 — MOBILE OPTIMIZATION
+========================================================== */
+
+@media (max-width: 768px) {
+  main#home-top
+  #oryvanth-civilization
+  .ov-reports__report-body {
+    max-height: min(24vh, 220px) !important;
+    max-height: min(24dvh, 220px) !important;
+
+    padding-inline-end: 6px;
+  }
+}
+
+
+/* ==========================================================
+   END — CIVILIZATION REPORTS INTERNAL SCROLL
+========================================================== */
+
+
+
+
+
+
 
 
 
