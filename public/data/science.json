@@ -1,804 +1,804 @@
 {
   "ok": true,
-  "updated": "2026-12-01T05:41:14.176Z",
+  "updated": "2026-12-02T01:34:41.056Z",
   "items": [
     {
-      "source": "arXiv AI",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create s…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the g…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where ext…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to p…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "url": "https://arxiv.org/abs/2611.35160",
-      "summary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting bench…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial abili…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "summary": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-      "url": "https://arxiv.org/abs/2611.35247",
-      "summary": "arXiv:2611.35247v1 Announce Type: new Abstract: Language models can turn the terse output of telemetry detectors into explanations an operator reads in passing, but they can also name the wrong cause, quote a number that…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
-      "url": "https://arxiv.org/abs/2611.35273",
-      "summary": "arXiv:2611.35273v1 Announce Type: new Abstract: A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Prompt Optimization Makes Reward Hacking Legible",
-      "url": "https://arxiv.org/abs/2611.35282",
-      "summary": "arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
-      "url": "https://arxiv.org/abs/2611.35308",
-      "summary": "arXiv:2611.35308v1 Announce Type: new Abstract: Graph-path learning predicts properties of ordered paths in shared graphs, with applications in network routing and biology. We advocate caching graph representations to am…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "When ironic brand names backfire",
+      "url": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
+      "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how…",
+      "ts": 1796175002000,
+      "publishedAt": "2026-12-02T01:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New research suggests student phone bans are improving school performance. But there's more to the story",
+      "url": "https://phys.org/news/2026-12-student-school-story.html",
+      "summary": "Mobile phones have been banned in all Australian public schools since 2024. Many private schools have also banned phones to improve behavior and learning.",
+      "ts": 1796173801000,
+      "publishedAt": "2026-12-02T01:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
+      "url": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
+      "summary": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that r…",
+      "ts": 1796172007000,
+      "publishedAt": "2026-12-02T00:40:07.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Precisely placed signals coax stem cells to form the beginnings of a human midsection",
+      "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
+      "summary": "Harvard scientists have discovered a way to coax stem cells to form the beginnings of the human midsection, blazing a potential path for illuminating the causes of diseases and someday growing replacement organs.",
+      "ts": 1796172005000,
+      "publishedAt": "2026-12-02T00:40:05.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Nanoscale pillars cut heat conductance up to tenfold without blocking its path",
+      "url": "https://phys.org/news/2026-12-nanoscale-pillars-tenfold-blocking-path.html",
+      "summary": "Common sense tells us that to hinder thermal conductance through a structure, the obstacles should lie directly in the path of heat flow. Researchers from the University of Jyväskylä (Finland) have now shown that thermal…",
+      "ts": 1796170804000,
+      "publishedAt": "2026-12-02T00:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "The mysterious murder that led to early detective work in Georgian London",
+      "url": "https://phys.org/news/2026-12-mysterious-early-georgian-london.html",
+      "summary": "The murder of Isaac Blight in 1805 attracted attention from Georgian society not because the killing was particularly gruesome, but because of the virtual impossibility of proving the guilt of the only person who could p…",
+      "ts": 1796170801000,
+      "publishedAt": "2026-12-02T00:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How warmer weather pushes shoppers to pick cheaper private‑label brands",
+      "url": "https://phys.org/news/2026-12-warmer-weather-shoppers-cheaper-privatelabel.html",
+      "summary": "You're headed to a party, and you need to buy some chips. You stand in front of the shelf and have to choose between Doritos and the cheaper store brand. Which are you more likely to grab? If it's cold outside, you're mo…",
+      "ts": 1796170204000,
+      "publishedAt": "2026-12-02T00:10:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Wild monkeys adjust their body clocks to changes in weather and food supply",
+      "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
+      "summary": "Wild monkeys adjust the timing of their daily body temperature rhythms in response to changing weather, daylight and seasonal food supplies, according to new research that reveals how biological clocks operate in the unp…",
+      "ts": 1796170201000,
+      "publishedAt": "2026-12-02T00:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "When sunspots collide: Simulation captures massive solar explosions",
+      "url": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
+      "summary": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly pow…",
+      "ts": 1796169608000,
+      "publishedAt": "2026-12-02T00:00:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "With more rain, caterpillars may face a fungal onslaught",
+      "url": "https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html",
+      "summary": "A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according…",
+      "ts": 1796169601000,
+      "publishedAt": "2026-12-02T00:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Biofortified corn shows promise for improving nutrition and gut health",
+      "url": "https://phys.org/news/2026-12-biofortified-corn-nutrition-gut-health.html",
+      "summary": "A new study co-led by Cornell in collaboration with the Institute of Nutrition of Central America and Panama suggests that breeding corn with higher zinc content could help malnourished people to better absorb the essent…",
+      "ts": 1796168403000,
+      "publishedAt": "2026-12-01T23:40:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Exoplanet hazes may fuel prebiotic chemistry",
+      "url": "https://phys.org/news/2026-12-exoplanet-hazes-fuel-prebiotic-chemistry.html",
+      "summary": "Insights into exoplanet habitability have grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was that habitable exoplanets are Earth-sized and orbit in the habitable zones …",
+      "ts": 1796168401000,
+      "publishedAt": "2026-12-01T23:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Star cluster ages help reconstruct when one star engulfed its companion",
+      "url": "https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html",
+      "summary": "Most stars in the universe are not born alone but exist in pairs called binaries. Binary stars orbit each other, sometimes across great distances. Common envelope evolution is one of the most important, but least underst…",
+      "ts": 1796167209000,
+      "publishedAt": "2026-12-01T23:20:09.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
-      "url": "https://arxiv.org/abs/2611.35311",
-      "summary": "arXiv:2611.35311v1 Announce Type: new Abstract: Echocardiography is performed millions of times each year to monitor valvular disease, heart failure and ventricular function. Its interpretation is a demanding multi-step …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "New research improves understanding of earthquake hazard beneath Adelaide",
+      "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
+      "summary": "New research has uncovered fresh insights into the Para Fault beneath metropolitan Adelaide, revealing evidence of a large prehistoric earthquake and a more complex network of fault strands beneath the city than previous…",
+      "ts": 1796167207000,
+      "publishedAt": "2026-12-01T23:20:07.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-      "url": "https://arxiv.org/abs/2611.35363",
-      "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and h…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Computer science undergrads' approach streamlines new biology research",
+      "url": "https://phys.org/news/2026-12-science-undergrads-approach-biology.html",
+      "summary": "The contribution of two undergraduate students in the College of Arts & Sciences' Nexus Scholars Program helped biology education researchers tackle an analytical question and publish a paper Nov. 30 in Life Sciences Edu…",
+      "ts": 1796166005000,
+      "publishedAt": "2026-12-01T23:00:05.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
-      "url": "https://arxiv.org/abs/2611.35373",
-      "summary": "arXiv:2611.35373v1 Announce Type: new Abstract: Customer segmentation can reveal differences in observed purchasing behavior without necessarily improving individual-level prediction. We investigate this distinction usin…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+      "summary": "In many astronomical images, stars, distant galaxies and quasars (bright cores of galaxies) appear as points of light that are hard to tell apart by appearance alone. To identify them, researchers analyze how the radiati…",
+      "ts": 1796166002000,
+      "publishedAt": "2026-12-01T23:00:02.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
-      "url": "https://arxiv.org/abs/2611.35434",
-      "summary": "arXiv:2611.35434v1 Announce Type: new Abstract: Probabilistic circuits (PCs) are a powerful class of models that balance both expressivity and tractable inference. The expressive efficiency of PC classes has been studied…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "How life recovered from Earth's worst one-day disaster",
+      "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+      "summary": "Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of …",
+      "ts": 1796165404000,
+      "publishedAt": "2026-12-01T22:50:04.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-      "url": "https://arxiv.org/abs/2611.35442",
-      "summary": "arXiv:2611.35442v1 Announce Type: new Abstract: Memristive crossbars perform vector-matrix multiplication efficiently in analog form, but the circuits surrounding the array offset much of this advantage. Here we use devi…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Fish were symbols—but rarely supper—for the Picts, archaeologists discover",
+      "url": "https://phys.org/news/2026-12-fish-rarely-supper-picts-archaeologists.html",
+      "summary": "The Picts carved fish, including salmon, into stone but generally favored meat such as pork or mutton in their daily diets, new archaeological analysis has revealed.",
+      "ts": 1796164806000,
+      "publishedAt": "2026-12-01T22:40:06.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
-      "url": "https://arxiv.org/abs/2611.35443",
-      "summary": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answ…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Sensor system for popular sports changes color in response to pressure",
+      "url": "https://phys.org/news/2026-12-sensor-popular-sports-response-pressure.html",
+      "summary": "Materials that change color when subjected to mechanical force offer a wide range of fascinating applications, from monitoring force-sensitive processes in industry and skilled trades with visual pressure measurement lay…",
+      "ts": 1796164804000,
+      "publishedAt": "2026-12-01T22:40:04.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
-      "url": "https://arxiv.org/abs/2611.35454",
-      "summary": "arXiv:2611.35454v1 Announce Type: new Abstract: Time-sensitive question answering needs evidence that supports a complete answer under temporal constraints. Temporally relevant candidates may repeat the same information …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds",
+      "url": "https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html",
+      "summary": "Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific…",
+      "ts": 1796163609000,
+      "publishedAt": "2026-12-01T22:20:09.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
-      "url": "https://arxiv.org/abs/2611.35455",
-      "summary": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its contex…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Computer simulations of cellular membranes offer a step toward the virtual cell",
+      "url": "https://phys.org/news/2026-12-simulations-cellular-membranes-virtual-cell.html",
+      "summary": "A living cell, recreated on a computer, in which every molecule and process behaves just as it would in reality. EMBL scientists and collaborators have brought this dream a step closer: They developed a method that makes…",
+      "ts": 1796163604000,
+      "publishedAt": "2026-12-01T22:20:04.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
-      "url": "https://arxiv.org/abs/2611.35485",
-      "summary": "arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "From lead to helium: Study points to the smallest collision systems yet for probing quark-gluon plasma",
+      "url": "https://phys.org/news/2026-12-helium-smallest-collision-probing-quark.html",
+      "summary": "A study led by University of Cape Town (UCT) doctoral candidate Coleridge Faraday and associate professor Will Horowitz from the Department of Physics suggests that future experiments could search for jet quenching in sy…",
+      "ts": 1796163001000,
+      "publishedAt": "2026-12-01T22:10:01.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "AI writing on social media is associated with greater engagement and productivity",
-      "url": "https://arxiv.org/abs/2611.35492",
-      "summary": "arXiv:2611.35492v1 Announce Type: new Abstract: While past research has explored what goes \"viral\" or receives engagement on social media, most of this work explored virality prior to the rise of generative AI, and has n…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
+      "url": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
+      "summary": "Whether they're part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so…",
+      "ts": 1796162406000,
+      "publishedAt": "2026-12-01T22:00:06.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
-      "url": "https://arxiv.org/abs/2611.35494",
-      "summary": "arXiv:2611.35494v1 Announce Type: new Abstract: Large language models are increasingly used to explain legal and contractual information, but standard evaluations centred on answer accuracy can miss failures that are con…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Review finds long-term impact of elephant early-warning system remains unclear",
+      "url": "https://phys.org/news/2026-12-term-impact-elephant-early-unclear.html",
+      "summary": "Yunnan's Monitoring and Early-Warning System (MEWS) has grown into one of the world's most detailed examples of how elephant detection can lead to timely, coordinated action. However, a new review finds that it has not b…",
+      "ts": 1796162402000,
+      "publishedAt": "2026-12-01T22:00:02.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations",
-      "url": "https://arxiv.org/abs/2611.35566",
-      "summary": "arXiv:2611.35566v1 Announce Type: new Abstract: Wildfire evacuations can cause abrupt network-wide traffic conditions, leading to congestion and safety risks for evacuees. Knowing the traffic conditions in advance can im…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds",
+      "url": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+      "summary": "Human-caused climate change has made the potentially record-breaking 2026 El Niño around six times more likely and significantly more intense than it would have been in a preindustrial climate, according to new research.",
+      "ts": 1796161801000,
+      "publishedAt": "2026-12-01T21:50:01.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning",
-      "url": "https://arxiv.org/abs/2611.35600",
-      "summary": "arXiv:2611.35600v1 Announce Type: new Abstract: AI-generated mathematical proofs can be trusted because formal kernels such as Lean verify them, but spatial reasoning has no such kernel. We present DATUM, which verifies …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
+      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+      "summary": "A team of Belgian scientists used artificial intelligence to uncover the flavor \"recipe\" behind alcohol's body, aroma and warming sensation. Their tailored blends could help create tastier zero- and low-alcohol drinks th…",
+      "ts": 1796161208000,
+      "publishedAt": "2026-12-01T21:40:08.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
-      "url": "https://arxiv.org/abs/2611.35608",
-      "summary": "arXiv:2611.35608v1 Announce Type: new Abstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a s…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Enceladus' icy plumes reveal secrets beneath its surface",
+      "url": "https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html",
+      "summary": "The plumes of Saturn's moon Enceladus are among the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice and other substances from Enceladus' subsurface …",
+      "ts": 1796161206000,
+      "publishedAt": "2026-12-01T21:40:06.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
-      "url": "https://arxiv.org/abs/2611.35635",
-      "summary": "arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingl…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "Label-free microscopy advances bring finer detail and faster imaging to living tissue cells",
+      "url": "https://phys.org/news/2026-12-free-microscopy-advances-finer-faster.html",
+      "summary": "How can we see, in as much detail as possible, what is invisible to the naked eye? This is one of the key challenges faced by biologists and medical researchers who rely on microscopes to detect the earliest and smallest…",
+      "ts": 1796160601000,
+      "publishedAt": "2026-12-01T21:30:01.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
-      "url": "https://arxiv.org/abs/2611.35645",
-      "summary": "arXiv:2611.35645v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems ha…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "VR helps firefighters train to work—and communicate—in hazardous situations",
+      "url": "https://phys.org/news/2026-12-vr-firefighters-communicate-hazardous-situations.html",
+      "summary": "The smoke was a work in progress. The avatar was moving strangely. And one of the firefighters just walked through a wall.",
+      "ts": 1796160009000,
+      "publishedAt": "2026-12-01T21:20:09.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics",
-      "url": "https://arxiv.org/abs/2611.35655",
-      "summary": "arXiv:2611.35655v1 Announce Type: new Abstract: Online two-dimensional rectangular strip packing (2D-OSPP) requires placing sequentially arriving items into a fixed-width, unbounded-height strip to maximize utilization w…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Phys.org",
+      "title": "One-eyed birds of prey can survive in the wild",
+      "url": "https://phys.org/news/2026-12-eyed-birds-prey-survive-wild.html",
+      "summary": "Every year, birds arrive at the Bird of Prey Clinic run by Université de Montréal's Faculty of Veterinary Medicine with serious injuries that have left them blind in one eye.",
+      "ts": 1796160007000,
+      "publishedAt": "2026-12-01T21:20:07.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
-      "url": "https://arxiv.org/abs/2611.35673",
-      "summary": "arXiv:2611.35673v1 Announce Type: new Abstract: Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gl…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Science News",
+      "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+      "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+      "summary": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often deadly infection.",
+      "ts": 1796140800000,
+      "publishedAt": "2026-12-01T16:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-      "url": "https://arxiv.org/abs/2611.35688",
-      "summary": "arXiv:2611.35688v1 Announce Type: new Abstract: History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained a…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "Science News",
+      "title": "This fossilized bird was no night owl",
+      "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
+      "summary": "Evidence from a 47-million-year-old owl fossil could help scientists narrow down when the birds of prey switched from daytime to nighttime hunting.",
+      "ts": 1796133600000,
+      "publishedAt": "2026-12-01T14:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
-      "url": "https://arxiv.org/abs/2611.35691",
-      "summary": "arXiv:2611.35691v1 Announce Type: new Abstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "No Finite NPA Level Characterizes the Complete Quantum Set in the Simplest Bell Scenario",
+      "url": "http://link.aps.org/doi/10.1103/9298-2bth",
+      "summary": "Author(s): Anubhav Chaturvedi The Navascués-Pironio-Acín (NPA) hierarchy provides increasingly tighter semidefinite outer approximations to the set of quantum correlations, while its dual programs give sum-of-squares cer…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
-      "url": "https://arxiv.org/abs/2611.35702",
-      "summary": "arXiv:2611.35702v1 Announce Type: new Abstract: Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time an…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Decoherence-Resilient Distributed Quantum Sensing beyond the Standard Quantum Limit",
+      "url": "http://link.aps.org/doi/10.1103/phl4-j4gs",
+      "summary": "Author(s): Dong-Hyun Kim, Ilhwan Kim, Yosep Kim, Seongjin Hong, Yong-Su Kim, Kwang Jo Lee, Changhyoup Lee, and Hyang-Tag Lim Distributed quantum sensing (DQS) exploits entangled states to estimate global functions of phy…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "TIMA: Test-Time Internalization for Agentic Memory",
-      "url": "https://arxiv.org/abs/2611.35707",
-      "summary": "arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Experimentally Quantifying Entanglement Structures with Polynomial Number of Measurements",
+      "url": "http://link.aps.org/doi/10.1103/1l6z-lwjr",
+      "summary": "Author(s): Yongchang Lin, Zhihua Chen, Liuzhu Zhong, Guixu Xie, Zhenpeng Xu, Kai Wu, Yuxuan Zhou, Chilong Liu, Jingchao Zhao, Yue Xu, Haolan Yuan, Zixing Liu, Jian Li, Zheng-Da Li, Song Liu, Ming-Xing Luo, Chang-Kang Hu,…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
-      "url": "https://arxiv.org/abs/2611.35727",
-      "summary": "arXiv:2611.35727v1 Announce Type: new Abstract: When an action fails, an LLM agent retains the action text and its feedback in the context used for subsequent decisions. We study the downstream impact of this retained co…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Exploring Cosmic Rays from Gravity-Limited Acceleration at Supermassive Black Holes",
+      "url": "http://link.aps.org/doi/10.1103/8p34-jczv",
+      "summary": "Author(s): Elena Manao, Elisa Resconi, Frank M. Rieger, Paolo Padovani, and Gia Dvali We show that horizon-scale magnetic fields around supermassive black holes (SMBHs), only limited by gravity, yield a universal, model-…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform",
-      "url": "https://arxiv.org/abs/2611.35730",
-      "summary": "arXiv:2611.35730v1 Announce Type: new Abstract: Vector databases and near-duplicate detectors compress high-dimensional vectors for rapid query comparison. One-bit sketches retain only the signs of random projections, es…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Exorcising Ghosts with Gravitational Waves",
+      "url": "http://link.aps.org/doi/10.1103/2shh-sstq",
+      "summary": "Author(s): Gaetano Lambiase, Shinji Mukohyama, Tanmay Kumar Poddar, and Anna Chiara Rescigno Gravitational wave (GW) observations place stringent constraints on fourth-order gravity. In the vanishing mode-mass limit, ene…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Concept vectors reflect only the symmetric part of the conceptual structure of mathematics",
-      "url": "https://arxiv.org/abs/2611.35747",
-      "summary": "arXiv:2611.35747v1 Announce Type: new Abstract: Macro-interpretability studies how language models represent concepts through populations of activations, without seeking to describe individual circuits. One of its founda…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Self-Dual Gravity from Higher-Spin Theory",
+      "url": "http://link.aps.org/doi/10.1103/8k2b-hgc3",
+      "summary": "Author(s): V. E. Didenko and A. V. Korybut Higher-spin symmetry mixes lower- and higher-spin fields, so no closed finite sector is expected in 4D. Studying self-dual higher-spin vertices, we show that gauge potentials of…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2611.35760",
-      "summary": "arXiv:2611.35760v1 Announce Type: new Abstract: Multimodal diffusion language models (MDLMs) incur substantial inference costs from long visual contexts and iterative denoising. Low-bit quantization can reduce inference …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Non-Efimovian Two-Neutron Halos with an $s$-Wave Core-Neutron Resonance",
+      "url": "http://link.aps.org/doi/10.1103/4wg7-vjj3",
+      "summary": "Author(s): Lucas Platter and Dam Thanh Son We consider two-neutron halo nuclei in which the neutron core subsystem displays a resonance close to threshold. Such resonances can be generated in an effective field theory in…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
-      "url": "https://arxiv.org/abs/2611.35768",
-      "summary": "arXiv:2611.35768v1 Announce Type: new Abstract: Understanding why multimodal agents fail is essential for improving their reliability in complex interactive environments. However, existing failure attribution studies lar…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Quantum Statistics on Atom-Ion Feshbach Resonances",
+      "url": "http://link.aps.org/doi/10.1103/73fz-pvfw",
+      "summary": "Author(s): Joachim Siemund, Fabian Thielemann, Jonathan Grieshaber, Wei Wu, Patrick Mullan, Panagiotis Giannakeas, Krzysztof Jachymski, and Tobias Schaetz We investigate the interplay of two-body and three-body recombina…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
-      "url": "https://arxiv.org/abs/2611.35773",
-      "summary": "arXiv:2611.35773v1 Announce Type: new Abstract: In medical question answering, agreement among independently sampled answers can help determine when to defer to a clinician. Multi-agent consultation lets agents revise th…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Three-Dimensional Optical Knots from Intensity Caustics",
+      "url": "http://link.aps.org/doi/10.1103/mfzh-6ssx",
+      "summary": "Author(s): Yixian Qian, Xin Ma, Wuhong Zhang, Lixiang Chen, and Ebrahim Karimi A new type of knotted light structure can trap and move tiny particles. [Phys. Rev. Lett. 137, 233802] Published Tue Dec 01, 2026",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
-      "url": "https://arxiv.org/abs/2611.35777",
-      "summary": "arXiv:2611.35777v1 Announce Type: new Abstract: AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) t…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Quantum and Classical Noise Characteristics of Parametrically Driven Cavity Solitons in Dispersive Kerr Resonators",
+      "url": "http://link.aps.org/doi/10.1103/ffck-p49v",
+      "summary": "Author(s): Sophie S. Shamailov and Miro Erkintalo Temporal cavity solitons generated in monochromatically driven dispersive Kerr resonators offer an attractive avenue for on-chip optical frequency comb generation. Key to…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
-      "url": "https://arxiv.org/abs/2611.35783",
-      "summary": "arXiv:2611.35783v1 Announce Type: new Abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Quantum Dispersive Waves and Multimode Squeezing in Pure-Kerr Parametrically Driven Cavity Solitons",
+      "url": "http://link.aps.org/doi/10.1103/jwmx-j2pg",
+      "summary": "Author(s): Rafael Romero Mendez, Sashank Kaushik Sridhar, Samyak Gothi, Pradyoth Shandilya, Yichen Shen, Curtis Menyuk, and Avik Dutt Parametrically driven cavity solitons (PDCS), unlike single-pumped cavity solitons, ar…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
-      "url": "https://arxiv.org/abs/2611.35799",
-      "summary": "arXiv:2611.35799v1 Announce Type: new Abstract: Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a \"no\" answer that the agent's own code produced? We introduce SkyLadd…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Axion Magnetohydrodynamics and Reconnection-Driven Axion Bursts",
+      "url": "http://link.aps.org/doi/10.1103/6lkb-18jb",
+      "summary": "Author(s): Hugo Terças We formulate axion magnetohydrodynamics beyond the ideal limit, retaining axion inertia and the essential physics of nonideal plasmas from first principles. In this framework, regions where magneti…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
-      "url": "https://arxiv.org/abs/2611.35803",
-      "summary": "arXiv:2611.35803v1 Announce Type: new Abstract: In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory. Reinforcement Lea…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Stochastic Resonance in Disordered Charge-Density-Wave Systems",
+      "url": "http://link.aps.org/doi/10.1103/s9db-f376",
+      "summary": "Author(s): Francesco Valiera, Antonio Picano, and Martin Eckstein Ultrafast disordering observed after photoexcitation challenges the conventional picture of photoinduced transitions where symmetry breaking takes place a…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Latent Distribution Modeling for Source Localization under Training-Inference Observation Mismatch",
-      "url": "https://arxiv.org/abs/2611.35853",
-      "summary": "arXiv:2611.35853v1 Announce Type: new Abstract: Source localization seeks to infer the origins of network propagation processes, with applications to tracing misinformation in social networks. Recent discriminative metho…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Ultrafast Fluence-Reversal Fingerprint of Nonequilibrium Kondo-Hybridized Response in ${\\mathrm{CePt}}_{2}{\\mathrm{In}}_{7}$",
+      "url": "http://link.aps.org/doi/10.1103/thjj-bs7v",
+      "summary": "Author(s): Xin-Yi Tian, Qi-Yi Wu, Chen Zhang, Hao Liu, Yang Luo, Bo Chen, Ying Zhou, Zhong-Tuo Fu, Jin-Dong Bai, Chun-Hui Lyu, Zi-Jie Xu, Hai-Long Deng, Hai-Yun Liu, Jun He, Yu-Xia Duan, and Jian-Qiao Meng The nonequilib…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-      "url": "https://arxiv.org/abs/2611.35868",
-      "summary": "arXiv:2611.35868v1 Announce Type: new Abstract: AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Symmetry-Based Transport Criterion and Robust Design for ${\\mathrm{RuO}}_{2}$-Type Altermagnets",
+      "url": "http://link.aps.org/doi/10.1103/wmpz-2b5c",
+      "summary": "Author(s): Zhaoqing Li, Yi Liu, Yizheng Wu, and Zhe Yuan Altermagnetism combines vanishing net magnetization with momentum-dependent spin splitting, enabling spin-transport functionalities without ferromagnetism. Althoug…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-      "url": "https://arxiv.org/abs/2611.35886",
-      "summary": "arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Electrically Switchable Spintronics in a Multiferroic Altermagnet",
+      "url": "http://link.aps.org/doi/10.1103/plh8-5ss1",
+      "summary": "Author(s): Martin Latorre, Sebastian Allende, and Alvaro S. Nunez We introduce a minimal model of a two-dimensional lattice that, upon spontaneous symmetry breaking, simultaneously develops altermagnetic order, a finite …",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
-      "url": "https://arxiv.org/abs/2611.35892",
-      "summary": "arXiv:2611.35892v1 Announce Type: new Abstract: Despite remarkable progress in Large Vision-Language Models (LVLMs), visual hallucination evaluation remains predominantly focused on single-image scenarios, leaving multi-…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Ultrafast Cooperative Electronic, Structural, and Magnetic Transition in $α$-MnTe",
+      "url": "http://link.aps.org/doi/10.1103/mlrq-mm6h",
+      "summary": "Author(s): Tiangao Lu, Ao Wu, Junxiang Li, Qiyuan Wu, Meng Zeng, Di Cheng, Chang Liu, Jiangbin Gong, and Xinwei Li Femtosecond laser control of antiferromagnetic order is a cornerstone for future memory and logic devices…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
-      "url": "https://arxiv.org/abs/2611.35964",
-      "summary": "arXiv:2611.35964v1 Announce Type: new Abstract: Space debris tracking requires robust sensor fusion and data association methods capable of handling sensor degradation, uncertainty, and ambiguous object interactions. Thi…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Nonlinear Optical Charge-State Switching and Pumping to the Dark State of Diamond Nitrogen-Vacancy Centers",
+      "url": "http://link.aps.org/doi/10.1103/fjhl-yd66",
+      "summary": "Author(s): Prasoon K. Shandilya, Vinaya K. Kavatamane, Sigurd Flågan, David P. Lake, Denis Sukachev, and Paul E. Barclay The photodynamics of diamond nitrogen-vacancy (NV) centers limits their performance in many quantum…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Quantile-Based Sequential Learning and Optimization",
-      "url": "https://arxiv.org/abs/2611.35987",
-      "summary": "arXiv:2611.35987v1 Announce Type: new Abstract: Predict-then-optimize problems arise in resource allocation, production planning, and scheduling, where uncertain parameters must be predicted from contextual information b…",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Microscopic Theory of Phonon Polaritons and Long-Wavelength Dielectric Response",
+      "url": "http://link.aps.org/doi/10.1103/67y3-r627",
+      "summary": "Author(s): Olle Hellman and Leeor Kronik We present a first-principles approach for calculating phonon-polariton dispersion relations. In this approach, phonon-photon interaction is described by quantization of a Hamilto…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making",
-      "url": "https://arxiv.org/abs/2611.35995",
-      "summary": "arXiv:2611.35995v1 Announce Type: new Abstract: Clinical Decision Making (CDM) requires integrating heterogeneous information across sequential diagnostic stages while interacting with patients whose behaviors are often …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Hierarchical Lorentz Mirror Model: Normal Transport and a Universal $2/3$ Mean-Variance Law",
+      "url": "http://link.aps.org/doi/10.1103/mrqx-4nlv",
+      "summary": "Author(s): Raphaël Lefevere and Hal Tasaki The Lorentz mirror model provides a clean setting to study macroscopic transport generated solely by quenched environmental randomness. We introduce a hierarchical version whose…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering",
-      "url": "https://arxiv.org/abs/2611.36007",
-      "summary": "arXiv:2611.36007v1 Announce Type: new Abstract: The rapid adoption of conversational artificial intelligence (AI), i.e., technologies such as chatbots and virtual agents that allow users to interact with computers using …",
-      "ts": 1796101200000,
-      "publishedAt": "2026-12-01T05:00:00.000Z"
+      "source": "APS Physical Review Letters",
+      "title": "Spontaneous and Collective Learning in a Minimal Agent-Environment Model",
+      "url": "http://link.aps.org/doi/10.1103/jjt1-zdlp",
+      "summary": "Author(s): Sebastiano Ariosto, Jérôme Garnier-Brun, Luca Saglietti, and Davide Straziota A model shows how learning can emerge spontaneously, driven solely by exposure to data. [Phys. Rev. Lett. 137, 237301] Published Tu…",
+      "ts": 1796119200000,
+      "publishedAt": "2026-12-01T10:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
-      "url": "https://arxiv.org/abs/2611.36016",
-      "summary": "arXiv:2611.36016v1 Announce Type: new Abstract: When a reasoning model encounters a problem with a missing premise, its chain of thought often diagnoses the missing information explicitly -- yet overrides that diagnosis,…",
+      "source": "arXiv Physics",
+      "title": "Declarative Parameter Management for Automated Beamline Data Analysis: The Spice Concept",
+      "url": "https://arxiv.org/abs/2611.37987",
+      "summary": "arXiv:2611.37987v1 Announce Type: new Abstract: Automated data analysis at synchrotron beamlines is often limited by the complexity of managing many processing parameters across large sets of related measurements. Althou…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
-      "url": "https://arxiv.org/abs/2611.36134",
-      "summary": "arXiv:2611.36134v1 Announce Type: new Abstract: LLM agents solve complex tasks through long-horizon interactions with APIs and tools. Existing evaluations primarily measure end-to-end task success or assess individual to…",
+      "source": "arXiv Physics",
+      "title": "Security efficiency optimization in multi-threshold intensitymodulated discrete variable secret-key distribution",
+      "url": "https://arxiv.org/abs/2611.38001",
+      "summary": "arXiv:2611.38001v1 Announce Type: new Abstract: This paper presents a new discrete-variable secret-key distribution (DV-SKD) protocol based on multi-threshold (MT) intensity-modulation and direct-detection (IMDD). The pr…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Learning When Skills Work: Boundary-Aware Composition for LLM Agents",
-      "url": "https://arxiv.org/abs/2611.36142",
-      "summary": "arXiv:2611.36142v1 Announce Type: new Abstract: Skill optimization enhances agent capabilities by iteratively refining reusable skill instructions from execution feedback. Guided by distinct strategies and priorities, di…",
+      "source": "arXiv Physics",
+      "title": "Prediction targets and surrogate models for active learning of spinel oxygen carriers",
+      "url": "https://arxiv.org/abs/2611.38088",
+      "summary": "arXiv:2611.38088v1 Announce Type: new Abstract: Active learning accelerates materials discovery by using a surrogate model to choose which candidates to evaluate next. Comparisons usually focus on the type of surrogate m…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Machine Learning-Driven RAG System Design",
-      "url": "https://arxiv.org/abs/2611.36150",
-      "summary": "arXiv:2611.36150v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has become a standard approach for grounding large language models in external knowledge, yet its performance depends critically on a l…",
+      "source": "arXiv Physics",
+      "title": "Agentic Construction of Aqueous Transition States",
+      "url": "https://arxiv.org/abs/2611.38099",
+      "summary": "arXiv:2611.38099v1 Announce Type: new Abstract: Predicting how a liquid-phase reaction mixture equilibrates using quantum chemistry simulations alone requires computing extremely accurate free-energy barriers ($\\Delta G^…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models",
-      "url": "https://arxiv.org/abs/2611.36153",
-      "summary": "arXiv:2611.36153v1 Announce Type: new Abstract: Navigation world models use one backbone and one dense multi-step sampler both to generate future frames and to rank candidate plans. We ask whether planning needs the capa…",
+      "source": "arXiv Physics",
+      "title": "Helicity of Stationary Chiral Molecules",
+      "url": "https://arxiv.org/abs/2611.38149",
+      "summary": "arXiv:2611.38149v1 Announce Type: new Abstract: The helicity of material systems can be considered to be the same fundamental quantity as the helicity of light. With chirality being a prerequisite for non-zero helicity, …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Quantifying Human-AI Synergy",
-      "url": "https://arxiv.org/abs/2611.36154",
-      "summary": "arXiv:2611.36154v1 Announce Type: new Abstract: Humans increasingly collaborate with AI, yet most research focuses on AI's net impact without modeling human-AI performance as a collaborative process. This limits our abil…",
+      "source": "arXiv Physics",
+      "title": "Physics-Informed Neural Networks with Adaptive Kernel Correction for Solving Ill-Posed Fredholm Equations",
+      "url": "https://arxiv.org/abs/2611.38198",
+      "summary": "arXiv:2611.38198v1 Announce Type: new Abstract: In this paper, we propose a robust, mesh-free deep learning framework based on physics-informed neural networks (PINNs) to solve the full inverse problem governed by the Fr…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
-      "url": "https://arxiv.org/abs/2611.36162",
-      "summary": "arXiv:2611.36162v1 Announce Type: new Abstract: Robust optimization (RO) and distributionally robust optimization (DRO) help decision makers manage uncertainty, but their practical use requires mathematical reformulation…",
+      "source": "arXiv Physics",
+      "title": "The electromagnetic energy-momentum tensor in dielectrics: What force and work decide",
+      "url": "https://arxiv.org/abs/2611.38225",
+      "summary": "arXiv:2611.38225v1 Announce Type: new Abstract: The electromagnetic energy-momentum tensor in matter has been debated for over a century. The prevailing resolutions treat the division between field and matter as a conven…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Framing Goal-Directed Reasoning with Critique-Centric Refinement for LLM-Symbolic Planning",
-      "url": "https://arxiv.org/abs/2611.36164",
-      "summary": "arXiv:2611.36164v1 Announce Type: new Abstract: Planning has been a central field in AI and agent research. Despite recent advances in large language model (LLM) reasoning, accurate planning remains challenging as it req…",
+      "source": "arXiv Physics",
+      "title": "Observation of high-rank interactions of rare earths in the solid state",
+      "url": "https://arxiv.org/abs/2611.38235",
+      "summary": "arXiv:2611.38235v1 Announce Type: new Abstract: Rare-earth ions in solids are widely employed as quantum memories and microwave-to-optical transducers. Their performance depends on the precise knowledge of the microscopi…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2611.36169",
-      "summary": "arXiv:2611.36169v1 Announce Type: new Abstract: A framework for building a conversational digital twin of a natural ecosystem (DTE) is presented. Its reactive architecture uses semantic routing and predefined analytical …",
+      "source": "arXiv Physics",
+      "title": "Covariance-Weighted Wavelength-Power Readout for a Cascaded Fiber Sensor",
+      "url": "https://arxiv.org/abs/2611.38243",
+      "summary": "arXiv:2611.38243v1 Announce Type: new Abstract: Temperature, NaCl concentration, and liquid level jointly affect fiber-sensor spectra, complicating their simultaneous estimation. We fabricate a Sagnac-loop sensor by casc…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework",
-      "url": "https://arxiv.org/abs/2611.36182",
-      "summary": "arXiv:2611.36182v1 Announce Type: new Abstract: Symbolic planning is a solid AI research and application field, which relies on well-defined domain models typically represented in the PDDL planning domain definition lang…",
+      "source": "arXiv Physics",
+      "title": "Magnetic Field Sensing with Actuated Stochastic Magnetic Tunnel Junctions",
+      "url": "https://arxiv.org/abs/2611.38256",
+      "summary": "arXiv:2611.38256v1 Announce Type: new Abstract: Stochastic sensors encode physical signals in the probabilities of random outcomes, enabling sensing through repeated measurements of discrete states. Here, we demonstrate …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis",
-      "url": "https://arxiv.org/abs/2611.36194",
-      "summary": "arXiv:2611.36194v1 Announce Type: new Abstract: Language-model summaries can make a contested civic record appear more settled than the underlying contributions. Qualifications, minority positions, and unresolved disagre…",
+      "source": "arXiv Physics",
+      "title": "STEM: A Spectral Theory of Ensnarlment Modes",
+      "url": "https://arxiv.org/abs/2611.38295",
+      "summary": "arXiv:2611.38295v1 Announce Type: new Abstract: Intertwined spatial networks occur in systems ranging from crystal lattices and polymers to DNA structures and vascular and secretory networks in biological tissues. Topolo…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
-      "url": "https://arxiv.org/abs/2611.36217",
-      "summary": "arXiv:2611.36217v2 Announce Type: new Abstract: Agricultural AI assistants are increasingly expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural knowledge understand…",
+      "source": "arXiv Physics",
+      "title": "Learning to SHINE: Semiempirical Hamiltonians Informed by Machine-Learned Neighborhood Environments for Excited States",
+      "url": "https://arxiv.org/abs/2611.38322",
+      "summary": "arXiv:2611.38322v1 Announce Type: new Abstract: Despite advances in machine learning for molecular spectroscopy, predicting excitation energies and transition moments across unseen molecular scaffolds remains challenging…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "DyGDi: Diffusion Model for Continuous-Time Dynamic Graph Generation",
-      "url": "https://arxiv.org/abs/2611.36253",
-      "summary": "arXiv:2611.36253v1 Announce Type: new Abstract: Dynamic graph generation has emerged as a powerful paradigm for modeling evolving structural phenomena. By synthesizing a stream of events, it can capture real-world networ…",
+      "source": "arXiv Physics",
+      "title": "Cultural multilevel selection of institutions for sustainable social metabolism",
+      "url": "https://arxiv.org/abs/2611.38332",
+      "summary": "arXiv:2611.38332v1 Announce Type: new Abstract: Like all living systems, human societies persist by acquiring energy and materials, coordinating internally and adapting to their environments. Sustainability requires main…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection",
-      "url": "https://arxiv.org/abs/2611.36264",
-      "summary": "arXiv:2611.36264v1 Announce Type: new Abstract: Execution feedback can mislead text-to-SQL selectors when incomplete query outputs are treated as conclusive evidence. BASIL-W represents observations as scope-aware witnes…",
+      "source": "arXiv Physics",
+      "title": "Free-Boundary Multi-Fluid Tokamak Equilibria with Toroidal Rotation and Species Separation",
+      "url": "https://arxiv.org/abs/2611.38335",
+      "summary": "arXiv:2611.38335v1 Announce Type: new Abstract: We develop MFEQ-FB, an axisymmetric solver that calculates species separation and the plasma boundary self-consistently by extending a reduced rotating multi-fluid model to…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-      "url": "https://arxiv.org/abs/2611.36290",
-      "summary": "arXiv:2611.36290v1 Announce Type: new Abstract: Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: …",
+      "source": "arXiv Physics",
+      "title": "Theorem for spin-1 photonic pairs and non-Abelian holonomy in Maxwell Hamiltonians",
+      "url": "https://arxiv.org/abs/2611.38346",
+      "summary": "arXiv:2611.38346v1 Announce Type: new Abstract: Kramers degeneracy of spin-1/2 electrons, enforced by time reversal $\\mathcal T_e^{2}=-1$, protects electronic spin doublets that can support non-Abelian geometric evolutio…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "TRU-PULSE: Population Understanding through Longitudinal Synthesis of Evidence",
-      "url": "https://arxiv.org/abs/2611.36310",
-      "summary": "arXiv:2611.36310v1 Announce Type: new Abstract: Real-world clinical data is longitudinal. Over many visits, patients build long histories of notes, diagnoses, and treatments that together form a patient journey. These jo…",
+      "source": "arXiv Physics",
+      "title": "Mechanistic Modeling of mRNA Precipitation in Batch and Continuous Operation via Population Balance Models (PBMs)",
+      "url": "https://arxiv.org/abs/2611.38367",
+      "summary": "arXiv:2611.38367v1 Announce Type: new Abstract: Messenger RNA (mRNA) therapeutics require scalable and cost-effective purification. Precipitation offers a promising alternative to chromatography, but its rational design …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
-      "url": "https://arxiv.org/abs/2611.36322",
-      "summary": "arXiv:2611.36322v1 Announce Type: new Abstract: LLM agents solve a wide range of digital tasks, and benchmarks now report high success on requests that span several applications and many steps. However, much of that work…",
+      "source": "arXiv Physics",
+      "title": "When do coalescing drops jump?",
+      "url": "https://arxiv.org/abs/2611.38372",
+      "summary": "arXiv:2611.38372v1 Announce Type: new Abstract: On a non-wetting substrate, the coalescence of two equal-sized liquid drops releases surface energy that may cause the coalesced drop to jump without external forcing, prov…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
-      "url": "https://arxiv.org/abs/2611.36327",
-      "summary": "arXiv:2611.36327v1 Announce Type: new Abstract: Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustai…",
+      "source": "arXiv Physics",
+      "title": "Rock-bridge failure criteria",
+      "url": "https://arxiv.org/abs/2611.38392",
+      "summary": "arXiv:2611.38392v1 Announce Type: new Abstract: The intact intervals between discontinuities, known as rock bridges, have long been interpreted as crucial in resisting rock mass instabilities like faulting, landslides, a…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
-      "url": "https://arxiv.org/abs/2611.36337",
-      "summary": "arXiv:2611.36337v1 Announce Type: new Abstract: Understanding a patient's clinical journey often requires connecting evidence distributed across encounters, yet few benchmarks evaluate systems on such longitudinal patter…",
+      "source": "arXiv Physics",
+      "title": "Hybrid Fredholm-Variational Method for Eigenvalue Problems with Error-Function Screened Coulomb Potentials",
+      "url": "https://arxiv.org/abs/2611.38393",
+      "summary": "arXiv:2611.38393v1 Announce Type: new Abstract: This work reformulates the ground-state problem for the error-function screened Coulomb potential, the long-range part of the Coulomb operator in range-separated hybrid fun…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
-      "url": "https://arxiv.org/abs/2611.36339",
-      "summary": "arXiv:2611.36339v1 Announce Type: new Abstract: High-performance solvers for combinatorial optimization problems typically rely on human expert design. Most existing approaches to automatic heuristic design with large la…",
+      "source": "arXiv Physics",
+      "title": "Experimental investigation of the turbulent kinetic energy budget in small Lewis number premixed flames",
+      "url": "https://arxiv.org/abs/2611.38412",
+      "summary": "arXiv:2611.38412v1 Announce Type: new Abstract: The Conditioned Particle Image Velocimetry technique is used to investigate the effects of flame on the turbulent kinetic energy and its transport within the flame brush of…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
-      "url": "https://arxiv.org/abs/2611.36351",
-      "summary": "arXiv:2611.36351v1 Announce Type: new Abstract: Games are a compelling showcase for frontier coding agents. The result is immediately visible and playable, while building a complete game demands long-horizon visual codin…",
+      "source": "arXiv Physics",
+      "title": "Classification of Two-Mode Laguerre--Gaussian Polarization Textures",
+      "url": "https://arxiv.org/abs/2611.38424",
+      "summary": "arXiv:2611.38424v1 Announce Type: new Abstract: Polarization textures shape the local polarization across a beam and support optical communication, imaging, metrology, and light--matter interaction. Their charge classifi…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
-      "url": "https://arxiv.org/abs/2611.36353",
-      "summary": "arXiv:2611.36353v1 Announce Type: new Abstract: We introduce BlenderFaceBench, an interactive benchmark for evaluating the fine-grained 3D geometry reconstruction capabilities of multimodal coding agents. The benchmark c…",
+      "source": "arXiv Physics",
+      "title": "mlGW: a machine-learning framework for accurate and scalable GW quasiparticle calculations",
+      "url": "https://arxiv.org/abs/2611.38439",
+      "summary": "arXiv:2611.38439v1 Announce Type: new Abstract: Many-body perturbation methods such as the GW approximation yield quasiparticle energies beyond the reach of conventional density functional theory (DFT). Although recent a…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
-      "url": "https://arxiv.org/abs/2611.36371",
-      "summary": "arXiv:2611.36371v1 Announce Type: new Abstract: Enterprise use of Large Language Models (LLMs) is expanding rapidly, but high-stakes deployment in enterprise information systems (EIS), especially in domains like finance,…",
+      "source": "arXiv Physics",
+      "title": "Charge-state determination unifies electrostatic generator behaviour",
+      "url": "https://arxiv.org/abs/2611.38463",
+      "summary": "arXiv:2611.38463v1 Announce Type: new Abstract: Electrostatic generators operate through distinct mechanisms of charge generation, polarization and transport, yet their diverse electrical behaviours have largely been des…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Harness Tax for GUI Agents",
-      "url": "https://arxiv.org/abs/2611.36377",
-      "summary": "arXiv:2611.36377v1 Announce Type: new Abstract: Graphical user interface (GUI) agents automate tasks across desktop applications through a harness that mediates observations, actions, and interaction history. Despite gro…",
+      "source": "arXiv Physics",
+      "title": "Two-dimensional modeling of coupled drying and oxidative pyrolysis of wood cylinders under convective-radiative heating",
+      "url": "https://arxiv.org/abs/2611.38470",
+      "summary": "arXiv:2611.38470v1 Announce Type: new Abstract: The moisture content and heating environment of woody fuels govern when they become available to burn and how they ignite. Dead fuel moisture models track drying under weat…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
-      "url": "https://arxiv.org/abs/2611.36378",
-      "summary": "arXiv:2611.36378v1 Announce Type: new Abstract: Coding agents can turn text briefs into playable games whose initial builds often lack content depth and visual polish. A fixed rubric can miss opportunities for improvemen…",
+      "source": "arXiv Physics",
+      "title": "Benchmarking AIMIP models over the satellite era: Reproducing the training record does not imply physical consistency",
+      "url": "https://arxiv.org/abs/2611.38495",
+      "summary": "arXiv:2611.38495v1 Announce Type: new Abstract: AI-based weather and climate models (AIWCMs) from the AI Model Intercomparison Project (AIMIP), capable of stable decadal emulation, are evaluated against 1981-2014 tempera…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.36404",
-      "summary": "arXiv:2611.36404v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong performance in eliciting reasoning in LLMs on tasks with deterministic outcomes, while Reinforcement …",
+      "source": "arXiv Physics",
+      "title": "Direct numerical simulations of micrometre-scale film dewetting with phase change",
+      "url": "https://arxiv.org/abs/2611.38557",
+      "summary": "arXiv:2611.38557v1 Announce Type: new Abstract: Motivated by the microlayer beneath vapour bubbles in nucleate boiling, we perform two-dimensional direct numerical simulations of micrometre-scale film dewetting with phas…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Hierarchical Distance Decomposition for Minimum-Action-Distance Estimation",
-      "url": "https://arxiv.org/abs/2611.36430",
-      "summary": "arXiv:2611.36430v1 Announce Type: new Abstract: Estimating how many actions are needed for an agent to move between distant states is difficult. The Minimum Action Distance (MAD) formalizes this quantity, but approximati…",
+      "source": "arXiv Physics",
+      "title": "Rank-adaptive basis-update and Galerkin solvers for the random phase approximation and coupled-cluster theory",
+      "url": "https://arxiv.org/abs/2611.38569",
+      "summary": "arXiv:2611.38569v1 Announce Type: new Abstract: Low-rank factorizations of coupled-cluster doubles amplitudes usually rely on a basis fixed from perturbation theory, which may omit directions important for the solution. …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "url": "https://arxiv.org/abs/2611.36464",
-      "summary": "arXiv:2611.36464v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for d…",
+      "source": "arXiv Physics",
+      "title": "Robustness and Performance of Linear Solvers for Cardiovascular Fluid-Structure Interaction Simulations",
+      "url": "https://arxiv.org/abs/2611.38580",
+      "summary": "arXiv:2611.38580v1 Announce Type: new Abstract: The computational cost of monolithic cardiovascular fluid-structure interaction (FSI) simulations is dominated by the solution of large, tightly coupled linear systems. Thi…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-      "url": "https://arxiv.org/abs/2611.36487",
-      "summary": "arXiv:2611.36487v1 Announce Type: new Abstract: Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based system…",
+      "source": "arXiv Physics",
+      "title": "Accurate Microstructure-Dependent Formulas for Effective Permittivity of Two-Dimensional Plasmonic Metamaterials",
+      "url": "https://arxiv.org/abs/2611.38659",
+      "summary": "arXiv:2611.38659v1 Announce Type: new Abstract: Plasmonic metamaterials have attracted considerable attention for decades owing to their potential applications in energy harvesting, nanolasing, and biosensing. However, d…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "ContraRetrieve: Counterexample-Guided Evidence Retrievalfor Faithful Chest Radiograph Reports",
-      "url": "https://arxiv.org/abs/2611.36500",
-      "summary": "arXiv:2611.36500v1 Announce Type: new Abstract: Retrieving similar radiology reports does not ensure that a generated report faithfully represents the patient image. We evaluated ContraRetrieve, a retrieval and verificat…",
+      "source": "arXiv Physics",
+      "title": "Experimental Observation of Metasurface Absorption Beyond the Rozanov Bound via Temporal Modulation",
+      "url": "https://arxiv.org/abs/2611.38686",
+      "summary": "arXiv:2611.38686v1 Announce Type: new Abstract: Traditional passive, linear time-invariant electromagnetic absorbers are fundamentally constrained by the Rozanov bound, which imposes a strict trade-off between absorption…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
-      "url": "https://arxiv.org/abs/2611.36508",
-      "summary": "arXiv:2611.36508v1 Announce Type: new Abstract: Image-quality improvements after sparse-view computed tomography (CT) reconstruction do not necessarily preserve clinically relevant pulmonary nodule measurements.We assess…",
+      "source": "arXiv Physics",
+      "title": "How gravity turns active, chemically-fueled droplets into oscillators",
+      "url": "https://arxiv.org/abs/2611.38754",
+      "summary": "arXiv:2611.38754v1 Announce Type: new Abstract: Oscillations are a fundamental form of temporal organization in living and synthetic matter, commonly attributed to nonlinear chemical reaction networks. However, whether o…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "RScale: Routing-Aware Token-Adaptive Output Correction for Dynamic Expert Skipping in Mixture-of-Experts LLMs",
-      "url": "https://arxiv.org/abs/2611.36514",
-      "summary": "arXiv:2611.36514v1 Announce Type: new Abstract: Dynamic expert skipping reduces the inference cost of Mixture-of-Experts (MoE) LLMs by executing only a token-dependent subset of the top-$k$ routed experts. Renormalizing …",
+      "source": "arXiv Physics",
+      "title": "Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models",
+      "url": "https://arxiv.org/abs/2611.38793",
+      "summary": "arXiv:2611.38793v1 Announce Type: new Abstract: Artificial intelligence (AI) weather models now match or exceed state-of-the-art numerical weather prediction at medium range. Rolling these models out over months or years…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-      "url": "https://arxiv.org/abs/2611.36517",
-      "summary": "arXiv:2611.36517v1 Announce Type: new Abstract: Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in…",
+      "source": "arXiv Physics",
+      "title": "Supercritical light collection in ultra-high-numerical-aperture fiber bundles for wide-field quantum magnetic endoscopy",
+      "url": "https://arxiv.org/abs/2611.38803",
+      "summary": "arXiv:2611.38803v1 Announce Type: new Abstract: Nanoscale emitters near a high-index surface send most of their light into supercritical angles, which conventional fibers cannot accept and only immersion optics normally …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Solving Partially Observable Safety Games via Symbolic Memory Abstractions",
-      "url": "https://arxiv.org/abs/2611.36583",
-      "summary": "arXiv:2611.36583v1 Announce Type: new Abstract: Partially observable safety games formalize reactive synthesis problems in which a program must make safe choices despite having incomplete information about the underlying…",
+      "source": "arXiv Physics",
+      "title": "DIAL-ST proposal: Dedicated International Accelerator Laboratory for Space Travel-related radiation research",
+      "url": "https://arxiv.org/abs/2611.38836",
+      "summary": "arXiv:2611.38836v1 Announce Type: new Abstract: The 21st century is expected to mark the era of human colonization of the Solar System, beginning with permanent settlements on the Moon and subsequently on Mars. Within th…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Planning with Expected Free Energy in Learned World Models",
-      "url": "https://arxiv.org/abs/2611.36588",
-      "summary": "arXiv:2611.36588v1 Announce Type: new Abstract: An agent that learns a model of its environment from scratch has to choose which data to collect. When the reward is sparse, the reward is no help with that choice until th…",
+      "source": "arXiv Physics",
+      "title": "From Pixels to Light Rays: Exploring Matrix Operations and Transformations Through Interactive Visualizations - MathLens: An Educational Application for Learning Linear Algebra",
+      "url": "https://arxiv.org/abs/2611.38854",
+      "summary": "arXiv:2611.38854v1 Announce Type: new Abstract: In this article, we introduce \\textit{MathLens: Interactive Mathematics & Linear Algebra Lab}, an educational application designed to explore matrices and their transformat…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
-      "url": "https://arxiv.org/abs/2611.36609",
-      "summary": "arXiv:2611.36609v1 Announce Type: new Abstract: Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for criti…",
+      "source": "arXiv Physics",
+      "title": "Polymer-Resolved Multiscale Simulation of Purely Elastic Instability and Elastic Turbulence in Porous Media",
+      "url": "https://arxiv.org/abs/2611.38856",
+      "summary": "arXiv:2611.38856v1 Announce Type: new Abstract: Numerical simulation of purely elastic instabilities in complex geometries remains challenging due to nonlinear coupling between polymer conformation, localized stress fiel…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study",
-      "url": "https://arxiv.org/abs/2611.36616",
-      "summary": "arXiv:2611.36616v1 Announce Type: new Abstract: Medical note transcription converts medical conversations or notes into structured fields, such as drug names, doses, and frequencies. Tools like cTAKES, Med7, and systems …",
+      "source": "arXiv Physics",
+      "title": "Characterizing the coherence of three-atom entangled Rydberg states near F\\\"orster resonance",
+      "url": "https://arxiv.org/abs/2611.38881",
+      "summary": "arXiv:2611.38881v1 Announce Type: new Abstract: Neutral atoms are widely used to create scalable quantum computers and simulators. Such schemes rely on pairwise interactions among highly-excited, or Rydberg, atoms. Howev…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
-      "url": "https://arxiv.org/abs/2611.36621",
-      "summary": "arXiv:2611.36621v1 Announce Type: new Abstract: Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in various healthcare settings. So far, existing efforts have predominantly focused on in…",
+      "source": "arXiv Physics",
+      "title": "Stability-guided reinforcement learning control of confined side-by-side cylinder wakes",
+      "url": "https://arxiv.org/abs/2611.38952",
+      "summary": "arXiv:2611.38952v1 Announce Type: new Abstract: This study investigates the instability mechanisms and active-jet control of the wake of side-by-side cylinders in a channel, where the flow is simultaneously affected by w…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
-      "url": "https://arxiv.org/abs/2611.36646",
-      "summary": "arXiv:2611.36646v1 Announce Type: new Abstract: AI agents asked about a person's wearable data either read the whole record or fetch it through unrestricted tools, leaving computation and disclosure to the model. We pres…",
+      "source": "arXiv Physics",
+      "title": "Gaussian process regression-based inverse estimation of strain and temperature using phase shift fiber cavity ring down spectroscopy",
+      "url": "https://arxiv.org/abs/2611.38959",
+      "summary": "arXiv:2611.38959v1 Announce Type: new Abstract: Civil infrastructure is often exposed to high pressures and temperatures, requiring continuous structural health monitoring to ensure safe and reliable operations. Optical …",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-      "url": "https://arxiv.org/abs/2611.36650",
-      "summary": "arXiv:2611.36650v1 Announce Type: new Abstract: Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of …",
+      "source": "arXiv Physics",
+      "title": "Seeing through plasmoids: the hidden Petschek structure of fast magnetic reconnection",
+      "url": "https://arxiv.org/abs/2611.39037",
+      "summary": "arXiv:2611.39037v1 Announce Type: new Abstract: Whether collisionless magnetic reconnection takes the form of plasmoid chains or Petschek slow shocks remains unresolved. We show that Petschek's exhaust is the intrinsic s…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
-      "url": "https://arxiv.org/abs/2611.36664",
-      "summary": "arXiv:2611.36664v1 Announce Type: new Abstract: While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted prunin…",
+      "source": "arXiv Physics",
+      "title": "Linear and nonlinear dynamics of a viscous film on an axisymmetric wavy fiber",
+      "url": "https://arxiv.org/abs/2611.39039",
+      "summary": "arXiv:2611.39039v1 Announce Type: new Abstract: We study the gravity-driven flow of a viscous film coating a vertical fiber whose radius varies sinusoidally along its length. Using a long-wave model for an axisymmetric f…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
-      "url": "https://arxiv.org/abs/2611.36690",
-      "summary": "arXiv:2611.36690v1 Announce Type: new Abstract: Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads und…",
+      "source": "arXiv Physics",
+      "title": "Orientation-Multiplexed Shadow XMCD-PEEM Tomography of 3D Nanomagnets",
+      "url": "https://arxiv.org/abs/2611.39043",
+      "summary": "arXiv:2611.39043v1 Announce Type: new Abstract: Imaging magnetization in curved three-dimensional (3D) nanostructures is important for spintronic devices such as non-planar racetracks. Shadow X-ray magnetic circular dich…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Learning to Bound Spill-over Effect under Structural Uncertainty",
-      "url": "https://arxiv.org/abs/2611.36749",
-      "summary": "arXiv:2611.36749v1 Announce Type: new Abstract: Causal inference on graphs has attracted increasing attention due to possible interactions among units. One main challenge is the spill-over effects, i.e., the influence of…",
+      "source": "arXiv Physics",
+      "title": "Bridging Molecular Structure with Macroscopic Electro-Optic Properties via Absorption Wavelength and Chromophore Shape",
+      "url": "https://arxiv.org/abs/2611.39053",
+      "summary": "arXiv:2611.39053v1 Announce Type: new Abstract: Organic electro-optic (EO) modulators require films in which dipolar chromophores are aligned by an electric field (poling): the better they align in the presence of the fi…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
-      "url": "https://arxiv.org/abs/2611.36764",
-      "summary": "arXiv:2611.36764v1 Announce Type: new Abstract: As LLM agents compete for shared, finite resources, what is the value of the best model when many competitors have it too? We study this in the Minority Game, where agents …",
+      "source": "arXiv Physics",
+      "title": "PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography",
+      "url": "https://arxiv.org/abs/2611.39080",
+      "summary": "arXiv:2611.39080v1 Announce Type: new Abstract: Optimization-based image reconstruction in ultrasound computed tomography (USCT) and photoacoustic computed tomography (PACT) requires accurate signal predictions and param…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
-      "url": "https://arxiv.org/abs/2611.36778",
-      "summary": "arXiv:2611.36778v1 Announce Type: new Abstract: LLM simulations of organizations are often read through their transcripts. We ask whether a manager agent's reviews reveal the consequences of its resource decisions. In a …",
+      "source": "arXiv Physics",
+      "title": "Rock-bridge mechanics: A review",
+      "url": "https://arxiv.org/abs/2611.39086",
+      "summary": "arXiv:2611.39086v1 Announce Type: new Abstract: The intact intervals interrupting joint and fault connections, known as rock bridges, have long been interpreted as crucial in resisting rock mass instabilities like faulti…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
-      "url": "https://arxiv.org/abs/2611.36802",
-      "summary": "arXiv:2611.36802v1 Announce Type: new Abstract: Self-evolving agents rewrite reusable skills to adapt, but edits can silently break behaviors that other tasks depend on. Aggregate safeguards such as regularization and re…",
+      "source": "arXiv Physics",
+      "title": "Direct Numerical Simulations of Incompressible Homogeneous Turbulence under General Spatially Uniform Mean Velocity Gradients",
+      "url": "https://arxiv.org/abs/2611.39090",
+      "summary": "arXiv:2611.39090v1 Announce Type: new Abstract: We extend Rogallo's (1981) pseudospectral algorithm for direct numerical simulation (DNS) of incompressible homogeneous turbulence distorted by general spatially uniform me…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     },
     {
-      "source": "arXiv AI",
-      "title": "UMR: A Lean-Style Language for Representation and Structural Verification of Organic Reaction Mechanisms",
-      "url": "https://arxiv.org/abs/2611.36803",
-      "summary": "arXiv:2611.36803v1 Announce Type: new Abstract: Explaining an organic reaction requires an account of how electron movements connect the reactants to the product under the stated conditions. A large language model can gi…",
+      "source": "arXiv Physics",
+      "title": "Reaching the Shadowed Equator: Propagation of Radio Emissions in Planetary Magnetospheres",
+      "url": "https://arxiv.org/abs/2611.39129",
+      "summary": "arXiv:2611.39129v1 Announce Type: new Abstract: The dominant natural radio emissions in the magnetospheres of Earth, Saturn, and Jupiter are primarily generated by the cyclotron maser instability along polar auroral magn…",
       "ts": 1796101200000,
       "publishedAt": "2026-12-01T05:00:00.000Z"
     }
