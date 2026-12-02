@@ -398,25 +398,7 @@ export default function OryvanthCivilizationPortal() {
                 </div>
               )}
             </div>
-
-            {/* ============================================
-                CIVILIZATION SYNTHESIS
-                Existing navigation preserved.
-            ============================================ */}
-
-            <div className="ov-reports__footer">
-              <button
-                type="button"
-                className="ov-reports__next"
-                onClick={scrollToSynthesis}
-              >
-                Civilization Synthesis
-
-                <span aria-hidden="true">
-                  ↓
-                </span>
-              </button>
-            </div>
+            
           </div>
         </div>
       </div>

@@ -81067,3 +81067,2653 @@ and (max-height: 500px) {
 
 
 
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA / CIVILIZATIONAL VISION
+
+   INDEPENDENT FULL-VIEWPORT ENVIRONMENT
+   2026
+
+   ROUTE
+   /civilizational-vision/
+
+   DESIGN PHILOSOPHY
+
+   - Full-width civilizational environment
+   - Deep obsidian aesthetics
+   - Subtle transparent black glass
+   - Silver-white editorial typography
+   - Generous spatial composition
+   - Natural document scrolling
+   - One unified outer surface
+   - Preserve existing internal research cards
+   - Preserve all existing chapter interactions
+   - Responsive desktop, tablet and mobile
+   - Independent from HOME scroll architecture
+
+   OWNERS
+
+   app/civilizational-vision/page.tsx
+
+   app/components/home/ArcheNovaSpaceFrame.tsx
+
+   app/components/home/CivilizationSynthesisPortal.tsx
+
+   SCOPE
+
+   main#civilizational-vision-top
+
+========================================================== */
+
+
+/* ==========================================================
+   01 — DESIGN TOKENS
+========================================================== */
+
+main#civilizational-vision-top.an-civilizational-vision {
+  --an-vision-text:
+    rgba(245, 247, 250, 0.95);
+
+  --an-vision-text-secondary:
+    rgba(235, 238, 244, 0.68);
+
+  --an-vision-text-muted:
+    rgba(230, 234, 240, 0.48);
+
+  --an-vision-border:
+    rgba(235, 240, 250, 0.085);
+
+  --an-vision-glass:
+    rgba(5, 6, 8, 0.76);
+
+  --an-vision-inline:
+    clamp(24px, 6vw, 112px);
+
+  --an-vision-content-width:
+    1680px;
+}
+
+
+/* ==========================================================
+   02 — FULL-VIEWPORT PAGE
+
+   Escape the normal content-width restriction
+   without modifying other pages.
+
+   Preserve global header and SiteBackground.
+
+   The document owns vertical scrolling.
+========================================================== */
+
+main#civilizational-vision-top.an-civilizational-vision {
+  position: relative;
+
+  isolation: isolate;
+
+  display: block !important;
+
+  box-sizing: border-box;
+
+  width: 100vw !important;
+  width: 100dvw !important;
+
+  min-width: 0 !important;
+  max-width: none !important;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  height: auto !important;
+  max-height: none !important;
+
+  margin-block: 0 !important;
+
+  margin-inline:
+    calc(50% - 50vw) !important;
+
+  margin-inline:
+    calc(50% - 50dvw) !important;
+
+  padding: 0 !important;
+
+  color: var(--an-vision-text);
+
+  background:
+    linear-gradient(
+      155deg,
+      rgba(0, 0, 0, 0.76) 0%,
+      rgba(3, 4, 6, 0.82) 48%,
+      rgba(0, 0, 0, 0.88) 100%
+    ) !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+
+  scroll-snap-align: none !important;
+  scroll-snap-type: none !important;
+  scroll-snap-stop: normal !important;
+
+  opacity: 1 !important;
+}
+
+
+/* ==========================================================
+   03 — ROOT CONTENT COMPATIBILITY
+
+   Apply only while the independent Vision page exists.
+
+   Do not modify HOME or other routes.
+========================================================== */
+
+.site-content:has(
+  > main#civilizational-vision-top
+) {
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: auto !important;
+  max-height: none !important;
+
+  margin-inline: auto !important;
+
+  padding-inline: 0 !important;
+
+  overflow: visible !important;
+
+  scroll-snap-type: none !important;
+}
+
+html:has(main#civilizational-vision-top) {
+  scroll-snap-type: none !important;
+}
+
+body:has(main#civilizational-vision-top) {
+  scroll-snap-type: none !important;
+}
+
+
+/* ==========================================================
+   04 — BOX MODEL
+========================================================== */
+
+main#civilizational-vision-top,
+main#civilizational-vision-top *,
+main#civilizational-vision-top *::before,
+main#civilizational-vision-top *::after {
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   05 — CIVILIZATIONAL ENVIRONMENT
+
+   No standalone HOME card.
+   No rounded outer page boundary.
+   No fixed-height section.
+========================================================== */
+
+main#civilizational-vision-top
+> .an-civilizational-vision__environment {
+  position: relative;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+
+  scroll-snap-align: none !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+
+/* ==========================================================
+   06 — UNIFIED CONTENT SURFACE
+
+   The page itself provides the obsidian environment.
+
+   Avoid a secondary full-page glass card.
+========================================================== */
+
+main#civilizational-vision-top
+.an-civilizational-vision__surface {
+  position: relative;
+
+  display: block !important;
+
+  width: 100%;
+
+  min-width: 0;
+  max-width: none;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* ==========================================================
+   07 — INDEPENDENT SPACE FRAME
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame {
+  position: relative;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  padding:
+    clamp(36px, 6vw, 96px)
+    var(--an-vision-inline)
+    clamp(64px, 9vw, 144px)
+    !important;
+
+  color: var(--an-vision-text);
+
+  background: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+
+  scroll-snap-align: none !important;
+}
+
+
+/* ==========================================================
+   08 — CIVILIZATIONAL INTRODUCTION
+
+   Spacious editorial composition.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__intro {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  max-width: 1440px;
+
+  margin-inline: auto;
+
+  gap: clamp(18px, 2.5vw, 32px);
+
+  padding:
+    clamp(48px, 9vw, 144px)
+    0
+    clamp(52px, 7vw, 108px);
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   09 — INTRODUCTION TYPOGRAPHY
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__eyebrow {
+  display: block;
+
+  max-width: 100%;
+
+  color: var(--an-vision-text-muted);
+
+  font-size: clamp(9px, 0.85vw, 12px);
+
+  font-weight: 500;
+
+  line-height: 1.8;
+
+  letter-spacing: 0.22em;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+}
+
+main#civilizational-vision-top
+.an-space-frame__title {
+  width: 100%;
+
+  max-width: 1200px;
+
+  margin: 0;
+
+  color: var(--an-vision-text);
+
+  font-size:
+    clamp(42px, 7vw, 108px);
+
+  font-weight: 250;
+
+  line-height: 1.06;
+
+  letter-spacing: -0.065em;
+
+  text-align: center;
+
+  text-wrap: balance;
+}
+
+main#civilizational-vision-top
+.an-space-frame__lead {
+  width: 100%;
+
+  max-width: 720px;
+
+  margin: 0;
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(13px, 1.4vw, 18px);
+
+  font-weight: 400;
+
+  line-height: 1.85;
+
+  letter-spacing: 0.005em;
+
+  text-align: center;
+
+  text-wrap: balance;
+}
+
+
+/* ==========================================================
+   10 — THREE-CHAPTER NAVIGATION
+
+   Restrained black glass.
+   Stable interaction geometry.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__nav {
+  position: relative;
+
+  display: inline-flex;
+
+  flex-wrap: nowrap;
+
+  align-items: stretch;
+  justify-content: center;
+
+  gap: 5px;
+
+  width: fit-content;
+
+  max-width: 100%;
+
+  margin:
+    clamp(18px, 3vw, 40px)
+    auto
+    0;
+
+  padding: 5px;
+
+  border:
+    1px solid
+    rgba(235, 240, 250, 0.11);
+
+  border-radius: 999px;
+
+  background:
+    rgba(9, 10, 12, 0.68);
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.025);
+
+  -webkit-backdrop-filter:
+    blur(18px) saturate(75%);
+
+  backdrop-filter:
+    blur(18px) saturate(75%);
+
+  overflow: visible;
+}
+
+
+/* ==========================================================
+   11 — NAVIGATION ITEMS
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__nav-item {
+  position: relative;
+
+  display: inline-flex;
+
+  flex: 1 1 auto;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-width: 0;
+
+  min-height: 50px;
+
+  padding:
+    13px
+    clamp(22px, 3vw, 44px);
+
+  border: 1px solid transparent;
+
+  border-radius: 999px;
+
+  background: transparent;
+
+  color:
+    rgba(235, 238, 244, 0.54);
+
+  font: inherit;
+
+  font-size: 10px;
+
+  font-weight: 550;
+
+  line-height: 1.5;
+
+  letter-spacing: 0.14em;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    color 220ms ease,
+    background-color 220ms ease,
+    border-color 220ms ease;
+}
+
+main#civilizational-vision-top
+.an-space-frame__nav-number {
+  display: inline-block;
+
+  color: inherit;
+
+  opacity: 0.48;
+
+  font-size: 9px;
+
+  font-variant-numeric: tabular-nums;
+}
+
+main#civilizational-vision-top
+.an-space-frame__nav-item:hover {
+  color: #ffffff;
+
+  background:
+    rgba(235, 240, 250, 0.045);
+}
+
+main#civilizational-vision-top
+.an-space-frame__nav-item.is-selected {
+  color: #f5f6f8;
+
+  background:
+    rgba(235, 240, 250, 0.095);
+
+  border-color:
+    rgba(235, 240, 250, 0.15);
+
+  box-shadow:
+    inset 0 1px 0
+    rgba(255, 255, 255, 0.035);
+}
+
+main#civilizational-vision-top
+.an-space-frame__nav-item:focus-visible {
+  outline:
+    2px solid
+    rgba(220, 230, 245, 0.85);
+
+  outline-offset: 4px;
+}
+
+
+/* ==========================================================
+   12 — CHAPTER VISIBILITY
+
+   Exactly one selected chapter.
+
+   Hidden chapters remain mounted to preserve
+   their React component state.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__chapter[hidden] {
+  display: none !important;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter:not([hidden]) {
+  position: relative;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+
+  max-width:
+    var(--an-vision-content-width);
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin-inline: auto;
+
+  padding:
+    clamp(48px, 7vw, 100px)
+    0
+    0;
+
+  border: 0 !important;
+
+  background: transparent !important;
+
+  box-shadow: none !important;
+
+  overflow: visible !important;
+
+  visibility: visible !important;
+
+  opacity: 1 !important;
+
+  scroll-snap-align: none !important;
+
+  scroll-margin-top: 96px;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter:focus-visible {
+  outline:
+    1px solid
+    rgba(235, 240, 250, 0.45);
+
+  outline-offset: 6px;
+}
+
+
+/* ==========================================================
+   13 — CHAPTER DIVISION
+
+   A subtle horizontal boundary.
+   No additional card.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__chapter:not([hidden])::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(235, 240, 250, 0.13),
+      transparent
+    );
+
+  pointer-events: none;
+}
+
+
+/* ==========================================================
+   14 — CHAPTER IDENTITY
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__chapter-heading {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 18px;
+
+  width: 100%;
+
+  max-width: 960px;
+
+  margin:
+    0
+    auto
+    clamp(44px, 6vw, 88px);
+
+  padding-inline: 12px;
+
+  text-align: center;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter-number {
+  display: block;
+
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 500;
+
+  line-height: 1.6;
+
+  letter-spacing: 0.2em;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter-heading h3 {
+  margin: 0;
+
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(30px, 4.5vw, 66px);
+
+  font-weight: 300;
+
+  line-height: 1.12;
+
+  letter-spacing: -0.045em;
+
+  text-align: center;
+
+  text-wrap: balance;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter-heading p {
+  max-width: 680px;
+
+  margin: 0;
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(12px, 1.3vw, 16px);
+
+  font-weight: 400;
+
+  line-height: 1.85;
+
+  text-align: center;
+
+  text-wrap: balance;
+}
+
+
+/* ==========================================================
+   15 — CHAPTER CONTENT
+
+   Natural document flow.
+
+   No fixed-height chapter container.
+   No secondary vertical scroll region.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__content {
+  position: relative;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0;
+
+  padding: 0;
+
+  overflow: visible !important;
+
+  visibility: visible !important;
+
+  opacity: 1 !important;
+}
+
+
+/* ==========================================================
+   16 — EXISTING COMPONENT ROOTS
+
+   Remove only the outer HOME card geometry.
+
+   Preserve internal cards, research panels,
+   gallery items and interactive controls.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__content
+> :first-child {
+  position: relative !important;
+
+  display: block !important;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  background: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+
+  scroll-snap-align: none !important;
+
+  visibility: visible !important;
+
+  opacity: 1 !important;
+}
+
+
+/* ==========================================================
+   17 — REMOVE SECONDARY HOME GLASS
+
+   Direct chapter wrappers only.
+
+   Do not remove internal research cards.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__content
+> :first-child
+> .an-home-2026__glass {
+  position: relative;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  background: transparent !important;
+  background-image: none !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* ==========================================================
+   18 — CIVILIZATION SYNTHESIS
+
+   Existing content and classes preserved.
+
+   Remove HOME-specific outer geometry.
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home {
+  position: relative;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: 0 !important;
+
+  box-shadow: none !important;
+
+  overflow: visible !important;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__glass {
+  position: relative;
+
+  width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: 0 !important;
+
+  box-shadow: none !important;
+
+  overflow: visible !important;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__link {
+  position: relative;
+
+  display: block;
+
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  overflow: visible !important;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__content {
+  position: relative;
+
+  width: 100%;
+
+  min-width: 0;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  overflow: visible !important;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__premium-layout {
+  display: flex !important;
+
+  flex-direction: column;
+
+  align-items: stretch;
+
+  width: 100% !important;
+
+  max-width: 1200px !important;
+
+  margin-inline: auto !important;
+
+  gap: clamp(32px, 5vw, 72px);
+
+  padding:
+    clamp(20px, 3vw, 48px)
+    0
+    !important;
+}
+
+
+/* ==========================================================
+   19 — SYNTHESIS IDENTITY
+
+   Generous editorial space.
+   Existing statement and description preserved.
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home__identity {
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 1000px;
+
+  margin-inline: auto;
+
+  gap: 22px;
+
+  text-align: center;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__statement {
+  width: 100%;
+
+  max-width: 940px;
+
+  margin: 0;
+
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(26px, 4vw, 56px)
+    !important;
+
+  font-weight: 300;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.04em;
+
+  text-align: center;
+
+  text-wrap: balance;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__description {
+  max-width: 740px;
+
+  margin: 0 auto;
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(13px, 1.35vw, 16px);
+
+  line-height: 1.95;
+
+  text-align: center;
+
+  text-wrap: pretty;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__identity-signature {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 10px;
+
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  line-height: 1.8;
+
+  letter-spacing: 0.15em;
+
+  text-align: center;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__identity-rule {
+  width: 28px;
+  height: 1px;
+
+  background:
+    rgba(235, 240, 250, 0.35);
+}
+
+
+/* ==========================================================
+   20 — SCIENTIFIC ATMOSPHERE
+
+   Preserve existing decorative star layers.
+
+   Decorative layers must never intercept interaction.
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home__cosmos {
+  pointer-events: none;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__stars {
+  pointer-events: none;
+}
+
+
+/* ==========================================================
+   21 — CHARTER AND RESEARCH CONTENT
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home__experience {
+  position: relative;
+
+  width: 100%;
+
+  min-width: 0;
+  max-width: 1120px;
+
+  margin-inline: auto;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__experience-heading {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  width: 100%;
+
+  margin-bottom: 24px;
+
+  padding-bottom: 18px;
+
+  border-bottom:
+    1px solid
+    var(--an-vision-border);
+
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 550;
+
+  line-height: 1.7;
+
+  letter-spacing: 0.14em;
+}
+
+
+/* ==========================================================
+   22 — CIVILIZATIONAL CHARTER
+
+   Preserve all six constitutional articles.
+
+   Preserve original accordion behavior.
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-discipline-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  width: 100%;
+
+  min-width: 0;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-item {
+  width: 100%;
+
+  min-width: 0;
+
+  border:
+    1px solid
+    rgba(235, 240, 250, 0.085);
+
+  border-radius: 16px;
+
+  background:
+    rgba(235, 240, 250, 0.022);
+
+  box-shadow: none;
+
+  overflow: hidden;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-item.is-open {
+  border-color:
+    rgba(235, 240, 250, 0.15);
+
+  background:
+    rgba(235, 240, 250, 0.035);
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-trigger {
+  display: grid;
+
+  grid-template-columns:
+    42px
+    minmax(0, 1fr)
+    24px;
+
+  align-items: center;
+
+  gap: 20px;
+
+  width: 100%;
+
+  min-height: 84px;
+
+  padding:
+    24px
+    clamp(18px, 3vw, 36px);
+
+  border: 0;
+
+  background: transparent;
+
+  color:
+    var(--an-vision-text);
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-trigger:hover {
+  background:
+    rgba(235, 240, 250, 0.025);
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-trigger:focus-visible {
+  outline:
+    2px solid
+    rgba(220, 230, 245, 0.8);
+
+  outline-offset: -4px;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-number {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 11px;
+
+  font-variant-numeric: tabular-nums;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-heading {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  text-align: left;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-heading strong {
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(17px, 2vw, 24px);
+
+  font-weight: 450;
+
+  line-height: 1.4;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-heading small {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 12px;
+
+  font-weight: 400;
+
+  line-height: 1.7;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-indicator {
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size: 20px;
+
+  font-weight: 300;
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   23 — CHARTER ACCORDION PANELS
+
+   Respect the native hidden state.
+
+   Preserve all article content.
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-discipline-panel[hidden] {
+  display: none !important;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-panel:not([hidden]) {
+  display: block !important;
+
+  width: 100%;
+
+  min-width: 0;
+
+  height: auto !important;
+  max-height: none !important;
+
+  padding:
+    12px
+    clamp(24px, 4vw, 56px)
+    clamp(28px, 4vw, 48px);
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size: 14px;
+
+  line-height: 1.95;
+
+  overflow: visible !important;
+
+  overflow-wrap: anywhere;
+}
+
+main#civilizational-vision-top
+.an-cs-charter-article-label {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.15em;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-purpose {
+  margin: 16px 0 28px;
+
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(14px, 1.5vw, 17px);
+
+  line-height: 1.9;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(0, 1fr);
+
+  gap: clamp(24px, 4vw, 48px);
+
+  width: 100%;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns > div {
+  min-width: 0;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns h3 {
+  margin: 20px 0 12px;
+
+  color:
+    var(--an-vision-text);
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  line-height: 1.6;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns p {
+  margin: 0 0 20px;
+
+  line-height: 1.95;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns ul {
+  margin: 0;
+
+  padding-inline-start: 20px;
+}
+
+main#civilizational-vision-top
+.an-cs-discipline-columns li {
+  margin-bottom: 12px;
+}
+
+
+/* ==========================================================
+   24 — CONSTITUTIONAL GATES
+========================================================== */
+
+main#civilizational-vision-top
+:is(
+  .an-cs-charter-gate,
+  .an-cs-discipline-question
+) {
+  margin-top: 24px;
+
+  padding:
+    clamp(18px, 3vw, 28px);
+
+  border:
+    1px solid
+    rgba(235, 240, 250, 0.085);
+
+  border-radius: 12px;
+
+  background:
+    rgba(235, 240, 250, 0.025);
+}
+
+main#civilizational-vision-top
+:is(
+  .an-cs-charter-gate,
+  .an-cs-discipline-question
+) > span {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.14em;
+}
+
+main#civilizational-vision-top
+:is(
+  .an-cs-charter-gate,
+  .an-cs-discipline-question
+) > p {
+  margin: 12px 0 0;
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size: 13px;
+
+  line-height: 1.95;
+}
+
+
+/* ==========================================================
+   25 — ORIGINAL CIVILIZATIONAL RESEARCH
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-latest-research {
+  width: 100%;
+
+  min-width: 0;
+
+  margin-top:
+    clamp(48px, 7vw, 100px);
+}
+
+main#civilizational-vision-top
+.an-cs-latest-research__heading {
+  margin-bottom: 24px;
+
+  padding-bottom: 18px;
+
+  border-bottom:
+    1px solid
+    var(--an-vision-border);
+
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 550;
+
+  line-height: 1.7;
+
+  letter-spacing: 0.15em;
+}
+
+main#civilizational-vision-top
+.an-cs-paper {
+  width: 100%;
+
+  min-width: 0;
+
+  border:
+    1px solid
+    rgba(235, 240, 250, 0.095);
+
+  border-radius: 18px;
+
+  background:
+    rgba(235, 240, 250, 0.025);
+
+  box-shadow: none;
+
+  overflow: hidden;
+}
+
+
+/* ==========================================================
+   26 — RESEARCH PAPER HEADER
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-paper__header-trigger {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    24px;
+
+  align-items: center;
+
+  gap: 24px;
+
+  width: 100%;
+
+  padding:
+    clamp(24px, 4vw, 48px);
+
+  border: 0;
+
+  background: transparent;
+
+  color:
+    var(--an-vision-text);
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-trigger:hover {
+  background:
+    rgba(235, 240, 250, 0.025);
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-trigger:focus-visible {
+  outline:
+    2px solid
+    rgba(220, 230, 245, 0.8);
+
+  outline-offset: -4px;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+
+  min-width: 0;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__kicker {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 550;
+
+  line-height: 1.7;
+
+  letter-spacing: 0.15em;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-title {
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(22px, 3vw, 38px);
+
+  font-weight: 350;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.025em;
+
+  text-wrap: balance;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-subtitle {
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(12px, 1.3vw, 15px);
+
+  line-height: 1.85;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__header-indicator {
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size: 24px;
+
+  font-weight: 300;
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   27 — RESEARCH PAPER ACCORDION
+
+   Preserve all twelve research sections.
+
+   Natural vertical document flow.
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-paper__accordion-content[hidden] {
+  display: none !important;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__accordion-content:not([hidden]) {
+  display: block !important;
+
+  width: 100%;
+
+  min-width: 0;
+
+  height: auto !important;
+  max-height: none !important;
+
+  padding:
+    0
+    clamp(24px, 4vw, 56px)
+    clamp(28px, 4vw, 56px);
+
+  overflow: visible !important;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__abstract {
+  width: 100%;
+
+  max-width: 860px;
+
+  margin-inline: auto;
+
+  padding-top: 32px;
+
+  border-top:
+    1px solid
+    var(--an-vision-border);
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(13px, 1.35vw, 16px);
+
+  line-height: 2;
+
+  text-align: left;
+
+  overflow-wrap: anywhere;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__abstract > span {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  line-height: 1.7;
+
+  letter-spacing: 0.15em;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__abstract p {
+  margin: 20px 0;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__expanded {
+  margin-top:
+    clamp(36px, 5vw, 64px);
+}
+
+main#civilizational-vision-top
+.an-cs-paper__expanded h3 {
+  margin:
+    clamp(36px, 5vw, 56px)
+    0
+    18px;
+
+  padding-top: 24px;
+
+  border-top:
+    1px solid
+    var(--an-vision-border);
+
+  color:
+    var(--an-vision-text);
+
+  font-size:
+    clamp(19px, 2.1vw, 27px);
+
+  font-weight: 450;
+
+  line-height: 1.45;
+
+  letter-spacing: -0.02em;
+}
+
+main#civilizational-vision-top
+.an-cs-paper__expanded p {
+  margin: 0 0 24px;
+
+  color:
+    var(--an-vision-text-secondary);
+
+  font-size:
+    clamp(13px, 1.35vw, 16px);
+
+  line-height: 2;
+}
+
+
+/* ==========================================================
+   28 — SCIENTIFIC EVIDENCE BOUNDARY
+========================================================== */
+
+main#civilizational-vision-top
+.an-cs-paper__footer {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  margin-top: 44px;
+
+  padding-top: 24px;
+
+  border-top:
+    1px solid
+    var(--an-vision-border);
+
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 10px;
+
+  line-height: 1.9;
+
+  letter-spacing: 0.12em;
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   29 — SYNTHESIS FOOTER
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home__premium-bottom {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  margin-top:
+    clamp(32px, 5vw, 72px);
+
+  padding-top: 28px;
+
+  border-top:
+    1px solid
+    var(--an-vision-border);
+
+  text-align: center;
+}
+
+main#civilizational-vision-top
+.an-synthesis-home__functions {
+  color:
+    var(--an-vision-text-muted);
+
+  font-size: 12px;
+
+  line-height: 1.8;
+
+  letter-spacing: 0.04em;
+}
+
+
+/* ==========================================================
+   30 — RELATIONS AND WORLD
+
+   Preserve existing internal component designs.
+
+   Remove only HOME-specific section constraints.
+
+   Do not alter gallery aspect ratios,
+   media controls or interactive geometry.
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__chapter[
+  data-an-space-chapter="relations"
+]
+.an-space-frame__content,
+
+main#civilizational-vision-top
+.an-space-frame__chapter[
+  data-an-space-chapter="world"
+]
+.an-space-frame__content {
+  width: 100%;
+
+  min-width: 0;
+
+  max-width:
+    var(--an-vision-content-width);
+
+  margin-inline: auto;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter[
+  data-an-space-chapter="relations"
+]
+.an-space-frame__content > section,
+
+main#civilizational-vision-top
+.an-space-frame__chapter[
+  data-an-space-chapter="world"
+]
+.an-space-frame__content > section {
+  width: 100% !important;
+
+  min-width: 0 !important;
+  max-width: 100% !important;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  scroll-snap-align: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* ==========================================================
+   31 — TABLET
+
+   Preserve full-width geometry.
+   Reduce editorial spacing gradually.
+========================================================== */
+
+@media (max-width: 1024px) {
+  main#civilizational-vision-top.an-civilizational-vision {
+    --an-vision-inline:
+      clamp(24px, 5vw, 56px);
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__intro {
+    padding-block:
+      64px
+      72px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__title {
+    font-size:
+      clamp(42px, 7vw, 78px);
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__chapter-heading {
+    margin-bottom: 48px;
+  }
+}
+
+
+/* ==========================================================
+   32 — MOBILE
+
+   Full-width environment.
+
+   No rounded outer card.
+   No horizontal chapter navigation scroll.
+   No fixed-height content.
+========================================================== */
+
+@media (max-width: 768px) {
+  main#civilizational-vision-top.an-civilizational-vision {
+    --an-vision-inline:
+      clamp(14px, 4vw, 28px);
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame {
+    padding:
+      28px
+      var(--an-vision-inline)
+      64px
+      !important;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__intro {
+    gap: 20px;
+
+    padding:
+      54px
+      4px
+      52px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__eyebrow {
+    font-size: 9px;
+
+    letter-spacing: 0.15em;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__title {
+    font-size:
+      clamp(36px, 8.5vw, 60px);
+
+    line-height: 1.12;
+
+    letter-spacing: -0.05em;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__lead {
+    max-width: 420px;
+
+    font-size: 13px;
+
+    line-height: 1.85;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__nav {
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 3px;
+
+    width: 100%;
+
+    max-width: 480px;
+
+    margin-top: 22px;
+
+    padding: 4px;
+
+    border-radius: 20px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__nav-item {
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 46px;
+
+    gap: 5px;
+
+    padding: 10px 5px;
+
+    border-radius: 16px;
+
+    font-size: 9px;
+
+    letter-spacing: 0.045em;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__nav-number {
+    font-size: 8px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__chapter:not([hidden]) {
+    padding-top: 42px;
+
+    scroll-margin-top: 72px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__chapter-heading {
+    gap: 14px;
+
+    margin-bottom: 38px;
+
+    padding-inline: 6px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__chapter-heading h3 {
+    font-size:
+      clamp(28px, 7vw, 42px);
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__chapter-heading p {
+    font-size: 12px;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__premium-layout {
+    gap: 36px;
+
+    padding-block:
+      12px
+      24px
+      !important;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__identity {
+    gap: 18px;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__statement {
+    font-size:
+      clamp(26px, 6vw, 38px)
+      !important;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__description {
+    font-size: 13px;
+
+    line-height: 1.85;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__identity-signature {
+    font-size: 9px;
+
+    letter-spacing: 0.1em;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__experience-heading {
+    font-size: 9px;
+
+    letter-spacing: 0.1em;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-item {
+    border-radius: 12px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-trigger {
+    grid-template-columns:
+      24px
+      minmax(0, 1fr)
+      18px;
+
+    gap: 12px;
+
+    min-height: 78px;
+
+    padding:
+      18px
+      14px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-heading strong {
+    font-size: 18px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-heading small {
+    font-size: 11px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-panel:not([hidden]) {
+    padding:
+      8px
+      18px
+      24px;
+
+    font-size: 13px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-columns {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 12px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-purpose {
+    font-size: 14px;
+  }
+
+  main#civilizational-vision-top
+  :is(
+    .an-cs-charter-gate,
+    .an-cs-discipline-question
+  ) {
+    padding: 18px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-latest-research {
+    margin-top: 48px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper {
+    border-radius: 14px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__header-trigger {
+    grid-template-columns:
+      minmax(0, 1fr)
+      18px;
+
+    gap: 12px;
+
+    padding:
+      24px
+      18px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__header-title {
+    font-size: 23px;
+
+    line-height: 1.35;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__header-subtitle {
+    font-size: 12px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__accordion-content:not([hidden]) {
+    padding:
+      0
+      18px
+      28px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__abstract {
+    font-size: 13px;
+
+    line-height: 1.95;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__expanded h3 {
+    font-size: 20px;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__expanded p {
+    font-size: 13px;
+
+    line-height: 1.95;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-paper__footer {
+    font-size: 9px;
+
+    letter-spacing: 0.09em;
+  }
+}
+
+
+/* ==========================================================
+   33 — COMPACT MOBILE
+========================================================== */
+
+@media (max-width: 380px) {
+  main#civilizational-vision-top.an-civilizational-vision {
+    --an-vision-inline: 12px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__title {
+    font-size: 34px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__nav-number {
+    display: none;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__nav-item {
+    font-size: 9px;
+
+    letter-spacing: 0.025em;
+  }
+
+  main#civilizational-vision-top
+  .an-cs-discipline-trigger {
+    gap: 8px;
+
+    padding-inline: 12px;
+  }
+}
+
+
+/* ==========================================================
+   34 — WIDE DESKTOP
+
+   Full-width outer environment.
+
+   Maintain readable research line lengths.
+========================================================== */
+
+@media (min-width: 1800px) {
+  main#civilizational-vision-top.an-civilizational-vision {
+    --an-vision-inline: 120px;
+
+    --an-vision-content-width: 1800px;
+  }
+
+  main#civilizational-vision-top
+  .an-space-frame__intro {
+    padding-top: 150px;
+  }
+}
+
+
+/* ==========================================================
+   35 — REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  main#civilizational-vision-top
+  .an-space-frame__nav-item,
+
+  main#civilizational-vision-top
+  .an-cs-discipline-trigger,
+
+  main#civilizational-vision-top
+  .an-cs-paper__header-trigger {
+    transition: none !important;
+  }
+
+  main#civilizational-vision-top
+  .an-synthesis-home__stars {
+    animation: none !important;
+  }
+}
+
+
+/* ==========================================================
+   END
+
+   ARCHENOVA / CIVILIZATIONAL VISION
+
+   INDEPENDENT FULL-VIEWPORT ENVIRONMENT
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA / CIVILIZATIONAL VISION
+
+   CHAPTER HEADER & FOOTER ALIGNMENT
+
+   Scope:
+   - Synthesis
+   - Relations
+   - World
+
+   Preserve:
+   - Existing glass design
+   - Research content
+   - Accordion interactions
+   - Gallery layout
+   - HOME and other pages
+
+========================================================== */
+
+
+/* ==========================================================
+   01 — CHAPTER HEADINGS
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__chapter-heading {
+  width: 100%;
+  margin-inline: auto !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  text-align: center !important;
+}
+
+main#civilizational-vision-top
+.an-space-frame__chapter-heading
+:is(h2, h3, p, span) {
+  text-align: center !important;
+  margin-inline: auto !important;
+}
+
+
+/* ==========================================================
+   02 — INTERNAL CHAPTER HEADERS & FOOTERS
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__content
+:is(header, footer) {
+  text-align: center !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+  justify-items: center !important;
+}
+
+main#civilizational-vision-top
+.an-space-frame__content
+:is(header, footer)
+> :is(h1, h2, h3, h4, p, span, small) {
+  text-align: center !important;
+
+  margin-inline: auto !important;
+}
+
+
+/* ==========================================================
+   03 — SYNTHESIS HEADER
+========================================================== */
+
+main#civilizational-vision-top
+.an-synthesis-home__identity {
+  width: 100%;
+
+  margin-inline: auto !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  text-align: center !important;
+}
+
+main#civilizational-vision-top
+:is(
+  .an-synthesis-home__statement,
+  .an-synthesis-home__description,
+  .an-synthesis-home__identity-signature
+) {
+  margin-inline: auto !important;
+
+  text-align: center !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+
+/* ==========================================================
+   04 — SYNTHESIS FOOTER
+========================================================== */
+
+main#civilizational-vision-top
+:is(
+  .an-synthesis-home__premium-bottom,
+  .an-synthesis-home__functions,
+  .an-cs-paper__footer
+) {
+  width: 100%;
+
+  margin-inline: auto !important;
+
+  text-align: center !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+  justify-items: center !important;
+}
+
+
+/* ==========================================================
+   05 — COMMON CHAPTER FOOTER
+========================================================== */
+
+main#civilizational-vision-top
+.an-space-frame__footer {
+  width: 100%;
+
+  margin-inline: auto !important;
+
+  text-align: center !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+  justify-items: center !important;
+}
+
+
+/* ==========================================================
+   END — CHAPTER ALIGNMENT
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA / CIVILIZATIONAL VISION
+
+   RELATIONS — HEADER CENTER ALIGNMENT
+
+   Preserve existing typography, glass design,
+   image layout and interactive relationships.
+========================================================== */
+
+main#civilizational-vision-top
+#civilizational-relations
+.an-relations-home__header {
+  display: flex !important;
+  flex-direction: column !important;
+
+  width: 100% !important;
+
+  margin-inline: auto !important;
+
+  align-self: center !important;
+  justify-self: center !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  text-align: center !important;
+}
+
+
+/* ==========================================================
+   RELATIONS — TITLE
+========================================================== */
+
+main#civilizational-vision-top
+#civilizational-relations
+.an-relations-home__title {
+  width: 100% !important;
+
+  margin-inline: auto !important;
+
+  text-align: center !important;
+}
+
+main#civilizational-vision-top
+#civilizational-relations
+.an-relations-home__title > span {
+  display: block !important;
+
+  width: 100% !important;
+
+  margin-inline: auto !important;
+
+  text-align: center !important;
+}
+
+
+/* ==========================================================
+   RELATIONS — LEAD & DESCRIPTION
+========================================================== */
+
+main#civilizational-vision-top
+#civilizational-relations
+:is(
+  .an-relations-home__lead,
+  .an-relations-home__description
+) {
+  width: 100% !important;
+
+  margin-inline: auto !important;
+
+  align-self: center !important;
+
+  text-align: center !important;
+}
+
+
+/* ==========================================================
+   END — RELATIONS HEADER CENTER ALIGNMENT
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

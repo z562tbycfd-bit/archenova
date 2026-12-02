@@ -36,6 +36,21 @@ type MenuItem = {
   sectionId?: string;
 };
 
+/* ==========================================================
+   ARCHENOVA / GLOBAL MENU
+
+   01 — Home
+   02 — Civilizational Vision
+   03 — Works
+   04 — Reports
+
+   Independent navigation architecture.
+
+   Civilizational Vision is now an independent
+   full-viewport environment rather than
+   an embedded HOME section.
+========================================================== */
+
 const ITEMS: readonly MenuItem[] = [
   {
     href: "/home",
@@ -43,15 +58,20 @@ const ITEMS: readonly MenuItem[] = [
     note: "Civilization environment",
   },
   {
+    href: "/civilizational-vision",
+    label: "Civilizational Vision",
+    note: "Existence · Life · Civilization",
+  },
+  {
     href: "/works",
     label: "Works",
     note: "Episteme · Aetherion · Framework",
   },
   {
-  href: "/intelligence-platform/reports",
-  label: "Reports",
-  note: "Scientific Intelligence & Civilization Engineering",
-},
+    href: "/intelligence-platform/reports",
+    label: "Reports",
+    note: "Scientific Intelligence & Civilization Engineering",
+  },
 ];
 
 export default function Menu() {

@@ -52,25 +52,25 @@ type ChapterTarget = {
 
    01 — ORYVANTH CIVILIZATION
 
-   02 — ARCHENOVA CIVILIZATION VISION
-        └─ ArcheNovaSpaceFrame
-           ├─ Synthesis
-           ├─ Relations
-           └─ World
-
-   03 — ARCHENOVA INQUIRY
+   02 — ARCHENOVA INQUIRY
         └─ ArcheNovaInquiryFrame
            ├─ Today's Inquiry
            └─ Permanent Inquiry
 
-   04 — THE ARCHITECTURE OF CIVILIZATION
+   03 — THE ARCHITECTURE OF CIVILIZATION
+        ├─ Civilization Continuity
+        ├─ Work Models
+        ├─ Civilization Space
+        └─ ArcheNova Valley
 
-   05 — CIVILIZATION OS
-        └─ ArcheNovaCivilizationOSFrame
-           ├─ Overview
-           ├─ Operations
-           ├─ Integrity
-           └─ Continuity
+   04 — CIVILIZATION OS
+
+   ARCHENOVA CIVILIZATIONAL VISION
+   has been relocated to its independent page:
+
+   /civilizational-vision/
+
+   Accessible through the global Menu.
 
    Internal tabs are managed by their own frames.
 
@@ -83,13 +83,6 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
     title: "ORYVANTH",
     subtitle:
       "An Independent Scientific Civilization.",
-  },
-  {
-    id: "archenova-space",
-    mark: "✪",
-    title: "CIVILIZATION VISION",
-    subtitle:
-      "Synthesis · Relations · World",
   },
   {
     id: "archenova-inquiry",
@@ -110,7 +103,7 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
     mark: "✺",
     title: "ORYVANTH CIVILIZATION",
     subtitle:
-      "Arctecuture Oryvanth Civilization.",
+      "Architecting Oryvanth Civilization.",
   },
 ] as const;
 
