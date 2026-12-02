@@ -1,30 +1,28 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-02T16:44:49.812Z",
+  "generatedAt": "2026-12-02T18:39:03.778Z",
   "methodology": "deterministic-title-summary-triage",
   "disclaimer": "Classification, research questions and maturity labels are provisional automated triage, not independent scientific verification or measured engineering readiness.",
   "systems": [
     {
       "id": "resources",
       "evidenceIds": [
+        "signal:civilization-engineering-how-renewables-can-work-together-for-cheaper-power",
         "signal:civilization-engineering-online-food-and-shopping-orders-surge-when-it-s-boiling-hot-but-delivery-workers",
-        "signal:adaptive-capacity-missing-ions-create-micropores-that-help-a-crystal-take-up-water-quickly",
         "signal:adaptive-capacity-iaea-uses-nuclear-science-to-assess-nepal-s-water-resources-after-devastating-fl",
         "signal:reality-discovery-a-current-sheet-with-reconnection-signatures-at-a-magnetosheath-jet-driven-bow-w",
         "signal:reality-discovery-prospects-for-constraining-emergent-dark-energy-models-with-21-cm-intensity-mapp",
         "signal:capability-expansion-relativistic-corrections-to-the-diamagnetic-shift-in-hydrogen-and-antihydrogen-1",
         "signal:reality-discovery-kinetic-models-of-nearly-force-free-current-sheets",
         "signal:adaptive-capacity-resource-competition-and-environmental-filtering-in-microbial-communities-are-sh",
-        "signal:civilization-engineering-reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice",
+        "report:energy-how-renewables-can-work-together-for-cheaper-power",
         "report:general-online-food-and-shopping-orders-surge-when-it-s-boiling-hot-but-delivery-workers",
-        "report:general-missing-ions-create-micropores-that-help-a-crystal-take-up-water-quickly",
         "report:general-iaea-uses-nuclear-science-to-assess-nepal-s-water-resources-after-devastating-fl",
         "report:energy-a-current-sheet-with-reconnection-signatures-at-a-magnetosheath-jet-driven-bow-w",
         "report:ai-prospects-for-constraining-emergent-dark-energy-models-with-21-cm-intensity-mapp",
         "report:energy-relativistic-corrections-to-the-diamagnetic-shift-in-hydrogen-and-antihydrogen-1",
         "report:space-kinetic-models-of-nearly-force-free-current-sheets",
-        "report:general-resource-competition-and-environmental-filtering-in-microbial-communities-are-sh",
-        "report:energy-reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice"
+        "report:general-resource-competition-and-environmental-filtering-in-microbial-communities-are-sh"
       ]
     },
     {
@@ -34,23 +32,27 @@
         "signal:infrastructure-formation-upper-bounds-for-the-number-of-phylogenetic-trees-displayed-by-a-reticulation-vi",
         "signal:infrastructure-formation-tyvak-international-completes-lide-mission-following-successful-5g-demonstration",
         "signal:capability-expansion-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-machines",
-        "signal:infrastructure-formation-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent",
-        "signal:reality-discovery-nvidia-s-ian-buck-america-s-si-infrastructure-is-being-built-at-home-and-headed-",
         "report:ai-compact-rotated-wire-parasitic-composites-for-enhanced-gain-circularly-polarized",
         "report:bio-upper-bounds-for-the-number-of-phylogenetic-trees-displayed-by-a-reticulation-vi",
         "report:space-tyvak-international-completes-lide-mission-following-successful-5g-demonstration",
-        "report:ai-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-machines",
-        "report:general-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent",
-        "report:ai-nvidia-s-ian-buck-america-s-si-infrastructure-is-being-built-at-home-and-headed-"
+        "report:ai-nvidia-s-rev-lebaredian-america-s-factory-comeback-pairs-humans-with-machines"
       ]
     },
     {
       "id": "knowledge",
       "evidenceIds": [
+        "signal:civilization-engineering-local-residents-not-just-commuters-benefited-economically-from-fracking-jobs",
+        "signal:civilization-engineering-starting-hpv-shots-earlier-could-protect-more-kids-from-cancer",
+        "signal:reality-discovery-how-higher-ed-faculty-view-ai",
+        "signal:infrastructure-formation-small-hospitality-firms-can-adopt-ai-on-budget",
+        "signal:civilization-engineering-a-6-degree-difference-in-shape-can-change-the-size-of-molecular-rings",
+        "signal:reality-discovery-nasa-town-hall-schedule-at-agu-fall-meeting",
+        "signal:civilization-engineering-french-research-center-seeks-greater-aav-production-efficiency",
+        "signal:civilization-engineering-bioprocess-impeller-performance-averages-hide-hot-spots",
+        "signal:civilization-engineering-ai-experiment-challenges-the-notion-that-men-are-more-persuasive-when-talking-po",
+        "signal:civilization-engineering-gannet-eye-changes-linked-to-bird-flu-infection",
         "signal:civilization-engineering-ancient-dna-shows-ice-age-europeans-were-far-more-connected-than-previously-thou",
-        "signal:reality-discovery-x-rays-uncover-evidence-of-bi-altermagnetism-in-a-single-crystal",
         "signal:synchronization-systems-stat-pharmalittle-we-re-reading-about-mixed-results-for-an-abbvie-drug-capricor-",
-        "signal:adaptive-capacity-wildfire-pollution-from-overseas-can-significantly-affect-uk-air-quality",
         "signal:adaptive-capacity-iaea-uses-nuclear-science-to-assess-nepal-s-water-resources-after-devastating-fl",
         "signal:civilization-engineering-opinion-what-the-white-house-gets-right-about-fixing-american-science",
         "signal:adaptive-capacity-stat-argenx-looks-to-get-second-drug-on-the-market-after-positive-muscle-disease",
@@ -63,12 +65,18 @@
         "signal:civilization-engineering-modeling-human-highway-merging-decisions-as-gaze-dependent-evidence-accumulation",
         "signal:adaptive-capacity-dual-loop-active-learning-for-low-data-de-novo-molecular-generation-under-cns-an",
         "signal:adaptive-capacity-does-cross-panel-pretraining-transfer-under-marker-heterogeneity-a-large-scale-e",
-        "signal:reality-discovery-nasa-launches-foundation-model-to-support-medical-research",
-        "signal:adaptive-capacity-opinion-our-new-research-shows-there-is-a-path-out-of-distrust-in-public-health",
+        "report:ai-local-residents-not-just-commuters-benefited-economically-from-fracking-jobs",
+        "report:ai-starting-hpv-shots-earlier-could-protect-more-kids-from-cancer",
+        "report:ai-how-higher-ed-faculty-view-ai",
+        "report:ai-small-hospitality-firms-can-adopt-ai-on-budget",
+        "report:general-a-6-degree-difference-in-shape-can-change-the-size-of-molecular-rings",
+        "report:space-nasa-town-hall-schedule-at-agu-fall-meeting",
+        "report:ai-french-research-center-seeks-greater-aav-production-efficiency",
+        "report:bio-bioprocess-impeller-performance-averages-hide-hot-spots",
+        "report:ai-ai-experiment-challenges-the-notion-that-men-are-more-persuasive-when-talking-po",
+        "report:ai-gannet-eye-changes-linked-to-bird-flu-infection",
         "report:general-ancient-dna-shows-ice-age-europeans-were-far-more-connected-than-previously-thou",
-        "report:quantum-x-rays-uncover-evidence-of-bi-altermagnetism-in-a-single-crystal",
         "report:general-stat-pharmalittle-we-re-reading-about-mixed-results-for-an-abbvie-drug-capricor-",
-        "report:ai-wildfire-pollution-from-overseas-can-significantly-affect-uk-air-quality",
         "report:general-iaea-uses-nuclear-science-to-assess-nepal-s-water-resources-after-devastating-fl",
         "report:energy-opinion-what-the-white-house-gets-right-about-fixing-american-science",
         "report:bio-stat-argenx-looks-to-get-second-drug-on-the-market-after-positive-muscle-disease",
@@ -80,23 +88,25 @@
         "report:ai-openneuropd-uncertainty-aware-differential-diagnosis-of-parkinson-s-disease-from",
         "report:general-modeling-human-highway-merging-decisions-as-gaze-dependent-evidence-accumulation",
         "report:ai-dual-loop-active-learning-for-low-data-de-novo-molecular-generation-under-cns-an",
-        "report:ai-does-cross-panel-pretraining-transfer-under-marker-heterogeneity-a-large-scale-e",
-        "report:ai-nasa-launches-foundation-model-to-support-medical-research",
-        "report:bio-opinion-our-new-research-shows-there-is-a-path-out-of-distrust-in-public-health"
+        "report:ai-does-cross-panel-pretraining-transfer-under-marker-heterogeneity-a-large-scale-e"
       ]
     },
     {
       "id": "capital",
       "evidenceIds": [
+        "signal:capability-expansion-integration-and-automation-key-for-personalized-med-makers",
         "signal:civilization-engineering-what-falling-stock-prices-can-hide",
         "signal:reality-discovery-basalt-space-why-we-re-here",
         "signal:adaptive-capacity-stat-catalym-whose-experimental-cancer-drug-is-being-closely-watched-raises-153-",
+        "signal:civilization-engineering-security-council-live-yemen-s-renewed-war-drives-record-hunger-and-mass-displace",
         "signal:adaptive-capacity-stat-argenx-looks-to-get-second-drug-on-the-market-after-positive-muscle-disease",
         "signal:adaptive-capacity-parameter-sensitivity-of-an-ultra-low-resolution-climate-model",
         "signal:reality-discovery-optical-ground-station-at-the-university-of-north-dakota-availability-and-atmosp",
+        "report:general-integration-and-automation-key-for-personalized-med-makers",
         "report:general-what-falling-stock-prices-can-hide",
         "report:space-basalt-space-why-we-re-here",
         "report:ai-stat-catalym-whose-experimental-cancer-drug-is-being-closely-watched-raises-153-",
+        "report:ai-security-council-live-yemen-s-renewed-war-drives-record-hunger-and-mass-displace",
         "report:bio-stat-argenx-looks-to-get-second-drug-on-the-market-after-positive-muscle-disease",
         "report:general-parameter-sensitivity-of-an-ultra-low-resolution-climate-model",
         "report:ai-optical-ground-station-at-the-university-of-north-dakota-availability-and-atmosp"
@@ -118,16 +128,16 @@
     {
       "id": "coordination",
       "evidenceIds": [
+        "signal:infrastructure-formation-small-hospitality-firms-can-adopt-ai-on-budget",
+        "signal:civilization-engineering-how-renewables-can-work-together-for-cheaper-power",
         "signal:civilization-engineering-new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molte",
         "signal:adaptive-capacity-cooperation-competition-and-social-dynamics-in-voting-on-stochastic-reforms",
         "signal:infrastructure-formation-tyvak-international-completes-lide-mission-following-successful-5g-demonstration",
-        "signal:civilization-engineering-lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
-        "signal:civilization-engineering-openai-and-aws-expand-partnership-at-re-invent",
+        "report:ai-small-hospitality-firms-can-adopt-ai-on-budget",
+        "report:energy-how-renewables-can-work-together-for-cheaper-power",
         "report:ai-new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molte",
         "report:ai-cooperation-competition-and-social-dynamics-in-voting-on-stochastic-reforms",
-        "report:space-tyvak-international-completes-lide-mission-following-successful-5g-demonstration",
-        "report:ai-lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
-        "report:ai-openai-and-aws-expand-partnership-at-re-invent"
+        "report:space-tyvak-international-completes-lide-mission-following-successful-5g-demonstration"
       ]
     },
     {
@@ -138,10 +148,586 @@
   "counts": {
     "signals": 100,
     "reports": 100,
-    "classified": 84,
+    "classified": 90,
     "needsReview": 200
   },
   "records": [
+    {
+      "id": "signal:reality-discovery-astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled",
+      "kind": "signal",
+      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "publishedAt": "2026-12-02T18:20:04.000Z",
+      "evidence": {
+        "observation": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-dart-shaved-33-minutes-off-dimorphos-s-orbit-now-hera-shows-the-crater",
+      "kind": "signal",
+      "title": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "publishedAt": "2026-12-02T18:20:02.000Z",
+      "evidence": {
+        "observation": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-how-stat-got-inside-epic-systems",
+      "kind": "signal",
+      "title": "How STAT got inside Epic Systems",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+      "publishedAt": "2026-12-02T18:00:34.000Z",
+      "evidence": {
+        "observation": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-ai-spots-palladium-in-chemical-mixtures-helping-chemists-see-how-reactions-unfol",
+      "kind": "signal",
+      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "publishedAt": "2026-12-02T18:00:04.000Z",
+      "evidence": {
+        "observation": "Researchers from Skoltech—a VEB.RF Group institution—and the Zelinsky Institute of Organic Chemistry of the Russian Academy of Sciences have devised an algorithm that automatically spots palladium-containing ions in mass…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-local-residents-not-just-commuters-benefited-economically-from-fracking-jobs",
+      "kind": "signal",
+      "title": "Local residents, not just commuters, benefited economically from fracking jobs",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-local-residents-commuters-benefited-economically.html",
+      "publishedAt": "2026-12-02T18:00:01.000Z",
+      "evidence": {
+        "observation": "People born in rural counties that later experienced a fracking boom saw earnings gains, according to a study led by a Penn State researcher.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-starting-hpv-shots-earlier-could-protect-more-kids-from-cancer",
+      "kind": "signal",
+      "title": "Starting HPV shots earlier could protect more kids from cancer",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "evidence": {
+        "observation": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-nasa-data-captures-el-ni-o-s-kelvin-waves-off-california-coastline",
+      "kind": "signal",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "publishedAt": "2026-12-02T17:55:37.000Z",
+      "evidence": {
+        "observation": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), inc…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-how-higher-ed-faculty-view-ai",
+      "kind": "signal",
+      "title": "How higher ed faculty view AI",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-higher-ed-faculty-view-ai.html",
+      "publishedAt": "2026-12-02T17:50:02.000Z",
+      "evidence": {
+        "observation": "AI presents a critical turning point in science education, where many forms of analysis and interpretation can be delegated to a machine, says Tim Atherton, professor and chair of the Department of Physics and Astronomy.…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-more-than-4-000-species-could-face-record-breaking-heat-during-upcoming-el-ni-o",
+      "kind": "signal",
+      "title": "More than 4,000 species could face record-breaking heat during upcoming El Niño",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-species-upcoming-el-nio.html",
+      "publishedAt": "2026-12-02T17:40:04.000Z",
+      "evidence": {
+        "observation": "More than 4,000 vertebrate species worldwide could face unprecedented temperatures over the coming months as a result of a new and intense El Niño event. This is according to an early warning system developed by an inter…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:infrastructure-formation-small-hospitality-firms-can-adopt-ai-on-budget",
+      "kind": "signal",
+      "title": "Small hospitality firms can adopt AI on budget",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-small-hospitality-firms-ai.html",
+      "publishedAt": "2026-12-02T17:20:07.000Z",
+      "evidence": {
+        "observation": "Hospitality companies of any size can benefit from artificial intelligence if they start with a clear problem and build on the data and systems they already have in place, according to a new international study authored …",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-a-6-degree-difference-in-shape-can-change-the-size-of-molecular-rings",
+      "kind": "signal",
+      "title": "A 6-degree difference in shape can change the size of molecular rings",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-degree-difference-size-molecular.html",
+      "publishedAt": "2026-12-02T17:20:04.000Z",
+      "evidence": {
+        "observation": "A new study reveals how an almost imperceptible change in molecular shape can determine whether molecules assemble into small or large rings. The discovery opens exciting possibilities for designing molecular structures …",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "discovery",
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-nasa-town-hall-schedule-at-agu-fall-meeting",
+      "kind": "signal",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "publishedAt": "2026-12-02T17:04:56.000Z",
+      "evidence": {
+        "observation": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-how-renewables-can-work-together-for-cheaper-power",
+      "kind": "signal",
+      "title": "How renewables can work together for cheaper power",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "publishedAt": "2026-12-02T17:01:00.000Z",
+      "evidence": {
+        "observation": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn…",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "solar"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "partnership"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-french-research-center-seeks-greater-aav-production-efficiency",
+      "kind": "signal",
+      "title": "French Research Center Seeks Greater AAV Production Efficiency",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/insights/french-research-center-seeks-greater-aav-production-efficiency/",
+      "publishedAt": "2026-12-02T17:00:53.000Z",
+      "evidence": {
+        "observation": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The po…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-bioprocess-impeller-performance-averages-hide-hot-spots",
+      "kind": "signal",
+      "title": "Bioprocess Impeller Performance Averages Hide Hot Spots",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots/",
+      "publishedAt": "2026-12-02T17:00:50.000Z",
+      "evidence": {
+        "observation": "Bioreactor scale-up affects impeller performance, so bioprocess engineers should consider their types, placements, and configurations. Research reports that the lowest average shear rates may have the highest peak shears…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-china-s-cell-therapy-speed-has-a-catch",
+      "kind": "signal",
+      "title": "China’s Cell Therapy Speed Has a Catch",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
+      "publishedAt": "2026-12-02T17:00:40.000Z",
+      "evidence": {
+        "observation": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve att…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-integration-and-automation-key-for-personalized-med-makers",
+      "kind": "signal",
+      "title": "Integration and Automation Key for Personalized Med Makers",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
+      "publishedAt": "2026-12-02T17:00:12.000Z",
+      "evidence": {
+        "observation": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "cost"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-ai-experiment-challenges-the-notion-that-men-are-more-persuasive-when-talking-po",
+      "kind": "signal",
+      "title": "AI experiment challenges the notion that men are more persuasive when talking politics",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-notion-men-persuasive-politics.html",
+      "publishedAt": "2026-12-02T17:00:04.000Z",
+      "evidence": {
+        "observation": "Women may be just as persuasive as men in political discussions, as long as they use similar arguments and strategies. That's according to a new study published in the Proceedings of the National Academy of Sciences. The…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "experiment",
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-gannet-eye-changes-linked-to-bird-flu-infection",
+      "kind": "signal",
+      "title": "Gannet eye changes linked to bird flu infection",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-gannet-eye-linked-bird-flu.html",
+      "publishedAt": "2026-12-02T17:00:01.000Z",
+      "evidence": {
+        "observation": "Eye color changes in the irises of gannets—from a striking pale gray to black—can occur after exposure to a highly infectious strain of bird flu, new research shows.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
     {
       "id": "signal:adaptive-capacity-papermaking-byproduct-combined-with-cellulose-nanocrystals-doubles-the-strength-",
       "kind": "signal",
@@ -390,81 +976,6 @@
       ]
     },
     {
-      "id": "signal:reality-discovery-x-rays-uncover-evidence-of-bi-altermagnetism-in-a-single-crystal",
-      "kind": "signal",
-      "title": "X-rays uncover evidence of bi-altermagnetism in a single crystal",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rays-uncover-evidence-bi-altermagnetism.html",
-      "publishedAt": "2026-12-02T15:20:14.000Z",
-      "evidence": {
-        "observation": "From refrigerator magnets to hard drives, magnetism is part of everyday life. Much of that magnetism comes from a quantum property of electrons called spin. The tiny magnetic moments associated with electron spins can fo…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum",
-            "evidence"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-why-families-opt-for-the-car-on-holiday-outings",
-      "kind": "signal",
-      "title": "Why families opt for the car on holiday outings",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-families-opt-car-holiday-outings.html",
-      "publishedAt": "2026-12-02T15:20:11.000Z",
-      "evidence": {
-        "observation": "As families prepare for Christmas trips and outings, a new report from the University of Southampton suggests people will only choose cleaner travel options if they are convenient, affordable and reliable.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-how-warming-temperatures-affect-immune-systems-including-ours",
-      "kind": "signal",
-      "title": "How warming temperatures affect immune systems—including ours",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-temperatures-affect-immune.html",
-      "publishedAt": "2026-12-02T15:00:10.000Z",
-      "evidence": {
-        "observation": "Climate change may expose humans and other organisms to temperatures hotter than their immune systems evolved to tolerate, causing people to experience increased risk of inflammatory and infectious diseases.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:adaptive-capacity-stat-health-care-has-an-ai-codemaxxing-problem-will-penalizing-doctors-fix-it",
       "kind": "signal",
       "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
@@ -480,27 +991,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-a-cheaper-cleaner-path-to-recycling-stubborn-nylon",
-      "kind": "signal",
-      "title": "A cheaper, cleaner path to recycling stubborn nylon",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
-      "publishedAt": "2026-12-02T15:00:01.000Z",
-      "evidence": {
-        "observation": "Recycling plastic inside a laboratory is one thing. Recycling mountains of discarded clothing, tangled fishing nets and worn-out carpeting is another. Now, Northwestern University chemists have taken a major step toward …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -526,81 +1016,6 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-where-cities-flood-isn-t-always-where-the-rain-falls",
-      "kind": "signal",
-      "title": "Where cities flood isn't always where the rain falls",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-cities-isnt-falls.html",
-      "publishedAt": "2026-12-02T14:40:02.000Z",
-      "evidence": {
-        "observation": "The most dangerous floodwater you experience may come from a storm you never saw.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-missing-ions-create-micropores-that-help-a-crystal-take-up-water-quickly",
-      "kind": "signal",
-      "title": "Missing ions create micropores that help a crystal take up water quickly",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ions-micropores-crystal-quickly.html",
-      "publishedAt": "2026-12-02T14:38:51.000Z",
-      "evidence": {
-        "observation": "A team led by Hiroshima University researchers has revealed that 25% of the silicotungstate anions (Keggin heteropolyanions) in crystals of the chemical compound ammonium silicotungstate are missing; the resulting vacanc…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-short-x-ray-pulses-reveal-how-a-protein-shifts-into-a-higher-gear-in-real-time",
-      "kind": "signal",
-      "title": "Short X-ray pulses reveal how a protein shifts into a higher gear in real time",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-short-ray-pulses-reveal-protein.html",
-      "publishedAt": "2026-12-02T14:20:02.000Z",
-      "evidence": {
-        "observation": "Each heartbeat requires proteins to rapidly move calcium within heart muscle cells. Researchers at Umeå University have now used an advanced X-ray technique to follow one such protein as it works in real time. This has e…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:synchronization-systems-stat-pharmalittle-we-re-reading-about-mixed-results-for-an-abbvie-drug-capricor-",
       "kind": "signal",
       "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
@@ -618,39 +1033,6 @@
           "system": "knowledge",
           "matchedTerms": [
             "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-wildfire-pollution-from-overseas-can-significantly-affect-uk-air-quality",
-      "kind": "signal",
-      "title": "Wildfire pollution from overseas can significantly affect UK air quality",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
-      "publishedAt": "2026-12-02T14:00:01.000Z",
-      "evidence": {
-        "observation": "Wildfire smoke can travel thousands of miles across national borders, making a significant contribution to air pollution in parts of the U.K., new research has found.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
           ]
         }
       ],
@@ -701,27 +1083,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-new-data-shows-number-of-pro-immigration-rallies-has-escalated",
-      "kind": "signal",
-      "title": "New data shows number of pro-immigration rallies has escalated",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-pro-immigration-rallies-escalated.html",
-      "publishedAt": "2026-12-02T13:40:03.000Z",
-      "evidence": {
-        "observation": "The United States in March 2026 may have had the highest number of pro-immigrant protests in U.S. history, as people across the country continued to voice strong opposition to the federal government's oftentimes violent …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molte",
       "kind": "signal",
       "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
@@ -765,27 +1126,6 @@
       ],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites",
-      "kind": "signal",
-      "title": "How the physics of slope failure helps AI forecast instability at new sites",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
-      "publishedAt": "2026-12-02T13:20:02.000Z",
-      "evidence": {
-        "observation": "Researchers have developed an artificial intelligence (AI) framework designed to improve landslide early warning systems and help communities prepare for landslides in some of the world's most vulnerable mountain regions…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -895,6 +1235,40 @@
         }
       ],
       "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-security-council-live-yemen-s-renewed-war-drives-record-hunger-and-mass-displace",
+      "kind": "signal",
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "evidence": {
+        "observation": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering p…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "economic"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -2540,32 +2914,201 @@
       ]
     },
     {
-      "id": "signal:infrastructure-formation-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent",
-      "kind": "signal",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "id": "report:general-astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled",
+      "kind": "report",
+      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "publishedAt": "2026-12-02T18:20:04.000Z",
       "evidence": {
-        "observation": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise,…",
+        "observation": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-dart-shaved-33-minutes-off-dimorphos-s-orbit-now-hera-shows-the-crater",
+      "kind": "report",
+      "title": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "publishedAt": "2026-12-02T18:20:02.000Z",
+      "evidence": {
+        "observation": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-how-stat-got-inside-epic-systems",
+      "kind": "report",
+      "title": "How STAT got inside Epic Systems",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+      "publishedAt": "2026-12-02T18:00:34.000Z",
+      "evidence": {
+        "observation": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-ai-spots-palladium-in-chemical-mixtures-helping-chemists-see-how-reactions-unfol",
+      "kind": "report",
+      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "publishedAt": "2026-12-02T18:00:04.000Z",
+      "evidence": {
+        "observation": "Researchers from Skoltech—a VEB.RF Group institution—and the Zelinsky Institute of Organic Chemistry of the Russian Academy of Sciences have devised an algorithm that automatically spots palladium-containing ions in mass…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-local-residents-not-just-commuters-benefited-economically-from-fracking-jobs",
+      "kind": "report",
+      "title": "Local residents, not just commuters, benefited economically from fracking jobs",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-local-residents-commuters-benefited-economically.html",
+      "publishedAt": "2026-12-02T18:00:01.000Z",
+      "evidence": {
+        "observation": "People born in rural counties that later experienced a fracking boom saw earnings gains, according to a study led by a Penn State researcher.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-starting-hpv-shots-earlier-could-protect-more-kids-from-cancer",
+      "kind": "report",
+      "title": "Starting HPV shots earlier could protect more kids from cancer",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "evidence": {
+        "observation": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-nasa-data-captures-el-ni-o-s-kelvin-waves-off-california-coastline",
+      "kind": "report",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "publishedAt": "2026-12-02T17:55:37.000Z",
+      "evidence": {
+        "observation": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), inc…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-how-higher-ed-faculty-view-ai",
+      "kind": "report",
+      "title": "How higher ed faculty view AI",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-higher-ed-faculty-view-ai.html",
+      "publishedAt": "2026-12-02T17:50:02.000Z",
+      "evidence": {
+        "observation": "AI presents a critical turning point in science education, where many forms of analysis and interpretation can be delegated to a machine, says Tim Atherton, professor and chair of the Department of Physics and Astronomy.…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
       "systems": [
         {
-          "system": "infrastructure",
+          "system": "knowledge",
           "matchedTerms": [
-            "infrastructure"
+            "science"
           ]
         }
       ],
       "researchQuestions": [
         {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
         }
       ],
       "warnings": [
@@ -2574,62 +3117,60 @@
       ]
     },
     {
-      "id": "signal:reality-discovery-nvidia-s-ian-buck-america-s-si-infrastructure-is-being-built-at-home-and-headed-",
-      "kind": "signal",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "id": "report:general-more-than-4-000-species-could-face-record-breaking-heat-during-upcoming-el-ni-o",
+      "kind": "report",
+      "title": "More than 4,000 species could face record-breaking heat during upcoming El Niño",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-species-upcoming-el-nio.html",
+      "publishedAt": "2026-12-02T17:40:04.000Z",
       "evidence": {
-        "observation": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbi…",
+        "observation": "More than 4,000 vertebrate species worldwide could face unprecedented temperatures over the coming months as a result of a new and intense El Niño event. This is according to an early warning system developed by an inter…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "infrastructure"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
+      "systems": [],
+      "researchQuestions": [],
       "warnings": [
         "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
     {
-      "id": "signal:civilization-engineering-lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
-      "kind": "signal",
-      "title": "Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/",
-      "publishedAt": "2026-12-01T20:47:29.000Z",
+      "id": "report:ai-small-hospitality-firms-can-adopt-ai-on-budget",
+      "kind": "report",
+      "title": "Small hospitality firms can adopt AI on budget",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-small-hospitality-firms-ai.html",
+      "publishedAt": "2026-12-02T17:20:07.000Z",
       "evidence": {
-        "observation": "The partnership will apply Biolojic Design’s AI-based antibody platform, which is designed in part to engineer “multibodies,” standard-format, multi-specific antibodies in which each arm can alternatively bind to one of …",
-        "maturity": "announcement",
-        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "observation": "Hospitality companies of any size can benefit from artificial intelligence if they start with a clear problem and build on the data and systems they already have in place, according to a new international study authored …",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
       },
       "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        },
         {
           "system": "coordination",
           "matchedTerms": [
-            "collaboration",
-            "partnership"
+            "international"
           ]
         }
       ],
       "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        },
         {
           "system": "coordination",
           "question": "Which commitments are needed across institutions?",
@@ -2643,23 +3184,98 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice",
-      "kind": "signal",
-      "title": "Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
-      "publishedAt": "2026-12-01T20:42:33.000Z",
+      "id": "report:general-a-6-degree-difference-in-shape-can-change-the-size-of-molecular-rings",
+      "kind": "report",
+      "title": "A 6-degree difference in shape can change the size of molecular rings",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-degree-difference-size-molecular.html",
+      "publishedAt": "2026-12-02T17:20:04.000Z",
       "evidence": {
-        "observation": "Studying cultures of neurons from adolescent and older adult mice, researchers discovered a reduction of axonal translation with age, shedding light on its relationship with mitochondrial energy production, and presentin…",
+        "observation": "A new study reveals how an almost imperceptible change in molecular shape can determine whether molecules assemble into small or large rings. The discovery opens exciting possibilities for designing molecular structures …",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
       },
       "systems": [
         {
+          "system": "knowledge",
+          "matchedTerms": [
+            "discovery",
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-nasa-town-hall-schedule-at-agu-fall-meeting",
+      "kind": "report",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "publishedAt": "2026-12-02T17:04:56.000Z",
+      "evidence": {
+        "observation": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-how-renewables-can-work-together-for-cheaper-power",
+      "kind": "report",
+      "title": "How renewables can work together for cheaper power",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "publishedAt": "2026-12-02T17:01:00.000Z",
+      "evidence": {
+        "observation": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn…",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
           "system": "resources",
           "matchedTerms": [
-            "energy"
+            "solar"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "partnership"
           ]
         }
       ],
@@ -2669,168 +3285,204 @@
           "question": "Which resource constraints change?",
           "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
           "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-nasa-launches-foundation-model-to-support-medical-research",
-      "kind": "signal",
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "publishedAt": "2026-12-01T20:00:48.000Z",
-      "evidence": {
-        "observation": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-opinion-our-new-research-shows-there-is-a-path-out-of-distrust-in-public-health",
-      "kind": "signal",
-      "title": "Opinion: Our new research shows there is a path out of distrust in public health",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-      "publishedAt": "2026-12-01T20:00:00.000Z",
-      "evidence": {
-        "observation": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-stat-the-fda-s-approach-to-regulating-generative-ai-in-radiology-remains-an-open",
-      "kind": "signal",
-      "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "publishedAt": "2026-12-01T19:44:05.000Z",
-      "evidence": {
-        "observation": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-nvidia-and-aws-bring-vera-rubin-to-general-availability-on-amazon-ec2-advancing-",
-      "kind": "signal",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "publishedAt": "2026-12-01T18:00:22.000Z",
-      "evidence": {
-        "observation": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model trai…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-what-s-up-december-2026-skywatching-tips-from-nasa",
-      "kind": "signal",
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "publishedAt": "2026-12-01T17:00:05.000Z",
-      "evidence": {
-        "observation": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraf…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-openai-and-aws-expand-partnership-at-re-invent",
-      "kind": "signal",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "evidence": {
-        "observation": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-        "maturity": "announcement",
-        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "partnership"
-          ]
-        }
-      ],
-      "researchQuestions": [
+        },
         {
           "system": "coordination",
           "question": "Which commitments are needed across institutions?",
           "test": "Document dependencies, responsible parties and independently verifiable commitments.",
           "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-french-research-center-seeks-greater-aav-production-efficiency",
+      "kind": "report",
+      "title": "French Research Center Seeks Greater AAV Production Efficiency",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/insights/french-research-center-seeks-greater-aav-production-efficiency/",
+      "publishedAt": "2026-12-02T17:00:53.000Z",
+      "evidence": {
+        "observation": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The po…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-bioprocess-impeller-performance-averages-hide-hot-spots",
+      "kind": "report",
+      "title": "Bioprocess Impeller Performance Averages Hide Hot Spots",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots/",
+      "publishedAt": "2026-12-02T17:00:50.000Z",
+      "evidence": {
+        "observation": "Bioreactor scale-up affects impeller performance, so bioprocess engineers should consider their types, placements, and configurations. Research reports that the lowest average shear rates may have the highest peak shears…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-china-s-cell-therapy-speed-has-a-catch",
+      "kind": "report",
+      "title": "China’s Cell Therapy Speed Has a Catch",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
+      "publishedAt": "2026-12-02T17:00:40.000Z",
+      "evidence": {
+        "observation": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve att…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-integration-and-automation-key-for-personalized-med-makers",
+      "kind": "report",
+      "title": "Integration and Automation Key for Personalized Med Makers",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
+      "publishedAt": "2026-12-02T17:00:12.000Z",
+      "evidence": {
+        "observation": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "cost"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-ai-experiment-challenges-the-notion-that-men-are-more-persuasive-when-talking-po",
+      "kind": "report",
+      "title": "AI experiment challenges the notion that men are more persuasive when talking politics",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-notion-men-persuasive-politics.html",
+      "publishedAt": "2026-12-02T17:00:04.000Z",
+      "evidence": {
+        "observation": "Women may be just as persuasive as men in political discussions, as long as they use similar arguments and strategies. That's according to a new study published in the Proceedings of the National Academy of Sciences. The…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "experiment",
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-gannet-eye-changes-linked-to-bird-flu-infection",
+      "kind": "report",
+      "title": "Gannet eye changes linked to bird flu infection",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-gannet-eye-linked-bird-flu.html",
+      "publishedAt": "2026-12-02T17:00:01.000Z",
+      "evidence": {
+        "observation": "Eye color changes in the irises of gannets—from a striking pale gray to black—can occur after exposure to a highly infectious strain of bird flu, new research shows.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
         }
       ],
       "warnings": [
@@ -3085,81 +3737,6 @@
       ]
     },
     {
-      "id": "report:quantum-x-rays-uncover-evidence-of-bi-altermagnetism-in-a-single-crystal",
-      "kind": "report",
-      "title": "X-rays uncover evidence of bi-altermagnetism in a single crystal",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rays-uncover-evidence-bi-altermagnetism.html",
-      "publishedAt": "2026-12-02T15:20:14.000Z",
-      "evidence": {
-        "observation": "From refrigerator magnets to hard drives, magnetism is part of everyday life. Much of that magnetism comes from a quantum property of electrons called spin. The tiny magnetic moments associated with electron spins can fo…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum",
-            "evidence"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-why-families-opt-for-the-car-on-holiday-outings",
-      "kind": "report",
-      "title": "Why families opt for the car on holiday outings",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-families-opt-car-holiday-outings.html",
-      "publishedAt": "2026-12-02T15:20:11.000Z",
-      "evidence": {
-        "observation": "As families prepare for Christmas trips and outings, a new report from the University of Southampton suggests people will only choose cleaner travel options if they are convenient, affordable and reliable.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-how-warming-temperatures-affect-immune-systems-including-ours",
-      "kind": "report",
-      "title": "How warming temperatures affect immune systems—including ours",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-temperatures-affect-immune.html",
-      "publishedAt": "2026-12-02T15:00:10.000Z",
-      "evidence": {
-        "observation": "Climate change may expose humans and other organisms to temperatures hotter than their immune systems evolved to tolerate, causing people to experience increased risk of inflammatory and infectious diseases.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-stat-health-care-has-an-ai-codemaxxing-problem-will-penalizing-doctors-fix-it",
       "kind": "report",
       "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
@@ -3175,27 +3752,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-a-cheaper-cleaner-path-to-recycling-stubborn-nylon",
-      "kind": "report",
-      "title": "A cheaper, cleaner path to recycling stubborn nylon",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
-      "publishedAt": "2026-12-02T15:00:01.000Z",
-      "evidence": {
-        "observation": "Recycling plastic inside a laboratory is one thing. Recycling mountains of discarded clothing, tangled fishing nets and worn-out carpeting is another. Now, Northwestern University chemists have taken a major step toward …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -3221,81 +3777,6 @@
       ]
     },
     {
-      "id": "report:ai-where-cities-flood-isn-t-always-where-the-rain-falls",
-      "kind": "report",
-      "title": "Where cities flood isn't always where the rain falls",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-cities-isnt-falls.html",
-      "publishedAt": "2026-12-02T14:40:02.000Z",
-      "evidence": {
-        "observation": "The most dangerous floodwater you experience may come from a storm you never saw.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-missing-ions-create-micropores-that-help-a-crystal-take-up-water-quickly",
-      "kind": "report",
-      "title": "Missing ions create micropores that help a crystal take up water quickly",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ions-micropores-crystal-quickly.html",
-      "publishedAt": "2026-12-02T14:38:51.000Z",
-      "evidence": {
-        "observation": "A team led by Hiroshima University researchers has revealed that 25% of the silicotungstate anions (Keggin heteropolyanions) in crystals of the chemical compound ammonium silicotungstate are missing; the resulting vacanc…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-short-x-ray-pulses-reveal-how-a-protein-shifts-into-a-higher-gear-in-real-time",
-      "kind": "report",
-      "title": "Short X-ray pulses reveal how a protein shifts into a higher gear in real time",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-short-ray-pulses-reveal-protein.html",
-      "publishedAt": "2026-12-02T14:20:02.000Z",
-      "evidence": {
-        "observation": "Each heartbeat requires proteins to rapidly move calcium within heart muscle cells. Researchers at Umeå University have now used an advanced X-ray technique to follow one such protein as it works in real time. This has e…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:general-stat-pharmalittle-we-re-reading-about-mixed-results-for-an-abbvie-drug-capricor-",
       "kind": "report",
       "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
@@ -3313,39 +3794,6 @@
           "system": "knowledge",
           "matchedTerms": [
             "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-wildfire-pollution-from-overseas-can-significantly-affect-uk-air-quality",
-      "kind": "report",
-      "title": "Wildfire pollution from overseas can significantly affect UK air quality",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
-      "publishedAt": "2026-12-02T14:00:01.000Z",
-      "evidence": {
-        "observation": "Wildfire smoke can travel thousands of miles across national borders, making a significant contribution to air pollution in parts of the U.K., new research has found.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
           ]
         }
       ],
@@ -3396,27 +3844,6 @@
       ]
     },
     {
-      "id": "report:general-new-data-shows-number-of-pro-immigration-rallies-has-escalated",
-      "kind": "report",
-      "title": "New data shows number of pro-immigration rallies has escalated",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-pro-immigration-rallies-escalated.html",
-      "publishedAt": "2026-12-02T13:40:03.000Z",
-      "evidence": {
-        "observation": "The United States in March 2026 may have had the highest number of pro-immigrant protests in U.S. history, as people across the country continued to voice strong opposition to the federal government's oftentimes violent …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-new-iaea-agreement-with-copenhagen-atomics-aims-to-strengthen-knowledge-on-molte",
       "kind": "report",
       "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
@@ -3460,27 +3887,6 @@
       ],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites",
-      "kind": "report",
-      "title": "How the physics of slope failure helps AI forecast instability at new sites",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-physics-slope-failure-ai-instability.html",
-      "publishedAt": "2026-12-02T13:20:02.000Z",
-      "evidence": {
-        "observation": "Researchers have developed an artificial intelligence (AI) framework designed to improve landslide early warning systems and help communities prepare for landslides in some of the world's most vulnerable mountain regions…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -3590,6 +3996,40 @@
         }
       ],
       "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-security-council-live-yemen-s-renewed-war-drives-record-hunger-and-mass-displace",
+      "kind": "report",
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "evidence": {
+        "observation": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering p…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "economic"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -5233,304 +5673,6 @@
       "researchQuestions": [],
       "warnings": [
         "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-nvidia-s-justin-boitano-building-the-technology-foundation-for-safe-secure-agent",
-      "kind": "report",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "publishedAt": "2026-12-01T22:23:50.000Z",
-      "evidence": {
-        "observation": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise,…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "infrastructure"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-nvidia-s-ian-buck-america-s-si-infrastructure-is-being-built-at-home-and-headed-",
-      "kind": "report",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "publishedAt": "2026-12-01T22:12:59.000Z",
-      "evidence": {
-        "observation": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbi…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "infrastructure"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration",
-      "kind": "report",
-      "title": "Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/",
-      "publishedAt": "2026-12-01T20:47:29.000Z",
-      "evidence": {
-        "observation": "The partnership will apply Biolojic Design’s AI-based antibody platform, which is designed in part to engineer “multibodies,” standard-format, multi-specific antibodies in which each arm can alternatively bind to one of …",
-        "maturity": "announcement",
-        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "collaboration",
-            "partnership"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice",
-      "kind": "report",
-      "title": "Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
-      "publishedAt": "2026-12-01T20:42:33.000Z",
-      "evidence": {
-        "observation": "Studying cultures of neurons from adolescent and older adult mice, researchers discovered a reduction of axonal translation with age, shedding light on its relationship with mitochondrial energy production, and presentin…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "energy"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-nasa-launches-foundation-model-to-support-medical-research",
-      "kind": "report",
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "publishedAt": "2026-12-01T20:00:48.000Z",
-      "evidence": {
-        "observation": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-opinion-our-new-research-shows-there-is-a-path-out-of-distrust-in-public-health",
-      "kind": "report",
-      "title": "Opinion: Our new research shows there is a path out of distrust in public health",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-      "publishedAt": "2026-12-01T20:00:00.000Z",
-      "evidence": {
-        "observation": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-stat-the-fda-s-approach-to-regulating-generative-ai-in-radiology-remains-an-open",
-      "kind": "report",
-      "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "publishedAt": "2026-12-01T19:44:05.000Z",
-      "evidence": {
-        "observation": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-nvidia-and-aws-bring-vera-rubin-to-general-availability-on-amazon-ec2-advancing-",
-      "kind": "report",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "source": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "publishedAt": "2026-12-01T18:00:22.000Z",
-      "evidence": {
-        "observation": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model trai…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:space-what-s-up-december-2026-skywatching-tips-from-nasa",
-      "kind": "report",
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "publishedAt": "2026-12-01T17:00:05.000Z",
-      "evidence": {
-        "observation": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraf…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-openai-and-aws-expand-partnership-at-re-invent",
-      "kind": "report",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "evidence": {
-        "observation": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-        "maturity": "announcement",
-        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "partnership"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     }

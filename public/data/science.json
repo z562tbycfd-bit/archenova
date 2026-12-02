@@ -1,7 +1,95 @@
 {
   "ok": true,
-  "updated": "2026-12-02T16:44:39.307Z",
+  "updated": "2026-12-02T18:38:58.966Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "summary": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
+      "ts": 1796235604000,
+      "publishedAt": "2026-12-02T18:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "summary": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency, …",
+      "ts": 1796235602000,
+      "publishedAt": "2026-12-02T18:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "AI spots palladium in chemical mixtures, helping chemists see how reactions unfold",
+      "url": "https://phys.org/news/2026-12-ai-palladium-chemical-mixtures-chemists.html",
+      "summary": "Researchers from Skoltech—a VEB.RF Group institution—and the Zelinsky Institute of Organic Chemistry of the Russian Academy of Sciences have devised an algorithm that automatically spots palladium-containing ions in mass…",
+      "ts": 1796234404000,
+      "publishedAt": "2026-12-02T18:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Local residents, not just commuters, benefited economically from fracking jobs",
+      "url": "https://phys.org/news/2026-12-local-residents-commuters-benefited-economically.html",
+      "summary": "People born in rural counties that later experienced a fracking boom saw earnings gains, according to a study led by a Penn State researcher.",
+      "ts": 1796234401000,
+      "publishedAt": "2026-12-02T18:00:01.000Z"
+    },
+    {
+      "source": "Science News",
+      "title": "Starting HPV shots earlier could protect more kids from cancer",
+      "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+      "summary": "The HPV vaccine is highly effective at preventing certain cancers. More kids could be fully protected by starting the shots earlier, a study suggests.",
+      "ts": 1796234400000,
+      "publishedAt": "2026-12-02T18:00:00.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How higher ed faculty view AI",
+      "url": "https://phys.org/news/2026-12-higher-ed-faculty-view-ai.html",
+      "summary": "AI presents a critical turning point in science education, where many forms of analysis and interpretation can be delegated to a machine, says Tim Atherton, professor and chair of the Department of Physics and Astronomy.…",
+      "ts": 1796233802000,
+      "publishedAt": "2026-12-02T17:50:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "More than 4,000 species could face record-breaking heat during upcoming El Niño",
+      "url": "https://phys.org/news/2026-12-species-upcoming-el-nio.html",
+      "summary": "More than 4,000 vertebrate species worldwide could face unprecedented temperatures over the coming months as a result of a new and intense El Niño event. This is according to an early warning system developed by an inter…",
+      "ts": 1796233204000,
+      "publishedAt": "2026-12-02T17:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Small hospitality firms can adopt AI on budget",
+      "url": "https://phys.org/news/2026-12-small-hospitality-firms-ai.html",
+      "summary": "Hospitality companies of any size can benefit from artificial intelligence if they start with a clear problem and build on the data and systems they already have in place, according to a new international study authored …",
+      "ts": 1796232007000,
+      "publishedAt": "2026-12-02T17:20:07.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A 6-degree difference in shape can change the size of molecular rings",
+      "url": "https://phys.org/news/2026-12-degree-difference-size-molecular.html",
+      "summary": "A new study reveals how an almost imperceptible change in molecular shape can determine whether molecules assemble into small or large rings. The discovery opens exciting possibilities for designing molecular structures …",
+      "ts": 1796232004000,
+      "publishedAt": "2026-12-02T17:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "AI experiment challenges the notion that men are more persuasive when talking politics",
+      "url": "https://phys.org/news/2026-12-ai-notion-men-persuasive-politics.html",
+      "summary": "Women may be just as persuasive as men in political discussions, as long as they use similar arguments and strategies. That's according to a new study published in the Proceedings of the National Academy of Sciences. The…",
+      "ts": 1796230804000,
+      "publishedAt": "2026-12-02T17:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Gannet eye changes linked to bird flu infection",
+      "url": "https://phys.org/news/2026-12-gannet-eye-linked-bird-flu.html",
+      "summary": "Eye color changes in the irises of gannets—from a striking pale gray to black—can occur after exposure to a highly infectious strain of bird flu, new research shows.",
+      "ts": 1796230801000,
+      "publishedAt": "2026-12-02T17:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Papermaking byproduct combined with cellulose nanocrystals doubles the strength of wood glue",
@@ -711,94 +799,6 @@
       "title": "Fabrication and optical characterization of $\\alpha$-Ga$_{2}$O$_{3}$ waveguides for the visible-to-near-infrared wavelength range",
       "url": "https://arxiv.org/abs/2612.01274",
       "summary": "arXiv:2612.01274v1 Announce Type: new Abstract: We demonstrate single-crystalline $\\alpha$-Ga$_2$O$_3$ ridge waveguides fabricated from mist-CVD-grown films on sapphire for visible-to-near-infrared integrated photonics. …",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Light and living matter: from the optics of tissue to laser surgery",
-      "url": "https://arxiv.org/abs/2612.01287",
-      "summary": "arXiv:2612.01287v1 Announce Type: new Abstract: A companion essay (arXiv:2611.10171) told how light interacts with transparent matter in the language of oscillating dipoles and retarded fields. Living tissue is a harder …",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Hidden wave turbulence of a fragmenting fluid interface",
-      "url": "https://arxiv.org/abs/2612.01322",
-      "summary": "arXiv:2612.01322v1 Announce Type: new Abstract: Whether a liquid interface fragmenting under strong aerodynamic forcing is turbulent remains unclear. The edge of liquid jets fragmented by blast waves (Weber number $We \\s…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Cryogenic Operation of a Micro-Transfer Printed Lithium Niobate Modulator",
-      "url": "https://arxiv.org/abs/2612.01329",
-      "summary": "arXiv:2612.01329v1 Announce Type: new Abstract: Cryogenic electro-optic modulators are essential building blocks for quantum photonic integrated circuits. Here, we investigate the cryogenic performance of a micro-transfe…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Fractal complexity of a fragmenting fluid interface",
-      "url": "https://arxiv.org/abs/2612.01337",
-      "summary": "arXiv:2612.01337v1 Announce Type: new Abstract: A liquid interface subjected to impulsive gas flow undergoes wrinkling, fragmentation, and subsequent smoothing driven by surface tension. Assessing jets fragmented by blas…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Low-damage femtosecond writing of efficient volume phase gratings in beta-BBO",
-      "url": "https://arxiv.org/abs/2612.01359",
-      "summary": "arXiv:2612.01359v1 Announce Type: new Abstract: Femtosecond direct laser writing inside $\\beta$-BaB$_2$O$_4$ ($\\beta$-BBO) is limited by cracking and scattering. Shortening the writing pulses from $\\sim$240 to $\\sim$60 f…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Power Response of Air-Clad Polypropylene Terahertz Waveguides to Localized Heating",
-      "url": "https://arxiv.org/abs/2612.01401",
-      "summary": "arXiv:2612.01401v1 Announce Type: new Abstract: Polymer dielectric waveguides are promising flexible terahertz interconnects for compact equipment, but how localized heating from nearby components affects their transmiss…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "First Demonstration of Isotope-Resolved Spectroscopy with the BICEPS Linear Paul Trap",
-      "url": "https://arxiv.org/abs/2612.01421",
-      "summary": "arXiv:2612.01421v1 Announce Type: new Abstract: We report on the design, construction, and commissioning of a linear Paul trap developed as a core component of the BICEPS experiment (Bespoke Ion Cooling Experiment for Pr…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics",
-      "url": "https://arxiv.org/abs/2612.01432",
-      "summary": "arXiv:2612.01432v1 Announce Type: new Abstract: Predicting vortex shedding from bluff bodies across different operating conditions remains computationally expensive. Reduced Order Models (ROMs) and Physics-Informed Neura…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transverse mode interaction and phase locking in a self-chaotic semiconductor laser",
-      "url": "https://arxiv.org/abs/2612.01433",
-      "summary": "arXiv:2612.01433v1 Announce Type: new Abstract: Free-running broad-area vertical cavity surface emitting lasers can exhibit chaos due to nonlinear mode interactions. However, how transverse mode (TM) interactions manifes…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Guided wave spectral monitoring for defect detection in moving wires",
-      "url": "https://arxiv.org/abs/2612.01441",
-      "summary": "arXiv:2612.01441v1 Announce Type: new Abstract: Wire manufacturing commonly relies on multi-stage drawing, during which embedded defects may cause wire breakage and production interruptions. This motivates non-destructiv…",
-      "ts": 1796187600000,
-      "publishedAt": "2026-12-02T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
-      "url": "https://arxiv.org/abs/2612.01444",
-      "summary": "arXiv:2612.01444v1 Announce Type: new Abstract: Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computat…",
       "ts": 1796187600000,
       "publishedAt": "2026-12-02T05:00:00.000Z"
     }

@@ -17,6 +17,12 @@ import OryvanthCivilizationPortal from "../components/home/OryvanthCivilizationP
 import ArcheNovaInquiryFrame from "../components/home/ArcheNovaInquiryFrame";
 import ArcheNovaCivilizationOSFrame from "../components/home/ArcheNovaCivilizationOSFrame";
 
+import Observatory from "../components/observatory/Observatory";
+
+import {
+  getPublishedRecords,
+} from "../../lib/observatory/records";
+
 /* ==========================================================
    ARCHENOVA / HOME
 
@@ -372,6 +378,37 @@ export default function HomePage() {
           />
         </div>
       </section>
+
+{/* ==================================================
+    ARCHENOVA OBSERVATORY
+
+    Independent Knowledge Environment.
+
+    Observation
+    Discovery
+    Analysis
+    Creation
+    Publication
+    Continuity
+
+    Integrated into ArcheNova Space.
+================================================== */}
+
+<section
+  id="archenova-observatory"
+  data-home-section
+  data-home-chapter="observatory"
+  className="home-page an-home-2026__section an-observatory"
+  aria-label="ArcheNova Observatory"
+>
+  <div className="an-home-2026__glass an-observatory-home__glass">
+    <div id="observatory-top">
+      <Observatory
+        records={getPublishedRecords()}
+      />
+    </div>
+  </div>
+</section>
 
 
       {/* ==================================================

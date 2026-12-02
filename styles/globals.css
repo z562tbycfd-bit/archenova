@@ -1,5 +1,8 @@
 /* ArcheNova Global Style */
 
+@import "katex/dist/katex.min.css";
+
+
 :root {
   --bg: #0b0b0c;
   --fg: #f5f5f5;
@@ -83921,6 +83924,3423 @@ main#home-top
 /* ==========================================================
    END — CIVILIZATION REPORTS INTERNAL SCROLL
 ========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA OBSERVATORY
+
+   HOME INTEGRATED KNOWLEDGE ENVIRONMENT
+
+   Preserve:
+   - HomeSectionPager
+   - Existing HOME scroll architecture
+   - Existing obsidian glass design
+   - Natural content height
+========================================================== */
+
+main#home-top
+> section#archenova-observatory {
+  --obs-text: rgba(245, 247, 250, .96);
+  --obs-secondary: rgba(235, 238, 245, .68);
+  --obs-muted: rgba(225, 230, 240, .43);
+  --obs-border: rgba(255, 255, 255, .085);
+
+  --obs-inline: clamp(22px, 5vw, 96px);
+  --obs-content-width: 1320px;
+
+  position: relative;
+
+  width: 100%;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  color: var(--obs-text);
+
+  overflow: visible !important;
+}
+
+
+/* ==========================================================
+   OBSERVATORY GLASS SURFACE
+========================================================== */
+
+main#home-top
+#archenova-observatory
+.an-observatory-home__glass {
+  width: 100%;
+
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  overflow: visible !important;
+}
+
+
+/* ==========================================================
+   OBSERVATORY INNER ENVIRONMENT
+========================================================== */
+
+main#home-top
+#archenova-observatory
+#observatory-top {
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+
+  height: auto;
+  min-height: 0;
+
+  margin-inline: auto;
+
+  overflow: visible;
+}
+
+#observatory-top,
+#observatory-top *,
+#observatory-top *::before,
+#observatory-top *::after {
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   MOBILE ENVIRONMENT
+========================================================== */
+
+@media (max-width: 768px) {
+  main#home-top
+  > section#archenova-observatory {
+    --obs-inline: clamp(14px, 4vw, 28px);
+  }
+}
+
+
+/* ==========================================================
+   OBSERVATORY — HOME SPATIAL REFINEMENT
+========================================================== */
+
+main#home-top
+#archenova-observatory
+.an-observatory__environment {
+  padding-block:
+    clamp(36px, 6vw, 88px)
+    clamp(40px, 7vw, 100px);
+}
+
+main#home-top
+#archenova-observatory
+.an-observatory__hero {
+  padding-top: clamp(20px, 4vw, 56px);
+
+  padding-bottom: clamp(40px, 6vw, 88px);
+}
+
+main#home-top
+#archenova-observatory
+.an-observatory__footer {
+  margin-top: clamp(48px, 8vw, 112px);
+}
+
+@media (max-width: 768px) {
+  main#home-top
+  #archenova-observatory
+  .an-observatory__environment {
+    padding-block: 32px 48px;
+  }
+
+  main#home-top
+  #archenova-observatory
+  .an-observatory__hero {
+    padding-top: 20px;
+    padding-bottom: 48px;
+  }
+}
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA OBSERVATORY
+
+   INDEPENDENT KNOWLEDGE ENVIRONMENT
+   Stage 01 — Architecture
+
+   Obsidian Glass
+   Silver Typography
+   Quiet Intelligence
+   Enduring Knowledge
+
+   Scoped exclusively to Observatory.
+========================================================== */
+
+
+/* ==========================================================
+   01 — FULL VIEWPORT ENVIRONMENT
+========================================================== */
+
+main#observatory-top.an-observatory {
+  --obs-text: rgba(245, 247, 250, .96);
+  --obs-secondary: rgba(235, 238, 245, .68);
+  --obs-muted: rgba(225, 230, 240, .43);
+  --obs-border: rgba(255, 255, 255, .085);
+
+  --obs-inline: clamp(22px, 7vw, 120px);
+  --obs-content-width: 1320px;
+
+  position: relative;
+  isolation: isolate;
+
+  display: block !important;
+
+  width: 100% !important;
+  max-width: none !important;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  height: auto !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: var(--obs-text);
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(120, 130, 155, .065),
+      transparent 44%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, .68),
+      rgba(0, 0, 0, .86)
+    );
+
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  overflow: visible !important;
+
+  scroll-snap-align: none !important;
+}
+
+.site-content:has(
+  > main#observatory-top
+) {
+  width: 100% !important;
+  max-width: none !important;
+
+  height: auto !important;
+
+  margin-inline: auto !important;
+  padding-inline: 0 !important;
+
+  overflow: visible !important;
+
+  scroll-snap-type: none !important;
+}
+
+html:has(main#observatory-top),
+body:has(main#observatory-top) {
+  scroll-snap-type: none !important;
+}
+
+main#observatory-top,
+main#observatory-top *,
+main#observatory-top *::before,
+main#observatory-top *::after {
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   02 — INNER ENVIRONMENT
+========================================================== */
+
+#observatory-top
+.an-observatory__environment {
+  position: relative;
+
+  width: 100%;
+
+  min-width: 0;
+
+  padding:
+    clamp(76px, 10vw, 156px)
+    var(--obs-inline)
+    clamp(64px, 9vw, 132px);
+
+  margin-inline: auto;
+}
+
+
+/* ==========================================================
+   03 — HERO
+========================================================== */
+
+#observatory-top
+.an-observatory__hero {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 1080px;
+
+  margin-inline: auto;
+
+  padding:
+    clamp(28px, 5vw, 80px)
+    0
+    clamp(60px, 9vw, 132px);
+
+  gap: clamp(18px, 2.4vw, 32px);
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__eyebrow {
+  color: var(--obs-muted);
+
+  font-size: 10px;
+  font-weight: 400;
+
+  letter-spacing: .24em;
+  line-height: 1.8;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__symbol {
+  display: block;
+
+  width: clamp(84px, 12vw, 146px);
+  height: auto;
+
+  flex-shrink: 0;
+
+  color: rgba(230, 235, 248, .76);
+
+  animation:
+    an-observatory-breath
+    12s ease-in-out infinite;
+}
+
+@keyframes an-observatory-breath {
+  0%, 100% {
+    opacity: .66;
+    transform: scale(.98);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.025);
+  }
+}
+
+#observatory-top
+.an-observatory__title {
+  margin: 0;
+
+  color: var(--obs-text);
+
+  font-size: clamp(48px, 9vw, 120px);
+  font-weight: 250;
+
+  letter-spacing: -.065em;
+  line-height: 1.05;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__statement {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: .35em;
+
+  margin: 0;
+
+  color: var(--obs-secondary);
+
+  font-size: clamp(14px, 1.8vw, 22px);
+  font-weight: 350;
+
+  letter-spacing: -.015em;
+  line-height: 1.7;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__identity-rule {
+  width: 48px;
+  height: 1px;
+
+  flex-shrink: 0;
+
+  margin-inline: auto;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(225, 232, 245, .5),
+      transparent
+    );
+}
+
+#observatory-top
+.an-observatory__lead {
+  width: 100%;
+  max-width: 620px;
+
+  margin: 0 auto;
+
+  color: var(--obs-muted);
+
+  font-size: clamp(13px, 1.4vw, 17px);
+  font-weight: 350;
+
+  line-height: 1.9;
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   04 — KNOWLEDGE NAVIGATION
+========================================================== */
+
+#observatory-top
+.an-observatory__navigation {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%;
+  max-width: var(--obs-content-width);
+
+  margin-inline: auto;
+
+  gap: 24px;
+}
+
+#observatory-top
+.an-observatory__search {
+  display: flex;
+
+  align-items: center;
+
+  width: 100%;
+  max-width: 760px;
+
+  min-height: 58px;
+
+  padding: 0 20px;
+
+  gap: 14px;
+
+  background: rgba(255, 255, 255, .025);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 999px;
+
+  transition:
+    background .25s ease,
+    border-color .25s ease;
+}
+
+#observatory-top
+.an-observatory__search:focus-within {
+  background: rgba(255, 255, 255, .045);
+
+  border-color: rgba(255, 255, 255, .22);
+}
+
+#observatory-top
+.an-observatory__search > svg {
+  width: 19px;
+  height: 19px;
+
+  flex-shrink: 0;
+
+  color: var(--obs-muted);
+}
+
+#observatory-top
+.an-observatory__search input {
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 14px 0;
+
+  color: var(--obs-text);
+
+  background: transparent;
+
+  border: 0;
+  outline: none;
+
+  font-family: inherit;
+  font-size: 16px;
+
+  appearance: none;
+}
+
+#observatory-top
+.an-observatory__search input::placeholder {
+  color: var(--obs-muted);
+}
+
+#observatory-top
+.an-observatory__search
+input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+#observatory-top
+.an-observatory__search button {
+  padding: 4px 8px;
+
+  color: var(--obs-secondary);
+
+  background: transparent;
+
+  border: 0;
+
+  font-size: 22px;
+
+  cursor: pointer;
+}
+
+
+/* ==========================================================
+   05 — DOMAIN NAVIGATION
+========================================================== */
+
+#observatory-top
+.an-observatory__domains {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  gap: 8px;
+}
+
+#observatory-top
+.an-observatory__domains button {
+  min-height: 40px;
+
+  padding: 10px 20px;
+
+  color: var(--obs-muted);
+
+  background: rgba(255, 255, 255, .015);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 999px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+
+  cursor: pointer;
+
+  transition:
+    background .25s ease,
+    color .25s ease,
+    border-color .25s ease;
+}
+
+#observatory-top
+.an-observatory__domains button:hover {
+  color: var(--obs-text);
+
+  background: rgba(255, 255, 255, .055);
+}
+
+#observatory-top
+.an-observatory__domains button.is-active {
+  color: var(--obs-text);
+
+  background: rgba(255, 255, 255, .10);
+
+  border-color: rgba(255, 255, 255, .17);
+}
+
+
+/* ==========================================================
+   06 — KNOWLEDGE ARCHIVE
+========================================================== */
+
+#observatory-top
+.an-observatory__archive {
+  width: 100%;
+  max-width: var(--obs-content-width);
+
+  margin:
+    clamp(48px, 7vw, 100px)
+    auto
+    0;
+}
+
+#observatory-top
+.an-observatory__archive-heading {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  padding: 0 0 24px;
+
+  border-bottom: 1px solid var(--obs-border);
+}
+
+#observatory-top
+.an-observatory__archive-heading h2 {
+  margin: 0;
+
+  color: var(--obs-secondary);
+
+  font-size: clamp(17px, 2vw, 24px);
+  font-weight: 350;
+
+  letter-spacing: -.025em;
+}
+
+#observatory-top
+.an-observatory__archive-heading > span {
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  letter-spacing: .16em;
+  font-variant-numeric: tabular-nums;
+}
+
+#observatory-top
+.an-observatory__records {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  align-items: start;
+
+  gap: 24px;
+
+  margin-top: 28px;
+}
+
+
+/* ==========================================================
+   07 — KNOWLEDGE RECORD
+========================================================== */
+
+#observatory-top
+.an-observatory__record {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  padding: clamp(24px, 3vw, 44px);
+
+  gap: 22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, .035),
+      rgba(255, 255, 255, .012)
+    );
+
+  border: 1px solid var(--obs-border);
+  border-radius: 26px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  transition:
+    background .3s ease,
+    border-color .3s ease;
+}
+
+#observatory-top
+.an-observatory__record:hover {
+  border-color: rgba(255, 255, 255, .15);
+}
+
+#observatory-top
+.an-observatory__record.is-expanded {
+  grid-column: 1 / -1;
+}
+
+#observatory-top
+.an-observatory__record-header {
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+#observatory-top
+.an-observatory__record-meta,
+#observatory-top
+.an-observatory__record-author {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  line-height: 1.6;
+}
+
+#observatory-top
+.an-observatory__record-kind {
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  letter-spacing: .18em;
+}
+
+#observatory-top
+.an-observatory__record-title {
+  margin: 0;
+
+  color: var(--obs-text);
+
+  font-size: clamp(23px, 3vw, 38px);
+  font-weight: 350;
+
+  letter-spacing: -.035em;
+  line-height: 1.25;
+
+  overflow-wrap: anywhere;
+}
+
+#observatory-top
+.an-observatory__record-summary {
+  margin: 0;
+
+  color: var(--obs-secondary);
+
+  font-size: 14px;
+  font-weight: 350;
+
+  line-height: 1.85;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* ==========================================================
+   08 — TAGS & EVIDENCE
+========================================================== */
+
+#observatory-top
+.an-observatory__tags {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 6px;
+}
+
+#observatory-top
+.an-observatory__tags > span {
+  padding: 6px 10px;
+
+  color: var(--obs-muted);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 999px;
+
+  font-size: 10px;
+
+  overflow-wrap: anywhere;
+}
+
+#observatory-top
+.an-observatory__record-boundary {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding-block: 14px;
+
+  border-top: 1px solid var(--obs-border);
+  border-bottom: 1px solid var(--obs-border);
+
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  letter-spacing: .08em;
+}
+
+#observatory-top
+.an-observatory__record-boundary strong {
+  color: var(--obs-secondary);
+
+  font-weight: 400;
+}
+
+
+/* ==========================================================
+   09 — RECORD INTERACTION
+========================================================== */
+
+#observatory-top
+.an-observatory__record-trigger {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  padding: 8px 0;
+
+  color: var(--obs-secondary);
+
+  background: transparent;
+
+  border: 0;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+#observatory-top
+.an-observatory__record-trigger
+> span:last-child {
+  font-size: 20px;
+  font-weight: 300;
+}
+
+#observatory-top
+.an-observatory__record-content[hidden] {
+  display: none !important;
+}
+
+#observatory-top
+.an-observatory__record-content:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+
+  gap: 36px;
+
+  width: 100%;
+  max-width: 900px;
+
+  margin-inline: auto;
+
+  padding-top: 24px;
+
+  border-top: 1px solid var(--obs-border);
+}
+
+
+/* ==========================================================
+   10 — SCIENTIFIC KNOWLEDGE CONTENT
+========================================================== */
+
+#observatory-top
+.an-observatory__knowledge-section {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+#observatory-top
+:is(
+  .an-observatory__knowledge-section,
+  .an-observatory__sources
+) h3 {
+  margin: 0;
+
+  color: var(--obs-text);
+
+  font-size: clamp(19px, 2.3vw, 26px);
+  font-weight: 350;
+
+  letter-spacing: -.02em;
+}
+
+#observatory-top
+.an-observatory__knowledge-section p {
+  margin: 0;
+
+  color: var(--obs-secondary);
+
+  font-size: 15px;
+  font-weight: 350;
+
+  line-height: 1.95;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==========================================================
+   11 — SOURCE ATTRIBUTION
+========================================================== */
+
+#observatory-top
+.an-observatory__sources {
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+#observatory-top
+.an-observatory__source {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+
+  padding: 20px;
+
+  background: rgba(255, 255, 255, .018);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 14px;
+
+  overflow-wrap: anywhere;
+}
+
+#observatory-top
+.an-observatory__source > span {
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  letter-spacing: .12em;
+}
+
+#observatory-top
+.an-observatory__source a,
+#observatory-top
+.an-observatory__source strong {
+  color: var(--obs-text);
+
+  font-size: 14px;
+  font-weight: 400;
+
+  line-height: 1.7;
+}
+
+#observatory-top
+.an-observatory__source a {
+  text-decoration: none;
+}
+
+#observatory-top
+.an-observatory__source a:hover {
+  text-decoration: underline;
+}
+
+#observatory-top
+.an-observatory__source small,
+#observatory-top
+.an-observatory__source p {
+  margin: 0;
+
+  color: var(--obs-muted);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+#observatory-top
+.an-observatory__record-footer {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  padding-top: 24px;
+
+  border-top: 1px solid var(--obs-border);
+
+  color: var(--obs-muted);
+
+  font-size: 9px;
+
+  letter-spacing: .12em;
+
+  text-align: center;
+}
+
+
+/* ==========================================================
+   12 — EMPTY KNOWLEDGE ENVIRONMENT
+========================================================== */
+
+#observatory-top
+.an-observatory__empty {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: clamp(300px, 38vw, 460px);
+
+  margin-top: 28px;
+
+  padding: clamp(32px, 6vw, 80px);
+
+  gap: 22px;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(180, 190, 220, .035),
+      transparent 65%
+    ),
+    rgba(255, 255, 255, .012);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 28px;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__empty
+.an-observatory__symbol {
+  width: 100px;
+
+  opacity: .7;
+}
+
+#observatory-top
+.an-observatory__empty-label {
+  color: var(--obs-muted);
+
+  font-size: 10px;
+
+  letter-spacing: .2em;
+}
+
+#observatory-top
+.an-observatory__empty h3 {
+  margin: 0;
+
+  color: var(--obs-text);
+
+  font-size: clamp(24px, 4vw, 44px);
+  font-weight: 300;
+
+  letter-spacing: -.04em;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__empty p {
+  max-width: 440px;
+
+  margin: 0 auto;
+
+  color: var(--obs-muted);
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__empty button {
+  padding: 12px 20px;
+
+  color: var(--obs-secondary);
+
+  background: rgba(255, 255, 255, .035);
+
+  border: 1px solid var(--obs-border);
+  border-radius: 999px;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+
+/* ==========================================================
+   13 — OBSERVATORY FOOTER
+========================================================== */
+
+#observatory-top
+.an-observatory__footer {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  margin-top: clamp(80px, 12vw, 180px);
+
+  gap: 24px;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__footer p {
+  margin: 0;
+
+  color: var(--obs-secondary);
+
+  font-size: clamp(19px, 3vw, 34px);
+  font-weight: 300;
+
+  letter-spacing: -.035em;
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+#observatory-top
+.an-observatory__footer p > span {
+  display: block;
+}
+
+#observatory-top
+.an-observatory__footer > span {
+  color: var(--obs-muted);
+
+  font-size: 9px;
+
+  letter-spacing: .22em;
+}
+
+#observatory-top
+.an-observatory__footer > strong {
+  color: var(--obs-secondary);
+
+  font-size: 11px;
+  font-weight: 400;
+
+  letter-spacing: .35em;
+}
+
+
+/* ==========================================================
+   14 — KEYBOARD ACCESSIBILITY
+========================================================== */
+
+#observatory-top button:focus-visible,
+#observatory-top a:focus-visible {
+  outline: 1px solid rgba(230, 235, 245, .7);
+
+  outline-offset: 5px;
+}
+
+
+/* ==========================================================
+   15 — TABLET & MOBILE
+========================================================== */
+
+@media (max-width: 1024px) {
+  main#observatory-top.an-observatory {
+    --obs-inline: clamp(20px, 5vw, 56px);
+  }
+
+  #observatory-top
+  .an-observatory__records {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  main#observatory-top.an-observatory {
+    --obs-inline: clamp(14px, 4vw, 28px);
+  }
+
+  #observatory-top
+  .an-observatory__environment {
+    padding-top: 84px;
+    padding-bottom: 64px;
+  }
+
+  #observatory-top
+  .an-observatory__hero {
+    padding-top: 24px;
+    padding-bottom: 60px;
+
+    gap: 22px;
+  }
+
+  #observatory-top
+  .an-observatory__title {
+    font-size: clamp(44px, 10vw, 72px);
+  }
+
+  #observatory-top
+  .an-observatory__statement {
+    flex-direction: column;
+
+    gap: 2px;
+  }
+
+  #observatory-top
+  .an-observatory__eyebrow {
+    font-size: 9px;
+
+    letter-spacing: .16em;
+  }
+
+  #observatory-top
+  .an-observatory__search {
+    min-height: 52px;
+
+    padding-inline: 16px;
+  }
+
+  #observatory-top
+  .an-observatory__domains {
+    gap: 6px;
+  }
+
+  #observatory-top
+  .an-observatory__domains button {
+    min-height: 40px;
+
+    padding: 8px 13px;
+
+    font-size: 11px;
+  }
+
+  #observatory-top
+  .an-observatory__records {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #observatory-top
+  .an-observatory__record {
+    padding: 22px;
+
+    border-radius: 22px;
+  }
+
+  #observatory-top
+  .an-observatory__empty {
+    padding: 36px 22px;
+
+    border-radius: 22px;
+  }
+
+  #observatory-top
+  .an-observatory__knowledge-section p {
+    font-size: 14px;
+  }
+}
+
+
+/* ==========================================================
+   16 — REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  #observatory-top
+  .an-observatory__symbol {
+    animation: none !important;
+  }
+
+  #observatory-top
+  :is(
+    button,
+    .an-observatory__record,
+    .an-observatory__search
+  ) {
+    transition: none !important;
+  }
+}
+
+
+/* ==========================================================
+   END — ARCHENOVA OBSERVATORY
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+  ARCHENOVA OBSERVATORY
+
+  STAGE 02 — KNOWLEDGE PUBLISHING
+
+  Scientific Typography
+  Obsidian Glass
+  Silver Light
+  Independent Knowledge
+========================================================== */
+
+
+/* ==========================================================
+  01 — HOME PUBLICATION ENTRANCE
+========================================================== */
+
+#observatory-top
+.an-observatory__publication-link {
+ display: flex;
+
+ align-items: center;
+ justify-content: space-between;
+
+ width: 100%;
+
+ min-height: 48px;
+
+ padding: 14px 18px;
+
+ gap: 14px;
+
+ color: rgba(245, 247, 250, .88);
+
+ background: rgba(255, 255, 255, .045);
+
+ border: 1px solid rgba(255, 255, 255, .10);
+ border-radius: 14px;
+
+ font-size: 13px;
+ font-weight: 400;
+
+ text-decoration: none;
+
+ transition:
+   background .25s ease,
+   border-color .25s ease;
+}
+
+#observatory-top
+.an-observatory__publication-link:hover {
+ background: rgba(255, 255, 255, .085);
+
+ border-color: rgba(255, 255, 255, .20);
+}
+
+
+/* ==========================================================
+  02 — FULL VIEWPORT PUBLICATION
+========================================================== */
+
+main#observatory-publication-top.an-publication {
+ --pub-text: rgba(245, 247, 250, .96);
+ --pub-secondary: rgba(235, 238, 245, .76);
+ --pub-muted: rgba(225, 230, 240, .58);
+ --pub-border: rgba(255, 255, 255, .085);
+
+ --pub-inline: clamp(24px, 6vw, 100px);
+ --pub-reading-width: 860px;
+ --pub-wide-width: 1320px;
+
+ position: relative;
+
+ isolation: isolate;
+
+ display: block !important;
+
+ width: 100% !important;
+ max-width: none !important;
+
+ min-height: 100vh;
+ min-height: 100dvh;
+
+ height: auto !important;
+
+ margin: 0 !important;
+ padding: 0 !important;
+
+ color: var(--pub-text);
+
+ background:
+   radial-gradient(
+     ellipse at 50% 0%,
+     rgba(120, 135, 165, .065),
+     transparent 40%
+   ),
+   linear-gradient(
+     180deg,
+     rgba(0, 0, 0, .76),
+     rgba(0, 0, 0, .91)
+   );
+
+ border: 0 !important;
+ border-radius: 0 !important;
+ box-shadow: none !important;
+
+ overflow: visible !important;
+
+ scroll-snap-align: none !important;
+}
+
+.site-content:has(
+main#observatory-publication-top
+) {
+ width: 100% !important;
+ max-width: none !important;
+
+ height: auto !important;
+
+ margin-inline: auto !important;
+ padding-inline: 0 !important;
+
+ overflow: visible !important;
+
+ scroll-snap-type: none !important;
+}
+
+html:has(main#observatory-publication-top),
+body:has(main#observatory-publication-top) {
+ scroll-snap-type: none !important;
+}
+
+#observatory-publication-top,
+#observatory-publication-top *,
+#observatory-publication-top *::before,
+#observatory-publication-top *::after {
+ box-sizing: border-box;
+}
+
+
+/* ==========================================================
+  03 — PUBLICATION ENVIRONMENT
+========================================================== */
+
+#observatory-publication-top
+.an-publication__environment {
+ width: 100%;
+
+ min-width: 0;
+
+ padding:
+   clamp(90px, 10vw, 150px)
+   var(--pub-inline)
+   clamp(72px, 10vw, 140px);
+
+ margin-inline: auto;
+}
+
+
+/* ==========================================================
+  04 — NAVIGATION
+========================================================== */
+
+#observatory-publication-top
+.an-publication__navigation {
+ display: flex;
+ flex-wrap: wrap;
+
+ align-items: center;
+ justify-content: space-between;
+
+ width: 100%;
+ max-width: var(--pub-wide-width);
+
+ margin-inline: auto;
+
+ gap: 18px;
+
+ color: var(--pub-muted);
+
+ font-size: 11px;
+}
+
+#observatory-publication-top
+.an-publication__navigation a {
+ color: var(--pub-secondary);
+
+ text-decoration: none;
+}
+
+#observatory-publication-top
+.an-publication__navigation > span {
+ letter-spacing: .16em;
+}
+
+
+/* ==========================================================
+  05 — PUBLICATION HERO
+========================================================== */
+
+#observatory-publication-top
+.an-publication__hero {
+ display: flex;
+ flex-direction: column;
+
+ align-items: center;
+
+ width: 100%;
+ max-width: 1120px;
+
+ margin-inline: auto;
+
+ padding:
+   clamp(72px, 10vw, 144px)
+   0
+   clamp(52px, 8vw, 100px);
+
+ gap: clamp(22px, 3vw, 36px);
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__eyebrow {
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ letter-spacing: .18em;
+ line-height: 1.8;
+
+ text-transform: uppercase;
+}
+
+#observatory-publication-top
+.an-publication__hero h1 {
+ width: 100%;
+
+ margin: 0;
+
+ color: var(--pub-text);
+
+ font-size: clamp(38px, 6.5vw, 86px);
+ font-weight: 300;
+
+ letter-spacing: -.055em;
+ line-height: 1.12;
+
+ text-align: center;
+
+ overflow-wrap: anywhere;
+}
+
+#observatory-publication-top
+.an-publication__subtitle {
+ max-width: 760px;
+
+ margin: 0 auto;
+
+ color: var(--pub-secondary);
+
+ font-size: clamp(15px, 2vw, 22px);
+ font-weight: 350;
+
+ line-height: 1.75;
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__identity-rule {
+ width: 52px;
+ height: 1px;
+
+ margin-inline: auto;
+
+ background:
+   linear-gradient(
+     90deg,
+     transparent,
+     rgba(230, 235, 245, .5),
+     transparent
+   );
+}
+
+#observatory-publication-top
+.an-publication__identity {
+ display: flex;
+ flex-wrap: wrap;
+
+ align-items: center;
+ justify-content: center;
+
+ gap: 12px 24px;
+
+ color: var(--pub-muted);
+
+ font-size: 11px;
+
+ line-height: 1.7;
+}
+
+
+/* ==========================================================
+  06 — SHARING
+========================================================== */
+
+#observatory-publication-top
+.an-publication__share {
+ display: flex;
+ flex-wrap: wrap;
+
+ align-items: center;
+ justify-content: center;
+
+ gap: 10px;
+}
+
+#observatory-publication-top
+.an-publication__share :is(button, a) {
+ display: inline-flex;
+
+ align-items: center;
+ justify-content: center;
+
+ min-height: 42px;
+
+ padding: 10px 20px;
+
+ color: var(--pub-secondary);
+
+ background: rgba(255, 255, 255, .025);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 999px;
+
+ font-family: inherit;
+ font-size: 12px;
+
+ text-decoration: none;
+
+ cursor: pointer;
+
+ transition:
+   background .25s ease,
+   border-color .25s ease;
+}
+
+#observatory-publication-top
+.an-publication__share :is(button, a):hover {
+ background: rgba(255, 255, 255, .075);
+
+ border-color: rgba(255, 255, 255, .18);
+}
+
+#observatory-publication-top
+.an-publication__share-status {
+ width: 100%;
+
+ color: var(--pub-muted);
+
+ font-size: 11px;
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__share-status:empty {
+ display: none;
+}
+
+
+/* ==========================================================
+  07 — READING ARCHITECTURE
+========================================================== */
+
+#observatory-publication-top
+:is(
+ .an-publication__abstract,
+ .an-publication__sources,
+ .an-publication__body,
+ .an-publication__figures,
+ .an-publication__disclosure,
+ .an-publication__revisions
+) {
+ width: 100%;
+ max-width: var(--pub-reading-width);
+
+ min-width: 0;
+
+ margin-inline: auto;
+
+ margin-bottom:
+   clamp(48px, 7vw, 96px);
+}
+
+#observatory-publication-top
+.an-publication__section-label {
+ display: block;
+
+ margin-bottom: 20px;
+
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ letter-spacing: .18em;
+ line-height: 1.7;
+}
+
+#observatory-publication-top
+:is(
+ .an-publication__abstract,
+ .an-publication__sources,
+ .an-publication__figures,
+ .an-publication__structured,
+ .an-publication__disclosure,
+ .an-publication__revisions
+) > h2 {
+ margin: 0 0 24px;
+
+ color: var(--pub-text);
+
+ font-size: clamp(24px, 3vw, 36px);
+ font-weight: 350;
+
+ letter-spacing: -.035em;
+ line-height: 1.3;
+}
+
+
+/* ==========================================================
+  08 — ABSTRACT GLASS SURFACE
+========================================================== */
+
+#observatory-publication-top
+.an-publication__abstract {
+ padding: clamp(24px, 4vw, 48px);
+
+ background:
+   linear-gradient(
+     145deg,
+     rgba(255, 255, 255, .035),
+     rgba(255, 255, 255, .012)
+   );
+
+ border: 1px solid var(--pub-border);
+ border-radius: 24px;
+
+ backdrop-filter: blur(20px);
+ -webkit-backdrop-filter: blur(20px);
+}
+
+#observatory-publication-top
+.an-publication__evidence {
+ display: flex;
+ flex-wrap: wrap;
+
+ justify-content: space-between;
+
+ gap: 12px;
+
+ margin-top: 28px;
+
+ padding-block: 16px;
+
+ border-top: 1px solid var(--pub-border);
+ border-bottom: 1px solid var(--pub-border);
+
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ letter-spacing: .08em;
+}
+
+#observatory-publication-top
+.an-publication__evidence strong {
+ color: var(--pub-secondary);
+
+ font-weight: 400;
+}
+
+#observatory-publication-top
+.an-publication__tags {
+ display: flex;
+ flex-wrap: wrap;
+
+ gap: 8px;
+
+ margin-top: 20px;
+}
+
+#observatory-publication-top
+.an-publication__tags > span {
+ padding: 7px 12px;
+
+ color: var(--pub-muted);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 999px;
+
+ font-size: 11px;
+
+ overflow-wrap: anywhere;
+}
+
+
+/* ==========================================================
+  09 — SOURCE ATTRIBUTION
+========================================================== */
+
+#observatory-publication-top
+.an-publication__source {
+ display: flex;
+ flex-direction: column;
+
+ gap: 10px;
+
+ padding: clamp(20px, 3vw, 30px);
+
+ margin-bottom: 12px;
+
+ background: rgba(255, 255, 255, .018);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 16px;
+
+ overflow-wrap: anywhere;
+}
+
+#observatory-publication-top
+.an-publication__source > span {
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ letter-spacing: .12em;
+}
+
+#observatory-publication-top
+.an-publication__source :is(a, strong) {
+ color: var(--pub-text);
+
+ font-size: 16px;
+ font-weight: 400;
+
+ line-height: 1.7;
+
+ text-decoration: none;
+}
+
+#observatory-publication-top
+.an-publication__source a:hover {
+ text-decoration: underline;
+}
+
+#observatory-publication-top
+.an-publication__source :is(small, p) {
+ margin: 0;
+
+ color: var(--pub-muted);
+
+ font-size: 12px;
+
+ line-height: 1.8;
+}
+
+
+/* ==========================================================
+  10 — SCIENTIFIC TYPOGRAPHY
+========================================================== */
+
+#observatory-publication-top
+.an-publication__markdown {
+ min-width: 0;
+
+ color: var(--pub-secondary);
+
+ font-size: clamp(16px, 1.4vw, 18px);
+ font-weight: 350;
+
+ line-height: 1.95;
+
+ overflow-wrap: anywhere;
+}
+
+#observatory-publication-top
+.an-publication__markdown > :first-child {
+ margin-top: 0;
+}
+
+#observatory-publication-top
+.an-publication__markdown > :last-child {
+ margin-bottom: 0;
+}
+
+#observatory-publication-top
+.an-publication__markdown p {
+ margin: 0 0 1.45em;
+}
+
+#observatory-publication-top
+.an-publication__markdown :is(h2, h3, h4, h5, h6) {
+ color: var(--pub-text);
+
+ font-weight: 400;
+
+ letter-spacing: -.025em;
+ line-height: 1.4;
+}
+
+#observatory-publication-top
+.an-publication__markdown h2 {
+ margin: 2.2em 0 .8em;
+
+ font-size: clamp(26px, 3vw, 38px);
+}
+
+#observatory-publication-top
+.an-publication__markdown h3 {
+ margin: 1.8em 0 .7em;
+
+ font-size: clamp(21px, 2.5vw, 28px);
+}
+
+#observatory-publication-top
+.an-publication__markdown h4 {
+ margin: 1.6em 0 .6em;
+
+ font-size: 19px;
+}
+
+#observatory-publication-top
+.an-publication__markdown strong {
+ color: var(--pub-text);
+
+ font-weight: 550;
+}
+
+#observatory-publication-top
+.an-publication__markdown a {
+ color: rgba(220, 230, 250, .94);
+
+ text-decoration: underline;
+
+ text-underline-offset: 4px;
+}
+
+#observatory-publication-top
+.an-publication__markdown :is(ul, ol) {
+ padding-inline-start: 1.5em;
+
+ margin-block: 1.3em;
+}
+
+#observatory-publication-top
+.an-publication__markdown li {
+ margin-block: .5em;
+}
+
+#observatory-publication-top
+.an-publication__markdown hr {
+ margin-block: 3em;
+
+ border: 0;
+ border-top: 1px solid var(--pub-border);
+}
+
+#observatory-publication-top
+.an-publication__markdown blockquote {
+ margin: 2em 0;
+
+ padding: 16px 24px;
+
+ color: var(--pub-secondary);
+
+ background: rgba(255, 255, 255, .025);
+
+ border-left:
+   2px solid rgba(220, 230, 250, .25);
+}
+
+#observatory-publication-top
+.an-publication__markdown blockquote p:last-child {
+ margin-bottom: 0;
+}
+
+#observatory-publication-top
+.an-publication__structured {
+ margin-bottom: 48px;
+}
+
+
+/* ==========================================================
+  11 — SCIENTIFIC MATHEMATICS
+========================================================== */
+
+#observatory-publication-top
+.an-publication__markdown .katex {
+ color: var(--pub-text);
+
+ font-size: 1.06em;
+}
+
+#observatory-publication-top
+.an-publication__markdown .katex-display {
+ max-width: 100%;
+
+ margin: 1.8em 0;
+
+ padding: 24px 16px;
+
+ background: rgba(255, 255, 255, .025);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 14px;
+
+ overflow-x: auto;
+ overflow-y: hidden;
+
+ scrollbar-width: thin;
+}
+
+#observatory-publication-top
+.an-publication__markdown
+.katex-display > .katex {
+ min-width: max-content;
+}
+
+
+/* ==========================================================
+  12 — SCIENTIFIC TABLES
+========================================================== */
+
+#observatory-publication-top
+.an-publication__table-wrap {
+ width: 100%;
+
+ margin-block: 2em;
+
+ border: 1px solid var(--pub-border);
+ border-radius: 14px;
+
+ overflow-x: auto;
+
+ scrollbar-width: thin;
+}
+
+#observatory-publication-top
+.an-publication__table-wrap table {
+ width: 100%;
+
+ border-collapse: collapse;
+
+ font-size: 14px;
+ line-height: 1.7;
+}
+
+#observatory-publication-top
+.an-publication__table-wrap :is(th, td) {
+ padding: 14px 18px;
+
+ border-bottom: 1px solid var(--pub-border);
+
+ vertical-align: top;
+}
+
+#observatory-publication-top
+.an-publication__table-wrap th {
+ color: var(--pub-text);
+
+ background: rgba(255, 255, 255, .045);
+
+ font-weight: 500;
+}
+
+#observatory-publication-top
+.an-publication__table-wrap tr:last-child td {
+ border-bottom: 0;
+}
+
+
+/* ==========================================================
+  13 — TECHNICAL CODE
+========================================================== */
+
+#observatory-publication-top
+.an-publication__markdown pre {
+ max-width: 100%;
+
+ padding: 22px;
+
+ background: rgba(255, 255, 255, .025);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 14px;
+
+ overflow-x: auto;
+
+ font-size: 13px;
+ line-height: 1.7;
+}
+
+#observatory-publication-top
+.an-publication__markdown :not(pre) > code {
+ padding: 3px 6px;
+
+ background: rgba(255, 255, 255, .055);
+
+ border-radius: 4px;
+
+ font-size: .85em;
+}
+
+
+/* ==========================================================
+  14 — SCIENTIFIC MEDIA
+========================================================== */
+
+#observatory-publication-top
+.an-publication__cover {
+ width: 100%;
+ max-width: var(--pub-wide-width);
+
+ margin: 0 auto 64px;
+}
+
+#observatory-publication-top
+.an-publication__figure {
+ width: 100%;
+
+ margin: 0 0 32px;
+
+ overflow: hidden;
+
+ background: rgba(255, 255, 255, .018);
+
+ border: 1px solid var(--pub-border);
+ border-radius: 20px;
+}
+
+#observatory-publication-top
+:is(
+ .an-publication__figure,
+ .an-publication__markdown
+) img {
+ display: block;
+
+ width: 100%;
+ max-width: 100%;
+
+ height: auto;
+
+ object-fit: contain;
+}
+
+#observatory-publication-top
+.an-publication__markdown img {
+ margin-block: 2em;
+
+ border-radius: 14px;
+}
+
+#observatory-publication-top
+.an-publication__figure figcaption {
+ display: flex;
+ flex-direction: column;
+
+ align-items: center;
+
+ padding: 20px;
+
+ gap: 8px;
+
+ color: var(--pub-muted);
+
+ font-size: 12px;
+ line-height: 1.7;
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__figure figcaption a {
+ color: var(--pub-secondary);
+
+ text-decoration: none;
+}
+
+
+/* ==========================================================
+  15 — REVISION & CONTINUITY
+========================================================== */
+
+#observatory-publication-top
+.an-publication__revision {
+ display: flex;
+ flex-wrap: wrap;
+
+ justify-content: space-between;
+
+ gap: 12px;
+
+ padding: 20px 0;
+
+ border-bottom: 1px solid var(--pub-border);
+
+ color: var(--pub-muted);
+
+ font-size: 12px;
+}
+
+#observatory-publication-top
+.an-publication__revision p {
+ width: 100%;
+
+ margin: 0;
+
+ color: var(--pub-secondary);
+
+ font-size: 14px;
+ line-height: 1.8;
+}
+
+
+/* ==========================================================
+  16 — PUBLICATION SIGNATURE
+========================================================== */
+
+#observatory-publication-top
+.an-publication__footer {
+ display: flex;
+ flex-direction: column;
+
+ align-items: center;
+ justify-content: center;
+
+ width: 100%;
+ max-width: var(--pub-reading-width);
+
+ margin:
+   clamp(72px, 10vw, 144px)
+   auto
+   0;
+
+ padding-top: 48px;
+
+ gap: 24px;
+
+ border-top: 1px solid var(--pub-border);
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__footer > span {
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ letter-spacing: .2em;
+}
+
+#observatory-publication-top
+.an-publication__footer p {
+ margin: 0;
+
+ color: var(--pub-secondary);
+
+ font-size: clamp(20px, 3vw, 34px);
+ font-weight: 300;
+
+ letter-spacing: -.035em;
+ line-height: 1.5;
+
+ text-align: center;
+}
+
+#observatory-publication-top
+.an-publication__footer small {
+ color: var(--pub-muted);
+
+ font-size: 10px;
+
+ line-height: 1.7;
+}
+
+#observatory-publication-top
+.an-publication__footer > a {
+ color: var(--pub-secondary);
+
+ font-size: 13px;
+
+ text-decoration: none;
+}
+
+
+/* ==========================================================
+  17 — ACCESSIBILITY
+========================================================== */
+
+#observatory-publication-top
+:is(a, button, [tabindex]):focus-visible {
+ outline: 1px solid rgba(230, 235, 245, .75);
+
+ outline-offset: 5px;
+}
+
+
+/* ==========================================================
+  18 — MOBILE OPTIMIZATION
+========================================================== */
+
+@media (max-width: 768px) {
+
+ main#observatory-publication-top.an-publication {
+   --pub-inline: clamp(18px, 5vw, 32px);
+ }
+
+ #observatory-publication-top
+ .an-publication__environment {
+   padding-top: 88px;
+   padding-bottom: 64px;
+ }
+
+ #observatory-publication-top
+ .an-publication__navigation {
+   gap: 14px;
+ }
+
+ #observatory-publication-top
+ .an-publication__navigation > span {
+   font-size: 9px;
+ }
+
+ #observatory-publication-top
+ .an-publication__hero {
+   padding-block: 64px 48px;
+
+   gap: 24px;
+ }
+
+ #observatory-publication-top
+ .an-publication__hero h1 {
+   font-size: clamp(34px, 8vw, 54px);
+ }
+
+ #observatory-publication-top
+ .an-publication__abstract {
+   padding: 22px;
+
+   border-radius: 20px;
+ }
+
+ #observatory-publication-top
+ .an-publication__markdown {
+   font-size: 16px;
+
+   line-height: 1.9;
+ }
+
+ #observatory-publication-top
+ .an-publication__markdown .katex-display {
+   padding: 20px 12px;
+ }
+
+ #observatory-publication-top
+ .an-publication__table-wrap :is(th, td) {
+   padding: 12px;
+
+   font-size: 12px;
+ }
+
+ #observatory-publication-top
+ .an-publication__figure {
+   border-radius: 16px;
+ }
+
+ #observatory-publication-top
+ .an-publication__cover {
+   margin-bottom: 40px;
+ }
+}
+
+
+/* ==========================================================
+  19 — REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+ #observatory-publication-top *,
+ #observatory-top
+ .an-observatory__publication-link {
+   transition: none !important;
+
+   animation: none !important;
+ }
+}
+
+
+/* ==========================================================
+  END — ARCHENOVA KNOWLEDGE PUBLISHING
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA HOME
+
+   OBSERVATORY — ARCHITECTURE SPATIAL SEPARATION
+
+   Preserve:
+   - Existing obsidian glass design
+   - HomeSectionPager
+   - Natural content height
+   - Existing internal layout
+========================================================== */
+
+main#home-top
+> section#archenova-observatory {
+  margin-bottom: clamp(32px, 4vw, 64px) !important;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 1024px) {
+  main#home-top
+  > section#archenova-observatory {
+    margin-bottom: 32px !important;
+  }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 768px) {
+  main#home-top
+  > section#archenova-observatory {
+    margin-bottom: 24px !important;
+  }
+}
+
+
+/* ==========================================================
+   END — OBSERVATORY SPATIAL SEPARATION
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA OBSERVATORY — HOME
+
+   KNOWLEDGE RECORDS
+   CENTERED READING ENVIRONMENT
+
+   Visual Harmony
+   Intellectual Elegance
+   Refined Glass Architecture
+========================================================== */
+
+
+/* ==========================================================
+   01 — KNOWLEDGE RECORD ALIGNMENT
+========================================================== */
+
+#observatory-top .an-observatory__record,
+
+#observatory-top .an-observatory__record * {
+
+  text-align: center !important;
+
+}
+
+
+/* ==========================================================
+   02 — TITLES & TEXT CONTENT
+========================================================== */
+
+#observatory-top .an-observatory__record :is(
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  blockquote,
+  figcaption
+
+) {
+
+  text-align: center !important;
+
+  margin-inline: auto;
+
+}
+
+
+/* ==========================================================
+   03 — METADATA & KNOWLEDGE CLASSIFICATION
+========================================================== */
+
+#observatory-top .an-observatory__record :is(
+
+  header,
+  footer,
+  [class*="meta"],
+  [class*="tags"],
+  [class*="author"],
+  [class*="kind"],
+  [class*="evidence"],
+  [class*="domain"]
+
+) {
+
+  text-align: center !important;
+
+  justify-content: center !important;
+
+  align-items: center;
+
+}
+
+
+/* ==========================================================
+   04 — EXPANDED KNOWLEDGE CONTENT
+========================================================== */
+
+#observatory-top .an-observatory__record :is(
+
+  [class*="panel"],
+  [class*="content"],
+  [class*="section"],
+  [class*="sources"],
+  [class*="source"]
+
+) {
+
+  text-align: center !important;
+
+}
+
+#observatory-top .an-observatory__record :is(
+
+  ul,
+  ol
+
+) {
+
+  padding-inline: 0;
+
+  margin-inline: auto;
+
+  list-style-position: inside;
+
+}
+
+#observatory-top .an-observatory__record li {
+
+  text-align: center !important;
+
+}
+
+
+/* ==========================================================
+   05 — PUBLICATION ACTIONS
+========================================================== */
+
+#observatory-top
+.an-observatory__record button,
+
+#observatory-top
+.an-observatory__publication-link {
+
+  text-align: center !important;
+
+  justify-content: center !important;
+
+  align-items: center !important;
+
+}
+
+#observatory-top
+.an-observatory__publication-link {
+
+  gap: 12px;
+
+}
+
+
+/* ==========================================================
+   06 — SCIENTIFIC REFERENCES
+========================================================== */
+
+#observatory-top .an-observatory__record :is(
+
+  a,
+  p,
+  li
+
+) {
+
+  overflow-wrap: anywhere;
+
+}
+
+
+/* ==========================================================
+   07 — MOBILE VISUAL HARMONY
+========================================================== */
+
+@media (max-width: 768px) {
+
+  #observatory-top .an-observatory__record,
+
+  #observatory-top .an-observatory__record * {
+
+    text-align: center !important;
+
+  }
+
+  #observatory-top
+  .an-observatory__publication-link {
+
+    justify-content: center !important;
+
+    align-items: center !important;
+
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA OBSERVATORY — HOME
+
+   THE LIVING OBSERVATORY
+
+   Celestial Architecture
+   Quiet Intelligence
+   Living Observation
+========================================================== */
+
+
+/* ==========================================================
+   01 — OBSERVATORY SYMBOL ENVIRONMENT
+========================================================== */
+
+#observatory-top .an-living-observatory {
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: clamp(180px, 30vw, 340px);
+
+  max-width: 100%;
+
+  margin:
+    0 auto
+    clamp(18px, 3vw, 36px);
+
+  aspect-ratio: 320 / 280;
+
+  overflow: visible;
+
+  pointer-events: none;
+
+  isolation: isolate;
+
+}
+
+#observatory-top .an-living-observatory__svg {
+
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  overflow: visible;
+
+  filter:
+    drop-shadow(
+      0 0 14px
+      rgba(170, 195, 225, 0.06)
+    );
+
+}
+
+
+/* ==========================================================
+   02 — BREATHING CELESTIAL ATMOSPHERE
+========================================================== */
+
+#observatory-top
+.an-living-observatory__ambient {
+
+  transform-box: view-box;
+
+  transform-origin: 160px 132px;
+
+  animation:
+    an-observatory-ambient-breath
+    9s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-ambient-breath {
+
+  0%,
+  100% {
+
+    opacity: 0.65;
+
+    transform: scale(0.96);
+
+  }
+
+  50% {
+
+    opacity: 1;
+
+    transform: scale(1.04);
+
+  }
+
+}
+
+
+/* ==========================================================
+   03 — STELLAR FIELD
+========================================================== */
+
+#observatory-top
+.an-living-observatory__stars {
+
+  animation:
+    an-observatory-stellar-breath
+    12s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-stellar-breath {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+  }
+
+  50% {
+
+    opacity: 0.95;
+
+  }
+
+}
+
+
+/* ==========================================================
+   04 — CELESTIAL ORBITAL MOTION
+========================================================== */
+
+#observatory-top
+.an-living-observatory__orbit {
+
+  transform-box: view-box;
+
+  transform-origin: 160px 132px;
+
+  animation:
+    an-observatory-orbit
+    58s
+    linear
+    infinite;
+
+}
+
+#observatory-top
+.an-living-observatory__orbit-secondary {
+
+  transform-box: view-box;
+
+  transform-origin: 160px 132px;
+
+  animation:
+    an-observatory-orbit
+    86s
+    linear
+    infinite
+    reverse;
+
+}
+
+@keyframes an-observatory-orbit {
+
+  from {
+
+    transform: rotate(0deg);
+
+  }
+
+  to {
+
+    transform: rotate(360deg);
+
+  }
+
+}
+
+
+/* ==========================================================
+   05 — FLOATING OBSERVATORY
+========================================================== */
+
+#observatory-top
+.an-living-observatory__architecture {
+
+  animation:
+    an-observatory-float
+    8s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-float {
+
+  0%,
+  100% {
+
+    transform: translateY(0);
+
+  }
+
+  50% {
+
+    transform: translateY(-4px);
+
+  }
+
+}
+
+
+/* ==========================================================
+   06 — TELESCOPE OBSERVATION MOTION
+========================================================== */
+
+#observatory-top
+.an-living-observatory__telescope {
+
+  transform-origin: 0px 0px;
+
+  transform-box: view-box;
+
+  animation:
+    an-observatory-telescope
+    16s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-telescope {
+
+  0%,
+  100% {
+
+    transform: rotate(-52deg);
+
+  }
+
+  50% {
+
+    transform: rotate(-22deg);
+
+  }
+
+}
+
+
+/* ==========================================================
+   07 — OPTICAL OBSERVATION LIGHT
+========================================================== */
+
+#observatory-top
+.an-living-observatory__beam {
+
+  animation:
+    an-observatory-beam
+    7s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-beam {
+
+  0%,
+  100% {
+
+    opacity: 0.28;
+
+  }
+
+  50% {
+
+    opacity: 0.75;
+
+  }
+
+}
+
+
+/* ==========================================================
+   08 — LIVING OBSERVATION CORE
+========================================================== */
+
+#observatory-top
+.an-living-observatory__core {
+
+  transform-box: view-box;
+
+  transform-origin: 160px 135px;
+
+  animation:
+    an-observatory-core-breath
+    5s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-core-breath {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+    transform: scale(0.85);
+
+  }
+
+  50% {
+
+    opacity: 0.95;
+
+    transform: scale(1.12);
+
+  }
+
+}
+
+
+/* ==========================================================
+   09 — FOUNDATION LIGHT
+========================================================== */
+
+#observatory-top
+.an-living-observatory__foundation-light {
+
+  animation:
+    an-observatory-foundation-breath
+    8s
+    ease-in-out
+    infinite;
+
+}
+
+@keyframes an-observatory-foundation-breath {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+  }
+
+  50% {
+
+    opacity: 0.8;
+
+  }
+
+}
+
+
+/* ==========================================================
+   10 — MOBILE OBSERVATORY
+========================================================== */
+
+@media (max-width: 768px) {
+
+  #observatory-top .an-living-observatory {
+
+    width: clamp(180px, 66vw, 260px);
+
+    margin:
+      0 auto 24px;
+
+  }
+
+  #observatory-top .an-living-observatory__svg {
+
+    filter: none;
+
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  #observatory-top .an-living-observatory {
+
+    width: 190px;
+
+    max-width: 100%;
+
+  }
+
+}
+
+
+/* ==========================================================
+   11 — REDUCED MOTION & HUMAN COMFORT
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #observatory-top .an-living-observatory * {
+
+    animation: none !important;
+
+  }
+
+  #observatory-top
+  .an-living-observatory__telescope {
+
+    transform: rotate(-38deg);
+
+  }
+
+}
+
+
+
+
+/* ==========================================================
+   ARCHENOVA OBSERVATORY — HOME
+
+   THE LIVING OBSERVATORY
+   OBSIDIAN BLACK EDITION
+
+   Absolute Black
+   Architectural Depth
+   Quiet Intelligence
+========================================================== */
+
+
+/* ==========================================================
+   01 — MONOCHROME ENVIRONMENT
+========================================================== */
+
+#observatory-top .an-living-observatory {
+
+  color: #858585;
+
+  background: transparent;
+
+  isolation: isolate;
+
+}
+
+#observatory-top .an-living-observatory__svg {
+
+  filter:
+    grayscale(1)
+    brightness(0.78)
+    drop-shadow(
+      0 0 18px
+      rgba(255, 255, 255, 0.025)
+    );
+
+}
+
+
+/* ==========================================================
+   02 — CELESTIAL ATMOSPHERE
+========================================================== */
+
+#observatory-top #an-obs-ambient
+stop:nth-child(1) {
+
+  stop-color: #555555;
+
+  stop-opacity: 0.16;
+
+}
+
+#observatory-top #an-obs-ambient
+stop:nth-child(2) {
+
+  stop-color: #262626;
+
+  stop-opacity: 0.06;
+
+}
+
+#observatory-top #an-obs-ambient
+stop:nth-child(3) {
+
+  stop-color: #080808;
+
+  stop-opacity: 0;
+
+}
+
+
+/* ==========================================================
+   03 — OBSIDIAN ARCHITECTURE
+========================================================== */
+
+#observatory-top #an-obs-silver
+stop:nth-child(1) {
+
+  stop-color: #B8B8B8;
+
+  stop-opacity: 0.85;
+
+}
+
+#observatory-top #an-obs-silver
+stop:nth-child(2) {
+
+  stop-color: #303030;
+
+  stop-opacity: 0.45;
+
+}
+
+
+/* ==========================================================
+   04 — SMOKED BLACK GLASS
+========================================================== */
+
+#observatory-top #an-obs-glass
+stop:nth-child(1) {
+
+  stop-color: #454545;
+
+  stop-opacity: 0.22;
+
+}
+
+#observatory-top #an-obs-glass
+stop:nth-child(2) {
+
+  stop-color: #141414;
+
+  stop-opacity: 0.16;
+
+}
+
+#observatory-top #an-obs-glass
+stop:nth-child(3) {
+
+  stop-color: #030303;
+
+  stop-opacity: 0.48;
+
+}
+
+
+/* ==========================================================
+   05 — STELLAR FIELD
+========================================================== */
+
+#observatory-top
+.an-living-observatory__stars circle {
+
+  fill: #858585;
+
+}
+
+
+/* ==========================================================
+   06 — DARK CELESTIAL ORBITS
+========================================================== */
+
+#observatory-top
+.an-living-observatory__orbit ellipse {
+
+  stroke: #858585;
+
+  stroke-width: 0.65;
+
+}
+
+#observatory-top
+.an-living-observatory__orbit-secondary ellipse {
+
+  stroke: #555555;
+
+  stroke-width: 0.6;
+
+}
+
+#observatory-top
+.an-living-observatory__orbit
+circle:not([fill^="url"]),
+
+#observatory-top
+.an-living-observatory__orbit-secondary circle {
+
+  fill: #B8B8B8;
+
+}
+
+
+/* ==========================================================
+   07 — BLACK OPTICAL TELESCOPE
+========================================================== */
+
+#observatory-top
+.an-living-observatory__telescope rect {
+
+  fill: #101010;
+
+  fill-opacity: 0.95;
+
+  stroke: #858585;
+
+}
+
+#observatory-top
+.an-living-observatory__telescope
+path:not(.an-living-observatory__beam) {
+
+  stroke: #555555;
+
+}
+
+#observatory-top
+.an-living-observatory__telescope ellipse {
+
+  fill: #454545;
+
+  stroke: #999999;
+
+}
+
+
+/* ==========================================================
+   08 — SUBTLE OBSERVATION LIGHT
+========================================================== */
+
+#observatory-top #an-obs-beam
+stop:nth-child(1) {
+
+  stop-color: #B8B8B8;
+
+  stop-opacity: 0.16;
+
+}
+
+#observatory-top #an-obs-beam
+stop:nth-child(2) {
+
+  stop-color: #555555;
+
+  stop-opacity: 0;
+
+}
+
+
+/* ==========================================================
+   09 — BREATHING OPTICAL CORE
+========================================================== */
+
+#observatory-top #an-obs-core
+stop:nth-child(1) {
+
+  stop-color: #D0D0D0;
+
+  stop-opacity: 0.8;
+
+}
+
+#observatory-top #an-obs-core
+stop:nth-child(2) {
+
+  stop-color: #858585;
+
+  stop-opacity: 0.28;
+
+}
+
+#observatory-top #an-obs-core
+stop:nth-child(3) {
+
+  stop-color: #303030;
+
+  stop-opacity: 0;
+
+}
+
+
+/* ==========================================================
+   10 — MOBILE OBSIDIAN ENVIRONMENT
+========================================================== */
+
+@media (max-width: 768px) {
+
+  #observatory-top .an-living-observatory__svg {
+
+    filter:
+      grayscale(1)
+      brightness(0.85);
+
+  }
+
+}
+
+
+
+
 
 
 

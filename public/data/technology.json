@@ -1,7 +1,79 @@
 {
   "ok": true,
-  "updated": "2026-12-02T16:44:49.644Z",
+  "updated": "2026-12-02T18:39:03.610Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "How STAT got inside Epic Systems",
+      "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+      "summary": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it.",
+      "ts": 1796234434000,
+      "publishedAt": "2026-12-02T18:00:34.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), inc…",
+      "ts": 1796234137000,
+      "publishedAt": "2026-12-02T17:55:37.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 …",
+      "ts": 1796231096000,
+      "publishedAt": "2026-12-02T17:04:56.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn…",
+      "ts": 1796230860000,
+      "publishedAt": "2026-12-02T17:01:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "French Research Center Seeks Greater AAV Production Efficiency",
+      "url": "https://www.genengnews.com/insights/french-research-center-seeks-greater-aav-production-efficiency/",
+      "summary": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The po…",
+      "ts": 1796230853000,
+      "publishedAt": "2026-12-02T17:00:53.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Bioprocess Impeller Performance Averages Hide Hot Spots",
+      "url": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots/",
+      "summary": "Bioreactor scale-up affects impeller performance, so bioprocess engineers should consider their types, placements, and configurations. Research reports that the lowest average shear rates may have the highest peak shears…",
+      "ts": 1796230850000,
+      "publishedAt": "2026-12-02T17:00:50.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "China’s Cell Therapy Speed Has a Catch",
+      "url": "https://www.genengnews.com/topics/bioprocessing/chinas-cell-therapy-speed-has-a-catch/",
+      "summary": "China can accelerate first-in-human cell therapy trials, but the fastest start may complicate manufacturing later. CTMC CEO Jason Bock explains why site transfers, imperfect assays, and lost clinical learning deserve att…",
+      "ts": 1796230840000,
+      "publishedAt": "2026-12-02T17:00:40.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Integration and Automation Key for Personalized Med Makers",
+      "url": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
+      "summary": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make …",
+      "ts": 1796230812000,
+      "publishedAt": "2026-12-02T17:00:12.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "STAT",
       "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
@@ -73,6 +145,15 @@
       "ts": 1796212800000,
       "publishedAt": "2026-12-02T12:00:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering p…",
+      "ts": 1796212800000,
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -730,87 +811,6 @@
       "ts": 1796139953000,
       "publishedAt": "2026-12-01T15:45:53.000Z",
       "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
-      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-      "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
-      "ts": 1796138862000,
-      "publishedAt": "2026-12-01T15:27:42.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da…",
-      "ts": 1796137200000,
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
-      "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/?utm_campaign=rss",
-      "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
-      "ts": 1796135368000,
-      "publishedAt": "2026-12-01T14:29:28.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
-      "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA",
-      "ts": 1796135034000,
-      "publishedAt": "2026-12-01T14:23:54.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "Hera Assemble! 10 ways we made ESA&#039;s asteroid mission",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
-      "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid syst…",
-      "ts": 1796135006000,
-      "publishedAt": "2026-12-01T14:23:26.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "New Technology Strategy Opens New Opportunities for MilliporeSigma",
-      "url": "https://www.genengnews.com/topics/bioprocessing/new-technology-strategy-opens-new-opportunities-for-milliporesigma/",
-      "summary": "In May, CEO Kai Beckmann led Merck KGaA executives in announcing a four-prong strategy for “creating sustainable value and growth,” based on combining biology, chemistry, and physics, with data and artificial intelligenc…",
-      "ts": 1796134960000,
-      "publishedAt": "2026-12-01T14:22:40.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
-      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-      "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
-      "ts": 1796134146000,
-      "publishedAt": "2026-12-01T14:09:06.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Protecting Galápagos Marine Life with Nuclear Science",
-      "url": "http://www.iaea.org/newscenter/news/protecting-galapagos-marine-life-with-nuclear-science",
-      "summary": "",
-      "ts": 1796131858000,
-      "publishedAt": "2026-12-01T13:30:58.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After da…",
-      "ts": 1796130600000,
-      "publishedAt": "2026-12-01T13:10:00.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [

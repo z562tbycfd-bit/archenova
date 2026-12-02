@@ -7,7 +7,12 @@
     "start": "next start",
     "lint": "next lint",
     "update-feeds": "node scripts/update-feeds.mjs",
-    "archenova-os": "node scripts/update-archenova-os.mjs"
+    "archenova-os": "node scripts/update-archenova-os.mjs",
+    "knowledge:validate": "tsx scripts/observatory/knowledge.ts validate",
+    "knowledge:snapshot": "tsx scripts/observatory/knowledge.ts snapshot",
+    "knowledge:export": "tsx scripts/observatory/knowledge.ts export",
+    "knowledge:import": "tsx scripts/observatory/knowledge.ts import",
+    "knowledge:status": "tsx scripts/observatory/knowledge.ts status"
   },
   "dependencies": {
     "@react-three/drei": "^9.122.0",
@@ -16,12 +21,17 @@
     "@vercel/blob": "^2.6.1",
     "cheerio": "^1.2.0",
     "gray-matter": "^4.0.3",
+    "katex": "^0.19.1",
     "next": "14.2.5",
     "openai": "^6.17.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
+    "react-markdown": "^10.1.0",
+    "rehype-katex": "^7.0.1",
     "remark": "^15.0.1",
+    "remark-gfm": "^4.0.1",
     "remark-html": "^16.0.1",
+    "remark-math": "^6.0.0",
     "rss-parser": "^3.13.0",
     "three": "^0.160.1",
     "three-mesh-bvh": "^0.8.0"
@@ -33,6 +43,8 @@
     "@types/three": "^0.185.4",
     "eslint": "*",
     "eslint-config-next": "*",
-    "typescript": "*"
+    "tsx": "^4.23.15",
+    "typescript": "*",
+    "zod": "^3.25.76"
   }
 }

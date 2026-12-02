@@ -86,8 +86,15 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
   },
   {
     id: "archenova-inquiry",
-    mark: "✦",
+    mark: "⟐",
     title: "ARCHENOVA INQUIRY",
+    subtitle:
+      "Today's Inquiry · Permanent Inquiry",
+  },
+  {
+    id: "archenova-observatory",
+    mark: "✦",
+    title: "ARCHENOVA OBSERVATORY",
     subtitle:
       "Today's Inquiry · Permanent Inquiry",
   },
