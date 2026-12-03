@@ -141,10 +141,11 @@ export default function ArcheNovaInquiryFrame({
         </h2>
 
         <p className="an-inquiry-frame__lead">
-          From emerging discoveries to enduring
-          questions — investigating what reality
-          reveals, what remains uncertain, and
-          what humanity must learn to govern.
+          From emerging discoveries to 
+          enduring questions investigating 
+          what reality reveals, what remains 
+          uncertain, and what civilization can 
+          become.
         </p>
 
         {/* INQUIRY SELECTOR */}
