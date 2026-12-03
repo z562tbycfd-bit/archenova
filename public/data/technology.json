@@ -1,7 +1,97 @@
 {
   "ok": true,
-  "updated": "2026-12-02T18:39:03.610Z",
+  "updated": "2026-12-03T00:00:34.724Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
+      "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
+      "summary": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States.",
+      "ts": 1796252382000,
+      "publishedAt": "2026-12-02T22:59:42.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Kennedy’s definition of ultra-processed foods is here at last",
+      "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
+      "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods.",
+      "ts": 1796249316000,
+      "publishedAt": "2026-12-02T22:08:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at th…",
+      "ts": 1796248698000,
+      "publishedAt": "2026-12-02T21:58:18.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
+      "url": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
+      "summary": "A study in mice found that dopamine can adjust the speed of movement in response to changing circumstances, providing insights that could help better understand movement disorders such as Parkinson’s disease, where chang…",
+      "ts": 1796245144000,
+      "publishedAt": "2026-12-02T20:59:04.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
+      "url": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
+      "summary": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the …",
+      "ts": 1796243733000,
+      "publishedAt": "2026-12-02T20:35:33.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+      "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
+      "ts": 1796243024000,
+      "publishedAt": "2026-12-02T20:23:44.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth ",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space…",
+      "ts": 1796242976000,
+      "publishedAt": "2026-12-02T20:22:56.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/enhancing-the-stability-of-lactobacillus-crispatus-for-vaginal-probiotic-therapies/",
+      "summary": "Researchers developed an inexpensive, heat-resistant formulation that enables beneficial vaginal bacteria, Lactobacillus crispatus, to survive extreme temperatures without refrigeration, potentially improving accessibili…",
+      "ts": 1796242823000,
+      "publishedAt": "2026-12-02T20:20:23.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "ts": 1796241600000,
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "Approach Above Africa",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock h…",
+      "ts": 1796235489000,
+      "publishedAt": "2026-12-02T18:18:09.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "How STAT got inside Epic Systems",
@@ -37,6 +127,15 @@
       "ts": 1796230860000,
       "publishedAt": "2026-12-02T17:01:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "French Research Center Seeks Greater AAV Production Efficiency",
+      "url": "https://www.genengnews.com/topics/bioprocessing/french-research-center-seeks-greater-aav-production-efficiency/",
+      "summary": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The po…",
+      "ts": 1796230853000,
+      "publishedAt": "2026-12-02T17:00:53.000Z",
+      "categoryId": "bio"
     },
     {
       "source": "Genetic Engineering News",
@@ -652,12 +751,39 @@
     },
     {
       "source": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "ts": 1796173500000,
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
       "title": "Bringing dots to more people in ChatGPT",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "ts": 1796169600000,
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "Nature Energy",
+      "title": "Orienting molecular dipoles at soft interfaces",
+      "url": "https://www.nature.com/articles/s41560-026-02170-y",
+      "summary": "",
+      "ts": 1796169600000,
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "Nature Energy",
+      "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+      "url": "https://www.nature.com/articles/s41560-026-02165-9",
+      "summary": "",
+      "ts": 1796169600000,
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "categoryId": "energy-climate"
     },
     {
       "source": "Genetic Engineering News",
@@ -685,132 +811,6 @@
       "ts": 1796166837000,
       "publishedAt": "2026-12-01T23:13:57.000Z",
       "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
-      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-      "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
-      "ts": 1796164314000,
-      "publishedAt": "2026-12-01T22:31:54.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise,…",
-      "ts": 1796163830000,
-      "publishedAt": "2026-12-01T22:23:50.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbi…",
-      "ts": 1796163179000,
-      "publishedAt": "2026-12-01T22:12:59.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Lilly, Biolojic Design Launch Up-to-$1B+ Multi-Specific Antibody Collaboration",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lilly-biolojic-design-launch-up-to-1b-multi-specific-antibody-collaboration/",
-      "summary": "The partnership will apply Biolojic Design’s AI-based antibody platform, which is designed in part to engineer “multibodies,” standard-format, multi-specific antibodies in which each arm can alternatively bind to one of …",
-      "ts": 1796158049000,
-      "publishedAt": "2026-12-01T20:47:29.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice",
-      "url": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
-      "summary": "Studying cultures of neurons from adolescent and older adult mice, researchers discovered a reduction of axonal translation with age, shedding light on its relationship with mitochondrial energy production, and presentin…",
-      "ts": 1796157753000,
-      "publishedAt": "2026-12-01T20:42:33.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "ts": 1796155248000,
-      "publishedAt": "2026-12-01T20:00:48.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Our new research shows there is a path out of distrust in public health",
-      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-      "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
-      "ts": 1796155200000,
-      "publishedAt": "2026-12-01T20:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
-      "ts": 1796154245000,
-      "publishedAt": "2026-12-01T19:44:05.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model trai…",
-      "ts": 1796148022000,
-      "publishedAt": "2026-12-01T18:00:22.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraf…",
-      "ts": 1796144405000,
-      "publishedAt": "2026-12-01T17:00:05.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "ts": 1796142600000,
-      "publishedAt": "2026-12-01T16:30:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "What Are the Cells Trying to Tell Us?",
-      "url": "https://www.genengnews.com/multimedia/podcasts/gencast/what-are-the-cells-trying-to-tell-us/",
-      "summary": "In episode 2 of our 3-part podcast series, Antia Veal, PhD (Senior Field Application Scientist, Molecular Devices) discusses how researchers translate cellular responses into meaningful biological insights using advanced…",
-      "ts": 1796141655000,
-      "publishedAt": "2026-12-01T16:14:15.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Hubble Spots Sea of Stars",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed,…",
-      "ts": 1796141612000,
-      "publishedAt": "2026-12-01T16:13:32.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study …",
-      "ts": 1796139953000,
-      "publishedAt": "2026-12-01T15:45:53.000Z",
-      "categoryId": "space"
     }
   ],
   "categories": [
