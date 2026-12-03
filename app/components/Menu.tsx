@@ -1112,7 +1112,7 @@ export default function Menu() {
               <div className="an-menu__context">
 
                 <span>
-                  ARCHENOVA / GLOBAL NAVIGATION
+                  ARCHENOVA CIVILIZATION NAVIGATION
                 </span>
 
                 <span>

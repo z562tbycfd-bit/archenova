@@ -92557,7 +92557,137 @@ body > .an-menu.an-menu--portal {
 
 
 
+/* ==========================================================
+   ARCHENOVA NAVIGATION
+   Obsidian Close Control
+========================================================== */
 
+.an-menu--portal .an-menu__close {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* CLOSE — Transparent typography */
+
+.an-menu--portal .an-menu__close-label {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: rgba(255, 255, 255, 0.48) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.18em;
+}
+
+/* Obsidian glass circle */
+
+.an-menu--portal .an-menu__close-icon {
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 255, 255, 0.025),
+      transparent 70%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(12, 12, 12, 0.45),
+      rgba(0, 0, 0, 0.65)
+    ) !important;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.085) !important;
+
+  border-radius: 50% !important;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.025),
+    0 4px 24px rgba(0, 0, 0, 0.15)
+    !important;
+
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+/* Refined silver cross */
+
+.an-menu--portal .an-menu__close-icon i {
+  background: rgba(255, 255, 255, 0.58) !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 16px;
+  height: 1px;
+}
+
+/* Remove unwanted decorative layers */
+
+.an-menu--portal .an-menu__close::before,
+.an-menu--portal .an-menu__close::after,
+.an-menu--portal .an-menu__close-label::before,
+.an-menu--portal .an-menu__close-label::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Desktop interaction */
+
+@media (hover: hover) and (pointer: fine) {
+  .an-menu--portal .an-menu__close:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .an-menu--portal .an-menu__close:hover
+  .an-menu__close-icon {
+    background: rgba(18, 18, 18, 0.65) !important;
+    border-color:
+      rgba(255, 255, 255, 0.18) !important;
+  }
+
+  .an-menu--portal .an-menu__close:hover
+  .an-menu__close-label {
+    color: rgba(255, 255, 255, 0.85) !important;
+  }
+}
+
+/* Accessible keyboard focus */
+
+.an-menu--portal .an-menu__close:focus-visible {
+  outline: 1px solid
+    rgba(255, 255, 255, 0.55) !important;
+  outline-offset: 6px;
+  border-radius: 28px !important;
+}
+
+/* Mobile interaction */
+
+@media (max-width: 768px) {
+  .an-menu--portal .an-menu__close {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .an-menu--portal .an-menu__close-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .an-menu--portal .an-menu__close-label {
+    font-size: 9px;
+    background: transparent !important;
+  }
+}
+
+/* ==========================================================
+   END — OBSIDIAN CLOSE CONTROL
+========================================================== */
 
 
 
