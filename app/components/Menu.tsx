@@ -53,11 +53,6 @@ type MenuItem = {
 
 const ITEMS: readonly MenuItem[] = [
   {
-    href: "/home",
-    label: "Home",
-    note: "Civilization environment",
-  },
-  {
     href: "/civilizational-vision",
     label: "Civilizational Vision",
     note: "Existence · Life · Civilization",

@@ -1395,20 +1395,10 @@ export default function Observatory({
           aria-hidden="true"
         />
 
-        <p>
-          From Information to Knowledge.
-          <span>
-            From Knowledge to Civilization.
-          </span>
-        </p>
-
         <span>
           KNOWLEDGE THAT ENDURES.
         </span>
 
-        <strong>
-          ARCHENOVA
-        </strong>
       </footer>
     </div>
   );
