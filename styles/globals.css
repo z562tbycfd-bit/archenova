@@ -90422,3 +90422,2148 @@ a:focus-visible {
 
    COSMIC VISUAL ENVIRONMENT
 ========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA IMMERSIVE NAVIGATION
+
+   Absolute Black
+   Infinite Spatial Depth
+   Architectural Typography
+   Living Civilizational Symbol
+
+   Independent by Design.
+========================================================== */
+
+
+/* ==========================================================
+   01 — ORIGINAL FLOATING TRIGGER
+========================================================== */
+
+.an-menu {
+
+  position: relative;
+
+  z-index: 1000;
+
+}
+
+
+.an-menu .an-menu__trigger {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  position: fixed;
+
+  top: max(
+    16px,
+    calc(env(safe-area-inset-top) + 10px)
+  );
+
+  right: max(
+    16px,
+    calc(env(safe-area-inset-right) + 10px)
+  );
+
+  z-index: 1990;
+
+  display: grid;
+
+  place-items: center;
+
+  width: 48px;
+
+  height: 48px;
+
+  padding: 0;
+
+  border: 1px solid rgba(255, 255, 255, 0.065);
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(15, 15, 15, 0.20),
+      rgba(0, 0, 0, 0.30)
+    );
+
+  -webkit-backdrop-filter: blur(22px);
+
+  backdrop-filter: blur(22px);
+
+  color: #dedede;
+
+  cursor: pointer;
+
+  transition:
+    border-color 350ms ease,
+    background 350ms ease,
+    transform 350ms ease;
+
+}
+
+
+.an-menu .an-menu__trigger-lines {
+
+  display: grid;
+
+  width: 19px;
+
+  gap: 4.5px;
+
+}
+
+
+.an-menu .an-menu__trigger-lines i {
+
+  display: block;
+
+  width: 100%;
+
+  height: 1.25px;
+
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  transition: transform 350ms ease;
+
+}
+
+
+/* ==========================================================
+   02 — INDEPENDENT FULL SCREEN PORTAL
+========================================================== */
+
+body > .an-menu.an-menu--portal {
+
+  position: fixed !important;
+
+  inset: 0 !important;
+
+  z-index: 100000 !important;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  height: 100% !important;
+
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  isolation: isolate;
+
+  color-scheme: dark;
+
+  overflow: hidden;
+
+}
+
+
+.an-menu--portal,
+.an-menu--portal *,
+.an-menu--portal *::before,
+.an-menu--portal *::after {
+
+  box-sizing: border-box;
+
+}
+
+
+.an-menu--portal .an-menu__overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  overflow: hidden;
+
+}
+
+
+.an-menu--portal .an-menu__backdrop {
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.72);
+
+  -webkit-backdrop-filter: blur(16px);
+
+  backdrop-filter: blur(16px);
+
+  animation:
+    anImmersiveBackdropIn
+    420ms ease both;
+
+}
+
+
+/* ==========================================================
+   03 — ABSOLUTE FULL SCREEN PANEL
+========================================================== */
+
+.an-menu--portal .an-menu__panel {
+
+  position: absolute !important;
+
+  inset: 0 !important;
+
+  display: flex !important;
+
+  flex-direction: column;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  height: 100% !important;
+
+  max-height: none !important;
+
+  min-width: 0;
+
+  min-height: 0;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  border: none !important;
+
+  border-radius: 0 !important;
+
+  background: #030303 !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none;
+
+  backdrop-filter: none;
+
+  color: #dedede;
+
+  outline: none;
+
+  overflow: hidden;
+
+  isolation: isolate;
+
+  animation:
+    anImmersivePanelIn
+    580ms
+    cubic-bezier(0.16, 1, 0.3, 1)
+    both;
+
+}
+
+
+/* ==========================================================
+   04 — INFINITE COSMIC ENVIRONMENT
+========================================================== */
+
+.an-menu--portal .an-menu__cosmos {
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -1;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  user-select: none;
+
+  background: #030303;
+
+}
+
+
+.an-menu--portal .an-menu__deep-space {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 30%,
+      #111111 0%,
+      #080808 34%,
+      #030303 72%,
+      #010101 100%
+    );
+
+}
+
+
+.an-menu--portal .an-menu__nebula {
+
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+}
+
+
+.an-menu--portal .an-menu__nebula--primary {
+
+  top: -35%;
+
+  left: -20%;
+
+  width: 140%;
+
+  height: 120%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(100, 100, 100, 0.09),
+      rgba(45, 45, 45, 0.04) 35%,
+      transparent 70%
+    );
+
+  transform: rotate(-28deg);
+
+  animation:
+    anImmersiveNebula
+    28s ease-in-out infinite;
+
+}
+
+
+.an-menu--portal .an-menu__nebula--secondary {
+
+  bottom: -40%;
+
+  right: -35%;
+
+  width: 140%;
+
+  height: 120%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(75, 75, 75, 0.08),
+      transparent 70%
+    );
+
+  transform: rotate(-30deg);
+
+  animation:
+    anImmersiveNebula
+    42s ease-in-out infinite reverse;
+
+}
+
+
+.an-menu--portal .an-menu__galactic-plane {
+
+  position: absolute;
+
+  top: 15%;
+
+  left: -35%;
+
+  width: 170%;
+
+  height: 65%;
+
+  transform: rotate(-28deg);
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(105, 105, 105, 0.055),
+      rgba(40, 40, 40, 0.035) 35%,
+      transparent 72%
+    );
+
+  filter: blur(20px);
+
+}
+
+
+.an-menu--portal .an-menu__starfield {
+
+  position: absolute;
+
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  opacity: 0.7;
+
+}
+
+
+.an-menu--portal
+.an-menu__starfield circle:nth-child(9n) {
+
+  animation:
+    anImmersiveStar
+    9s ease-in-out infinite;
+
+}
+
+
+.an-menu--portal .an-menu__vignette {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 30%,
+      rgba(0, 0, 0, 0.16) 65%,
+      rgba(0, 0, 0, 0.5) 100%
+    );
+
+}
+
+
+/* ==========================================================
+   05 — FULL WIDTH HEADER
+========================================================== */
+
+.an-menu--portal .an-menu__top {
+
+  position: relative;
+
+  z-index: 5;
+
+  display: flex !important;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  flex: 0 0 auto;
+
+  gap: 24px;
+
+  width: 100%;
+
+  max-width: none;
+
+  margin: 0;
+
+  padding:
+    max(24px, calc(env(safe-area-inset-top) + 12px))
+    max(32px, calc(env(safe-area-inset-right) + 20px))
+    20px
+    max(32px, calc(env(safe-area-inset-left) + 20px));
+
+  border: none;
+
+  background: transparent;
+
+  box-shadow: none;
+
+}
+
+
+.an-menu--portal .an-menu__brand {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  text-align: left;
+
+}
+
+
+.an-menu--portal .an-menu__brand > span {
+
+  color: #dedede;
+
+  font-size: clamp(13px, 1.3vw, 17px);
+
+  font-weight: 400;
+
+  letter-spacing: 0.26em;
+
+  line-height: 1.6;
+
+}
+
+
+.an-menu--portal .an-menu__brand > small {
+
+  margin: 0;
+
+  color: #929292;
+
+  font-size: 8px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.15em;
+
+  line-height: 1.7;
+
+}
+
+
+/* ==========================================================
+   06 — REFINED CLOSE CONTROL
+========================================================== */
+
+.an-menu--portal .an-menu__close {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  position: relative;
+
+  display: inline-flex !important;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex: 0 0 auto;
+
+  gap: 16px;
+
+  width: auto;
+
+  height: auto;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 0;
+
+  background: transparent;
+
+  color: #b8b8b8;
+
+  cursor: pointer;
+
+}
+
+
+.an-menu--portal .an-menu__close-label {
+
+  position: static;
+
+  width: auto;
+
+  height: auto;
+
+  background: none;
+
+  color: #b8b8b8;
+
+  font-size: 10px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.2em;
+
+  transform: none;
+
+}
+
+
+.an-menu--portal .an-menu__close-icon {
+
+  position: relative;
+
+  display: grid;
+
+  place-items: center;
+
+  width: 48px;
+
+  height: 48px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  transform: none;
+
+  transition:
+    border-color 300ms ease,
+    background 300ms ease,
+    transform 400ms ease;
+
+}
+
+
+.an-menu--portal .an-menu__close-icon i {
+
+  position: absolute;
+
+  display: block;
+
+  width: 17px;
+
+  height: 1px;
+
+  border-radius: 999px;
+
+  background: #b8b8b8;
+
+}
+
+
+.an-menu--portal
+.an-menu__close-icon i:first-child {
+
+  transform: rotate(45deg);
+
+}
+
+
+.an-menu--portal
+.an-menu__close-icon i:last-child {
+
+  transform: rotate(-45deg);
+
+}
+
+
+/* ==========================================================
+   07 — SCROLLABLE IMMERSIVE ENVIRONMENT
+========================================================== */
+
+.an-menu--portal .an-menu__scroll {
+
+  position: relative;
+
+  flex: 1 1 auto;
+
+  min-height: 0;
+
+  min-width: 0;
+
+  width: 100%;
+
+  overflow-x: hidden;
+
+  overflow-y: auto;
+
+  overscroll-behavior: contain;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+
+  scrollbar-color: #303030 transparent;
+
+  scroll-snap-type: none;
+
+}
+
+
+.an-menu--portal .an-menu__content {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 100%;
+
+  max-width: 1280px;
+
+  min-height: 100%;
+
+  margin-inline: auto;
+
+  padding:
+    clamp(12px, 2vh, 32px)
+    clamp(24px, 6vw, 100px)
+    max(48px, calc(env(safe-area-inset-bottom) + 24px));
+
+  text-align: center;
+
+}
+
+
+/* ==========================================================
+   08 — LIVING CIVILIZATIONAL SYMBOL
+========================================================== */
+
+.an-menu--portal .an-menu__symbol {
+
+  position: relative;
+
+  flex: 0 0 auto;
+
+  width: clamp(120px, 15vw, 200px);
+
+  max-width: 100%;
+
+  margin: 0 auto 22px;
+
+  pointer-events: none;
+
+}
+
+
+.an-menu--portal .an-menu__symbol-svg {
+
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  overflow: visible;
+
+  filter: grayscale(1);
+
+}
+
+
+.an-menu--portal .an-menu__symbol-orbit {
+
+  transform-box: view-box;
+
+  transform-origin: 50% 50%;
+
+}
+
+
+.an-menu--portal
+.an-menu__symbol-orbit--primary {
+
+  animation:
+    anImmersiveOrbit
+    72s linear infinite;
+
+}
+
+
+.an-menu--portal
+.an-menu__symbol-orbit--secondary {
+
+  animation:
+    anImmersiveOrbit
+    108s linear infinite reverse;
+
+}
+
+
+.an-menu--portal .an-menu__symbol-core {
+
+  transform-box: view-box;
+
+  transform-origin: 50% 50%;
+
+  animation:
+    anImmersiveCore
+    6s ease-in-out infinite;
+
+}
+
+
+/* ==========================================================
+   09 — ARCHITECTURAL INTRODUCTION
+========================================================== */
+
+.an-menu--portal .an-menu__intro {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__eyebrow {
+
+  color: #929292;
+
+  font-size: 10px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.28em;
+
+  line-height: 1.8;
+
+}
+
+
+.an-menu--portal .an-menu__title {
+
+  margin: 16px auto 0;
+
+  color: #dedede;
+
+  font-size: clamp(42px, 5vw, 76px);
+
+  font-weight: 300;
+
+  letter-spacing: -0.055em;
+
+  line-height: 1.1;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__rule {
+
+  width: 42px;
+
+  height: 1px;
+
+  margin:
+    clamp(22px, 3vw, 36px)
+    auto;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #777777,
+      transparent
+    );
+
+}
+
+
+/* ==========================================================
+   10 — NAVIGATION CONTEXT
+========================================================== */
+
+.an-menu--portal .an-menu__context {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  width: 100%;
+
+  max-width: 920px;
+
+  margin: 0 auto;
+
+  padding: 0 0 18px;
+
+  border-bottom:
+    1px solid rgba(255, 255, 255, 0.09);
+
+  color: #929292;
+
+  font-size: 9px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.16em;
+
+  line-height: 1.7;
+
+}
+
+
+/* ==========================================================
+   11 — PRIMARY NAVIGATION
+========================================================== */
+
+.an-menu--portal .an-menu__nav {
+
+  display: block !important;
+
+  flex: 0 0 auto !important;
+
+  width: 100% !important;
+
+  max-width: 920px !important;
+
+  min-width: 0 !important;
+
+  min-height: 0 !important;
+
+  height: auto !important;
+
+  margin: 0 auto !important;
+
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+}
+
+
+.an-menu--portal .an-menu__item {
+
+  position: relative !important;
+
+  display: grid !important;
+
+  grid-template-columns:
+    40px minmax(0, 1fr) 40px !important;
+
+  align-items: center !important;
+
+  gap: 18px !important;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  min-height: 100px !important;
+
+  height: auto !important;
+
+  margin: 0 !important;
+
+  padding:
+    clamp(20px, 2.3vw, 34px)
+    12px !important;
+
+  border: none !important;
+
+  border-bottom:
+    1px solid rgba(255, 255, 255, 0.075)
+    !important;
+
+  border-radius: 0 !important;
+
+  background: transparent;
+
+  box-shadow: none !important;
+
+  color: #dedede;
+
+  text-decoration: none;
+
+  text-align: center;
+
+  opacity: 0;
+
+  animation:
+    anImmersiveItemIn
+    650ms
+    cubic-bezier(0.16, 1, 0.3, 1)
+    forwards;
+
+  animation-delay:
+    calc(100ms + var(--menu-index, 0) * 65ms);
+
+  transition:
+    background 350ms ease,
+    color 350ms ease;
+
+}
+
+
+.an-menu--portal .an-menu__item::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 24%;
+
+  bottom: 24%;
+
+  left: 0;
+
+  width: 1px;
+
+  background: transparent;
+
+  transition: background 350ms ease;
+
+}
+
+
+.an-menu--portal .an-menu__item-index {
+
+  color: #929292;
+
+  font-size: 11px;
+
+  font-weight: 400;
+
+  font-variant-numeric: tabular-nums;
+
+  letter-spacing: 0.12em;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__item-copy {
+
+  display: flex !important;
+
+  flex-direction: column !important;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px !important;
+
+  width: 100%;
+
+  min-width: 0 !important;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__item-copy strong {
+
+  display: block !important;
+
+  width: 100%;
+
+  color: #d4d4d4;
+
+  font-size: clamp(28px, 3.5vw, 52px) !important;
+
+  font-weight: 300 !important;
+
+  line-height: 1.2 !important;
+
+  letter-spacing: -0.04em;
+
+  text-align: center !important;
+
+  white-space: normal !important;
+
+  overflow: visible !important;
+
+  overflow-wrap: anywhere;
+
+  text-overflow: clip !important;
+
+  transition: color 350ms ease;
+
+}
+
+
+.an-menu--portal .an-menu__item-copy small {
+
+  display: block !important;
+
+  width: 100%;
+
+  color: #929292;
+
+  font-size: clamp(11px, 1vw, 13px) !important;
+
+  font-weight: 400;
+
+  line-height: 1.7 !important;
+
+  letter-spacing: 0.025em;
+
+  text-align: center !important;
+
+  white-space: normal !important;
+
+  overflow: visible !important;
+
+  overflow-wrap: anywhere;
+
+  text-overflow: clip !important;
+
+}
+
+
+.an-menu--portal .an-menu__item-arrow {
+
+  display: block !important;
+
+  color: #929292;
+
+  font-size: 20px !important;
+
+  font-weight: 300;
+
+  text-align: center !important;
+
+  transition:
+    color 350ms ease,
+    transform 350ms ease;
+
+}
+
+
+/* ==========================================================
+   12 — ACTIVE DESTINATION
+========================================================== */
+
+.an-menu--portal .an-menu__item.is-active {
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.025),
+      transparent
+    );
+
+}
+
+
+.an-menu--portal
+.an-menu__item.is-active::before {
+
+  background: #b8b8b8;
+
+}
+
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-copy strong {
+
+  color: #f0f0f0;
+
+}
+
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-index,
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-arrow {
+
+  color: #dedede;
+
+}
+
+
+/* ==========================================================
+   13 — PUBLIC SIGNAL
+========================================================== */
+
+.an-menu--portal .an-menu__external {
+
+  flex: 0 0 auto;
+
+  width: 100%;
+
+  max-width: 360px;
+
+  margin:
+    clamp(28px, 4vw, 48px)
+    auto 0;
+
+  padding: 0 !important;
+
+}
+
+
+.an-menu--portal .an-menu__external a {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 24px;
+
+  min-height: 68px !important;
+
+  padding: 16px 24px !important;
+
+  border:
+    1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 18px !important;
+
+  background: rgba(255, 255, 255, 0.018);
+
+  color: #b8b8b8;
+
+  text-align: center;
+
+  text-decoration: none;
+
+  transition:
+    background 350ms ease,
+    border-color 350ms ease;
+
+}
+
+
+.an-menu--portal .an-menu__external-copy {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+
+}
+
+
+.an-menu--portal .an-menu__external small {
+
+  color: #929292;
+
+  font-size: 9px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.18em;
+
+}
+
+
+.an-menu--portal .an-menu__external strong {
+
+  color: #c8c8c8;
+
+  font-size: 13px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.045em;
+
+}
+
+
+.an-menu--portal .an-menu__external-arrow {
+
+  color: #929292;
+
+  font-size: 16px;
+
+}
+
+
+/* ==========================================================
+   14 — CIVILIZATIONAL SIGNATURE
+========================================================== */
+
+.an-menu--portal .an-menu__signature {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 900px;
+
+  margin:
+    clamp(32px, 5vw, 64px)
+    auto 0;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__signature-rule {
+
+  width: 38px;
+
+  height: 1px;
+
+  margin: 0 auto 24px;
+
+  background: #454545;
+
+}
+
+
+.an-menu--portal .an-menu__signature-brand {
+
+  color: #929292;
+
+  font-size: 10px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.38em;
+
+}
+
+
+.an-menu--portal .an-menu__signature-title {
+
+  margin: 20px auto 0;
+
+  color: #c8c8c8;
+
+  font-size: clamp(23px, 2.5vw, 34px);
+
+  font-weight: 300;
+
+  letter-spacing: -0.025em;
+
+  line-height: 1.4;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__signature-description {
+
+  max-width: 680px;
+
+  margin: 16px auto 0;
+
+  color: #929292;
+
+  font-size: 12px;
+
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__foot {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px 14px !important;
+
+  width: 100%;
+
+  margin: 28px auto 0 !important;
+
+  color: #929292;
+
+  font-size: 9px !important;
+
+  font-weight: 400;
+
+  letter-spacing: 0.13em !important;
+
+  line-height: 1.8;
+
+  text-align: center;
+
+}
+
+
+.an-menu--portal .an-menu__foot i {
+
+  width: 3px;
+
+  height: 3px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #777777;
+
+}
+
+
+/* ==========================================================
+   15 — REFINED DESKTOP INTERACTION
+========================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .an-menu .an-menu__trigger:hover {
+
+    transform: translateY(-2px);
+
+    border-color: rgba(255, 255, 255, 0.16);
+
+    background: rgba(18, 18, 18, 0.4);
+
+  }
+
+
+  .an-menu--portal .an-menu__close:hover
+  .an-menu__close-icon {
+
+    transform: rotate(90deg);
+
+    border-color: rgba(255, 255, 255, 0.24);
+
+    background: rgba(255, 255, 255, 0.05);
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover {
+
+    background:
+      linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.035),
+        transparent
+      );
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover::before {
+
+    background: #929292;
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover
+  .an-menu__item-copy strong {
+
+    color: #ffffff;
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover
+  .an-menu__item-arrow {
+
+    color: #dedede;
+
+    transform: translate(3px, -3px);
+
+  }
+
+
+  .an-menu--portal .an-menu__external a:hover {
+
+    background: rgba(255, 255, 255, 0.045);
+
+    border-color: rgba(255, 255, 255, 0.16);
+
+  }
+
+}
+
+
+/* ==========================================================
+   16 — ACCESSIBILITY
+========================================================== */
+
+.an-menu .an-menu__trigger:focus-visible,
+
+.an-menu--portal a:focus-visible,
+
+.an-menu--portal button:focus-visible {
+
+  outline: 2px solid #b8b8b8;
+
+  outline-offset: 5px;
+
+}
+
+
+/* ==========================================================
+   17 — CINEMATIC CLOSING
+========================================================== */
+
+.an-menu--portal.is-closing .an-menu__panel {
+
+  animation:
+    anImmersivePanelOut
+    400ms
+    cubic-bezier(0.4, 0, 1, 1)
+    forwards;
+
+}
+
+
+.an-menu--portal.is-closing .an-menu__backdrop {
+
+  animation:
+    anImmersiveBackdropOut
+    400ms ease forwards;
+
+}
+
+
+/* ==========================================================
+   18 — COSMIC MOTION SYSTEM
+========================================================== */
+
+@keyframes anImmersivePanelIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: scale(1.015);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+}
+
+
+@keyframes anImmersivePanelOut {
+
+  from {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+  to {
+
+    opacity: 0;
+
+    transform: scale(1.01);
+
+  }
+
+}
+
+
+@keyframes anImmersiveBackdropIn {
+
+  from { opacity: 0; }
+
+  to { opacity: 1; }
+
+}
+
+
+@keyframes anImmersiveBackdropOut {
+
+  from { opacity: 1; }
+
+  to { opacity: 0; }
+
+}
+
+
+@keyframes anImmersiveItemIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(12px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+
+@keyframes anImmersiveOrbit {
+
+  from { transform: rotate(0deg); }
+
+  to { transform: rotate(360deg); }
+
+}
+
+
+@keyframes anImmersiveCore {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+    transform: scale(0.9);
+
+  }
+
+  50% {
+
+    opacity: 0.95;
+
+    transform: scale(1.1);
+
+  }
+
+}
+
+
+@keyframes anImmersiveNebula {
+
+  0%,
+  100% { opacity: 0.5; }
+
+  50% { opacity: 0.95; }
+
+}
+
+
+@keyframes anImmersiveStar {
+
+  0%,
+  100% { opacity: 0.3; }
+
+  50% { opacity: 0.8; }
+
+}
+
+
+/* ==========================================================
+   19 — LARGE DESKTOP
+========================================================== */
+
+@media (min-width: 1440px) {
+
+  .an-menu--portal .an-menu__content {
+
+    max-width: 1440px;
+
+  }
+
+
+  .an-menu--portal .an-menu__nav,
+
+  .an-menu--portal .an-menu__context {
+
+    max-width: 1000px !important;
+
+  }
+
+}
+
+
+/* ==========================================================
+   20 — MOBILE FULL SCREEN ENVIRONMENT
+========================================================== */
+
+@media (max-width: 768px) {
+
+  .an-menu .an-menu__trigger {
+
+    top: max(
+      11px,
+      calc(env(safe-area-inset-top) + 7px)
+    );
+
+    right: max(
+      11px,
+      calc(env(safe-area-inset-right) + 7px)
+    );
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 14px;
+
+  }
+
+
+  .an-menu .an-menu__trigger-lines {
+
+    width: 18px;
+
+    gap: 4px;
+
+  }
+
+
+  .an-menu--portal .an-menu__top {
+
+    gap: 14px;
+
+    padding:
+      max(18px, calc(env(safe-area-inset-top) + 8px))
+      max(20px, calc(env(safe-area-inset-right) + 12px))
+      16px
+      max(20px, calc(env(safe-area-inset-left) + 12px));
+
+  }
+
+
+  .an-menu--portal .an-menu__brand > span {
+
+    font-size: 12px;
+
+    letter-spacing: 0.20em;
+
+  }
+
+
+  .an-menu--portal .an-menu__brand > small {
+
+    font-size: 7px;
+
+    letter-spacing: 0.08em;
+
+  }
+
+
+  .an-menu--portal .an-menu__close {
+
+    gap: 10px;
+
+  }
+
+
+  .an-menu--portal .an-menu__close-label {
+
+    font-size: 9px;
+
+    letter-spacing: 0.12em;
+
+  }
+
+
+  .an-menu--portal .an-menu__close-icon {
+
+    width: 44px;
+
+    height: 44px;
+
+  }
+
+
+  .an-menu--portal .an-menu__content {
+
+    justify-content: flex-start;
+
+    padding:
+      12px
+      max(22px, env(safe-area-inset-right))
+      max(36px, calc(env(safe-area-inset-bottom) + 18px))
+      max(22px, env(safe-area-inset-left));
+
+  }
+
+
+  .an-menu--portal .an-menu__symbol {
+
+    width: 140px;
+
+    margin-bottom: 18px;
+
+  }
+
+
+  .an-menu--portal .an-menu__eyebrow {
+
+    font-size: 9px;
+
+    letter-spacing: 0.23em;
+
+  }
+
+
+  .an-menu--portal .an-menu__title {
+
+    font-size: clamp(38px, 10vw, 52px);
+
+  }
+
+
+  .an-menu--portal .an-menu__rule {
+
+    margin: 24px auto;
+
+  }
+
+
+  .an-menu--portal .an-menu__context {
+
+    justify-content: center;
+
+    gap: 6px 16px;
+
+    font-size: 8px;
+
+    letter-spacing: 0.12em;
+
+    text-align: center;
+
+  }
+
+
+  .an-menu--portal .an-menu__item {
+
+    grid-template-columns:
+      24px minmax(0, 1fr) 24px !important;
+
+    min-height: 88px !important;
+
+    gap: 10px !important;
+
+    padding: 22px 2px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-index {
+
+    font-size: 9px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-copy {
+
+    gap: 8px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-copy strong {
+
+    font-size:
+      clamp(24px, 6.2vw, 36px) !important;
+
+    line-height: 1.2 !important;
+
+    letter-spacing: -0.035em;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-copy small {
+
+    font-size: 10px !important;
+
+    line-height: 1.65 !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-arrow {
+
+    font-size: 16px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__external {
+
+    max-width: 280px;
+
+    margin-top: 28px;
+
+  }
+
+
+  .an-menu--portal .an-menu__signature {
+
+    margin-top: 36px;
+
+  }
+
+
+  .an-menu--portal .an-menu__signature-title {
+
+    font-size: 24px;
+
+  }
+
+
+  .an-menu--portal .an-menu__signature-description {
+
+    font-size: 11px;
+
+  }
+
+
+  .an-menu--portal .an-menu__foot {
+
+    font-size: 8px !important;
+
+    letter-spacing: 0.08em !important;
+
+    gap: 8px 10px !important;
+
+  }
+
+
+  /* MOBILE PERFORMANCE */
+
+  .an-menu--portal .an-menu__starfield {
+
+    opacity: 0.6;
+
+  }
+
+
+  .an-menu--portal
+  .an-menu__starfield circle,
+
+  .an-menu--portal
+  .an-menu__nebula {
+
+    animation: none;
+
+  }
+
+
+  .an-menu--portal .an-menu__galactic-plane {
+
+    filter: blur(12px);
+
+  }
+
+}
+
+
+/* ==========================================================
+   21 — COMPACT MOBILE
+========================================================== */
+
+@media (max-width: 390px) {
+
+  .an-menu--portal .an-menu__content {
+
+    padding-inline: 16px;
+
+  }
+
+
+  .an-menu--portal .an-menu__top {
+
+    padding-inline: 16px;
+
+  }
+
+
+  .an-menu--portal .an-menu__brand > small {
+
+    max-width: 190px;
+
+  }
+
+
+  .an-menu--portal .an-menu__item {
+
+    grid-template-columns:
+      20px minmax(0, 1fr) 20px !important;
+
+    gap: 8px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-copy strong {
+
+    font-size: 24px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item-copy small {
+
+    font-size: 10px !important;
+
+  }
+
+}
+
+
+/* ==========================================================
+   22 — SHORT VIEWPORT / LANDSCAPE
+========================================================== */
+
+@media (max-height: 720px) {
+
+  .an-menu--portal .an-menu__content {
+
+    justify-content: flex-start;
+
+  }
+
+
+  .an-menu--portal .an-menu__symbol {
+
+    width: 110px;
+
+    margin-bottom: 12px;
+
+  }
+
+
+  .an-menu--portal .an-menu__item {
+
+    min-height: 76px !important;
+
+    padding-block: 18px !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__signature {
+
+    margin-top: 30px;
+
+  }
+
+}
+
+
+/* ==========================================================
+   23 — REDUCED MOTION ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .an-menu--portal *,
+
+  .an-menu--portal *::before,
+
+  .an-menu--portal *::after {
+
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item {
+
+    opacity: 1 !important;
+
+  }
+
+
+  .an-menu .an-menu__trigger {
+
+    transition: none !important;
+
+  }
+
+}
+
+
+/* ==========================================================
+   END OF ARCHENOVA IMMERSIVE NAVIGATION
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
