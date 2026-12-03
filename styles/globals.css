@@ -87657,3 +87657,2768 @@ stop:nth-child(3) {
 
 
 
+/* ==========================================================
+   ARCHENOVA INTELLIGENCE REPORTS
+
+   COSMIC VISUAL ENVIRONMENT
+
+   Absolute Black
+   Infinite Spatial Depth
+   Living Intelligence
+   Transparent Architecture
+
+   Scope:
+   /intelligence-platform/reports/
+========================================================== */
+
+
+/* ==========================================================
+   01 — FULL SCREEN PAGE ENVIRONMENT
+========================================================== */
+
+html:has(#archenova-intelligence-reports),
+body:has(#archenova-intelligence-reports) {
+
+  background: #030303 !important;
+
+  scroll-snap-type: none !important;
+
+  overflow-x: clip;
+
+}
+
+
+body:has(#archenova-intelligence-reports)
+.site-content {
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  min-width: 0 !important;
+
+  height: auto !important;
+
+  max-height: none !important;
+
+  margin-inline: 0 !important;
+
+  padding-inline: 0 !important;
+
+  overflow: visible !important;
+
+  background: transparent !important;
+
+  scroll-snap-type: none !important;
+
+}
+
+
+#archenova-intelligence-reports {
+
+  --an-reports-black: #030303;
+
+  --an-reports-text: #e4e4e4;
+
+  --an-reports-secondary: #adadad;
+
+  --an-reports-muted: #929292;
+
+  --an-reports-border:
+    rgba(255, 255, 255, 0.085);
+
+  position: relative;
+
+  isolation: isolate;
+
+  display: block;
+
+  width: 100% !important;
+
+  max-width: none !important;
+
+  min-width: 0;
+
+  min-height: 100svh;
+
+  height: auto !important;
+
+  max-height: none !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  overflow: clip;
+
+  background: #030303;
+
+  color: var(--an-reports-text);
+
+  text-align: center;
+
+  color-scheme: dark;
+
+  scroll-snap-align: none !important;
+
+}
+
+
+#archenova-intelligence-reports,
+#archenova-intelligence-reports *,
+#archenova-intelligence-reports *::before,
+#archenova-intelligence-reports *::after {
+
+  box-sizing: border-box;
+
+}
+
+
+/* ==========================================================
+   02 — INFINITE COSMIC ENVIRONMENT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__cosmic-environment {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: -1;
+
+  width: 100%;
+
+  height: 100%;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  user-select: none;
+
+  background: #030303;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__deep-space {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 18%,
+      #101010 0%,
+      #070707 32%,
+      #030303 68%,
+      #010101 100%
+    );
+
+}
+
+
+/* ==========================================================
+   03 — MONOCHROME NEBULA
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__nebula {
+
+  position: absolute;
+
+  pointer-events: none;
+
+  border-radius: 50%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__nebula--primary {
+
+  top: -28%;
+
+  left: -25%;
+
+  width: 120%;
+
+  height: 100%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(105, 105, 105, 0.10) 0%,
+      rgba(55, 55, 55, 0.07) 24%,
+      rgba(20, 20, 20, 0.03) 48%,
+      transparent 72%
+    );
+
+  transform: rotate(-28deg);
+
+  animation:
+    an-reports-nebula-breathe
+    32s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__nebula--secondary {
+
+  right: -40%;
+
+  bottom: -38%;
+
+  width: 140%;
+
+  height: 110%;
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(90, 90, 90, 0.10) 0%,
+      rgba(40, 40, 40, 0.06) 32%,
+      transparent 68%
+    );
+
+  transform: rotate(-32deg);
+
+  animation:
+    an-reports-nebula-breathe
+    46s ease-in-out infinite reverse;
+
+}
+
+
+/* ==========================================================
+   04 — DISTANT GALACTIC PLANE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__galactic-plane {
+
+  position: absolute;
+
+  top: 18%;
+
+  left: -35%;
+
+  width: 170%;
+
+  height: 58%;
+
+  transform: rotate(-28deg);
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(120, 120, 120, 0.085) 0%,
+      rgba(70, 70, 70, 0.055) 18%,
+      rgba(30, 30, 30, 0.025) 42%,
+      transparent 72%
+    );
+
+  filter: blur(18px);
+
+  opacity: 0.8;
+
+}
+
+
+/* ==========================================================
+   05 — STELLAR FIELD
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__starfield {
+
+  position: absolute;
+
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  opacity: 0.72;
+
+  pointer-events: none;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__starfield circle:nth-child(7n) {
+
+  animation:
+    an-reports-star-breathe
+    7s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__starfield circle:nth-child(11n) {
+
+  animation:
+    an-reports-star-breathe
+    11s ease-in-out infinite reverse;
+
+}
+
+
+/* ==========================================================
+   06 — DISTANT STELLAR LIGHT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__stellar-light {
+
+  position: absolute;
+
+  width: 3px;
+
+  height: 3px;
+
+  border-radius: 50%;
+
+  background: #b8b8b8;
+
+  box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.24),
+    0 0 24px rgba(255, 255, 255, 0.08);
+
+  animation:
+    an-reports-star-breathe
+    9s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__stellar-light--one {
+
+  top: 22%;
+
+  left: 16%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__stellar-light--two {
+
+  top: 38%;
+
+  right: 19%;
+
+  animation-delay: -3s;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__stellar-light--three {
+
+  bottom: 19%;
+
+  left: 32%;
+
+  animation-delay: -6s;
+
+}
+
+
+/* ==========================================================
+   07 — COSMIC VIGNETTE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__cosmic-vignette {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 28%,
+      rgba(0, 0, 0, 0.18) 65%,
+      rgba(0, 0, 0, 0.52) 100%
+    );
+
+  pointer-events: none;
+
+}
+
+
+/* ==========================================================
+   08 — FULL SCREEN COSMIC ENTRANCE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__hero {
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: 100svh;
+
+  height: auto;
+
+  padding:
+    clamp(80px, 10vh, 150px)
+    clamp(24px, 6vw, 100px)
+    clamp(60px, 8vh, 120px);
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__hero-inner {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 100%;
+
+  max-width: 1400px;
+
+  margin-inline: auto;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__brand {
+
+  font-size: clamp(11px, 1vw, 14px);
+
+  font-weight: 400;
+
+  letter-spacing: 0.55em;
+
+  color: #b0b0b0;
+
+  line-height: 1.8;
+
+}
+
+
+/* ==========================================================
+   09 — LIVING INTELLIGENCE SPHERE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__sphere {
+
+  position: relative;
+
+  width: clamp(250px, 35vw, 480px);
+
+  max-width: 100%;
+
+  margin:
+    clamp(24px, 4vw, 56px)
+    auto;
+
+  pointer-events: none;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-svg {
+
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  overflow: visible;
+
+  filter:
+    grayscale(1)
+    drop-shadow(
+      0 0 24px
+      rgba(255, 255, 255, 0.035)
+    );
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-body {
+
+  transform-box: view-box;
+
+  transform-origin: 50% 50%;
+
+  animation:
+    an-reports-sphere-float
+    12s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-orbit {
+
+  transform-box: view-box;
+
+  transform-origin: 50% 50%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-orbit--primary {
+
+  animation:
+    an-reports-orbit-rotation
+    76s linear infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-orbit--secondary {
+
+  animation:
+    an-reports-orbit-rotation
+    108s linear infinite reverse;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-orbit--tertiary {
+
+  animation:
+    an-reports-orbit-rotation
+    142s linear infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-core {
+
+  transform-box: view-box;
+
+  transform-origin: 50% 50%;
+
+  animation:
+    an-reports-core-breathe
+    6s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__sphere-ambient {
+
+  animation:
+    an-reports-star-breathe
+    14s ease-in-out infinite;
+
+}
+
+
+/* ==========================================================
+   10 — HERO TYPOGRAPHY
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__hero-eyebrow {
+
+  font-size: clamp(10px, 1vw, 13px);
+
+  font-weight: 400;
+
+  letter-spacing: 0.28em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__title {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%;
+
+  max-width: 1200px;
+
+  margin:
+    clamp(24px, 3vw, 48px)
+    auto;
+
+  font-size: clamp(44px, 7.2vw, 112px);
+
+  font-weight: 300;
+
+  line-height: 1.06;
+
+  letter-spacing: -0.055em;
+
+  color: #e7e7e7;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__title > span {
+
+  display: block;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__hero-rule {
+
+  width: 64px;
+
+  height: 1px;
+
+  margin:
+    clamp(12px, 2vw, 28px)
+    auto;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #777777,
+      transparent
+    );
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__hero-description {
+
+  max-width: 780px;
+
+  margin:
+    clamp(24px, 3vw, 40px)
+    auto;
+
+  font-size: clamp(16px, 1.65vw, 22px);
+
+  font-weight: 400;
+
+  line-height: 1.95;
+
+  letter-spacing: 0.005em;
+
+  color: #b0b0b0;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__hero-principles {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  margin-top: 24px;
+
+  font-size: 10px;
+
+  letter-spacing: 0.22em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__principle-dot {
+
+  width: 3px;
+
+  height: 3px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #777777;
+
+}
+
+
+/* ==========================================================
+   11 — EXPLORE INTELLIGENCE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__explore {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  margin-top: clamp(36px, 5vw, 72px);
+
+  padding: 12px;
+
+  color: #b0b0b0;
+
+  font-size: 12px;
+
+  letter-spacing: 0.1em;
+
+  text-decoration: none;
+
+  transition: color 300ms ease;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__explore:hover {
+
+  color: #ffffff;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__explore-line {
+
+  display: block;
+
+  width: 1px;
+
+  height: 58px;
+
+  background:
+    linear-gradient(
+      #999999,
+      transparent
+    );
+
+  transform-origin: top;
+
+  animation:
+    an-reports-explore-breathe
+    4s ease-in-out infinite;
+
+}
+
+
+/* ==========================================================
+   12 — EXPANSIVE CONTENT ENVIRONMENT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__content {
+
+  position: relative;
+
+  width: 100%;
+
+  max-width: 1920px;
+
+  margin-inline: auto;
+
+  padding-inline:
+    clamp(24px, 5vw, 110px);
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section {
+
+  position: relative;
+
+  width: 100%;
+
+  max-width: none;
+
+  min-width: 0;
+
+  min-height: 0;
+
+  height: auto;
+
+  margin: 0;
+
+  padding:
+    clamp(80px, 11vw, 180px)
+    0;
+
+  border: none;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.065);
+
+  border-radius: 0;
+
+  background: transparent;
+
+  box-shadow: none;
+
+  overflow: visible;
+
+  text-align: center;
+
+  scroll-margin-top: 100px;
+
+  scroll-snap-align: none;
+
+}
+
+
+/* ==========================================================
+   13 — SECTION HEADINGS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__section-heading {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 100%;
+
+  max-width: 1000px;
+
+  margin:
+    0 auto
+    clamp(44px, 6vw, 100px);
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section-eyebrow {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  font-size: 11px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.22em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section-index {
+
+  color: #b8b8b8;
+
+  font-variant-numeric: tabular-nums;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section-divider {
+
+  width: 28px;
+
+  height: 1px;
+
+  background: #454545;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section-heading h2 {
+
+  width: 100%;
+
+  margin:
+    clamp(22px, 3vw, 40px)
+    auto;
+
+  font-size: clamp(34px, 5vw, 76px);
+
+  font-weight: 300;
+
+  line-height: 1.12;
+
+  letter-spacing: -0.045em;
+
+  color: #dedede;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__heading-rule {
+
+  width: 46px;
+
+  height: 1px;
+
+  margin: 8px auto 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #777777,
+      transparent
+    );
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__section-description {
+
+  max-width: 740px;
+
+  margin: 20px auto 0;
+
+  font-size: clamp(15px, 1.4vw, 19px);
+
+  font-weight: 400;
+
+  line-height: 1.95;
+
+  color: #adadad;
+
+  text-align: center;
+
+}
+
+
+/* ==========================================================
+   14 — MISSION / TRANSPARENT BLACK GLASS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__mission-glass {
+
+  position: relative;
+
+  width: 100%;
+
+  max-width: 1160px;
+
+  margin-inline: auto;
+
+  padding:
+    clamp(40px, 7vw, 100px)
+    clamp(28px, 7vw, 110px);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius: clamp(24px, 3vw, 42px);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(16, 16, 16, 0.48),
+      rgba(5, 5, 5, 0.28),
+      rgba(0, 0, 0, 0.42)
+    );
+
+  -webkit-backdrop-filter: blur(12px);
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.025),
+    0 24px 90px
+      rgba(0, 0, 0, 0.20);
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__mission-copy {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 30px;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__mission-copy p {
+
+  max-width: 850px;
+
+  margin: 0 auto;
+
+  font-size: clamp(17px, 1.7vw, 23px);
+
+  font-weight: 400;
+
+  line-height: 2;
+
+  color: #bcbcbc;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__mission-rule {
+
+  width: 48px;
+
+  height: 1px;
+
+  margin:
+    clamp(32px, 5vw, 64px)
+    auto;
+
+  background: #454545;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__mission-signature {
+
+  font-size: clamp(20px, 2.5vw, 34px);
+
+  font-weight: 300;
+
+  line-height: 1.5;
+
+  letter-spacing: -0.025em;
+
+  color: #dedede;
+
+  text-align: center;
+
+}
+
+
+/* ==========================================================
+   15 — CIVILIZATIONAL TECHNOLOGY ROADMAP
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__roadmap-environment {
+
+  width: 100%;
+
+  margin-inline: auto;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(6, minmax(0, 1fr));
+
+  gap: 16px;
+
+  width: 100%;
+
+  margin: 0;
+
+  padding: 0;
+
+  list-style: none;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-step {
+
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  gap: 20px;
+
+  min-width: 0;
+
+  min-height: 230px;
+
+  padding: 30px 16px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      160deg,
+      rgba(16, 16, 16, 0.44),
+      rgba(3, 3, 3, 0.36)
+    );
+
+  text-align: center;
+
+  transition:
+    border-color 350ms ease,
+    background-color 350ms ease;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-orbit {
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 64px;
+
+  height: 64px;
+
+  flex-shrink: 0;
+
+  border: 1px solid #454545;
+
+  border-radius: 50%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-orbit-inner {
+
+  position: absolute;
+
+  inset: 8px;
+
+  border: 1px solid #303030;
+
+  border-radius: 50%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-orbit-core {
+
+  width: 5px;
+
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #b8b8b8;
+
+  box-shadow:
+    0 0 12px
+    rgba(255, 255, 255, 0.22);
+
+  animation:
+    an-reports-star-breathe
+    7s ease-in-out infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-index {
+
+  font-size: 11px;
+
+  letter-spacing: 0.22em;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-node {
+
+  font-size: clamp(14px, 1.25vw, 18px);
+
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  color: #c8c8c8;
+
+  overflow-wrap: anywhere;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__roadmap-connection {
+
+  position: absolute;
+
+  top: 62px;
+
+  right: -17px;
+
+  width: 17px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #454545,
+      #777777,
+      #454545
+    );
+
+  pointer-events: none;
+
+}
+
+
+/* ==========================================================
+   16 — ARCHIVE METADATA
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__archive-meta {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  width: 100%;
+
+  margin:
+    0 auto
+    clamp(28px, 4vw, 52px);
+
+  padding-bottom: 26px;
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.07);
+
+  font-size: 11px;
+
+  letter-spacing: 0.22em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__archive-indicator {
+
+  width: 5px;
+
+  height: 5px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #999999;
+
+  box-shadow:
+    0 0 10px
+    rgba(255, 255, 255, 0.16);
+
+}
+
+
+/* ==========================================================
+   17 — EXPANSIVE RESEARCH ARCHIVE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__signal-grid,
+
+#archenova-intelligence-reports
+.an-reports__report-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  gap: clamp(18px, 2vw, 32px);
+
+  width: 100%;
+
+  margin-inline: auto;
+
+}
+
+
+/* ==========================================================
+   18 — OBSIDIAN RESEARCH CARDS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card {
+
+  position: relative;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  gap: 24px;
+
+  width: 100%;
+
+  min-width: 0;
+
+  min-height: 100%;
+
+  padding:
+    clamp(30px, 3.5vw, 56px)
+    clamp(22px, 2.5vw, 40px);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.085);
+
+  border-radius: clamp(22px, 2vw, 32px);
+
+  background:
+    linear-gradient(
+      155deg,
+      rgba(14, 14, 14, 0.50),
+      rgba(5, 5, 5, 0.36),
+      rgba(0, 0, 0, 0.48)
+    );
+
+  box-shadow:
+    inset 0 1px 0
+      rgba(255, 255, 255, 0.02),
+    0 12px 40px
+      rgba(0, 0, 0, 0.12);
+
+  color: #dedede;
+
+  text-align: center;
+
+  text-decoration: none;
+
+  overflow-wrap: anywhere;
+
+  transition:
+    transform 350ms ease,
+    border-color 350ms ease,
+    box-shadow 350ms ease;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card--signal {
+
+  min-height: 380px;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card--report {
+
+  min-height: 460px;
+
+}
+
+
+/* ==========================================================
+   19 — SIGNAL RANK
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card-rank {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 12px;
+
+  width: 100%;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card-rank > span {
+
+  font-size: 10px;
+
+  letter-spacing: 0.28em;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card-rank > strong {
+
+  font-size: clamp(38px, 4vw, 60px);
+
+  font-weight: 200;
+
+  line-height: 1;
+
+  letter-spacing: -0.05em;
+
+  font-variant-numeric: tabular-nums;
+
+  color: #c8c8c8;
+
+}
+
+
+/* ==========================================================
+   20 — SOURCE AND CATEGORY
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card-source {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  width: 100%;
+
+  font-size: 11px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.075em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__source-divider {
+
+  color: #777777;
+
+}
+
+
+/* ==========================================================
+   21 — RESEARCH TYPOGRAPHY
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card-title {
+
+  width: 100%;
+
+  margin: 0;
+
+  font-size: clamp(22px, 2vw, 32px);
+
+  font-weight: 400;
+
+  line-height: 1.4;
+
+  letter-spacing: -0.025em;
+
+  color: #e0e0e0;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card-summary {
+
+  width: 100%;
+
+  margin: 0;
+
+  font-size: clamp(14px, 1.1vw, 16px);
+
+  font-weight: 400;
+
+  line-height: 1.9;
+
+  color: #adadad;
+
+  text-align: center;
+
+  white-space: normal;
+
+  overflow-wrap: anywhere;
+
+}
+
+
+/* ==========================================================
+   22 — ARCHENOVA ASSESSMENT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__assessment {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  width: 100%;
+
+  margin-top: auto;
+
+  padding-top: 28px;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__assessment-label {
+
+  font-size: 10px;
+
+  letter-spacing: 0.18em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__assessment-value {
+
+  display: flex;
+
+  align-items: baseline;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  font-variant-numeric: tabular-nums;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__assessment-value > strong {
+
+  font-size: clamp(32px, 3vw, 48px);
+
+  font-weight: 300;
+
+  line-height: 1.1;
+
+  letter-spacing: -0.04em;
+
+  color: #dedede;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__assessment-value > span {
+
+  font-size: 14px;
+
+  color: #929292;
+
+}
+
+
+/* ==========================================================
+   23 — OPEN SIGNAL / OPEN REPORT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card-action {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 14px;
+
+  width: 100%;
+
+  min-height: 54px;
+
+  margin-top: 8px;
+
+  padding: 14px 18px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.085);
+
+  border-radius: 16px;
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  font-size: 13px;
+
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  letter-spacing: 0.035em;
+
+  color: #c8c8c8;
+
+  text-align: center;
+
+  transition:
+    background-color 350ms ease,
+    border-color 350ms ease,
+    color 350ms ease;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__card-arrow {
+
+  font-size: 17px;
+
+  line-height: 1;
+
+  transition: transform 350ms ease;
+
+}
+
+
+/* ==========================================================
+   24 — QUIET DESKTOP INTERACTION
+========================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  #archenova-intelligence-reports
+  .an-reports__card:hover {
+
+    transform: translateY(-4px);
+
+    border-color:
+      rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+      inset 0 1px 0
+        rgba(255, 255, 255, 0.035),
+      0 24px 64px
+        rgba(0, 0, 0, 0.30);
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card:hover
+  .an-reports__card-action {
+
+    background:
+      rgba(255, 255, 255, 0.055);
+
+    border-color:
+      rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card:hover
+  .an-reports__card-arrow {
+
+    transform: translate(2px, -2px);
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-step:hover {
+
+    border-color:
+      rgba(255, 255, 255, 0.16);
+
+    background-color:
+      rgba(255, 255, 255, 0.015);
+
+  }
+
+}
+
+
+/* ==========================================================
+   25 — EMPTY ARCHIVE STATE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__empty {
+
+  width: 100%;
+
+  padding: 64px 24px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius: 24px;
+
+  color: #adadad;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  text-align: center;
+
+}
+
+
+/* ==========================================================
+   26 — CIVILIZATIONAL SIGNATURE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__footer {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 100%;
+
+  padding:
+    clamp(80px, 12vw, 180px)
+    24px
+    clamp(60px, 8vw, 120px);
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.065);
+
+  background: transparent;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-symbol {
+
+  width: 90px;
+
+  height: 90px;
+
+  margin-bottom: 36px;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-symbol svg {
+
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  animation:
+    an-reports-orbit-rotation
+    120s linear infinite;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-brand {
+
+  font-size: 12px;
+
+  letter-spacing: 0.48em;
+
+  color: #b0b0b0;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-statement {
+
+  max-width: 900px;
+
+  margin:
+    clamp(28px, 4vw, 48px)
+    auto;
+
+  font-size: clamp(30px, 4.5vw, 64px);
+
+  font-weight: 300;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.04em;
+
+  color: #dedede;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-rule {
+
+  width: 48px;
+
+  height: 1px;
+
+  margin: 8px auto 24px;
+
+  background: #454545;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-description {
+
+  max-width: 620px;
+
+  margin: 20px auto 0;
+
+  font-size: clamp(15px, 1.4vw, 18px);
+
+  line-height: 1.9;
+
+  color: #adadad;
+
+  text-align: center;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__back-link {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  max-width: 100%;
+
+  min-height: 52px;
+
+  margin-top:
+    clamp(40px, 6vw, 80px);
+
+  padding: 16px 28px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.10);
+
+  border-radius: 999px;
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  font-size: 13px;
+
+  line-height: 1.6;
+
+  color: #c8c8c8;
+
+  text-decoration: none;
+
+  text-align: center;
+
+  transition:
+    color 300ms ease,
+    background-color 300ms ease,
+    border-color 300ms ease;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__back-link:hover {
+
+  color: #ffffff;
+
+  background:
+    rgba(255, 255, 255, 0.055);
+
+  border-color:
+    rgba(255, 255, 255, 0.18);
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__footer-signature {
+
+  margin-top: 56px;
+
+  font-size: 10px;
+
+  letter-spacing: 0.25em;
+
+  line-height: 1.8;
+
+  color: #929292;
+
+}
+
+
+/* ==========================================================
+   27 — ACCESSIBILITY
+========================================================== */
+
+#archenova-intelligence-reports
+a:focus-visible {
+
+  outline: 2px solid #b8b8b8;
+
+  outline-offset: 6px;
+
+}
+
+
+/* ==========================================================
+   28 — COSMIC MOTION SYSTEM
+========================================================== */
+
+@keyframes an-reports-orbit-rotation {
+
+  from {
+
+    transform: rotate(0deg);
+
+  }
+
+  to {
+
+    transform: rotate(360deg);
+
+  }
+
+}
+
+
+@keyframes an-reports-star-breathe {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+  }
+
+  50% {
+
+    opacity: 0.9;
+
+  }
+
+}
+
+
+@keyframes an-reports-nebula-breathe {
+
+  0%,
+  100% {
+
+    opacity: 0.55;
+
+  }
+
+  50% {
+
+    opacity: 0.9;
+
+  }
+
+}
+
+
+@keyframes an-reports-core-breathe {
+
+  0%,
+  100% {
+
+    opacity: 0.45;
+
+    transform: scale(0.88);
+
+  }
+
+  50% {
+
+    opacity: 0.95;
+
+    transform: scale(1.12);
+
+  }
+
+}
+
+
+@keyframes an-reports-sphere-float {
+
+  0%,
+  100% {
+
+    transform: translateY(0);
+
+  }
+
+  50% {
+
+    transform: translateY(-5px);
+
+  }
+
+}
+
+
+@keyframes an-reports-explore-breathe {
+
+  0%,
+  100% {
+
+    opacity: 0.35;
+
+    transform: scaleY(0.8);
+
+  }
+
+  50% {
+
+    opacity: 0.85;
+
+    transform: scaleY(1);
+
+  }
+
+}
+
+
+/* ==========================================================
+   29 — LARGE DESKTOP ENVIRONMENT
+========================================================== */
+
+@media (min-width: 1600px) {
+
+  #archenova-intelligence-reports
+  .an-reports__report-grid {
+
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+  }
+
+}
+
+
+/* ==========================================================
+   30 — TABLET ENVIRONMENT
+========================================================== */
+
+@media (max-width: 1200px) {
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap {
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-step:nth-child(3n)
+  .an-reports__roadmap-connection {
+
+    display: none;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__signal-grid,
+
+  #archenova-intelligence-reports
+  .an-reports__report-grid {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+  }
+
+}
+
+
+/* ==========================================================
+   31 — MOBILE COSMIC ENVIRONMENT
+========================================================== */
+
+@media (max-width: 768px) {
+
+  #archenova-intelligence-reports
+  .an-reports__hero {
+
+    min-height: 100svh;
+
+    padding:
+      88px
+      22px
+      48px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__brand {
+
+    font-size: 11px;
+
+    letter-spacing: 0.38em;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__sphere {
+
+    width: min(82vw, 340px);
+
+    margin: 30px auto;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__hero-eyebrow {
+
+    font-size: 9px;
+
+    letter-spacing: 0.20em;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__title {
+
+    font-size: clamp(36px, 9.2vw, 60px);
+
+    line-height: 1.1;
+
+    letter-spacing: -0.045em;
+
+    margin: 28px auto;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__hero-description {
+
+    max-width: 100%;
+
+    margin: 24px auto;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__hero-principles {
+
+    gap: 10px;
+
+    font-size: 9px;
+
+    letter-spacing: 0.13em;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__explore {
+
+    margin-top: 36px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__explore-line {
+
+    height: 42px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__content {
+
+    padding-inline: 20px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__section {
+
+    padding: 76px 0;
+
+    scroll-margin-top: 80px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__section-heading {
+
+    margin-bottom: 42px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__section-eyebrow {
+
+    gap: 10px;
+
+    font-size: 9px;
+
+    letter-spacing: 0.16em;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__section-heading h2 {
+
+    font-size: clamp(32px, 8vw, 48px);
+
+    line-height: 1.15;
+
+    margin: 24px auto;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__section-description {
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__mission-glass {
+
+    padding: 36px 24px;
+
+    border-radius: 26px;
+
+    -webkit-backdrop-filter: blur(8px);
+
+    backdrop-filter: blur(8px);
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__mission-copy {
+
+    gap: 24px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__mission-copy p {
+
+    font-size: 16px;
+
+    line-height: 1.95;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__mission-signature {
+
+    font-size: 22px;
+
+    line-height: 1.5;
+
+  }
+
+
+  /* MOBILE ROADMAP */
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-step {
+
+    min-height: 190px;
+
+    padding: 24px 12px;
+
+    gap: 16px;
+
+    border-radius: 22px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-orbit {
+
+    width: 52px;
+
+    height: 52px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-node {
+
+    font-size: 14px;
+
+    line-height: 1.65;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-connection {
+
+    display: none;
+
+  }
+
+
+  /* MOBILE KNOWLEDGE ARCHIVE */
+
+  #archenova-intelligence-reports
+  .an-reports__signal-grid,
+
+  #archenova-intelligence-reports
+  .an-reports__report-grid {
+
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 22px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__archive-meta {
+
+    justify-content: center;
+
+    font-size: 10px;
+
+    letter-spacing: 0.16em;
+
+    text-align: center;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card {
+
+    min-height: 0;
+
+    padding: 34px 24px;
+
+    gap: 24px;
+
+    border-radius: 26px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card-title {
+
+    font-size: clamp(24px, 6vw, 30px);
+
+    line-height: 1.4;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card-summary {
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__assessment {
+
+    margin-top: 8px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card-action {
+
+    min-height: 52px;
+
+    font-size: 14px;
+
+  }
+
+
+  /* MOBILE FOOTER */
+
+  #archenova-intelligence-reports
+  .an-reports__footer {
+
+    padding: 84px 8px 72px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__footer-statement {
+
+    font-size: clamp(30px, 8vw, 44px);
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__footer-description {
+
+    font-size: 15px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__back-link {
+
+    padding: 16px 22px;
+
+    font-size: 12px;
+
+  }
+
+
+  /* MOBILE COSMIC PERFORMANCE */
+
+  #archenova-intelligence-reports
+  .an-reports__starfield {
+
+    opacity: 0.62;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__galactic-plane {
+
+    filter: blur(12px);
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__starfield circle {
+
+    animation: none;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__nebula {
+
+    animation: none;
+
+  }
+
+}
+
+
+/* ==========================================================
+   32 — COMPACT MOBILE ENVIRONMENT
+========================================================== */
+
+@media (max-width: 380px) {
+
+  #archenova-intelligence-reports
+  .an-reports__content {
+
+    padding-inline: 14px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__hero {
+
+    padding-inline: 16px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__card {
+
+    padding: 28px 20px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__mission-glass {
+
+    padding: 30px 20px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-step {
+
+    padding-inline: 10px;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__hero-principles {
+
+    gap: 8px;
+
+    letter-spacing: 0.08em;
+
+  }
+
+}
+
+
+/* ==========================================================
+   33 — REDUCED MOTION ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #archenova-intelligence-reports *,
+
+  #archenova-intelligence-reports *::before,
+
+  #archenova-intelligence-reports *::after {
+
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+
+  }
+
+}
+
+
+/* ==========================================================
+   END OF ARCHENOVA INTELLIGENCE REPORTS
+
+   COSMIC VISUAL ENVIRONMENT
+========================================================== */
