@@ -483,6 +483,13 @@ export default function HomePage() {
       />
 
       {/* ==================================================
+          01 — ORYVANTH CIVILIZATION
+      ================================================== */}
+
+      <OryvanthCivilizationPortal
+      />
+
+      {/* ==================================================
           GALLERY INTRODUCTION
 
           Quiet spatial identity.
@@ -513,13 +520,6 @@ export default function HomePage() {
           INDEPENDENT BY DESIGN
         </div>
       </header>
-
-      {/* ==================================================
-          01 — ORYVANTH CIVILIZATION
-      ================================================== */}
-
-      <OryvanthCivilizationPortal
-      />
 
       {/* ==================================================
           02 — ARCHENOVA INQUIRY
