@@ -102727,3 +102727,123 @@ body > .an-menu.an-menu--portal {
 
 
 
+/* ==========================================================
+   ARCHENOVA LIVING SYMBOL SYSTEM
+
+   ABSOLUTE BLACK SURFACE
+
+   Menu — Living Civilizational Symbol
+   Reports — Living Intelligence Sphere
+
+   Pure Black Interior.
+   Original Geometry.
+   Original Luminosity.
+   Original Motion.
+
+   Independent by Design.
+========================================================== */
+
+
+/* ==========================================================
+   01 — MENU
+
+   ABSOLUTE BLACK SPHERE SURFACE
+
+   Remove gray surface colors.
+   Preserve original gradient architecture.
+========================================================== */
+
+.an-menu--portal
+.an-menu__symbol-svg
+#an-menu-symbol-surface stop {
+
+  stop-color: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   02 — MENU
+
+   ABSOLUTE BLACK AMBIENT ENVIRONMENT
+
+   Remove gray ambient illumination.
+   Preserve original gradient opacity.
+========================================================== */
+
+.an-menu--portal
+.an-menu__symbol-svg
+#an-menu-symbol-ambient stop {
+
+  stop-color: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   03 — REPORTS
+
+   ABSOLUTE BLACK SPHERE SURFACE
+
+   Remove gray surface colors.
+   Preserve original gradient architecture.
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__sphere-svg
+#an-reports-sphere-surface stop {
+
+  stop-color: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   04 — REPORTS
+
+   ABSOLUTE BLACK AMBIENT ENVIRONMENT
+
+   Remove gray ambient illumination.
+   Preserve original gradient opacity.
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__sphere-svg
+#an-reports-sphere-ambient stop {
+
+  stop-color: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   END OF ARCHENOVA LIVING SYMBOL SYSTEM
+
+   ABSOLUTE BLACK SURFACE
+
+   Surface Color Adjusted.
+   Ambient Color Adjusted.
+
+   Geometry Preserved.
+   Outline Preserved.
+   Intelligence Network Preserved.
+   Core Luminosity Preserved.
+   Celestial Orbits Preserved.
+   Original Opacity Preserved.
+   Original Motion Preserved.
+
+   Independent by Design.
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
