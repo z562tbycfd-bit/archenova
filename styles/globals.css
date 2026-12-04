@@ -101847,3 +101847,893 @@ main#home-top.an-home-2026
 
 
 
+/* ==========================================================
+   ARCHENOVA INTELLIGENCE REPORTS
+
+   ABSOLUTE BLACK / PURE WHITE
+
+   Pure Black Environment
+   Pure White Typography
+   Transparent Black Glass
+
+   Existing Architecture Preserved
+
+   Scope:
+   /intelligence-platform/reports/
+========================================================== */
+
+
+/* ==========================================================
+   01 — ABSOLUTE BLACK PAGE FOUNDATION
+========================================================== */
+
+html:has(#archenova-intelligence-reports),
+body:has(#archenova-intelligence-reports) {
+
+  background: #000000 !important;
+
+}
+
+
+body:has(#archenova-intelligence-reports)
+.site-content {
+
+  background: transparent !important;
+
+}
+
+
+#archenova-intelligence-reports {
+
+  --an-reports-black: #000000;
+
+  --an-reports-text: #ffffff;
+
+  --an-reports-secondary: #ffffff;
+
+  --an-reports-muted: #ffffff;
+
+  background: #000000 !important;
+
+  color: #ffffff !important;
+
+  color-scheme: dark;
+
+}
+
+
+/* ==========================================================
+   02 — ABSOLUTE BLACK COSMIC ENVIRONMENT
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__cosmic-environment,
+
+#archenova-intelligence-reports
+.an-reports__deep-space {
+
+  background: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   03 — REMOVE CHARCOAL ATMOSPHERE
+
+   Preserve existing geometry and motion.
+   Remove gray background illumination.
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__nebula--primary {
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(0, 0, 0, 0.10) 0%,
+      rgba(0, 0, 0, 0.07) 24%,
+      rgba(0, 0, 0, 0.03) 48%,
+      transparent 72%
+    ) !important;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__nebula--secondary {
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(0, 0, 0, 0.10) 0%,
+      rgba(0, 0, 0, 0.06) 32%,
+      transparent 68%
+    ) !important;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__galactic-plane {
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0, 0, 0, 0.085) 0%,
+      rgba(0, 0, 0, 0.055) 18%,
+      rgba(0, 0, 0, 0.025) 42%,
+      transparent 72%
+    ) !important;
+
+}
+
+
+/* ==========================================================
+   04 — TRANSPARENT SPATIAL ARCHITECTURE
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__hero,
+
+#archenova-intelligence-reports
+.an-reports__hero-inner,
+
+#archenova-intelligence-reports
+.an-reports__content,
+
+#archenova-intelligence-reports
+.an-reports__section,
+
+#archenova-intelligence-reports
+.an-reports__section-heading,
+
+#archenova-intelligence-reports
+.an-reports__roadmap-environment,
+
+#archenova-intelligence-reports
+.an-reports__footer {
+
+  background: transparent !important;
+
+}
+
+
+/* ==========================================================
+   05 — PURE BLACK TRANSPARENT MISSION GLASS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__mission-glass {
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0, 0, 0, 0.48),
+      rgba(0, 0, 0, 0.28),
+      rgba(0, 0, 0, 0.42)
+    ) !important;
+
+}
+
+
+/* ==========================================================
+   06 — PURE BLACK ROADMAP GLASS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__roadmap-step {
+
+  background:
+    linear-gradient(
+      160deg,
+      rgba(0, 0, 0, 0.44),
+      rgba(0, 0, 0, 0.36)
+    ) !important;
+
+}
+
+
+/* ==========================================================
+   07 — PURE BLACK RESEARCH GLASS
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card {
+
+  background:
+    linear-gradient(
+      155deg,
+      rgba(0, 0, 0, 0.50),
+      rgba(0, 0, 0, 0.36),
+      rgba(0, 0, 0, 0.48)
+    ) !important;
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   08 — PURE BLACK INTERACTIVE SURFACES
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__card-action,
+
+#archenova-intelligence-reports
+.an-reports__back-link {
+
+  background:
+    rgba(0, 0, 0, 0.025) !important;
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   09 — PURE WHITE TYPOGRAPHY
+
+   Preserve existing typography dimensions,
+   font weights, spacing and hierarchy.
+========================================================== */
+
+#archenova-intelligence-reports
+.an-reports__brand,
+
+#archenova-intelligence-reports
+.an-reports__hero-eyebrow,
+
+#archenova-intelligence-reports
+.an-reports__title,
+
+#archenova-intelligence-reports
+.an-reports__title > span,
+
+#archenova-intelligence-reports
+.an-reports__hero-description,
+
+#archenova-intelligence-reports
+.an-reports__hero-principles,
+
+#archenova-intelligence-reports
+.an-reports__explore,
+
+#archenova-intelligence-reports
+.an-reports__section-eyebrow,
+
+#archenova-intelligence-reports
+.an-reports__section-index,
+
+#archenova-intelligence-reports
+.an-reports__section-heading h2,
+
+#archenova-intelligence-reports
+.an-reports__section-description,
+
+#archenova-intelligence-reports
+.an-reports__mission-copy p,
+
+#archenova-intelligence-reports
+.an-reports__mission-signature,
+
+#archenova-intelligence-reports
+.an-reports__roadmap-index,
+
+#archenova-intelligence-reports
+.an-reports__roadmap-node,
+
+#archenova-intelligence-reports
+.an-reports__archive-meta,
+
+#archenova-intelligence-reports
+.an-reports__card-rank > span,
+
+#archenova-intelligence-reports
+.an-reports__card-rank > strong,
+
+#archenova-intelligence-reports
+.an-reports__card-source,
+
+#archenova-intelligence-reports
+.an-reports__source-divider,
+
+#archenova-intelligence-reports
+.an-reports__card-title,
+
+#archenova-intelligence-reports
+.an-reports__card-summary,
+
+#archenova-intelligence-reports
+.an-reports__assessment-label,
+
+#archenova-intelligence-reports
+.an-reports__assessment-value > strong,
+
+#archenova-intelligence-reports
+.an-reports__assessment-value > span,
+
+#archenova-intelligence-reports
+.an-reports__card-action,
+
+#archenova-intelligence-reports
+.an-reports__card-arrow,
+
+#archenova-intelligence-reports
+.an-reports__empty,
+
+#archenova-intelligence-reports
+.an-reports__footer-brand,
+
+#archenova-intelligence-reports
+.an-reports__footer-statement,
+
+#archenova-intelligence-reports
+.an-reports__footer-description,
+
+#archenova-intelligence-reports
+.an-reports__back-link,
+
+#archenova-intelligence-reports
+.an-reports__footer-signature {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   10 — PURE WHITE SEMANTIC TYPOGRAPHY
+
+   Additional protection against global
+   typography color inheritance.
+========================================================== */
+
+#archenova-intelligence-reports
+:is(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  strong,
+  small,
+  em,
+  a,
+  button,
+  label,
+  time,
+  li,
+  blockquote,
+  figcaption
+) {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   11 — PURE BLACK DESKTOP INTERACTION
+
+   Preserve hover motion, borders and shadows.
+========================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  #archenova-intelligence-reports
+  .an-reports__card:hover
+  .an-reports__card-action {
+
+    background:
+      rgba(0, 0, 0, 0.055) !important;
+
+    color: #ffffff !important;
+
+  }
+
+
+  #archenova-intelligence-reports
+  .an-reports__roadmap-step:hover {
+
+    background-color:
+      rgba(0, 0, 0, 0.015) !important;
+
+  }
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__back-link:hover {
+
+  background:
+    rgba(0, 0, 0, 0.055) !important;
+
+  color: #ffffff !important;
+
+}
+
+
+#archenova-intelligence-reports
+.an-reports__explore:hover {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   END OF ABSOLUTE BLACK / PURE WHITE
+
+   ARCHENOVA INTELLIGENCE REPORTS
+
+   Existing Structure Preserved.
+   Existing Motion Preserved.
+   Existing Functionality Preserved.
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA IMMERSIVE NAVIGATION
+
+   ABSOLUTE BLACK / PURE WHITE
+
+   Pure Black Environment
+   Pure White Typography
+   Transparent Black Architecture
+
+   Existing Architecture Preserved.
+
+   Independent by Design.
+========================================================== */
+
+
+/* ==========================================================
+   01 — PURE BLACK FLOATING TRIGGER
+========================================================== */
+
+.an-menu .an-menu__trigger {
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0, 0, 0, 0.20),
+      rgba(0, 0, 0, 0.30)
+    ) !important;
+
+  color: #ffffff !important;
+
+}
+
+
+.an-menu .an-menu__trigger-lines i {
+
+  background: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   02 — ABSOLUTE BLACK PORTAL FOUNDATION
+========================================================== */
+
+body > .an-menu.an-menu--portal {
+
+  color: #ffffff !important;
+
+  color-scheme: dark;
+
+}
+
+
+.an-menu--portal .an-menu__backdrop {
+
+  background: rgba(0, 0, 0, 0.72) !important;
+
+}
+
+
+.an-menu--portal .an-menu__panel {
+
+  background: #000000 !important;
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   03 — ABSOLUTE BLACK COSMIC ENVIRONMENT
+========================================================== */
+
+.an-menu--portal .an-menu__cosmos,
+
+.an-menu--portal .an-menu__deep-space {
+
+  background: #000000 !important;
+
+}
+
+
+/* ==========================================================
+   04 — REMOVE CHARCOAL ATMOSPHERE
+
+   Preserve existing geometry and motion.
+   Remove gray background illumination.
+========================================================== */
+
+.an-menu--portal .an-menu__nebula--primary {
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(0, 0, 0, 0.09),
+      rgba(0, 0, 0, 0.04) 35%,
+      transparent 70%
+    ) !important;
+
+}
+
+
+.an-menu--portal .an-menu__nebula--secondary {
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(0, 0, 0, 0.08),
+      transparent 70%
+    ) !important;
+
+}
+
+
+.an-menu--portal .an-menu__galactic-plane {
+
+  background:
+    radial-gradient(
+      ellipse,
+      rgba(0, 0, 0, 0.055),
+      rgba(0, 0, 0, 0.035) 35%,
+      transparent 72%
+    ) !important;
+
+}
+
+
+/* ==========================================================
+   05 — TRANSPARENT SPATIAL ARCHITECTURE
+========================================================== */
+
+.an-menu--portal .an-menu__overlay,
+
+.an-menu--portal .an-menu__top,
+
+.an-menu--portal .an-menu__scroll,
+
+.an-menu--portal .an-menu__content,
+
+.an-menu--portal .an-menu__intro,
+
+.an-menu--portal .an-menu__context,
+
+.an-menu--portal .an-menu__nav,
+
+.an-menu--portal .an-menu__signature {
+
+  background: transparent !important;
+
+}
+
+
+/* ==========================================================
+   06 — PURE WHITE HEADER
+========================================================== */
+
+.an-menu--portal .an-menu__brand,
+
+.an-menu--portal .an-menu__brand > span,
+
+.an-menu--portal .an-menu__brand > small {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   07 — PURE BLACK CLOSE CONTROL
+========================================================== */
+
+.an-menu--portal .an-menu__close {
+
+  background: transparent !important;
+
+  color: #ffffff !important;
+
+}
+
+
+.an-menu--portal .an-menu__close-label {
+
+  color: #ffffff !important;
+
+}
+
+
+.an-menu--portal .an-menu__close-icon {
+
+  background: rgba(0, 0, 0, 0.025) !important;
+
+}
+
+
+.an-menu--portal .an-menu__close-icon i {
+
+  background: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   08 — PURE WHITE ARCHITECTURAL TYPOGRAPHY
+========================================================== */
+
+.an-menu--portal .an-menu__eyebrow,
+
+.an-menu--portal .an-menu__title,
+
+.an-menu--portal .an-menu__context {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   09 — PURE BLACK PRIMARY NAVIGATION
+========================================================== */
+
+.an-menu--portal .an-menu__item {
+
+  background: transparent !important;
+
+  color: #ffffff !important;
+
+}
+
+
+.an-menu--portal .an-menu__item-index,
+
+.an-menu--portal .an-menu__item-copy,
+
+.an-menu--portal .an-menu__item-copy strong,
+
+.an-menu--portal .an-menu__item-copy small,
+
+.an-menu--portal .an-menu__item-arrow {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   10 — PURE BLACK ACTIVE DESTINATION
+
+   Preserve existing active destination indicator.
+========================================================== */
+
+.an-menu--portal .an-menu__item.is-active {
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(0, 0, 0, 0.025),
+      transparent
+    ) !important;
+
+}
+
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-copy strong,
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-index,
+
+.an-menu--portal
+.an-menu__item.is-active
+.an-menu__item-arrow {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   11 — PURE BLACK PUBLIC SIGNAL
+========================================================== */
+
+.an-menu--portal .an-menu__external a {
+
+  background: rgba(0, 0, 0, 0.018) !important;
+
+  color: #ffffff !important;
+
+}
+
+
+.an-menu--portal .an-menu__external-copy,
+
+.an-menu--portal .an-menu__external small,
+
+.an-menu--portal .an-menu__external strong,
+
+.an-menu--portal .an-menu__external-arrow {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   12 — PURE WHITE CIVILIZATIONAL SIGNATURE
+========================================================== */
+
+.an-menu--portal .an-menu__signature-brand,
+
+.an-menu--portal .an-menu__signature-title,
+
+.an-menu--portal .an-menu__signature-description,
+
+.an-menu--portal .an-menu__foot {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   13 — PURE WHITE SEMANTIC TYPOGRAPHY
+
+   Additional protection against global
+   typography color inheritance.
+
+   Preserve SVG colors and visual geometry.
+========================================================== */
+
+.an-menu--portal
+:is(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  strong,
+  small,
+  em,
+  a,
+  button,
+  label,
+  time,
+  li,
+  blockquote,
+  figcaption
+) {
+
+  color: #ffffff !important;
+
+}
+
+
+/* ==========================================================
+   14 — PURE BLACK DESKTOP INTERACTION
+
+   Preserve existing transforms,
+   border transitions and motion.
+========================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .an-menu .an-menu__trigger:hover {
+
+    background:
+      rgba(0, 0, 0, 0.40) !important;
+
+    color: #ffffff !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__close:hover
+  .an-menu__close-icon {
+
+    background:
+      rgba(0, 0, 0, 0.05) !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover {
+
+    background:
+      linear-gradient(
+        90deg,
+        transparent,
+        rgba(0, 0, 0, 0.035),
+        transparent
+      ) !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__item:hover
+  .an-menu__item-copy strong,
+
+  .an-menu--portal .an-menu__item:hover
+  .an-menu__item-arrow {
+
+    color: #ffffff !important;
+
+  }
+
+
+  .an-menu--portal .an-menu__external a:hover {
+
+    background:
+      rgba(0, 0, 0, 0.045) !important;
+
+    color: #ffffff !important;
+
+  }
+
+}
+
+
+/* ==========================================================
+   END OF ABSOLUTE BLACK / PURE WHITE
+
+   ARCHENOVA IMMERSIVE NAVIGATION
+
+   Existing Structure Preserved.
+   Existing Motion Preserved.
+   Existing Functionality Preserved.
+
+   Independent by Design.
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
