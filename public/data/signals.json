@@ -1,7 +1,62 @@
 {
   "ok": true,
-  "updated": "2026-12-04T02:31:00.690Z",
+  "updated": "2026-12-04T03:29:07.949Z",
   "items": [
+    {
+      "id": "civilization-engineering-sustainable-change-in-teaching-takes-more-than-dedicated-individuals",
+      "title": "Sustainable change in teaching takes more than dedicated individuals",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "originalUrl": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "url": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "category": "Civilization Engineering",
+      "summary": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational i…",
+      "observation": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational i…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Sustainable change in teaching takes more than dedicated individuals should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "AI"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-04T02:40:01.000Z",
+      "updatedAt": "2026-12-04T03:29:07.907Z",
+      "ts": 1796352001000
+    },
     {
       "id": "adaptive-capacity-climate-can-flip-the-link-between-plant-traits-and-growing-season-timing",
       "title": "Climate can flip the link between plant traits and growing season timing",
@@ -57,7 +112,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-04T02:00:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.647Z",
+      "updatedAt": "2026-12-04T03:29:07.907Z",
       "ts": 1796349601000
     },
     {
@@ -112,7 +167,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-04T01:00:04.000Z",
-      "updatedAt": "2026-12-04T02:31:00.648Z",
+      "updatedAt": "2026-12-04T03:29:07.908Z",
       "ts": 1796346004000
     },
     {
@@ -170,7 +225,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-04T00:40:04.000Z",
-      "updatedAt": "2026-12-04T02:31:00.648Z",
+      "updatedAt": "2026-12-04T03:29:07.908Z",
       "ts": 1796344804000
     },
     {
@@ -225,7 +280,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-04T00:20:04.000Z",
-      "updatedAt": "2026-12-04T02:31:00.649Z",
+      "updatedAt": "2026-12-04T03:29:07.910Z",
       "ts": 1796343604000
     },
     {
@@ -281,7 +336,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-04T00:00:06.000Z",
-      "updatedAt": "2026-12-04T02:31:00.650Z",
+      "updatedAt": "2026-12-04T03:29:07.910Z",
       "ts": 1796342406000
     },
     {
@@ -339,7 +394,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-04T00:00:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.651Z",
+      "updatedAt": "2026-12-04T03:29:07.911Z",
       "ts": 1796342401000
     },
     {
@@ -397,7 +452,7 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-03T23:53:06.000Z",
-      "updatedAt": "2026-12-04T02:31:00.651Z",
+      "updatedAt": "2026-12-04T03:29:07.911Z",
       "ts": 1796341986000
     },
     {
@@ -452,7 +507,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T23:50:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.651Z",
+      "updatedAt": "2026-12-04T03:29:07.911Z",
       "ts": 1796341801000
     },
     {
@@ -514,7 +569,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T23:41:53.000Z",
-      "updatedAt": "2026-12-04T02:31:00.652Z",
+      "updatedAt": "2026-12-04T03:29:07.912Z",
       "ts": 1796341313000
     },
     {
@@ -572,7 +627,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T23:40:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.652Z",
+      "updatedAt": "2026-12-04T03:29:07.912Z",
       "ts": 1796341201000
     },
     {
@@ -630,7 +685,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T23:30:06.000Z",
-      "updatedAt": "2026-12-04T02:31:00.653Z",
+      "updatedAt": "2026-12-04T03:29:07.912Z",
       "ts": 1796340606000
     },
     {
@@ -685,7 +740,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T23:20:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.653Z",
+      "updatedAt": "2026-12-04T03:29:07.913Z",
       "ts": 1796340001000
     },
     {
@@ -743,7 +798,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T23:10:02.000Z",
-      "updatedAt": "2026-12-04T02:31:00.654Z",
+      "updatedAt": "2026-12-04T03:29:07.913Z",
       "ts": 1796339402000
     },
     {
@@ -804,7 +859,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T23:00:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.654Z",
+      "updatedAt": "2026-12-04T03:29:07.913Z",
       "ts": 1796338801000
     },
     {
@@ -859,7 +914,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T22:50:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.654Z",
+      "updatedAt": "2026-12-04T03:29:07.914Z",
       "ts": 1796338201000
     },
     {
@@ -914,7 +969,7 @@
         "overall": 6.7
       },
       "publishedAt": "2026-12-03T22:40:06.000Z",
-      "updatedAt": "2026-12-04T02:31:00.655Z",
+      "updatedAt": "2026-12-04T03:29:07.915Z",
       "ts": 1796337606000
     },
     {
@@ -974,7 +1029,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T22:20:11.000Z",
-      "updatedAt": "2026-12-04T02:31:00.655Z",
+      "updatedAt": "2026-12-04T03:29:07.915Z",
       "ts": 1796336411000
     },
     {
@@ -1034,7 +1089,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-03T22:20:08.000Z",
-      "updatedAt": "2026-12-04T02:31:00.655Z",
+      "updatedAt": "2026-12-04T03:29:07.915Z",
       "ts": 1796336408000
     },
     {
@@ -1089,7 +1144,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T22:20:06.000Z",
-      "updatedAt": "2026-12-04T02:31:00.656Z",
+      "updatedAt": "2026-12-04T03:29:07.915Z",
       "ts": 1796336406000
     },
     {
@@ -1148,7 +1203,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-03T22:10:01.000Z",
-      "updatedAt": "2026-12-04T02:31:00.656Z",
+      "updatedAt": "2026-12-04T03:29:07.916Z",
       "ts": 1796335801000
     },
     {
@@ -1203,63 +1258,8 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T22:00:07.000Z",
-      "updatedAt": "2026-12-04T02:31:00.656Z",
+      "updatedAt": "2026-12-04T03:29:07.916Z",
       "ts": 1796335207000
-    },
-    {
-      "id": "capability-expansion-element-mixing-stabilizes-new-kagome-metals-and-lets-scientists-tune-their-magne",
-      "title": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "originalUrl": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "url": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "category": "Capability Expansion",
-      "summary": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) have discovered a chemical strategy that could expand the search for new materials by making previously inaccessible structures possible…",
-      "observation": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) have discovered a chemical strategy that could expand the search for new materials by making previously inaccessible structures possible…",
-      "implication": "This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "implications": [
-        "May influence the transition from capability expansion knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism should not be interpreted only as a news item. From the ArcheNova perspective, it is a Capability Expansion signal: This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 74,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Capability Expansion",
-      "relatedTopics": [
-        "Energy Systems"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 5.9,
-        "capabilityExpansion": 7.9,
-        "infrastructureImpact": 6.3,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 5.5,
-        "civilizationImpact": 5.8,
-        "overall": 6.2
-      },
-      "publishedAt": "2026-12-03T21:40:09.000Z",
-      "updatedAt": "2026-12-04T02:31:00.657Z",
-      "ts": 1796334009000
     },
     {
       "id": "reality-discovery-nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
@@ -1316,7 +1316,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T21:14:28.000Z",
-      "updatedAt": "2026-12-04T02:31:00.657Z",
+      "updatedAt": "2026-12-04T03:29:07.917Z",
       "ts": 1796332468000
     },
     {
@@ -1371,7 +1371,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T19:53:57.000Z",
-      "updatedAt": "2026-12-04T02:31:00.658Z",
+      "updatedAt": "2026-12-04T03:29:07.917Z",
       "ts": 1796327637000
     },
     {
@@ -1427,7 +1427,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T19:52:33.000Z",
-      "updatedAt": "2026-12-04T02:31:00.658Z",
+      "updatedAt": "2026-12-04T03:29:07.918Z",
       "ts": 1796327553000
     },
     {
@@ -1488,7 +1488,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T19:38:50.000Z",
-      "updatedAt": "2026-12-04T02:31:00.659Z",
+      "updatedAt": "2026-12-04T03:29:07.918Z",
       "ts": 1796326730000
     },
     {
@@ -1543,7 +1543,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T19:27:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.659Z",
+      "updatedAt": "2026-12-04T03:29:07.918Z",
       "ts": 1796326020000
     },
     {
@@ -1598,7 +1598,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T19:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.659Z",
+      "updatedAt": "2026-12-04T03:29:07.919Z",
       "ts": 1796324400000
     },
     {
@@ -1653,7 +1653,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T18:31:43.000Z",
-      "updatedAt": "2026-12-04T02:31:00.660Z",
+      "updatedAt": "2026-12-04T03:29:07.919Z",
       "ts": 1796322703000
     },
     {
@@ -1711,7 +1711,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T18:19:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.660Z",
+      "updatedAt": "2026-12-04T03:29:07.919Z",
       "ts": 1796321940000
     },
     {
@@ -1769,7 +1769,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T18:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.661Z",
+      "updatedAt": "2026-12-04T03:29:07.920Z",
       "ts": 1796320800000
     },
     {
@@ -1824,7 +1824,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T17:43:50.000Z",
-      "updatedAt": "2026-12-04T02:31:00.661Z",
+      "updatedAt": "2026-12-04T03:29:07.920Z",
       "ts": 1796319830000
     },
     {
@@ -1879,7 +1879,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.662Z",
+      "updatedAt": "2026-12-04T03:29:07.921Z",
       "ts": 1796317200000
     },
     {
@@ -1937,7 +1937,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T16:44:38.000Z",
-      "updatedAt": "2026-12-04T02:31:00.662Z",
+      "updatedAt": "2026-12-04T03:29:07.921Z",
       "ts": 1796316278000
     },
     {
@@ -2000,7 +2000,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T16:25:47.000Z",
-      "updatedAt": "2026-12-04T02:31:00.662Z",
+      "updatedAt": "2026-12-04T03:29:07.922Z",
       "ts": 1796315147000
     },
     {
@@ -2057,7 +2057,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T16:00:33.000Z",
-      "updatedAt": "2026-12-04T02:31:00.663Z",
+      "updatedAt": "2026-12-04T03:29:07.922Z",
       "ts": 1796313633000
     },
     {
@@ -2112,7 +2112,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T16:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.663Z",
+      "updatedAt": "2026-12-04T03:29:07.922Z",
       "ts": 1796313600000
     },
     {
@@ -2170,7 +2170,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T15:40:36.000Z",
-      "updatedAt": "2026-12-04T02:31:00.663Z",
+      "updatedAt": "2026-12-04T03:29:07.923Z",
       "ts": 1796312436000
     },
     {
@@ -2225,7 +2225,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T15:37:17.000Z",
-      "updatedAt": "2026-12-04T02:31:00.664Z",
+      "updatedAt": "2026-12-04T03:29:07.923Z",
       "ts": 1796312237000
     },
     {
@@ -2280,7 +2280,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T15:35:51.000Z",
-      "updatedAt": "2026-12-04T02:31:00.664Z",
+      "updatedAt": "2026-12-04T03:29:07.923Z",
       "ts": 1796312151000
     },
     {
@@ -2336,7 +2336,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T14:19:30.000Z",
-      "updatedAt": "2026-12-04T02:31:00.665Z",
+      "updatedAt": "2026-12-04T03:29:07.924Z",
       "ts": 1796307570000
     },
     {
@@ -2394,7 +2394,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T14:02:49.000Z",
-      "updatedAt": "2026-12-04T02:31:00.665Z",
+      "updatedAt": "2026-12-04T03:29:07.924Z",
       "ts": 1796306569000
     },
     {
@@ -2449,7 +2449,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.665Z",
+      "updatedAt": "2026-12-04T03:29:07.925Z",
       "ts": 1796306400000
     },
     {
@@ -2504,7 +2504,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.666Z",
+      "updatedAt": "2026-12-04T03:29:07.925Z",
       "ts": 1796306400000
     },
     {
@@ -2560,7 +2560,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.666Z",
+      "updatedAt": "2026-12-04T03:29:07.925Z",
       "ts": 1796306400000
     },
     {
@@ -2615,7 +2615,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.667Z",
+      "updatedAt": "2026-12-04T03:29:07.926Z",
       "ts": 1796306400000
     },
     {
@@ -2670,7 +2670,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T13:15:43.000Z",
-      "updatedAt": "2026-12-04T02:31:00.667Z",
+      "updatedAt": "2026-12-04T03:29:07.926Z",
       "ts": 1796303743000
     },
     {
@@ -2728,7 +2728,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T13:10:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.668Z",
+      "updatedAt": "2026-12-04T03:29:07.927Z",
       "ts": 1796303400000
     },
     {
@@ -2784,7 +2784,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T13:05:02.000Z",
-      "updatedAt": "2026-12-04T02:31:00.668Z",
+      "updatedAt": "2026-12-04T03:29:07.927Z",
       "ts": 1796303102000
     },
     {
@@ -2839,7 +2839,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.668Z",
+      "updatedAt": "2026-12-04T03:29:07.927Z",
       "ts": 1796299200000
     },
     {
@@ -2895,7 +2895,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.669Z",
+      "updatedAt": "2026-12-04T03:29:07.928Z",
       "ts": 1796299200000
     },
     {
@@ -2950,7 +2950,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.669Z",
+      "updatedAt": "2026-12-04T03:29:07.928Z",
       "ts": 1796299200000
     },
     {
@@ -3008,7 +3008,7 @@
         "overall": 6
       },
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.669Z",
+      "updatedAt": "2026-12-04T03:29:07.928Z",
       "ts": 1796299200000
     },
     {
@@ -3066,7 +3066,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T12:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.670Z",
+      "updatedAt": "2026-12-04T03:29:07.929Z",
       "ts": 1796299200000
     },
     {
@@ -3122,7 +3122,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T11:55:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.670Z",
+      "updatedAt": "2026-12-04T03:29:07.929Z",
       "ts": 1796298900000
     },
     {
@@ -3177,7 +3177,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T11:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.670Z",
+      "updatedAt": "2026-12-04T03:29:07.929Z",
       "ts": 1796297400000
     },
     {
@@ -3232,7 +3232,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.671Z",
+      "updatedAt": "2026-12-04T03:29:07.930Z",
       "ts": 1796292000000
     },
     {
@@ -3287,7 +3287,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.671Z",
+      "updatedAt": "2026-12-04T03:29:07.930Z",
       "ts": 1796292000000
     },
     {
@@ -3342,7 +3342,7 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.672Z",
+      "updatedAt": "2026-12-04T03:29:07.931Z",
       "ts": 1796292000000
     },
     {
@@ -3397,7 +3397,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.672Z",
+      "updatedAt": "2026-12-04T03:29:07.931Z",
       "ts": 1796292000000
     },
     {
@@ -3457,7 +3457,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.673Z",
+      "updatedAt": "2026-12-04T03:29:07.932Z",
       "ts": 1796292000000
     },
     {
@@ -3512,7 +3512,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.673Z",
+      "updatedAt": "2026-12-04T03:29:07.932Z",
       "ts": 1796292000000
     },
     {
@@ -3573,7 +3573,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.674Z",
+      "updatedAt": "2026-12-04T03:29:07.932Z",
       "ts": 1796292000000
     },
     {
@@ -3628,7 +3628,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.674Z",
+      "updatedAt": "2026-12-04T03:29:07.933Z",
       "ts": 1796292000000
     },
     {
@@ -3683,7 +3683,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.674Z",
+      "updatedAt": "2026-12-04T03:29:07.933Z",
       "ts": 1796292000000
     },
     {
@@ -3742,7 +3742,7 @@
         "overall": 6
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.675Z",
+      "updatedAt": "2026-12-04T03:29:07.934Z",
       "ts": 1796292000000
     },
     {
@@ -3797,7 +3797,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T10:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.675Z",
+      "updatedAt": "2026-12-04T03:29:07.934Z",
       "ts": 1796292000000
     },
     {
@@ -3856,7 +3856,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.676Z",
+      "updatedAt": "2026-12-04T03:29:07.935Z",
       "ts": 1796290200000
     },
     {
@@ -3911,7 +3911,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.676Z",
+      "updatedAt": "2026-12-04T03:29:07.935Z",
       "ts": 1796290200000
     },
     {
@@ -3968,7 +3968,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.676Z",
+      "updatedAt": "2026-12-04T03:29:07.935Z",
       "ts": 1796290200000
     },
     {
@@ -4023,7 +4023,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.677Z",
+      "updatedAt": "2026-12-04T03:29:07.936Z",
       "ts": 1796290200000
     },
     {
@@ -4078,7 +4078,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.677Z",
+      "updatedAt": "2026-12-04T03:29:07.936Z",
       "ts": 1796290200000
     },
     {
@@ -4133,7 +4133,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T09:30:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.678Z",
+      "updatedAt": "2026-12-04T03:29:07.937Z",
       "ts": 1796290200000
     },
     {
@@ -4188,7 +4188,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T08:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.678Z",
+      "updatedAt": "2026-12-04T03:29:07.937Z",
       "ts": 1796284800000
     },
     {
@@ -4243,7 +4243,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T07:56:43.000Z",
-      "updatedAt": "2026-12-04T02:31:00.679Z",
+      "updatedAt": "2026-12-04T03:29:07.938Z",
       "ts": 1796284603000
     },
     {
@@ -4298,7 +4298,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T07:12:31.000Z",
-      "updatedAt": "2026-12-04T02:31:00.679Z",
+      "updatedAt": "2026-12-04T03:29:07.938Z",
       "ts": 1796281951000
     },
     {
@@ -4353,7 +4353,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:55:18.000Z",
-      "updatedAt": "2026-12-04T02:31:00.680Z",
+      "updatedAt": "2026-12-04T03:29:07.938Z",
       "ts": 1796277318000
     },
     {
@@ -4408,7 +4408,7 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-03T05:05:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.680Z",
+      "updatedAt": "2026-12-04T03:29:07.939Z",
       "ts": 1796274300000
     },
     {
@@ -4466,7 +4466,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:01:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.680Z",
+      "updatedAt": "2026-12-04T03:29:07.939Z",
       "ts": 1796274060000
     },
     {
@@ -4525,7 +4525,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.681Z",
+      "updatedAt": "2026-12-04T03:29:07.940Z",
       "ts": 1796274000000
     },
     {
@@ -4580,7 +4580,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.681Z",
+      "updatedAt": "2026-12-04T03:29:07.940Z",
       "ts": 1796274000000
     },
     {
@@ -4639,7 +4639,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.682Z",
+      "updatedAt": "2026-12-04T03:29:07.941Z",
       "ts": 1796274000000
     },
     {
@@ -4694,7 +4694,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.682Z",
+      "updatedAt": "2026-12-04T03:29:07.941Z",
       "ts": 1796274000000
     },
     {
@@ -4749,7 +4749,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.683Z",
+      "updatedAt": "2026-12-04T03:29:07.942Z",
       "ts": 1796274000000
     },
     {
@@ -4809,7 +4809,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.683Z",
+      "updatedAt": "2026-12-04T03:29:07.942Z",
       "ts": 1796274000000
     },
     {
@@ -4864,7 +4864,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.683Z",
+      "updatedAt": "2026-12-04T03:29:07.943Z",
       "ts": 1796274000000
     },
     {
@@ -4919,7 +4919,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.684Z",
+      "updatedAt": "2026-12-04T03:29:07.943Z",
       "ts": 1796274000000
     },
     {
@@ -4974,7 +4974,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.684Z",
+      "updatedAt": "2026-12-04T03:29:07.944Z",
       "ts": 1796274000000
     },
     {
@@ -5030,7 +5030,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.685Z",
+      "updatedAt": "2026-12-04T03:29:07.944Z",
       "ts": 1796274000000
     },
     {
@@ -5089,7 +5089,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.686Z",
+      "updatedAt": "2026-12-04T03:29:07.944Z",
       "ts": 1796274000000
     },
     {
@@ -5147,7 +5147,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.686Z",
+      "updatedAt": "2026-12-04T03:29:07.945Z",
       "ts": 1796274000000
     },
     {
@@ -5209,7 +5209,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.686Z",
+      "updatedAt": "2026-12-04T03:29:07.945Z",
       "ts": 1796274000000
     },
     {
@@ -5270,7 +5270,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.687Z",
+      "updatedAt": "2026-12-04T03:29:07.945Z",
       "ts": 1796274000000
     },
     {
@@ -5325,7 +5325,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.687Z",
+      "updatedAt": "2026-12-04T03:29:07.946Z",
       "ts": 1796274000000
     },
     {
@@ -5385,7 +5385,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.687Z",
+      "updatedAt": "2026-12-04T03:29:07.946Z",
       "ts": 1796274000000
     },
     {
@@ -5440,7 +5440,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.688Z",
+      "updatedAt": "2026-12-04T03:29:07.947Z",
       "ts": 1796274000000
     },
     {
@@ -5498,7 +5498,7 @@
         "overall": 6.8
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.688Z",
+      "updatedAt": "2026-12-04T03:29:07.947Z",
       "ts": 1796274000000
     },
     {
@@ -5557,7 +5557,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.689Z",
+      "updatedAt": "2026-12-04T03:29:07.948Z",
       "ts": 1796274000000
     },
     {
@@ -5615,7 +5615,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.689Z",
+      "updatedAt": "2026-12-04T03:29:07.948Z",
       "ts": 1796274000000
     },
     {
@@ -5674,7 +5674,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-03T05:00:00.000Z",
-      "updatedAt": "2026-12-04T02:31:00.690Z",
+      "updatedAt": "2026-12-04T03:29:07.948Z",
       "ts": 1796274000000
     }
   ]

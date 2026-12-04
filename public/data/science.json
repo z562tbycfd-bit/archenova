@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-04T02:30:54.164Z",
+  "updated": "2026-12-04T03:28:59.351Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Sustainable change in teaching takes more than dedicated individuals",
+      "url": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "summary": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational i…",
+      "ts": 1796352001000,
+      "publishedAt": "2026-12-04T02:40:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Climate can flip the link between plant traits and growing season timing",
@@ -791,14 +799,6 @@
       "title": "The shape and stability of fluid interfaces in two-phase porous-media flow",
       "url": "https://arxiv.org/abs/2612.03611",
       "summary": "arXiv:2612.03611v1 Announce Type: new Abstract: In two-phase porous-media flow, the ability of one fluid to displace the other depends crucially on the shape of their shared interface. In spite of this, the shape is esse…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
-      "url": "https://arxiv.org/abs/2612.03616",
-      "summary": "arXiv:2612.03616v1 Announce Type: new Abstract: Intermittency in magnetohydrodynamic (MHD) turbulence plays a key role in plasma heating, energy dissipation, and particle acceleration. Despite extensive studies in the in…",
       "ts": 1796274000000,
       "publishedAt": "2026-12-03T05:00:00.000Z"
     }

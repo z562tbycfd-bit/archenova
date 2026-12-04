@@ -1,5 +1,13 @@
 "use client";
 
+import {
+  useCallback,
+  useState,
+  type ReactNode,
+} from "react";
+
+import { flushSync } from "react-dom";
+
 import HomeSectionPager from "../components/HomeSectionPager";
 import MobileHomeScrollReset from "../components/MobileHomeScrollReset";
 
@@ -17,6 +25,15 @@ import OryvanthCivilizationPortal from "../components/home/OryvanthCivilizationP
 import ArcheNovaInquiryFrame from "../components/home/ArcheNovaInquiryFrame";
 import ArcheNovaCivilizationOSFrame from "../components/home/ArcheNovaCivilizationOSFrame";
 
+import HomeCollapsibleSection, {
+  HOME_SECTIONS,
+  getHomeContentId,
+  getHomeToggleId,
+  resolveHomeSectionId,
+  type HomeSectionId,
+  type ArchitectureMemberId,
+} from "../components/home/HomeCollapsibleSection";
+
 import Observatory from "../components/observatory/Observatory";
 
 import {
@@ -28,77 +45,43 @@ import GenesisEntrance from "../components/genesis/GenesisEntrance";
 /* ==========================================================
    ARCHENOVA / HOME
 
-   INDEPENDENT CIVILIZATIONAL ENVIRONMENT
+   OBSIDIAN CIVILIZATION GALLERY
    2026
 
-   HOME ARCHITECTURE
+   SIX CIVILIZATION ENVIRONMENTS
 
-   00 / ORYVANTH CIVILIZATION
+   01 / ORYVANTH CIVILIZATION
+   02 / ARCHENOVA INQUIRY
+   03 / ARCHENOVA OBSERVATORY
+   04 / ARCHENOVA GENESIS
 
-   01 / ARCHENOVA INQUIRY
-        └─ ArcheNovaInquiryFrame
-           ├─ Today's Inquiry
-           └─ Permanent Inquiry
+   05 / THE ARCHITECTURE OF CIVILIZATION
 
-   02 / THE ARCHITECTURE OF CIVILIZATION
+        Civilization Continuity
+        Work Models
+        Civilization Space
+        ArcheNova Valley
 
-   03 / CIVILIZATION CONTINUITY
-   04 / WORK MODELS
-   05 / CIVILIZATION SPACE
-   06 / ARCHENOVA VALLEY
-   07 / CIVILIZATION OS
+   06 / CIVILIZATION OS
 
-   HOME FOOTER
+   DESIGN PRINCIPLES
 
-   INDEPENDENT CIVILIZATIONAL VISION
-
-   /civilizational-vision/
-
-   Accessible through the global Menu.
-
-   └─ ArcheNovaSpaceFrame
-      ├─ Civilization Synthesis
-      ├─ Civilizational Relations
-      └─ The ArcheNova World
-
-   DESIGN RULES
-
-   - Preserve existing HOME glass design.
-   - Preserve existing HOME section order.
-   - Preserve existing HOME navigation behavior.
-   - Preserve HomeSectionPager.
-   - Preserve MobileHomeScrollReset.
-   - Preserve Oryvanth Civilization.
-   - Preserve ArcheNova Inquiry.
-   - Preserve the Architecture of Civilization.
-   - Preserve all existing civilization portals.
-   - Preserve the Civilization Operating System.
-   - Preserve the existing HOME footer.
-   - Inquiry remains an independent HOME section.
-   - Inquiry is not nested inside Architecture.
-   - Civilizational Vision is an independent route.
-   - Avoid duplicate HOME section identifiers.
-   - Avoid duplicated civilizational research content.
-
-   Existing global CSS ownership:
-   styles/globals.css
+   - Preserve existing scientific content.
+   - Preserve existing glass architecture.
+   - Preserve existing component state.
+   - Preserve original section identifiers.
+   - Preserve existing navigation.
+   - Preserve the HOME footer.
+   - Preserve the independent vision route.
+   - No decorative symbols.
+   - No management dashboard controls.
+   - No duplicated Architecture entrances.
+   - One visibility state for Architecture.
 
 ========================================================== */
 
-
 /* ==========================================================
-   THE ARCHITECTURE OF CIVILIZATION
-
-   Inquiry remains an independent HOME section.
-
-   Architecture focuses on:
-
-   - Continuity
-   - Work Models
-   - Civilization Space
-   - ArcheNova Valley
-
-   Existing navigation behavior preserved.
+   ARCHITECTURE PERSPECTIVES
 ========================================================== */
 
 const CIVILIZATION_ARCHITECTURE = [
@@ -136,53 +119,163 @@ const CIVILIZATION_ARCHITECTURE = [
   },
 ] as const;
 
+/* ==========================================================
+   HOME VISIBILITY STATE
+========================================================== */
+
+type HomeVisibilityState = Record<
+  HomeSectionId,
+  boolean
+>;
+
+function createVisibilityState(
+  open: boolean,
+): HomeVisibilityState {
+  return Object.fromEntries(
+    HOME_SECTIONS.map((section) => [
+      section.id,
+      open,
+    ]),
+  ) as HomeVisibilityState;
+}
+
+/* ==========================================================
+   GALLERY SECTION
+
+   Preserve the original direct-child
+   glass frame architecture.
+
+   Content remains mounted when hidden.
+
+========================================================== */
+
+type HomeSectionProps = {
+  id: HomeSectionId;
+  chapter?: string;
+  className: string;
+  glassClassName?: string;
+  open: boolean;
+  onToggle: () => void;
+  children: ReactNode;
+};
+
+function HomeSection({
+  id,
+  chapter,
+  className,
+  glassClassName = "",
+  open,
+  onToggle,
+  children,
+}: HomeSectionProps) {
+  return (
+    <section
+      id={id}
+      data-home-section
+      data-home-chapter={chapter}
+      data-home-collapsible="true"
+      data-home-open={String(open)}
+      className={className}
+      aria-labelledby={getHomeToggleId(id)}
+    >
+      <HomeCollapsibleSection
+        id={id}
+        open={open}
+        onToggle={onToggle}
+      />
+
+      <div
+        id={getHomeContentId(id)}
+        hidden={!open}
+        className={[
+          "an-home-2026__glass",
+          glassClassName,
+        ]
+          .filter(Boolean)
+          .join(" ")}
+      >
+        {children}
+      </div>
+    </section>
+  );
+}
+
+/* ==========================================================
+   ARCHITECTURE MEMBER
+
+   No independent collapse control.
+
+   All four members are governed by
+   the Architecture visibility state.
+
+   Existing section identity and
+   direct-child glass structure preserved.
+
+========================================================== */
+
+type ArchitectureMemberProps = {
+  id: ArchitectureMemberId;
+  label: string;
+  className: string;
+  open: boolean;
+  children: ReactNode;
+};
+
+function ArchitectureMember({
+  id,
+  label,
+  className,
+  open,
+  children,
+}: ArchitectureMemberProps) {
+  return (
+    <section
+      id={id}
+      data-home-section
+      data-home-architecture-member="true"
+      data-home-open={String(open)}
+      className={className}
+      aria-label={label}
+      hidden={!open}
+    >
+      <div className="an-home-2026__glass">
+        {children}
+      </div>
+    </section>
+  );
+}
 
 /* ==========================================================
    ARCHITECTURE ENTRANCE
 
-   Independent from ArcheNova Inquiry.
-
-   Preserves:
-
-   - Existing CSS classes
-   - Existing black glass design
-   - Existing navigation interaction
-   - Existing HOME section identity
-   - Existing responsive behavior
-   - Existing reduced-motion support
+   One gallery entrance.
+   Four interconnected perspectives.
 
 ========================================================== */
 
-function CivilizationArchitectureEntrance() {
-  const navigate = (target: string) => {
-    const element = document.getElementById(target);
+type ArchitectureEntranceProps = {
+  open: boolean;
+  onToggle: () => void;
+  onNavigate: (id: string) => boolean;
+};
 
-    if (!element) return;
-
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
-
-    element.scrollIntoView({
-      behavior: reducedMotion ? "auto" : "smooth",
-      block: "start",
-    });
-  };
-
+function CivilizationArchitectureEntrance({
+  open,
+  onToggle,
+  onNavigate,
+}: ArchitectureEntranceProps) {
   return (
-    <section
-      id="archenova-architecture-of-civilization"
-      data-home-section
-      data-home-chapter="architecture"
-      className="an-home-2026__section an-architecture-home"
-      aria-labelledby="an-architecture-home-title"
-    >
-      <div className="an-home-2026__glass an-architecture-home__glass">
+    <>
+      <HomeSection
+        id="archenova-architecture-of-civilization"
+        chapter="architecture"
+        className="an-home-2026__section an-architecture-home"
+        glassClassName="an-architecture-home__glass"
+        open={open}
+        onToggle={onToggle}
+      >
         <div className="an-architecture-home__layout">
-
-          {/* ==============================================
-              ARCHITECTURE IDENTITY
-          ============================================== */}
+          {/* EXISTING ARCHITECTURE IDENTITY */}
 
           <header className="an-architecture-home__intro">
             <h2 id="an-architecture-home-title">
@@ -207,64 +300,59 @@ function CivilizationArchitectureEntrance() {
             </div>
           </header>
 
-          {/* ==============================================
-              ARCHITECTURE NAVIGATION
-
-              Existing four perspectives.
-              Existing target identifiers.
-          ============================================== */}
+          {/* EXISTING ARCHITECTURE NAVIGATION */}
 
           <nav
             className="an-architecture-home__nav"
             aria-label="Explore the Architecture of Civilization"
           >
-            {CIVILIZATION_ARCHITECTURE.map((item) => (
-              <button
-                key={item.target}
-                type="button"
-                className="an-architecture-home__item"
-                onClick={() => navigate(item.target)}
-                aria-label={`Explore ${item.title}`}
-              >
-                <span className="an-architecture-home__item-number">
-                  {item.number}
-                </span>
-
-                <span className="an-architecture-home__item-content">
-                  <span className="an-architecture-home__item-label">
-                    {item.label}
-                  </span>
-
-                  <span className="an-architecture-home__item-title">
-                    {item.title}
-                  </span>
-
-                  <span className="an-architecture-home__item-description">
-                    {item.description}
-                  </span>
-                </span>
-
-                <span
-                  className="an-architecture-home__item-arrow"
-                  aria-hidden="true"
+            {CIVILIZATION_ARCHITECTURE.map(
+              (item) => (
+                <button
+                  key={item.target}
+                  type="button"
+                  className="an-architecture-home__item"
+                  onClick={() =>
+                    onNavigate(item.target)
+                  }
+                  aria-label={`Explore ${item.title}`}
                 >
-                  ↗
-                </span>
-              </button>
-            ))}
+                  <span className="an-architecture-home__item-number">
+                    {item.number}
+                  </span>
+
+                  <span className="an-architecture-home__item-content">
+                    <span className="an-architecture-home__item-label">
+                      {item.label}
+                    </span>
+
+                    <span className="an-architecture-home__item-title">
+                      {item.title}
+                    </span>
+
+                    <span className="an-architecture-home__item-description">
+                      {item.description}
+                    </span>
+                  </span>
+
+                  <span
+                    className="an-architecture-home__item-arrow"
+                    aria-hidden="true"
+                  >
+                    ↗
+                  </span>
+                </button>
+              ),
+            )}
           </nav>
         </div>
-      </div>
+      </HomeSection>
 
-      {/* ================================================
-          EXISTING ARCHITECTURE LAYOUT COMPATIBILITY
-
-          Preserve original styles without modification.
-      ================================================ */}
+      {/* EXISTING ARCHITECTURE LAYOUT COMPATIBILITY */}
 
       <style jsx global>{`
         main.an-home-2026.home-snap.archenova-twin-home
-        > section#archenova-architecture-of-civilization {
+        > section#archenova-architecture-of-civilization[data-home-open="true"] {
           min-height: 0 !important;
           padding-bottom: clamp(16px, 2.5vw, 36px) !important;
         }
@@ -277,309 +365,317 @@ function CivilizationArchitectureEntrance() {
 
         @media (max-width: 700px) {
           main.an-home-2026.home-snap.archenova-twin-home
-          > section#archenova-architecture-of-civilization {
+          > section#archenova-architecture-of-civilization[data-home-open="true"] {
             padding-bottom: 14px !important;
           }
         }
       `}</style>
-    </section>
+    </>
   );
 }
 
-
 /* ==========================================================
-   ARCHENOVA / HOME PAGE
-
-   FINAL ORDER
-
-   00 — Oryvanth Civilization
-
-   01 — ArcheNova Inquiry
-        └─ ArcheNovaInquiryFrame
-
-   02 — The Architecture of Civilization
-
-   03 — Civilization Continuity
-   04 — Work Models
-   05 — Civilization Space
-   06 — ArcheNova Valley
-
-   07 — Civilization Operating System
-        └─ ArcheNovaCivilizationOSFrame
-
-   HOME Footer
-
-   CIVILIZATIONAL VISION
-
-   Now available independently through:
-
-   Menu → Civilizational Vision
-
-   /civilizational-vision/
-
+   HOME PAGE
 ========================================================== */
 
 export default function HomePage() {
+  /* ========================================================
+     SIX INDEPENDENT VISIBILITY STATES
+  ======================================================== */
+
+  const [visibility, setVisibility] =
+    useState<HomeVisibilityState>(
+      () => createVisibilityState(false),
+    );
+
+  const architectureOpen =
+    visibility[
+      "archenova-architecture-of-civilization"
+    ];
+
+  /* ========================================================
+     INDIVIDUAL VISIBILITY CONTROL
+  ======================================================== */
+
+  const toggleSection = useCallback(
+    (id: HomeSectionId) => {
+      setVisibility((current) => ({
+        ...current,
+        [id]: !current[id],
+      }));
+    },
+    [],
+  );
+
+  /* ========================================================
+     INTEGRATED NAVIGATION
+
+     Architecture member destinations
+     automatically open Architecture.
+
+     Existing IDs and scrolling preserved.
+
+  ======================================================== */
+
+  const navigateToSection = useCallback(
+    (id: string): boolean => {
+      const owner = resolveHomeSectionId(id);
+
+      if (!owner) {
+        return false;
+      }
+
+      const element =
+        document.getElementById(id);
+
+      if (!element) {
+        return false;
+      }
+
+      flushSync(() => {
+        setVisibility((current) =>
+          current[owner]
+            ? current
+            : {
+                ...current,
+                [owner]: true,
+              },
+        );
+      });
+
+      const reducedMotion =
+        window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+
+      element.scrollIntoView({
+        behavior: reducedMotion
+          ? "auto"
+          : "smooth",
+        block: "start",
+      });
+
+      return true;
+    },
+    [],
+  );
+
+  /* ========================================================
+     RENDER
+  ======================================================== */
+
   return (
     <main
-      className="home-snap archenova-twin-home an-home-2026"
       id="home-top"
+      className={[
+        "home-snap",
+        "archenova-twin-home",
+        "an-home-2026",
+        "an-home-collapsible",
+        "an-home-obsidian-gallery",
+      ].join(" ")}
     >
-
-      {/* ==================================================
-          HOME SYSTEMS
-
-          Existing mobile scroll reset.
-          Existing HOME section navigation.
-      ================================================== */}
+      {/* EXISTING HOME SYSTEMS */}
 
       <MobileHomeScrollReset />
 
-      <HomeSectionPager />
-
-
-      {/* ==================================================
-          00 — ORYVANTH CIVILIZATION
-
-          Existing independent civilization portal.
-
-          Preserve original presentation,
-          interactions and navigation.
-      ================================================== */}
-
-      <OryvanthCivilizationPortal />
-
+      <HomeSectionPager
+      />
 
       {/* ==================================================
-          01 — ARCHENOVA INQUIRY
+          GALLERY INTRODUCTION
 
-          Independent HOME section.
-
-          NOT inside ArcheNovaSpaceFrame.
-          NOT inside CivilizationArchitectureEntrance.
-
-          Two inquiry experiences:
-
-          TODAY'S INQUIRY
-          PERMANENT INQUIRY
-
-          Existing HOME glass design preserved.
+          Quiet spatial identity.
+          No dashboard controls.
       ================================================== */}
 
-      <section
+      <header className="an-home-gallery__intro">
+        <div className="an-home-gallery__intro-line" />
+
+        <p className="an-home-gallery__intro-eyebrow">
+          ARCHENOVA
+        </p>
+
+        <h1 className="an-home-gallery__intro-title">
+          Civilization
+          <span>Space.</span>
+        </h1>
+
+        <p className="an-home-gallery__intro-lead">
+          An independent environment for understanding,
+          creating, and architecting civilization.
+        </p>
+
+        <div
+          className="an-home-gallery__intro-signature"
+          aria-hidden="true"
+        >
+          INDEPENDENT BY DESIGN
+        </div>
+      </header>
+
+      {/* ==================================================
+          01 — ORYVANTH CIVILIZATION
+      ================================================== */}
+
+      <OryvanthCivilizationPortal
+      />
+
+      {/* ==================================================
+          02 — ARCHENOVA INQUIRY
+      ================================================== */}
+
+      <HomeSection
         id="archenova-inquiry"
-        data-home-section
-        data-home-chapter="inquiry"
+        chapter="inquiry"
         className="home-page an-home-2026__section archenova-inquiry-page"
-        aria-label="ArcheNova Inquiry"
+        open={
+          visibility["archenova-inquiry"]
+        }
+        onToggle={() =>
+          toggleSection("archenova-inquiry")
+        }
       >
-        <div className="an-home-2026__glass">
-          <ArcheNovaInquiryFrame
-            today={<TodaysInquiryPortal />}
-            permanent={<HumanityResponsibilityPortal />}
+        <ArcheNovaInquiryFrame
+          today={<TodaysInquiryPortal />}
+          permanent={
+            <HumanityResponsibilityPortal />
+          }
+        />
+      </HomeSection>
+
+      {/* ==================================================
+          03 — ARCHENOVA OBSERVATORY
+      ================================================== */}
+
+      <HomeSection
+        id="archenova-observatory"
+        chapter="observatory"
+        className="home-page an-home-2026__section an-observatory"
+        glassClassName="an-observatory-home__glass"
+        open={
+          visibility["archenova-observatory"]
+        }
+        onToggle={() =>
+          toggleSection(
+            "archenova-observatory",
+          )
+        }
+      >
+        <div id="observatory-top">
+          <Observatory
+            records={getPublishedRecords()}
           />
         </div>
-      </section>
+      </HomeSection>
 
-{/* ==================================================
-    ARCHENOVA OBSERVATORY
+      {/* ==================================================
+          04 — ARCHENOVA GENESIS
+      ================================================== */}
 
-    Independent Knowledge Environment.
+      <HomeSection
+        id="archenova-genesis"
+        chapter="genesis"
+        className="home-page an-home-2026__section an-genesis-home"
+        glassClassName="an-genesis-home__glass"
+        open={
+          visibility["archenova-genesis"]
+        }
+        onToggle={() =>
+          toggleSection("archenova-genesis")
+        }
+      >
+        <GenesisEntrance />
+      </HomeSection>
 
-    Observation
-    Discovery
-    Analysis
-    Creation
-    Publication
-    Continuity
+      {/* ==================================================
+          05 — THE ARCHITECTURE OF CIVILIZATION
 
-    Integrated into ArcheNova Space.
-================================================== */}
+          One integrated environment.
 
-<section
-  id="archenova-observatory"
-  data-home-section
-  data-home-chapter="observatory"
-  className="home-page an-home-2026__section an-observatory"
-  aria-label="ArcheNova Observatory"
->
-  <div className="an-home-2026__glass an-observatory-home__glass">
-    <div id="observatory-top">
-      <Observatory
-        records={getPublishedRecords()}
+          All four member sections share
+          the same visibility state.
+      ================================================== */}
+
+      <CivilizationArchitectureEntrance
+        open={architectureOpen}
+        onToggle={() =>
+          toggleSection(
+            "archenova-architecture-of-civilization",
+          )
+        }
+        onNavigate={navigateToSection}
       />
-    </div>
-  </div>
-</section>
 
-{/* ==================================================
-    ARCHENOVA GENESIS
+      {/* ARCHITECTURE / CONTINUITY */}
 
-    Independent Original Creation Environment.
-
-    Principle Discovery
-    Knowledge Synthesis
-    Original Creation
-    Reality Validation
-    Possibility Architecture
-
-    The Origin of New Possibilities.
-
-    Positioned between Observatory
-    and the Architecture of Civilization.
-================================================== */}
-
-<section
-  id="archenova-genesis"
-  data-home-section
-  data-home-chapter="genesis"
-  className="home-page an-home-2026__section an-genesis-home"
-  aria-labelledby="an-genesis-home-title"
->
-  <div className="an-home-2026__glass an-genesis-home__glass">
-
-    <GenesisEntrance />
-
-  </div>
-</section>
-
-
-      {/* ==================================================
-          02 — THE ARCHITECTURE OF CIVILIZATION
-
-          Independent from ArcheNova Inquiry.
-
-          Four connected perspectives:
-
-          CONTINUITY
-          WORK MODELS
-          CIVILIZATION SPACE
-          ARCHENOVA VALLEY
-      ================================================== */}
-
-      <CivilizationArchitectureEntrance />
-
-
-      {/* ==================================================
-          03 — CIVILIZATION CONTINUITY
-
-          Existing continuity portal.
-
-          Preserve original section identity,
-          glass design and functionality.
-      ================================================== */}
-
-      <section
+      <ArchitectureMember
         id="archenova-continuity"
-        data-home-section
+        label="ArcheNova Continuity"
         className="home-page twin-page continuity-home-page an-home-2026__section"
-        aria-label="ArcheNova Continuity"
+        open={architectureOpen}
       >
-        <div className="an-home-2026__glass">
-          <ContinuityHomePortal />
-        </div>
-      </section>
+        <ContinuityHomePortal />
+      </ArchitectureMember>
 
+      {/* ARCHITECTURE / WORK MODELS */}
 
-      {/* ==================================================
-          04 — WORK MODELS
-
-          Existing civilization engineering portal.
-
-          Preserve original section identity,
-          glass design and functionality.
-      ================================================== */}
-
-      <section
+      <ArchitectureMember
         id="work-models"
-        data-home-section
+        label="Work Models"
         className="home-page twin-page work-models-page an-home-2026__section"
-        aria-label="Work Models"
+        open={architectureOpen}
       >
-        <div className="an-home-2026__glass">
-          <WorkModelsPortal />
-        </div>
-      </section>
+        <WorkModelsPortal />
+      </ArchitectureMember>
 
+      {/* ARCHITECTURE / CIVILIZATION SPACE */}
 
-      {/* ==================================================
-          05 — CIVILIZATION SPACE
-
-          Existing civilization systems portal.
-
-          This is distinct from the independent
-          ArcheNova Civilizational Vision page.
-
-          Preserve original section identity,
-          glass design and functionality.
-      ================================================== */}
-
-      <section
+      <ArchitectureMember
         id="civilization-space"
-        data-home-section
+        label="Civilization Space"
         className="home-page twin-page civilization-space-page an-home-2026__section"
-        aria-label="Civilization Space"
+        open={architectureOpen}
       >
-        <div className="an-home-2026__glass">
-          <CivilizationSpacePortal />
-        </div>
-      </section>
+        <CivilizationSpacePortal />
+      </ArchitectureMember>
 
+      {/* ARCHITECTURE / ARCHENOVA VALLEY */}
 
-      {/* ==================================================
-          06 — ARCHENOVA VALLEY
-
-          Existing civilization implementation portal.
-
-          Preserve original section identity,
-          glass design and functionality.
-      ================================================== */}
-
-      <section
+      <ArchitectureMember
         id="archenova-valley"
-        data-home-section
+        label="ArcheNova Valley"
         className="home-page twin-page archenova-valley-page an-home-2026__section"
-        aria-label="ArcheNova Valley"
+        open={architectureOpen}
       >
-        <div className="an-home-2026__glass">
-          <ArcheNovaValleyPortal />
-        </div>
-      </section>
-
+        <ArcheNovaValleyPortal />
+      </ArchitectureMember>
 
       {/* ==================================================
-          07 — ARCHENOVA CIVILIZATION OS
-
-          Independent integrated frame.
-
-          Preserve the existing Oryvanth
-          civilization construction environment.
-
-          Existing component behavior,
-          visual identity and transitions preserved.
+          06 — CIVILIZATION OS
       ================================================== */}
 
-      <section
+      <HomeSection
         id="archenova-civilization-os"
-        data-home-section
-        data-home-chapter="civilization-os"
+        chapter="civilization-os"
         className="home-page an-home-2026__section archenova-civilization-os-page"
-        aria-label="ArcheNova Civilization OS"
+        open={
+          visibility["archenova-civilization-os"]
+        }
+        onToggle={() =>
+          toggleSection(
+            "archenova-civilization-os",
+          )
+        }
       >
-        <div className="an-home-2026__glass">
-          <ArcheNovaCivilizationOSFrame />
-        </div>
-      </section>
-
+        <ArcheNovaCivilizationOSFrame />
+      </HomeSection>
 
       {/* ==================================================
-          HOME FOOTER
-
-          Existing footer preserved.
+          EXISTING HOME FOOTER
       ================================================== */}
 
       <ArcheNovaHomeFooter />
-
     </main>
   );
 }

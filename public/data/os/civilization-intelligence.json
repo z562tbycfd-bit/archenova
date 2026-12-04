@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-04T02:31:00.762Z",
+  "generatedAt": "2026-12-04T03:29:08.020Z",
   "methodology": "deterministic-title-summary-triage",
   "disclaimer": "Classification, research questions and maturity labels are provisional automated triage, not independent scientific verification or measured engineering readiness.",
   "systems": [
@@ -9,14 +9,12 @@
       "evidenceIds": [
         "signal:adaptive-capacity-trace-iron-impurities-make-cobalt-water-splitting-catalysts-more-active-and-stab",
         "signal:capability-expansion-robotic-measurement-system-speeds-up-the-search-for-new-catalysts",
-        "signal:capability-expansion-element-mixing-stabilizes-new-kagome-metals-and-lets-scientists-tune-their-magne",
         "signal:adaptive-capacity-pixels-parcels-managing-new-mexico-s-water-with-landsat",
         "signal:reality-discovery-astronaut-installs-irosa",
         "signal:reality-discovery-nonlocal-energy-transfer-mechanism-in-three-dimensional-quantum-turbulence",
         "signal:civilization-engineering-energy-flow-visualization-a-vertical-sankey-focus-on-sector-coupling-and-service",
         "report:general-trace-iron-impurities-make-cobalt-water-splitting-catalysts-more-active-and-stab",
         "report:ai-robotic-measurement-system-speeds-up-the-search-for-new-catalysts",
-        "report:energy-element-mixing-stabilizes-new-kagome-metals-and-lets-scientists-tune-their-magne",
         "report:general-pixels-parcels-managing-new-mexico-s-water-with-landsat",
         "report:space-astronaut-installs-irosa",
         "report:energy-nonlocal-energy-transfer-mechanism-in-three-dimensional-quantum-turbulence",
@@ -136,10 +134,31 @@
   "counts": {
     "signals": 100,
     "reports": 100,
-    "classified": 76,
+    "classified": 74,
     "needsReview": 200
   },
   "records": [
+    {
+      "id": "signal:civilization-engineering-sustainable-change-in-teaching-takes-more-than-dedicated-individuals",
+      "kind": "signal",
+      "title": "Sustainable change in teaching takes more than dedicated individuals",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "publishedAt": "2026-12-04T02:40:01.000Z",
+      "evidence": {
+        "observation": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational i…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
     {
       "id": "signal:adaptive-capacity-climate-can-flip-the-link-between-plant-traits-and-growing-season-timing",
       "kind": "signal",
@@ -717,40 +736,6 @@
       "warnings": [
         "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-element-mixing-stabilizes-new-kagome-metals-and-lets-scientists-tune-their-magne",
-      "kind": "signal",
-      "title": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "publishedAt": "2026-12-03T21:40:09.000Z",
-      "evidence": {
-        "observation": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) have discovered a chemical strategy that could expand the search for new materials by making previously inaccessible structures possible…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "energy"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -2822,6 +2807,27 @@
       ]
     },
     {
+      "id": "report:ai-sustainable-change-in-teaching-takes-more-than-dedicated-individuals",
+      "kind": "report",
+      "title": "Sustainable change in teaching takes more than dedicated individuals",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
+      "publishedAt": "2026-12-04T02:40:01.000Z",
+      "evidence": {
+        "observation": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational i…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "report:ai-climate-can-flip-the-link-between-plant-traits-and-growing-season-timing",
       "kind": "report",
       "title": "Climate can flip the link between plant traits and growing season timing",
@@ -3398,40 +3404,6 @@
       "warnings": [
         "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-element-mixing-stabilizes-new-kagome-metals-and-lets-scientists-tune-their-magne",
-      "kind": "report",
-      "title": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "publishedAt": "2026-12-03T21:40:09.000Z",
-      "evidence": {
-        "observation": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) have discovered a chemical strategy that could expand the search for new materials by making previously inaccessible structures possible…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "energy"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
