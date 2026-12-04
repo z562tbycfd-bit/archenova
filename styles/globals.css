@@ -101337,6 +101337,506 @@ main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-galler
 
 
 
+/* ==========================================================
+   ARCHENOVA — PURE OBSIDIAN BLACK
+   REPORTS
+   2026
+
+   Pure Black.
+   Quiet Presence.
+   Refined Simplicity.
+
+   Preserve:
+   - Existing typography
+   - Existing glass boundaries
+   - Existing layout
+   - Existing interactions
+========================================================== */
+
+
+/* ==========================================================
+   01 — REPORT PAGE BACKGROUND
+========================================================== */
+
+main#report-top.an-rp {
+  background: #000000 !important;
+  background-image: none !important;
+}
+
+
+/* ==========================================================
+   02 — REPORT HERO & CONTENT PANELS
+========================================================== */
+
+main#report-top.an-rp
+:is(
+  .an-rp-hero,
+  .an-rp-panel
+) {
+  background: #000000 !important;
+  background-image: none !important;
+}
+
+
+/* ==========================================================
+   03 — REPORT DISCLOSURE SURFACE
+========================================================== */
+
+main#report-top.an-rp
+.an-rp-disclosure {
+  background: #000000 !important;
+  background-image: none !important;
+}
+
+
+/* ==========================================================
+   END — REPORTS PURE OBSIDIAN BLACK
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   ARCHENOVA SPACE — HOME
+
+   RELATED RESEARCH
+   PURE OBSIDIAN MONOCHROME
+   2026
+
+   Pure Black.
+   Neutral White.
+   Scientific Clarity.
+
+   Preserve:
+   - Daily research updates
+   - Research relevance scoring
+   - Automatic horizontal carousel
+   - Manual scrolling
+   - Research links
+   - Scientific simulation
+   - Existing geometry
+   - Existing responsive layout
+
+========================================================== */
+
+
+/* ==========================================================
+   01 — MONOCHROME DESIGN FOUNDATION
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research {
+  --an-research-background: #000000;
+
+  --an-research-primary:
+    #ffffff;
+
+  --an-research-secondary:
+    rgba(255, 255, 255, 0.88);
+
+  --an-research-description:
+    rgba(255, 255, 255, 0.70);
+
+  --an-research-metadata:
+    rgba(255, 255, 255, 0.50);
+
+  --an-research-border:
+    rgba(255, 255, 255, 0.055);
+}
+
+
+/* ==========================================================
+   02 — PURE BLACK RESEARCH CARDS
+
+   Remove charcoal gradients and optical reflections.
+   Preserve existing card geometry.
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research
+.ti-research-card {
+  background:
+    var(--an-research-background) !important;
+
+  background-image: none !important;
+
+  border-color:
+    var(--an-research-border) !important;
+
+  box-shadow: none !important;
+
+  color:
+    var(--an-research-primary) !important;
+}
+
+
+/* Remove decorative gradients from card surfaces. */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card::before,
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card::after {
+  background: transparent !important;
+  background-image: none !important;
+
+  box-shadow: none !important;
+
+  border-color: transparent !important;
+}
+
+
+/* ==========================================================
+   03 — CONSISTENT INTERACTION SURFACE
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research
+.ti-research-card:is(
+  :hover,
+  :focus-within,
+  .is-simulation-open
+) {
+  background: #000000 !important;
+  background-image: none !important;
+
+  border-color:
+    var(--an-research-border) !important;
+
+  box-shadow: none !important;
+}
+
+
+/* ==========================================================
+   04 — RELATED RESEARCH HEADER
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research__header-content > span {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research__header-content > h2 {
+  color:
+    var(--an-research-primary) !important;
+
+  text-shadow: none !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research__header-content > p {
+  color:
+    var(--an-research-description) !important;
+}
+
+
+/* ==========================================================
+   05 — RESEARCH INDEX
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__index {
+  color:
+    var(--an-research-metadata) !important;
+
+  text-shadow: none !important;
+}
+
+
+/* ==========================================================
+   06 — SCIENTIFIC SOURCE
+
+   Remove blue accents.
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__source {
+  color:
+    var(--an-research-secondary) !important;
+
+  text-shadow: none !important;
+}
+
+
+/* ==========================================================
+   07 — RESEARCH TITLE & ABSTRACT
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__body > h3 {
+  color:
+    var(--an-research-primary) !important;
+
+  text-shadow: none !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__body > p {
+  color:
+    var(--an-research-description) !important;
+
+  text-shadow: none !important;
+}
+
+
+/* ==========================================================
+   08 — RESEARCH FOOTER
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__footer {
+  background: transparent !important;
+  background-image: none !important;
+
+  border-color:
+    var(--an-research-border) !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__footer > span {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+/* ==========================================================
+   09 — RESEARCH & SIMULATION ACTIONS
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__actions
+:is(a, button) {
+  background: transparent !important;
+  background-image: none !important;
+
+  color:
+    var(--an-research-secondary) !important;
+
+  border-color:
+    rgba(255, 255, 255, 0.16) !important;
+
+  box-shadow: none !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__actions
+:is(a, button) span {
+  color: inherit !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-research-card__actions
+:is(a, button):hover {
+  color: #ffffff !important;
+
+  border-color:
+    rgba(255, 255, 255, 0.36) !important;
+}
+
+
+/* ==========================================================
+   10 — SCIENTIFIC SIMULATION
+
+   Continue the monochrome scientific environment
+   when Run Simulation is opened.
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation {
+  background: transparent !important;
+  background-image: none !important;
+
+  border-color:
+    var(--an-research-border) !important;
+}
+
+
+/* Simulation labels */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation
+:is(
+  .ti-simulation__header,
+  .ti-simulation__question,
+  .ti-simulation__stage,
+  .ti-simulation__process
+) small {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+/* Simulation headings */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__header strong,
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__stage h4 {
+  color:
+    var(--an-research-primary) !important;
+
+  text-shadow: none !important;
+}
+
+
+/* Simulation numbering */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__header > span,
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__number {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+/* ==========================================================
+   11 — SCIENTIFIC QUESTION
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__question {
+  background: #000000 !important;
+  background-image: none !important;
+
+  border-color:
+    var(--an-research-border) !important;
+
+  box-shadow: none !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__question p {
+  color:
+    var(--an-research-secondary) !important;
+}
+
+
+/* ==========================================================
+   12 — SCIENTIFIC STAGES
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__stage {
+  border-color:
+    var(--an-research-border) !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__stage p {
+  color:
+    var(--an-research-description) !important;
+}
+
+
+/* ==========================================================
+   13 — SCIENTIFIC LOOP
+
+   Remove green accents and tinted backgrounds.
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__process {
+  background: #000000 !important;
+  background-image: none !important;
+
+  border-color:
+    rgba(255, 255, 255, 0.12) !important;
+
+  box-shadow: none !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__process strong {
+  color:
+    var(--an-research-description) !important;
+}
+
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__process strong span {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+/* ==========================================================
+   14 — SCIENTIFIC DISCLOSURE
+========================================================== */
+
+main#home-top.an-home-2026
+.ti-home__research
+.ti-simulation__note {
+  color:
+    var(--an-research-metadata) !important;
+}
+
+
+/* ==========================================================
+   END
+
+   ARCHENOVA SPACE
+   RELATED RESEARCH
+   PURE OBSIDIAN MONOCHROME
+
+========================================================== */
+
+
+
+
 
 
 
