@@ -98,6 +98,13 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
     subtitle:
       "Today's Inquiry · Permanent Inquiry",
   },
+   {
+    id: "archenova-genesis",
+    mark: "✪",
+    title: "ARCHENOVA GENESIS",
+    subtitle:
+      "The Origin of New Possibilities.",
+  },
   {
     id: "archenova-architecture-of-civilization",
     mark: "⧉",

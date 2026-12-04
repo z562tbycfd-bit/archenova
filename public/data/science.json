@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-04T01:49:07.385Z",
+  "updated": "2026-12-04T02:30:54.164Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Climate can flip the link between plant traits and growing season timing",
+      "url": "https://phys.org/news/2026-12-climate-flip-link-traits-season.html",
+      "summary": "Plant phenology refers to the timing of recurring biological events and how they are influenced by seasonal and environmental conditions, particularly temperature, precipitation and daylight.",
+      "ts": 1796349601000,
+      "publishedAt": "2026-12-04T02:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
@@ -243,6 +251,30 @@
       "publishedAt": "2026-12-03T20:20:01.000Z"
     },
     {
+      "source": "Phys.org",
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+      "summary": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known…",
+      "ts": 1796328006000,
+      "publishedAt": "2026-12-03T20:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Where does meltwater from Greenland's ice sheet end up?",
+      "url": "https://phys.org/news/2026-12-meltwater-greenland-ice-sheet.html",
+      "summary": "A warming atmosphere means more of Greenland's massive ice sheet is melting and flowing into the ocean. This influx of cold, fresh water will likely affect both currents and ecosystems, but without a good picture of wher…",
+      "ts": 1796328002000,
+      "publishedAt": "2026-12-03T20:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Monarch butterfly migration patterns reveal overwintering and breeding on Mississippi coast",
+      "url": "https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html",
+      "summary": "Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to Mexico, but a Mississippi State scientist has found evidence that some are staying an…",
+      "ts": 1796327401000,
+      "publishedAt": "2026-12-03T19:50:01.000Z"
+    },
+    {
       "source": "Science News",
       "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
       "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
@@ -259,6 +291,46 @@
       "publishedAt": "2026-12-03T14:00:00.000Z"
     },
     {
+      "source": "APS Physical Review Letters",
+      "title": "Minimal Example of Quantum Network Bell Nonlocality",
+      "url": "http://link.aps.org/doi/10.1103/8dj9-xp98",
+      "summary": "Author(s): Erwan Don, Jessica Bavaresco, Patryk Lipka-Bartosik, Nicolas Gisin, Nicolas Brunner, and Alejandro Pozas-Kerstjens Bell nonlocality can be detected by directly probing only three binary variables, unlike stand…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Can COSI Detect $γ$-Ray Lines from Rare Isotopes Produced in the Astrophysical Intermediate Neutron-Capture Process?",
+      "url": "http://link.aps.org/doi/10.1103/4qlh-47vb",
+      "summary": "Author(s): Falk Herwig, Pavel Denissenkov, and Eric Burns We investigate the nuclear $γ$-ray line emission from rare isotopes produced in the astrophysical intermediate neutron-capture process ($i$ process) and assess th…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Observation of Position-Dependent Modifications of Nuclear Parton Distributions in Photonuclear $\\mathrm{Pb}+\\mathrm{Pb}$ Collisions with the ATLAS Detector",
+      "url": "http://link.aps.org/doi/10.1103/gl6b-2lbg",
+      "summary": "Author(s): G. Aad et al. (ATLAS Collaboration) Ultraperipheral Pb+Pb collisions indicate that modifications to parton distributions usually seen in nuclear hard scattering may be absent at the nuclear periphery, implying…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Cavity Solitons on a 50-Site Array of Time-Multiplexed Resonators",
+      "url": "http://link.aps.org/doi/10.1103/175v-l7v9",
+      "summary": "Author(s): Christian R. Leefmans, Nicolas Englebert, James Williams, Robert M. Gray, Nathan Goldman, Simon-Pierre Gorza, François Leo, and Alireza Marandi Over the past decade, temporal cavity solitons have attracted sub…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Nonlocal Energy Transfer Mechanism in Three-Dimensional Quantum Turbulence",
+      "url": "http://link.aps.org/doi/10.1103/bfg4-qq4w",
+      "summary": "Author(s): Elliot Bes, Guillaume Balarac, and Juan Ignacio Polanco Numerical simulations of zero-temperature superfluid turbulence reveal a direct transfer of energy from large to very small scales, bypassing the step-by…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
       "source": "APS PRX",
       "title": "Observation of Multipartite Spin Entanglement in a Cuprate Chain",
       "url": "http://link.aps.org/doi/10.1103/q6gw-zk1k",
@@ -271,6 +343,38 @@
       "title": "Gravitational Raman Scattering: A Systematic Toolkit for Tidal Effects in General Relativity",
       "url": "http://link.aps.org/doi/10.1103/rzbt-glhr",
       "summary": "Author(s): Mikhail M. Ivanov, Yue-Zhou Li, Julio Parra-Martinez, and Zihan Zhou Researchers develop a scattering amplitude framework to compute gravitational-wave tidal effects and resolve black hole Love number ambiguit…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Subwavelength ultrasonic imaging by extraordinary transmission in solids",
+      "url": "http://link.aps.org/doi/10.1103/8z7c-ddxb",
+      "summary": "Author(s): Jiacheng Chen, Lionel Haumesser, Rémi Rouffaud, Eun Bok, Marc Lethiecq, Wenlou Yuan, Oliver B. Wright, and Thibaut Devaux Ultrasound is widely used to inspect materials nondestructively, but its ability to res…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Real-time detection of correlated quasiparticle-tunneling events in a multiqubit superconducting device",
+      "url": "http://link.aps.org/doi/10.1103/xbfz-lp5l",
+      "summary": "Author(s): Simon Sundelin, Linus Hektor, Hampus Brunander, and Simone Gasparinetti Quasiparticle-tunneling events are a source of decoherence and correlated errors in superconducting circuits. Understanding—and ultimatel…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Superconducting spiral inductors for rf reflectometry: Operation at elevated temperatures and magnetic fields",
+      "url": "http://link.aps.org/doi/10.1103/yykc-b3j8",
+      "summary": "Author(s): Euan Parry, Murat Cubukcu, Patrick Reuvekamp, Manoj Stanley, Jonathan D. Fletcher, and Alessandro Rossi Superconducting spiral inductors are emerging as key components for radio-frequency (rf) reflectometry, a…",
+      "ts": 1796292000000,
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Unconventional spin current in collinear antiferromagnetic MnPd films",
+      "url": "http://link.aps.org/doi/10.1103/zjqh-jdwc",
+      "summary": "Author(s): Zheng Li, Cuimei Cao, Kun Zheng, Yingying Lu, Hui Zhang, Cong Wang, Jiahao Liu, Tian Shang, Yang Xu, and Qingfeng Zhan Despite the exciting discovery of ferromagnet-like response in noncollinear and certain co…",
       "ts": 1796292000000,
       "publishedAt": "2026-12-03T10:00:00.000Z"
     },
@@ -695,110 +799,6 @@
       "title": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
       "url": "https://arxiv.org/abs/2612.03616",
       "summary": "arXiv:2612.03616v1 Announce Type: new Abstract: Intermittency in magnetohydrodynamic (MHD) turbulence plays a key role in plasma heating, energy dissipation, and particle acceleration. Despite extensive studies in the in…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Programmable Quantum Dot Laser Ising Machine with Compute-Source Integration",
-      "url": "https://arxiv.org/abs/2612.03639",
-      "summary": "arXiv:2612.03639v1 Announce Type: new Abstract: Photonic Ising machines promise accelerated combinatorial optimization, but scaling commonly depends on bulky nonlinear optics, long fiber cavities, or cascaded modulators …",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quantum Boltzmann Equation for Static Correlation in Crystalline Solids",
-      "url": "https://arxiv.org/abs/2612.03652",
-      "summary": "arXiv:2612.03652v1 Announce Type: new Abstract: Mean-field approximations for crystalline solids are unstable at metallic and Dirac crossings and fail in strongly correlated regimes, whereas periodic wavefunction methods…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Adaptive Anisotropic Gaussian Reparameterization for Ground-Penetrating Radar Full-Waveform Inversion",
-      "url": "https://arxiv.org/abs/2612.03670",
-      "summary": "arXiv:2612.03670v1 Announce Type: new Abstract: Full-waveform inversion (FWI) of ground-penetrating radar (GPR) data can estimate high-resolution subsurface relative permittivity, yet restricted surface aperture, single-…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Simulating Electron Energy-Loss Spectroscopy and Cathodoluminescence for Particles on a Semi-Infinite Substrate Using the Discrete Dipole Approximation",
-      "url": "https://arxiv.org/abs/2612.03682",
-      "summary": "arXiv:2612.03682v1 Announce Type: new Abstract: Electron energy-loss spectroscopy (EELS) and cathodoluminescence (CL) map plasmonic excitations with nanometer resolution, but quantitative interpretation is hindered by a …",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Identification of Critical Slippage Effects on Laser-Plasma-Accelerator Driven Free-Electron Lasers",
-      "url": "https://arxiv.org/abs/2612.03705",
-      "summary": "arXiv:2612.03705v1 Announce Type: new Abstract: Laser-plasma-accelerators are now being used in free-electron lasers. However, the ultra-short electron bunches may lead to rapid slippage of the light ahead of the electro…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost",
-      "url": "https://arxiv.org/abs/2612.03706",
-      "summary": "arXiv:2612.03706v1 Announce Type: new Abstract: Self-consistent field (SCF) calculations in Hartree-Fock and Kohn-Sham density functional theory underpin practically all of quantum chemistry, yet the standard accelerator…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Scattering in Accelerated Space-Time-Modulation Systems",
-      "url": "https://arxiv.org/abs/2612.03719",
-      "summary": "arXiv:2612.03719v1 Announce Type: new Abstract: Accelerated space-time modulation extends conventional uniform-velocity modulation by introducing the entire modulation trajectory as a design degree of freedom for electro…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Acceleration and Heating of Ions by Superposition of Counter Propagating Circularly Polarized Laser Pulses in Relativistically Transparent Overdense Unmagnetized Plasma",
-      "url": "https://arxiv.org/abs/2612.03750",
-      "summary": "arXiv:2612.03750v1 Announce Type: new Abstract: The transmission characteristics of circularly polarized (CP) laser pulses in overdense plasma have been investigated using fully relativistic particle-in-cell (PIC) simula…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transport of small inertial particles in temporally developing stratified turbulent boundary layers",
-      "url": "https://arxiv.org/abs/2612.03784",
-      "summary": "arXiv:2612.03784v1 Announce Type: new Abstract: Using direct numerical simulation, we study the transport of small inertial point particles in temporally developing turbulent boundary layers, under neutral and stable str…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions",
-      "url": "https://arxiv.org/abs/2612.03802",
-      "summary": "arXiv:2612.03802v1 Announce Type: new Abstract: Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to …",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Implementation of spin- and polarisation-resolved QED processes in the particle-in-cell code EPOCH",
-      "url": "https://arxiv.org/abs/2612.03815",
-      "summary": "arXiv:2612.03815v1 Announce Type: new Abstract: We describe a spin and polarisation package for the open-source particle-in-cell (PIC) code EPOCH. Spin and polarisation change how leptons radiate and how photons create p…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Incoherent Dark-Field Direct Sensing of Large-Range Two-Dimensional Transverse Displacement with Subnanometer Precision",
-      "url": "https://arxiv.org/abs/2612.03835",
-      "summary": "arXiv:2612.03835v1 Announce Type: new Abstract: Precise, wide-range transverse-displacement measurement underpins applications in microscopy, semiconductor manufacturing, quantum technologies, and materials science. Most…",
-      "ts": 1796274000000,
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors",
-      "url": "https://arxiv.org/abs/2612.03837",
-      "summary": "arXiv:2612.03837v1 Announce Type: new Abstract: Universal machine-learning potentials can describe almost any chemistry, but their cost restricts them to modest system sizes and time scales. For large-scale molecular dyn…",
       "ts": 1796274000000,
       "publishedAt": "2026-12-03T05:00:00.000Z"
     }

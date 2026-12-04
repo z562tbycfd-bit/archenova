@@ -23,6 +23,8 @@ import {
   getPublishedRecords,
 } from "../../lib/observatory/records";
 
+import GenesisEntrance from "../components/genesis/GenesisEntrance";
+
 /* ==========================================================
    ARCHENOVA / HOME
 
@@ -407,6 +409,37 @@ export default function HomePage() {
         records={getPublishedRecords()}
       />
     </div>
+  </div>
+</section>
+
+{/* ==================================================
+    ARCHENOVA GENESIS
+
+    Independent Original Creation Environment.
+
+    Principle Discovery
+    Knowledge Synthesis
+    Original Creation
+    Reality Validation
+    Possibility Architecture
+
+    The Origin of New Possibilities.
+
+    Positioned between Observatory
+    and the Architecture of Civilization.
+================================================== */}
+
+<section
+  id="archenova-genesis"
+  data-home-section
+  data-home-chapter="genesis"
+  className="home-page an-home-2026__section an-genesis-home"
+  aria-labelledby="an-genesis-home-title"
+>
+  <div className="an-home-2026__glass an-genesis-home__glass">
+
+    <GenesisEntrance />
+
   </div>
 </section>
 

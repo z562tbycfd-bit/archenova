@@ -8,6 +8,8 @@ import {
 } from "react";
 import Link from "next/link";
 
+import EngineeringWorkspace from "../components/framework/EngineeringWorkspace";
+
 /* ==========================================================
    ARCHENOVA / FRAMEWORK
 
@@ -249,7 +251,7 @@ function FrameworkSymbol({
             cx={cx}
             cy={cy}
             r="4.5"
-            fill="#05090F"
+            fill="#050505"
             stroke="currentColor"
             strokeOpacity=".8"
           />
@@ -416,7 +418,9 @@ export default function FrameworkPage() {
   }, [copied]);
 
   return (
-    <main className="fw-page">
+    <main
+ id="framework-top"
+ className="fw-page">
       {/* FULL-VIEWPORT BACKGROUND */}
 
       <div
@@ -454,7 +458,7 @@ export default function FrameworkPage() {
 
           <div className="fw-page__header-status">
             <i aria-hidden="true" />
-            <span>INQUIRY ENVIRONMENT</span>
+            <span>ENGINEERING ENVIRONMENT</span>
           </div>
         </div>
       </header>
@@ -467,7 +471,7 @@ export default function FrameworkPage() {
       >
         <div className="fw-page__hero-inner">
           <span className="fw-page__eyebrow">
-            ARCHENOVA / SCIENTIFIC ENGINEERING
+            ARCHENOVA SCIENTIFIC ENGINEERING
           </span>
 
           <div className="fw-page__hero-art">
@@ -483,26 +487,32 @@ export default function FrameworkPage() {
           </h1>
 
           <p className="fw-page__hero-lead">
-            From a question about reality
-            <br />
-            to capability that remains correctable.
-          </p>
+ The Architecture of Realizable Systems.
+</p>
 
-          <p className="fw-page__hero-description">
-            A five-gate inquiry architecture for
-            distinguishing evidence from interpretation,
-            designing falsifiable tests, establishing
-            reproducibility, engineering dependable
-            systems, and preserving the ability to
-            correct what has been built.
-          </p>
+<p className="fw-page__hero-description">
+ An independent scientific and engineering
+ environment for transforming fundamental
+ principles, testable hypotheses, and original
+ discoveries into verifiable system architectures,
+ dependable capabilities, and continuously
+ correctable technological foundations.
+</p>
 
           <div className="fw-page__hero-actions">
             <a
-              href="#framework-workspace"
+              href="#framework-engineering-workspace"
               className="fw-page__primary-link"
             >
-              OPEN WORKSPACE
+              ENGINEERING WORKSPACE
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="#framework-workspace"
+              className="fw-page__secondary-link"
+            >
+              SCIENTIFIC INQUIRY
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -703,15 +713,22 @@ export default function FrameworkPage() {
             </span>
 
             <h2 id="fw-workspace-title">
-              Inquiry Workspace.
-            </h2>
+  Scientific Inquiry.
+</h2>
 
-            <p>
-              Build a portable working record
-              across all five gates. The workspace
-              records your reasoning; it does not
-              independently validate the claim.
-            </p>
+<p>
+ Transform scientific reasoning into structured
+ engineering knowledge. Define the claim,
+ design discriminating tests, establish
+ reproducibility requirements, specify
+ realizable architectures, and preserve
+ independent correction.
+
+ Documentation remains distinct from
+ demonstrated scientific validity,
+ engineering verification, and deployment
+ approval.
+</p>
           </div>
 
           <div className="fw-page__workspace-layout">
@@ -1158,6 +1175,12 @@ export default function FrameworkPage() {
       </section>
 
       {/* CLOSING */}
+
+      {/* ==================================================
+   STAGE 02 / ENGINEERING WORKSPACE
+================================================== */}
+
+<EngineeringWorkspace />
 
       <section className="fw-page__closing">
         <div className="fw-page__section-inner">
