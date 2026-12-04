@@ -1,7 +1,115 @@
 {
   "ok": true,
-  "updated": "2026-12-04T13:39:13.679Z",
+  "updated": "2026-12-04T21:51:33.105Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+      "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+      "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
+      "ts": 1796412867000,
+      "publishedAt": "2026-12-04T19:34:27.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+      "ts": 1796410747000,
+      "publishedAt": "2026-12-04T18:59:07.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as th…",
+      "ts": 1796404779000,
+      "publishedAt": "2026-12-04T17:19:39.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: FDA approves first drug for CNS lymphoma ",
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+      "ts": 1796404657000,
+      "publishedAt": "2026-12-04T17:17:37.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+      "ts": 1796404298000,
+      "publishedAt": "2026-12-04T17:11:38.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+      "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
+      "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+      "ts": 1796400060000,
+      "publishedAt": "2026-12-04T16:01:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "ts": 1796400000000,
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. …",
+      "ts": 1796397747000,
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected…",
+      "ts": 1796396482000,
+      "publishedAt": "2026-12-04T15:01:22.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "url": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss",
+      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+      "ts": 1796396395000,
+      "publishedAt": "2026-12-04T14:59:55.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
+      "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
+      "ts": 1796394740000,
+      "publishedAt": "2026-12-04T14:32:20.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Gearing up for the first FDA-approved psychedelics",
+      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+      "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+      "ts": 1796394339000,
+      "publishedAt": "2026-12-04T14:25:39.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "STAT",
       "title": "New NIH proposal would get research in public much earlier",
@@ -28,6 +136,33 @@
       "ts": 1796386681000,
       "publishedAt": "2026-12-04T12:18:01.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plumm…",
+      "ts": 1796385600000,
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+      "ts": 1796385600000,
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refuge…",
+      "ts": 1796385600000,
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -492,7 +627,7 @@
       "source": "Genetic Engineering News",
       "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
       "url": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
-      "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumour may act as a cooperative ecosystem, and pointing to potential cancer vulnerabilit…",
+      "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumor may act as a cooperative ecosystem, and pointing to potential cancer vulnerability…",
       "ts": 1796327637000,
       "publishedAt": "2026-12-03T19:53:57.000Z",
       "categoryId": "bio"
@@ -676,141 +811,6 @@
       "ts": 1796306400000,
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
-      "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
-      "summary": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke.",
-      "ts": 1796303743000,
-      "publishedAt": "2026-12-03T13:15:43.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership …",
-      "ts": 1796303400000,
-      "publishedAt": "2026-12-03T13:10:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "Rising health care costs are not affecting states equally",
-      "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
-      "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
-      "ts": 1796303102000,
-      "publishedAt": "2026-12-03T13:05:02.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "United Nations News",
-      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
-      "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-      "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being sh…",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-      "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken …",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
-      "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "New plan centres persons with disabilities at heart of aid response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-      "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten s…",
-      "ts": 1796299200000,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
-      "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
-      "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
-      "ts": 1796298900000,
-      "publishedAt": "2026-12-03T11:55:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
-      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
-      "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
-      "ts": 1796297400000,
-      "publishedAt": "2026-12-03T11:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
-      "url": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
-      "summary": "Democrats are gearing up for tough probes of RFK Jr. when they return to power.",
-      "ts": 1796290200000,
-      "publishedAt": "2026-12-03T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-      "summary": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write.",
-      "ts": 1796290200000,
-      "publishedAt": "2026-12-03T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Medical schools must build climate change into the curriculum",
-      "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
-      "summary": "“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor.",
-      "ts": 1796290200000,
-      "publishedAt": "2026-12-03T09:30:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
