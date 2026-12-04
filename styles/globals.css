@@ -100857,3 +100857,293 @@ main#home-top.an-home-obsidian-gallery
 
 
 
+/* ==========================================================
+   ARCHENOVA HOME
+
+   OBSERVATORY & GENESIS
+   UNIFIED OBSIDIAN GLASS
+   2026
+
+   One Surface.
+   One Boundary.
+   Unified Curvature.
+
+   Scope:
+   - ArcheNova Observatory
+   - ArcheNova Genesis
+
+   Preserve:
+   - Existing HOME architecture
+   - Existing collapsible functionality
+   - Existing inner cards
+   - Existing atmospheric veil
+   - Existing HomeSectionPager
+   - Existing responsive layout
+
+========================================================== */
+
+
+/* ==========================================================
+   01 — UNIFIED GLASS FOUNDATION
+
+   Inherit the existing HOME glass standard.
+========================================================== */
+
+main#home-top.an-home-2026.archenova-twin-home {
+  --an-observatory-genesis-radius: 30px;
+}
+
+
+/* ==========================================================
+   02 — TRANSPARENT OUTER SECTION
+
+   Prevent duplicated optical boundaries.
+
+   The outer section remains a layout container.
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+).an-home-2026__section {
+  background: transparent !important;
+  background-image: none !important;
+
+  border: none !important;
+
+  border-radius:
+    var(--an-observatory-genesis-radius)
+    !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+
+/* ==========================================================
+   03 — TRANSPARENT HEADING CONTAINER
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)
+> .an-home-collapse__heading {
+  background: transparent !important;
+  background-image: none !important;
+
+  border: none !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+
+/* ==========================================================
+   04 — COLLAPSIBLE OBSIDIAN GLASS
+
+   Apply the established HOME glass standard
+   directly to the visible entrance surface.
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)
+> .an-home-collapse__heading
+> .an-home-collapse__toggle {
+  background:
+    var(--an-home-glass-background)
+    !important;
+
+  background-image:
+    var(--an-home-glass-background)
+    !important;
+
+  border:
+    1px solid
+    var(--an-home-glass-border)
+    !important;
+
+  border-radius:
+    var(--an-observatory-genesis-radius)
+    !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter:
+    blur(var(--an-home-glass-blur))
+    saturate(var(--an-home-glass-saturation))
+    !important;
+
+  backdrop-filter:
+    blur(var(--an-home-glass-blur))
+    saturate(var(--an-home-glass-saturation))
+    !important;
+
+  background-clip: padding-box;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   05 — REMOVE ADDITIONAL OPTICAL DECORATION
+
+   Preserve the original pure black aesthetic.
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)
+.an-home-collapse__toggle
+> :is(
+  .an-home-gallery__atmosphere,
+  .an-home-gallery__reflection
+) {
+  display: none !important;
+}
+
+
+/* ==========================================================
+   06 — EXPANDED OBSIDIAN ENVIRONMENT
+
+   The expanded content uses the same
+   established HOME glass standard.
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)[data-home-open="true"]
+> .an-home-2026__glass:not([hidden]) {
+  background:
+    var(--an-home-glass-background)
+    !important;
+
+  background-image:
+    var(--an-home-glass-background)
+    !important;
+
+  border:
+    1px solid
+    var(--an-home-glass-border)
+    !important;
+
+  border-radius:
+    var(--an-observatory-genesis-radius)
+    !important;
+
+  box-shadow: none !important;
+
+  -webkit-backdrop-filter:
+    blur(var(--an-home-glass-blur))
+    saturate(var(--an-home-glass-saturation))
+    !important;
+
+  backdrop-filter:
+    blur(var(--an-home-glass-blur))
+    saturate(var(--an-home-glass-saturation))
+    !important;
+
+  background-clip: padding-box;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   07 — CONSISTENT INTERACTION
+
+   Preserve the same optical surface
+   during hover and expanded states.
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)
+> .an-home-collapse__heading
+> .an-home-collapse__toggle:is(
+  :hover,
+  [aria-expanded="true"]
+) {
+  background:
+    var(--an-home-glass-background)
+    !important;
+
+  border-color:
+    var(--an-home-glass-border)
+    !important;
+
+  box-shadow: none !important;
+}
+
+
+/* ==========================================================
+   08 — CLOSED CONTENT
+========================================================== */
+
+main#home-top.an-home-2026.home-snap.archenova-twin-home.an-home-obsidian-gallery
+> :is(
+  section#archenova-observatory,
+  section#archenova-genesis
+)
+> .an-home-2026__glass[hidden] {
+  display: none !important;
+}
+
+
+/* ==========================================================
+   09 — UNIFIED MOBILE CURVATURE
+
+   Match Continuity, Work Models,
+   Civilization Space and ArcheNova Valley.
+
+   No changes to opacity or blur.
+========================================================== */
+
+@media (max-width: 768px) {
+
+  main#home-top.an-home-2026.archenova-twin-home {
+    --an-observatory-genesis-radius: 24px;
+  }
+
+}
+
+
+/* ==========================================================
+   END
+
+   ARCHENOVA
+   OBSERVATORY & GENESIS
+   UNIFIED OBSIDIAN GLASS
+
+========================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
