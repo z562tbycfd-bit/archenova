@@ -1587,7 +1587,7 @@ export default function GatePage() {
           line-height: 1.5;
         }
 
-        .an-gate__credential-field {
+         .an-gate__credential-field {
           display: flex;
 
           align-items: center;
@@ -1603,10 +1603,17 @@ export default function GatePage() {
           border-radius: 13px;
 
           background:
-            rgba(0,0,0,.30);
+            rgba(0,0,0,.10);
+
+          -webkit-backdrop-filter:
+            blur(8px) saturate(105%);
+
+          backdrop-filter:
+            blur(8px) saturate(105%);
 
           box-shadow:
-            inset 0 1px 7px rgba(0,0,0,.16);
+            inset 0 1px 0 rgba(255,255,255,.045),
+            inset 0 1px 7px rgba(0,0,0,.035);
 
           transition:
             border-color .25s ease,
@@ -1619,11 +1626,12 @@ export default function GatePage() {
             rgba(235,245,251,.42);
 
           background:
-            rgba(0,0,0,.40);
+            rgba(0,0,0,.15);
 
           box-shadow:
             0 0 0 3px rgba(235,245,251,.055),
-            inset 0 1px 7px rgba(0,0,0,.16);
+            inset 0 1px 0 rgba(255,255,255,.065),
+            inset 0 1px 7px rgba(0,0,0,.045);
         }
 
         .an-gate__credential-input {
