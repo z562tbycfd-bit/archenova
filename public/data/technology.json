@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-05T02:56:12.241Z",
+  "updated": "2026-12-05T13:01:42.149Z",
   "items": [
+    {
+      "source": "IAEA News",
+      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "ts": 1796453841000,
+      "publishedAt": "2026-12-05T06:57:21.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+      "ts": 1796447100000,
+      "publishedAt": "2026-12-05T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "NASA",
       "title": "Sols 5091-5096: The Little Camera That Could",
@@ -145,6 +163,15 @@
       "ts": 1796386681000,
       "publishedAt": "2026-12-04T12:18:01.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+      "ts": 1796385600000,
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -784,33 +811,6 @@
       "ts": 1796312237000,
       "publishedAt": "2026-12-03T15:37:17.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
-      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
-      "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
-      "ts": 1796312151000,
-      "publishedAt": "2026-12-03T15:35:51.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss",
-      "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an immunology drug seen as one of its most important growth drivers",
-      "ts": 1796307570000,
-      "publishedAt": "2026-12-03T14:19:30.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "Hera’s asteroid shows its crater face",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
-      "summary": "The outsized asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid …",
-      "ts": 1796306569000,
-      "publishedAt": "2026-12-03T14:02:49.000Z",
-      "categoryId": "space"
     }
   ],
   "categories": [

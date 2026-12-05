@@ -1,7 +1,63 @@
 {
   "ok": true,
-  "updated": "2026-12-05T02:56:04.778Z",
+  "updated": "2026-12-05T13:01:40.189Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+      "summary": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons…",
+      "ts": 1796475606000,
+      "publishedAt": "2026-12-05T13:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbi…",
+      "ts": 1796475601000,
+      "publishedAt": "2026-12-05T13:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+      "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+      "summary": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about…",
+      "ts": 1796468401000,
+      "publishedAt": "2026-12-05T11:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+      "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
+      "summary": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
+      "ts": 1796467260000,
+      "publishedAt": "2026-12-05T10:41:00.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "NASA astronaut gears up to run a marathon on the space station",
+      "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+      "summary": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
+      "ts": 1796466441000,
+      "publishedAt": "2026-12-05T10:27:21.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+      "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+      "summary": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Cha…",
+      "ts": 1796445601000,
+      "publishedAt": "2026-12-05T04:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+      "ts": 1796440802000,
+      "publishedAt": "2026-12-05T03:20:02.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Bird flu infects five dairy workers in Oregon and Washington",
@@ -33,6 +89,70 @@
       "summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quali…",
       "ts": 1796428801000,
       "publishedAt": "2026-12-05T00:00:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "url": "https://www.nature.com/articles/s41467-026-79950-3",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "url": "https://www.nature.com/articles/s41467-026-80486-9",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "url": "https://www.nature.com/articles/s41467-026-80175-7",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+      "url": "https://www.nature.com/articles/s41467-026-79842-6",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+      "url": "https://www.nature.com/articles/s41467-026-79531-4",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "url": "https://www.nature.com/articles/s41467-026-80378-y",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+      "url": "https://www.nature.com/articles/s41467-026-79678-0",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "url": "https://www.nature.com/articles/s41467-026-79180-7",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -679,126 +799,6 @@
       "title": "Patterns of Dependence",
       "url": "https://arxiv.org/abs/2612.04390",
       "summary": "arXiv:2612.04390v1 Announce Type: new Abstract: This paper uses rotational frame-dragging in general relativity, as measured by the Gravity Probe B experiment, to examine how dependence relations operate in scientific re…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dynamics of Bubble Coalescence under Asymmetric Boundary Constraints by Wall and Capillary",
-      "url": "https://arxiv.org/abs/2612.04391",
-      "summary": "arXiv:2612.04391v1 Announce Type: new Abstract: Bubble coalescence near a wall is common in boiling, water electrolysis, and gas--liquid reaction processes, where wall confinement, wettability, and three-phase contact-li…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Nonadditive-entropy regularization of the generalized Gr\\\"uneisen response at quantum criticality in XY spin chains",
-      "url": "https://arxiv.org/abs/2612.04392",
-      "summary": "arXiv:2612.04392v1 Announce Type: new Abstract: Within Boltzmann--Gibbs statistical mechanics, thermodynamic response functions such as the susceptibility and the Gr\\\"uneisen parameter diverge at continuous phase transit…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Complex Geometric Algebra Theory of Quarks",
-      "url": "https://arxiv.org/abs/2612.04396",
-      "summary": "arXiv:2612.04396v1 Announce Type: new Abstract: This article employs a complex geometric algebra to construct a mathematical model for composing quarks that describe basic hadrons. We begin with the 24-dimensional Hilber…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Birefringent gravitons in Lorentzian Regge calculus on the Kuhn lattice",
-      "url": "https://arxiv.org/abs/2612.04408",
-      "summary": "arXiv:2612.04408v1 Announce Type: new Abstract: We derive the gravitational-wave dispersion of Lorentzian Regge calculus on the Kuhn triangulation of the hypercubic lattice. We consider the flat backgrounds $g_\\kappa$ wi…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Second-order flatness selects the Regge weight on the Kuhn lattice",
-      "url": "https://arxiv.org/abs/2612.04409",
-      "summary": "arXiv:2612.04409v1 Announce Type: new Abstract: In Regge calculus the curvature is concentrated on triangles, and Regge's action multiplies the deficit angle of each triangle by its area. Other functions of the area, cal…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "InAs Quantum Dot Scintillation Detector for Ultrafast Tracking Applications",
-      "url": "https://arxiv.org/abs/2612.04566",
-      "summary": "arXiv:2612.04566v1 Announce Type: new Abstract: Advances in InAs/GaAs semiconductor quantum dot (QD) heterostructures have enabled an ultrafast, high light yield scintillator monolithically integrated with a photodetecto…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
-      "url": "https://arxiv.org/abs/2612.04572",
-      "summary": "arXiv:2612.04572v1 Announce Type: new Abstract: Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninter…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Whispering-gallery-like magnons enhance optomagnonic coupling in YIG microdisk resonators",
-      "url": "https://arxiv.org/abs/2612.04574",
-      "summary": "arXiv:2612.04574v1 Announce Type: new Abstract: The conversion between microwave and optical photons is essential for quantum information transfer. Magnetic dielectric resonators provide a promising platform for such con…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Trial by Hund's Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems",
-      "url": "https://arxiv.org/abs/2612.04618",
-      "summary": "arXiv:2612.04618v1 Announce Type: new Abstract: Inverted singlet--triplet (INVEST) gaps provide a stringent test of exchange--correlation (XC) functionals owing to the competition between exchange and differential electr…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Lossy compression of network flows retains essential community structure",
-      "url": "https://arxiv.org/abs/2612.04634",
-      "summary": "arXiv:2612.04634v1 Announce Type: new Abstract: Networks built from imperfect data record both how a system is organized and how the data were collected. Standard community detection methods nevertheless assign every nod…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Space-Time Reciprocity in Dispersive Time-Varying Electromagnetic Media",
-      "url": "https://arxiv.org/abs/2612.04643",
-      "summary": "arXiv:2612.04643v1 Announce Type: new Abstract: Lorentz reciprocity is a cornerstone of electromagnetic theory, but its conventional formulation implies time-invariant materials and as such does not generally apply to ti…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Implicit Time Stepping for Higher Order Flux-Reconstruction Schemes",
-      "url": "https://arxiv.org/abs/2612.04665",
-      "summary": "arXiv:2612.04665v1 Announce Type: new Abstract: We present a GPU-efficient implicit time-stepping framework for high-order compressible flow simulations based on Jacobian-Free Newton-Krylov (JFNK) methods, focusing on re…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation",
-      "url": "https://arxiv.org/abs/2612.04673",
-      "summary": "arXiv:2612.04673v1 Announce Type: new Abstract: The increased interest in the transport of clean fuels, such as liquid hydrogen, is bringing into focus tank storage and slosh in cylindrical tanks. In this article we benc…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Diagnostics in Light Sources I: Front-end X-ray Beam Position Monitors",
-      "url": "https://arxiv.org/abs/2612.04675",
-      "summary": "arXiv:2612.04675v1 Announce Type: new Abstract: Front-end X-ray Beam Position Monitors (FE-XBPMs) provide non-invasive measurement of photon beam position in synchrotron light sources. This paper presents an overview of …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Relative Atlantic Warming and a La Ni\\~na-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition",
-      "url": "https://arxiv.org/abs/2612.04695",
-      "summary": "arXiv:2612.04695v1 Announce Type: new Abstract: Atlantic tropical cyclone activity has risen since 1980. We decompose this trend statistically into contributions from two relative sea surface temperature (SST) indices: M…",
       "ts": 1796360400000,
       "publishedAt": "2026-12-04T05:00:00.000Z"
     }
