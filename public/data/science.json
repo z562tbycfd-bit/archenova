@@ -1,7 +1,55 @@
 {
   "ok": true,
-  "updated": "2026-12-05T13:01:40.189Z",
+  "updated": "2026-12-05T21:46:05.402Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+      "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+      "summary": "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the …",
+      "ts": 1796504401000,
+      "publishedAt": "2026-12-05T21:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+      "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+      "summary": "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A …",
+      "ts": 1796497204000,
+      "publishedAt": "2026-12-05T19:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Medieval executions were bloody spectacles—but records show many witnesses couldn't stomach them",
+      "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html",
+      "summary": "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executi…",
+      "ts": 1796497201000,
+      "publishedAt": "2026-12-05T19:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "summary": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplane…",
+      "ts": 1796488201000,
+      "publishedAt": "2026-12-05T16:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Portal fantasies make readers see the 'real world' in a different light",
+      "url": "https://phys.org/news/2026-12-portal-fantasies-readers-real-world.html",
+      "summary": "One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The trailer is spectacular, promising a visually rich interpretation of C.S. Lewis' 1955 book: the s…",
+      "ts": 1796486402000,
+      "publishedAt": "2026-12-05T16:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+      "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+      "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in S…",
+      "ts": 1796484001000,
+      "publishedAt": "2026-12-05T15:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
@@ -92,8 +140,32 @@
     },
     {
       "source": "Nature Communications",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "url": "https://www.nature.com/articles/s41467-026-79888-6",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function",
+      "url": "https://www.nature.com/articles/s41467-026-79948-x",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
       "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
       "url": "https://www.nature.com/articles/s41467-026-79950-3",
+      "summary": "",
+      "ts": 1796428800000,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "url": "https://www.nature.com/articles/s41467-026-79748-3",
       "summary": "",
       "ts": 1796428800000,
       "publishedAt": "2026-12-05T00:00:00.000Z"
@@ -729,78 +801,6 @@
       "summary": "Author(s): Qizhang Li, Yuanke Chen, Zhuang Luo, Chenxi Sui, Xubing Wu, Ronghui Wu, Qingsong Fan, Ching-Tai Fu, Pei-Jan Hung, Gangbin Yan, Genesis Higueros, Ting-Hsuan Chen, and Po-Chun Hsu By using an optical phase engin…",
       "ts": 1796378400000,
       "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Variational adiabatic eigensolver for band structure excited states",
-      "url": "http://link.aps.org/doi/10.1103/zyln-zqn7",
-      "summary": "Author(s): Xingrui Liu, Liyang Sui, Tianqi Cai, Zhiwen Zong, Kunliang Bu, Wenyan Jin, Bowen Chen, Xutao Zhang, Yufan Li, Zhihao Gong, Yicong Zheng, Shengyu Zhang, Jianlan Wu, and Yi Yin This work addresses the critical c…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Mitigating dynamic crosstalk with optimal control",
-      "url": "http://link.aps.org/doi/10.1103/ygy7-q86j",
-      "summary": "Author(s): Matthias G. Krauss, Luise C. Butzke, and Christiane P. Koch Dynamic crosstalk, which is unwanted interactions driven by control fields, is a major obstacle to scaling frequency-addressable qubit architectures …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Electrically detected magnetic resonance of $^{75}\\mathrm{As}$ magnetic clock transitions in silicon",
-      "url": "http://link.aps.org/doi/10.1103/6px2-hgr4",
-      "summary": "Author(s): Ravi Acharya, Shao Qi Lim, Brett C. Johnson, Nicholas Gillespie, Christopher T.-K. Lew, Alexander M. Jakob, Daniel L. Creedon, Gus O. Bonin, Dane R. McCamey, Richard J. Curry, Jeffrey C. McCallum, and David N.…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
-      "url": "https://phys.org/news/2026-12-nasa-contractor-lunar-rover-wheel.html",
-      "summary": "A former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace, authorities said Thursday.",
-      "ts": 1796376006000,
-      "publishedAt": "2026-12-04T09:20:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
-      "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
-      "summary": "NASA's Europa Clipper buzzed Earth on Thursday on its way to Jupiter's icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
-      "ts": 1796375967000,
-      "publishedAt": "2026-12-04T09:19:27.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-      "url": "https://phys.org/news/2026-12-billionaires-surges-wealth-trillion.html",
-      "summary": "Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 for the first time this year, with their collective wealth reaching nearly $20 trillion, a Swiss bank reported Thursday.",
-      "ts": 1796375915000,
-      "publishedAt": "2026-12-04T09:18:35.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
-      "url": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html",
-      "summary": "While preparing his lecture notes, Farshid Jafarpour stumbled upon something he had long taken for granted. But this time, he began to question it. He soon realized that an assumption he had been teaching his students wa…",
-      "ts": 1796373601000,
-      "publishedAt": "2026-12-04T08:40:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Random thermal fluctuations can enhance superconductivity, theoretical study finds",
-      "url": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
-      "summary": "Random thermal fluctuations—the disorderly motion of atoms and molecules—do not necessarily disrupt an ordered quantum state such as superconductivity and may even enhance it. Researchers at Heidelberg University and ETH…",
-      "ts": 1796371990000,
-      "publishedAt": "2026-12-04T08:13:10.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Patterns of Dependence",
-      "url": "https://arxiv.org/abs/2612.04390",
-      "summary": "arXiv:2612.04390v1 Announce Type: new Abstract: This paper uses rotational frame-dragging in general relativity, as measured by the Gravity Probe B experiment, to examine how dependence relations operate in scientific re…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
     }
   ],
   "sources": [

@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-05T13:01:42.149Z",
+  "updated": "2026-12-05T21:46:06.296Z",
   "items": [
+    {
+      "source": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "ts": 1796461200000,
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
     {
       "source": "IAEA News",
       "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
@@ -802,15 +811,6 @@
       "ts": 1796312436000,
       "publishedAt": "2026-12-03T15:40:36.000Z",
       "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
-      "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
-      "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…",
-      "ts": 1796312237000,
-      "publishedAt": "2026-12-03T15:37:17.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
