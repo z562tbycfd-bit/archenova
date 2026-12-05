@@ -1,7 +1,111 @@
 {
   "ok": true,
-  "updated": "2026-12-04T21:51:29.186Z",
+  "updated": "2026-12-05T02:56:04.778Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Bird flu infects five dairy workers in Oregon and Washington",
+      "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
+      "summary": "In a report, the European Centre for Disease Prevention and Control (ECDC) summarized five recent human cases of H5N1 avian flu in Washington state and Oregon, a cluster that emerged with a spike of infections in dairy c…",
+      "ts": 1796436001000,
+      "publishedAt": "2026-12-05T02:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "4 shark myths Hollywood keeps swimming back to",
+      "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
+      "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
+      "ts": 1796432401000,
+      "publishedAt": "2026-12-05T01:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
+      "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
+      "summary": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome'…",
+      "ts": 1796430001000,
+      "publishedAt": "2026-12-05T00:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Portable test strip can detect phosphate pollution in water",
+      "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+      "summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quali…",
+      "ts": 1796428801000,
+      "publishedAt": "2026-12-05T00:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Key protein helps plant cells seal off salt-damaged parts for recycling",
+      "url": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html",
+      "summary": "Heat waves and droughts this past summer put European flora under enormous stress. In addition to experiencing heat stress and dehydration, plants growing in water-starved soils can be weakened by excess salts that may a…",
+      "ts": 1796427604000,
+      "publishedAt": "2026-12-04T23:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Why dairy farmers choose to replace cows early, and what can be done about it",
+      "url": "https://phys.org/news/2026-12-dairy-farmers-cows-early.html",
+      "summary": "U.S. dairy farmers typically replace their cows after three years of milk production, although a cow's lifespan is much longer. A new study from the University of Illinois Urbana-Champaign looks at the reasons for early …",
+      "ts": 1796427601000,
+      "publishedAt": "2026-12-04T23:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Traffic is heating up your city, new maps show",
+      "url": "https://phys.org/news/2026-12-traffic-city.html",
+      "summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of th…",
+      "ts": 1796426401000,
+      "publishedAt": "2026-12-04T23:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New tool reveals what happens when ribosomes lose one protein at a time",
+      "url": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
+      "summary": "The ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different pro…",
+      "ts": 1796425201000,
+      "publishedAt": "2026-12-04T23:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
+      "url": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html",
+      "summary": "Adolescent chimpanzees, especially females, pay close attention to how others in their community groom one another, according to a new study led by researchers at The University of Texas at Austin. The findings suggest a…",
+      "ts": 1796424004000,
+      "publishedAt": "2026-12-04T22:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+      "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+      "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow indiv…",
+      "ts": 1796422803000,
+      "publishedAt": "2026-12-04T22:20:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Higher chaperone levels help more proteins fold correctly in living cells",
+      "url": "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html",
+      "summary": "What keeps the proteins inside our cells in shape and working properly? Molecular chaperones play an essential role in ensuring that proteins fold correctly. However, capturing how these folding machines work inside cell…",
+      "ts": 1796422801000,
+      "publishedAt": "2026-12-04T22:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials",
+      "url": "https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html",
+      "summary": "Ultrashort, intense pulses of extreme-ultraviolet light could enable exceptionally precise, direct machining of material surfaces. A team of physicists from research institutions in Poland, Germany and Japan has demonstr…",
+      "ts": 1796421607000,
+      "publishedAt": "2026-12-04T22:00:07.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "What ocean fishing communities can teach us about cultural differences",
+      "url": "https://phys.org/news/2026-12-ocean-fishing-communities-cultural-differences.html",
+      "summary": "Why is it important to cooperate in close relationships in some cultures and to act independently in others? The origin of cultural differences is multifaceted, and new research from the Arizona State University Departme…",
+      "ts": 1796421603000,
+      "publishedAt": "2026-12-04T22:00:03.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Novel covalent organic framework membranes separate three ions in one step",
@@ -371,6 +475,126 @@
       "publishedAt": "2026-12-04T10:00:01.000Z"
     },
     {
+      "source": "APS Physical Review Letters",
+      "title": "Quantum Energetic Advantage before Computational Advantage in Boson Sampling",
+      "url": "http://link.aps.org/doi/10.1103/8jyg-m72v",
+      "summary": "Author(s): Ariane Soret, Nessim Dridi, Stephen C. Wein, Valérian Giesz, Shane Mansfield, and Pierre-Emmanuel Emeriau Understanding the energetic efficiency of quantum computers is essential for assessing their scalabilit…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Bootstrapping the Froissart Bound at Finite Energy",
+      "url": "http://link.aps.org/doi/10.1103/8dqf-qpd6",
+      "summary": "Author(s): Miguel Correia, Alessandro Georgoudis, and Andrea L. Guerrieri The Froissart-Martin bound has long provided the only universal constraint on the high-energy growth of total cross sections, but its asymptotic n…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Sound Propagation in Striped Supersolid Gases at Zero Temperature",
+      "url": "http://link.aps.org/doi/10.1103/w2f2-syng",
+      "summary": "Author(s): Elena Poli, Giovanni I. Martone, Sandro Stringari, and Alessio Recati The role of dimensionality in the identification of sound modes in many-body systems characterized by the spontaneous breaking of translati…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Observation of Fano Suppression in Scattering Resonances of Bosonic Erbium Atoms",
+      "url": "http://link.aps.org/doi/10.1103/yslh-q2xh",
+      "summary": "Author(s): L. Lafforgue, N. P. Mehta, J. J. A. Houwman, F. Claude, S. T. Rittenhouse, F. Ferlaino, and M. J. Mark Understanding the collisional properties of particles in the presence of strong couplings between scatteri…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Enhanced Viscous Adhesion Using Deformable Structure",
+      "url": "http://link.aps.org/doi/10.1103/yhmm-fwgy",
+      "summary": "Author(s): Mary Williams, Thomas Desmedt, Fabian Brau, and Pascal Damman We investigate the adhesion dynamics of flexible elastic structures contacting a rigid surface coated with a viscous fluid and retracted at a contr…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices",
+      "url": "http://link.aps.org/doi/10.1103/qtf9-lpgg",
+      "summary": "Author(s): Junfa Lin, Ziqiao Wang, Hongyi Yan, Xiaoping Ma, Zihan Cui, Yu Zhang, Yuxuan Lei, Jie Liu, Rao Li, Chuanying Xi, Zengwei Zhu, Huakun Zuo, Gang Li, Yanzhao Liu, Huaixin Yang, Tian-Long Xia, Haiwen Liu, Yi Liu, …",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Optical Conductivity Signatures of Strong Correlations and Multiband Electronic Structure in Infinite-Layer Nickelates",
+      "url": "http://link.aps.org/doi/10.1103/6mmg-k9yp",
+      "summary": "Author(s): Woo Jin Kim, Kyuho Lee, Eun Kyo Ko, Jaeseok Son, Yonghun Lee, Yijun Yu, Soon Jae Moon, Tae Won Noh, and Harold Y. Hwang Since the discovery of superconductivity in infinite-layer nickelates, there have been ex…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "In-Plane Orbital Magnetization with Layer Hybridization",
+      "url": "http://link.aps.org/doi/10.1103/k23n-yfdc",
+      "summary": "Author(s): Jin-Xin Hu, Zi-Ting Sun, and Yugui Yao The modern theory of orbital magnetization successfully describes the response of Bloch electrons to magnetic fields in fully periodic crystals, but it does not directly …",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Robust Probes of the Anyonic Time-Domain Exchange Phase despite Its Splitting",
+      "url": "http://link.aps.org/doi/10.1103/lc2c-ydvj",
+      "summary": "Author(s): Inès Safi We study Abelian fractional quantum Hall edges with $N$ copropagating interacting channels and a local quantum point contact (QPC). An injected anyon generally does not acquire a universal statistica…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
+      "url": "http://link.aps.org/doi/10.1103/n961-7qx3",
+      "summary": "Author(s): Binbin Wang, Jiayuan Hu, Humian Zhou, Tongtong Jia, Zheng Sun, Chang Liu, Bo Zhang, Jiaqi Li, Dong Qian, Tingxin Li, X. C. Xie, Yunchuan Kong, Chui-Zhen Chen, and Di Xiao The quantization of Hall conductivity,…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "How Governing Equations Shape the Wave Scattering at Temporal Interfaces",
+      "url": "http://link.aps.org/doi/10.1103/hmzs-tcqj",
+      "summary": "Author(s): Zhaohui Dong, Xianfeng Chen, and Luqi Yuan Temporal photonics has been a vividly developing field in recent years. Despite its intriguing progresses, less attention are paid on the role of governing equations …",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
+      "url": "http://link.aps.org/doi/10.1103/9vy6-cs4t",
+      "summary": "Author(s): Valentin Leeb, Peru d’Ornellas, Fernando de Juan, and Adolfo G. Grushin Altermagnetism (AM) and its associated spin-transport phenomena are typically linked to spin-split electronic band structures in bulk mat…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
+      "url": "http://link.aps.org/doi/10.1103/qcwv-xlg7",
+      "summary": "Author(s): Yanji Zheng, Kosmas L. Tsakmakidis, Wen Zhao, Zhihao Wang, Yunyun Dai, Chong Wang, Xiangyu Liu, Wenqi Bi, Shengyao Wang, Hongyu Zhang, and Cuicui Lu Applying synthetic gauge fields to an isolated quasiflat ban…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Universal Right-Hand Chirality of Evanescent Vector Fields",
+      "url": "http://link.aps.org/doi/10.1103/x1vs-n287",
+      "summary": "Author(s): Yilin Qing, Ji Zou, Yi-Pu Wang, Gerrit E. W. Bauer, and Tao Yu A new universal right-hand rule for source-free evanescent waves unifies spin-momentum locking phenomena across multiple physics disciplines, esta…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures",
+      "url": "http://link.aps.org/doi/10.1103/wn1p-v6jt",
+      "summary": "Author(s): Yuanlong Guo, Yongkang Jian, Xiangzhi Hong, Yang Chen, Takashi Taniguchi, Kenji Watanabe, Baigeng Wang, and Erfu Liu Optical excitation can generate excitons or carriers that interact with existing charge conf…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
       "source": "APS PRX",
       "title": "Optical Switching of Two-Dimensional Charge-Density-Wave Chirality",
       "url": "http://link.aps.org/doi/10.1103/vlh4-qgrz",
@@ -383,6 +607,30 @@
       "title": "Spectrally Selective Dynamic Thermal Emission via Optical Phase Engineering",
       "url": "http://link.aps.org/doi/10.1103/qbmw-c2pg",
       "summary": "Author(s): Qizhang Li, Yuanke Chen, Zhuang Luo, Chenxi Sui, Xubing Wu, Ronghui Wu, Qingsong Fan, Ching-Tai Fu, Pei-Jan Hung, Gangbin Yan, Genesis Higueros, Ting-Hsuan Chen, and Po-Chun Hsu By using an optical phase engin…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Variational adiabatic eigensolver for band structure excited states",
+      "url": "http://link.aps.org/doi/10.1103/zyln-zqn7",
+      "summary": "Author(s): Xingrui Liu, Liyang Sui, Tianqi Cai, Zhiwen Zong, Kunliang Bu, Wenyan Jin, Bowen Chen, Xutao Zhang, Yufan Li, Zhihao Gong, Yicong Zheng, Shengyu Zhang, Jianlan Wu, and Yi Yin This work addresses the critical c…",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Mitigating dynamic crosstalk with optimal control",
+      "url": "http://link.aps.org/doi/10.1103/ygy7-q86j",
+      "summary": "Author(s): Matthias G. Krauss, Luise C. Butzke, and Christiane P. Koch Dynamic crosstalk, which is unwanted interactions driven by control fields, is a major obstacle to scaling frequency-addressable qubit architectures …",
+      "ts": 1796378400000,
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Electrically detected magnetic resonance of $^{75}\\mathrm{As}$ magnetic clock transitions in silicon",
+      "url": "http://link.aps.org/doi/10.1103/6px2-hgr4",
+      "summary": "Author(s): Ravi Acharya, Shao Qi Lim, Brett C. Johnson, Nicholas Gillespie, Christopher T.-K. Lew, Alexander M. Jakob, Daniel L. Creedon, Gus O. Bonin, Dane R. McCamey, Richard J. Curry, Jeffrey C. McCallum, and David N.…",
       "ts": 1796378400000,
       "publishedAt": "2026-12-04T10:00:00.000Z"
     },
@@ -551,254 +799,6 @@
       "title": "Relative Atlantic Warming and a La Ni\\~na-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition",
       "url": "https://arxiv.org/abs/2612.04695",
       "summary": "arXiv:2612.04695v1 Announce Type: new Abstract: Atlantic tropical cyclone activity has risen since 1980. We decompose this trend statistically into contributions from two relative sea surface temperature (SST) indices: M…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset",
-      "url": "https://arxiv.org/abs/2612.04729",
-      "summary": "arXiv:2612.04729v1 Announce Type: new Abstract: The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmosphe…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Instrument intercomparison of in situ water vapor measurements in the UTLS during the ACCLIP aircraft campaign",
-      "url": "https://arxiv.org/abs/2612.04739",
-      "summary": "arXiv:2612.04739v1 Announce Type: new Abstract: The small amount of water vapor in the dry upper troposphere / lower stratosphere (UTLS) is important for chemistry and radiation, but measuring it accurately has been chal…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Origins of noise robustness in binary-amplitude wavefront shaping",
-      "url": "https://arxiv.org/abs/2612.04741",
-      "summary": "arXiv:2612.04741v1 Announce Type: new Abstract: Binary-amplitude wavefront shaping provides a simple and fast route to controlling light transport through scattering media, but its performance can be strongly limited by …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Scale-bridging simulations reveal role of collective motions in exciton diffusion in multistranded perylene bisimide J-aggregates",
-      "url": "https://arxiv.org/abs/2612.04767",
-      "summary": "arXiv:2612.04767v1 Announce Type: new Abstract: Exciton diffusion in multistranded perylene bisimide (PBI) supramolecular assemblies is investigated using a scale-bridging simulation approach, in order to predict the tim…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator",
-      "url": "https://arxiv.org/abs/2612.04771",
-      "summary": "arXiv:2612.04771v1 Announce Type: new Abstract: Photonic integrated circuits open new opportunities to use the Kerr nonlinearity for generating non-classical states of light in nanophotonic waveguides, addressing impactf…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Pore-scale simulations of gravity-driven water infiltration in polydisperse granular media",
-      "url": "https://arxiv.org/abs/2612.04790",
-      "summary": "arXiv:2612.04790v1 Announce Type: new Abstract: Understanding how pore-scale structure affects water infiltration is critical for characterizing hydraulic transport in soils. Here, we use three-dimensional free-surface l…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quarantine Games on Networks: Beyond Epidemic Establishment",
-      "url": "https://arxiv.org/abs/2612.04872",
-      "summary": "arXiv:2612.04872v1 Announce Type: new Abstract: Voluntary quarantine can slow transmission enough to weaken the incentive to remain protected. In the original Quarantine Games model, this feedback can produce successive …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "On the smoothness of three-dimensional spherically polarized Alfv\\'en waves",
-      "url": "https://arxiv.org/abs/2612.04881",
-      "summary": "arXiv:2612.04881v1 Announce Type: new Abstract: Spherically polarized Alfv\\'enic structures are ubiquitous in the solar wind and corona, but up to now it has been unclear whether smooth solutions exist in three dimension…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
-      "url": "https://arxiv.org/abs/2612.04933",
-      "summary": "arXiv:2612.04933v1 Announce Type: new Abstract: An exact collision-invariant reduction of the full linearized Fokker--Planck operator is developed for collision dynamics in magnetically confined plasmas. In a Legendre--L…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset",
-      "url": "https://arxiv.org/abs/2612.04939",
-      "summary": "arXiv:2612.04939v1 Announce Type: new Abstract: Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measure…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Operator Learning Method for Predicting Extended X-Ray Absorption Fine Structure from Truncated X-Ray Absorption Spectra",
-      "url": "https://arxiv.org/abs/2612.05008",
-      "summary": "arXiv:2612.05008v1 Announce Type: new Abstract: X-ray absorption spectroscopy provides direct, atomic-level insight into metalloenzyme active sites in solution, revealing oxidation states, atom identities, and metal-prox…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Variable Platooning for Modular Autonomous Vehicles in Last-Mile Logistics",
-      "url": "https://arxiv.org/abs/2612.05018",
-      "summary": "arXiv:2612.05018v1 Announce Type: new Abstract: Modular autonomous vehicles (MAVs), characterized by their flexible platooning capabilities, offer a promising solution for improving operational efficiency in urban last-m…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-resolution transmission electron microscopy of a self-rolled germanium membrane formed by proton ion-cut",
-      "url": "https://arxiv.org/abs/2612.05031",
-      "summary": "arXiv:2612.05031v1 Announce Type: new Abstract: Proton ion-cut enables self-rolling of germanium (Ge) membranes released directly from single-crystalline wafers. Here we report transmission electron microscopy (TEM) of a…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Improving early warning in network dynamics by adding designed dynamical noise",
-      "url": "https://arxiv.org/abs/2612.05058",
-      "summary": "arXiv:2612.05058v1 Announce Type: new Abstract: Early warning signals based on critical slowing down can help anticipate tipping points in networked dynamical systems. Averaging variance-based signals over nodes can impr…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Theoretical Study of Samarium for Atomic Parity Violation and New Physics Searches",
-      "url": "https://arxiv.org/abs/2612.05092",
-      "summary": "arXiv:2612.05092v1 Announce Type: new Abstract: We present a theoretical study of atomic parity violation (APV) and related observables in samarium (Z=62). Samarium is a promising candidate for APV measurements owing to …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank",
-      "url": "https://arxiv.org/abs/2612.05096",
-      "summary": "arXiv:2612.05096v1 Announce Type: new Abstract: We propose a silicon photonic circuit that performs the complete phase controlled temporal Talbot method. It changes the repetition rate of an optical pulse train by ration…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "First Operational Verification of a Kilometre-Scale Regional Forecasting System for India: The WeatherEx Forecasting System (WFS), 2018-2026",
-      "url": "https://arxiv.org/abs/2612.05112",
-      "summary": "arXiv:2612.05112v1 Announce Type: new Abstract: We present, to our knowledge, the first multi-case operational verification of a kilometre-scale regional forecasting system for India against dense state and municipal obs…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Electrostatic correlations in electrolytes: Models and approximations",
-      "url": "https://arxiv.org/abs/2612.05124",
-      "summary": "arXiv:2612.05124v1 Announce Type: new Abstract: Electrostatic correlations influence the structure, thermodynamics, and response of electrolytes and charged interfaces, yet the term is used for distinct concepts: Coulomb…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "From Fluxes to Traits: Uncertainty-aware one-point estimation of ecosystem-scale maximum carboxylation rate",
-      "url": "https://arxiv.org/abs/2612.05137",
-      "summary": "arXiv:2612.05137v1 Announce Type: new Abstract: The maximum carboxylation rate ($V_{cmax}$) is a key plant functional trait for modeling terrestrial carbon and water cycling. Eddy-covariance (EC) networks provide opportu…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Cluster Densities of High-Energy Muons in CO$_2$, R-134a, and HFO-1234ze(E)",
-      "url": "https://arxiv.org/abs/2612.05188",
-      "summary": "arXiv:2612.05188v1 Announce Type: new Abstract: We present measurements of the cluster density of high-energy muons for CO$_2$, R-134a, and HFO-1234ze(E) based on the 0-counting method. For this, we developed a wire tube…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Synthesis of Integrated Bragg Gratings via Deep Learning",
-      "url": "https://arxiv.org/abs/2612.05209",
-      "summary": "arXiv:2612.05209v1 Announce Type: new Abstract: The synthesis of Integrated Bragg Gratings (IBGs) refers to the process of determining their physical structure from a target spectral response. Traditionally, this problem…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "An Interdisciplinary Teaching Design for Quantum Tunneling from One-Dimensional to Multidimensional Systems",
-      "url": "https://arxiv.org/abs/2612.05217",
-      "summary": "arXiv:2612.05217v1 Announce Type: new Abstract: This article presents a profession-oriented, interdisciplinary lesson-design study for integrated education in university quantum mechanics. The proposed sequence retains t…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers",
-      "url": "https://arxiv.org/abs/2612.05229",
-      "summary": "arXiv:2612.05229v1 Announce Type: new Abstract: Optical computing harnesses the parallelism of light for machine learning, but nonlinear functions that are necessary for neural networks remain difficult to realize optica…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method",
-      "url": "https://arxiv.org/abs/2612.05258",
-      "summary": "arXiv:2612.05258v1 Announce Type: new Abstract: Non-spherical particles are frequently encountered in industrial particle-processing applications, including granulation, conveying, and fluidization. Understanding the hyd…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
-      "url": "https://arxiv.org/abs/2612.05313",
-      "summary": "arXiv:2612.05313v1 Announce Type: new Abstract: We present a spin-orbit state-interaction approach within spin-adapted open-shell time-dependent density functional theory. Building on our earlier treatment of spin-conser…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Hybrid Holographic Acoustic Tweezers",
-      "url": "https://arxiv.org/abs/2612.05345",
-      "summary": "arXiv:2612.05345v1 Announce Type: new Abstract: Phased arrays of ultrasonic transducers can generate reconfigurable acoustic holograms that are used to perform dynamic, contactless manipulation with a variety of samples.…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
-      "url": "https://arxiv.org/abs/2612.05408",
-      "summary": "arXiv:2612.05408v1 Announce Type: new Abstract: Transport mode choice forecasting in metropolitan areas remains a challenge requiring data-intensive methodologies. This paper proposes a framework to build aggregate model…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Hollow-Core Fibre Optical Parametric Oscillators",
-      "url": "https://arxiv.org/abs/2612.05464",
-      "summary": "arXiv:2612.05464v1 Announce Type: new Abstract: Optical parametric oscillators generate tunable coherent light where lasers cannot, but in crystals and solid-core fibres the material fixes the dispersion, walk-off limits…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transfer-Printed Photonic MEMS Switch Based on Multimode Interference",
-      "url": "https://arxiv.org/abs/2612.05466",
-      "summary": "arXiv:2612.05466v1 Announce Type: new Abstract: Large-scale reconfigurable photonic integrated circuits require optical switches with low power consumption, making micro-electromechanical systems (MEMS) switches an attra…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Assessing Pressure Loading Strategies in Abdominal Aortic Aneurysms: CFD Hemodynamics versus Uniform Static Pressure",
-      "url": "https://arxiv.org/abs/2612.05490",
-      "summary": "arXiv:2612.05490v1 Announce Type: new Abstract: Assessing abdominal aortic aneurysm (AAA) rupture risk often relies on biomechanical analyses that assume a uniform, constant hydrostatic blood pressure. However, patient-s…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "IRRADIA: an Attention-based Neural emulation of Infrared Radiative Transfer Model for hyperspectral sensors",
-      "url": "https://arxiv.org/abs/2612.05495",
-      "summary": "arXiv:2612.05495v1 Announce Type: new Abstract: Neural emulators of radiative transfer are attractive observation operators for data assimilation because they are non-linear, fast and automatically differentiable. We pro…",
       "ts": 1796360400000,
       "publishedAt": "2026-12-04T05:00:00.000Z"
     }
