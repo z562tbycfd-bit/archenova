@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-04T21:51:33.105Z",
+  "updated": "2026-12-05T03:25:26.869Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover —…",
+      "ts": 1796430006000,
+      "publishedAt": "2026-12-05T00:20:06.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
@@ -253,6 +262,15 @@
       "ts": 1796376600000,
       "publishedAt": "2026-12-04T09:30:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "ESA",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO)…",
+      "ts": 1796371556000,
+      "publishedAt": "2026-12-04T08:05:56.000Z",
+      "categoryId": "space"
     },
     {
       "source": "IAEA News",
@@ -597,6 +615,15 @@
       "categoryId": "bio"
     },
     {
+      "source": "OpenAI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "ts": 1796342400000,
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "NVIDIA",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
@@ -784,33 +811,6 @@
       "ts": 1796306569000,
       "publishedAt": "2026-12-03T14:02:49.000Z",
       "categoryId": "space"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "ts": 1796306400000,
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d…",
-      "ts": 1796306400000,
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2…",
-      "ts": 1796306400000,
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [
