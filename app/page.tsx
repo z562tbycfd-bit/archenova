@@ -1446,7 +1446,7 @@ export default function GatePage() {
             both;
         }
 
-        .an-gate__access {
+         .an-gate__access {
           display: flex;
 
           flex-direction: column;
@@ -1467,23 +1467,30 @@ export default function GatePage() {
           text-align: left;
 
           background:
-            radial-gradient(
-              ellipse at 15% 0%,
-              rgba(255,255,255,.055),
-              transparent 48%
-            ),
-            linear-gradient(
-              145deg,
-              rgba(13,16,20,.64),
-              rgba(3,5,8,.45)
-            );
+            rgba(0,0,0,.18);
 
           border-color:
-            rgba(235,244,251,.15);
+            rgba(235,244,251,.10);
+
+          -webkit-backdrop-filter:
+            blur(12px) saturate(100%);
+
+          backdrop-filter:
+            blur(12px) saturate(100%);
 
           box-shadow:
-            inset 0 1px 0 rgba(255,255,255,.09),
-            0 30px 90px rgba(0,0,0,.20);
+            inset 0 1px 0 rgba(255,255,255,.025),
+            0 12px 40px rgba(0,0,0,.12);
+        }
+
+        .an-gate__access.an-optical-glass::before {
+          background:
+            linear-gradient(
+              145deg,
+              rgba(255,255,255,.012),
+              transparent 38%,
+              transparent 100%
+            );
         }
 
         .an-gate__access-header {
