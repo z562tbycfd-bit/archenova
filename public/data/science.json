@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-06T03:01:47.243Z",
+  "updated": "2026-12-06T12:58:28.928Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Tiny chest plates identify a whip spider family's first known fossils",
+      "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+      "summary": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either fossil…",
+      "ts": 1796558401000,
+      "publishedAt": "2026-12-06T12:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
@@ -791,14 +799,6 @@
       "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
       "url": "http://link.aps.org/doi/10.1103/9vy6-cs4t",
       "summary": "Author(s): Valentin Leeb, Peru d’Ornellas, Fernando de Juan, and Adolfo G. Grushin Altermagnetism (AM) and its associated spin-transport phenomena are typically linked to spin-split electronic band structures in bulk mat…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
-      "url": "http://link.aps.org/doi/10.1103/qcwv-xlg7",
-      "summary": "Author(s): Yanji Zheng, Kosmas L. Tsakmakidis, Wen Zhao, Zhihao Wang, Yunyun Dai, Chong Wang, Xiangyu Liu, Wenqi Bi, Shengyao Wang, Hongyu Zhang, and Cuicui Lu Applying synthetic gauge fields to an isolated quasiflat ban…",
       "ts": 1796378400000,
       "publishedAt": "2026-12-04T10:00:00.000Z"
     }
