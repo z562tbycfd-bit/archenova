@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-05T21:46:05.402Z",
+  "updated": "2026-12-06T03:01:47.243Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+      "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+      "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model s…",
+      "ts": 1796520601000,
+      "publishedAt": "2026-12-06T01:30:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
+      "url": "https://www.nature.com/articles/s41467-026-79915-6",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+      "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor ce…",
+      "ts": 1796508006000,
+      "publishedAt": "2026-12-05T22:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
+      "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
+      "ts": 1796508001000,
+      "publishedAt": "2026-12-05T22:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
@@ -767,38 +799,6 @@
       "title": "On-Chip Rainbow Localization from Synthetic Photonic Gauge Fields",
       "url": "http://link.aps.org/doi/10.1103/qcwv-xlg7",
       "summary": "Author(s): Yanji Zheng, Kosmas L. Tsakmakidis, Wen Zhao, Zhihao Wang, Yunyun Dai, Chong Wang, Xiangyu Liu, Wenqi Bi, Shengyao Wang, Hongyu Zhang, and Cuicui Lu Applying synthetic gauge fields to an isolated quasiflat ban…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Universal Right-Hand Chirality of Evanescent Vector Fields",
-      "url": "http://link.aps.org/doi/10.1103/x1vs-n287",
-      "summary": "Author(s): Yilin Qing, Ji Zou, Yi-Pu Wang, Gerrit E. W. Bauer, and Tao Yu A new universal right-hand rule for source-free evanescent waves unifies spin-momentum locking phenomena across multiple physics disciplines, esta…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures",
-      "url": "http://link.aps.org/doi/10.1103/wn1p-v6jt",
-      "summary": "Author(s): Yuanlong Guo, Yongkang Jian, Xiangzhi Hong, Yang Chen, Takashi Taniguchi, Kenji Watanabe, Baigeng Wang, and Erfu Liu Optical excitation can generate excitons or carriers that interact with existing charge conf…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS PRX",
-      "title": "Optical Switching of Two-Dimensional Charge-Density-Wave Chirality",
-      "url": "http://link.aps.org/doi/10.1103/vlh4-qgrz",
-      "summary": "Author(s): Wayne Cheng-Wei Huang, Sai Mu, Gevin von Witte, Yanshuo Sophie Li, Felix Kurtz, Sheng-Hsiung Hung, Horng-Tay Jeng, Kai Rossnagel, Jan Gerrit Horstmann, and Claus Ropers A single ultrafast laser pulse switches …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS PRX",
-      "title": "Spectrally Selective Dynamic Thermal Emission via Optical Phase Engineering",
-      "url": "http://link.aps.org/doi/10.1103/qbmw-c2pg",
-      "summary": "Author(s): Qizhang Li, Yuanke Chen, Zhuang Luo, Chenxi Sui, Xubing Wu, Ronghui Wu, Qingsong Fan, Ching-Tai Fu, Pei-Jan Hung, Gangbin Yan, Genesis Higueros, Ting-Hsuan Chen, and Po-Chun Hsu By using an optical phase engin…",
       "ts": 1796378400000,
       "publishedAt": "2026-12-04T10:00:00.000Z"
     }
