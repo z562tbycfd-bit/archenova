@@ -1,7 +1,34 @@
 {
   "ok": true,
-  "updated": "2026-12-06T12:58:31.016Z",
+  "updated": "2026-12-06T21:11:40.387Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+      "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
+      "ts": 1796582817000,
+      "publishedAt": "2026-12-06T18:46:57.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+      "ts": 1796582347000,
+      "publishedAt": "2026-12-06T18:39:07.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, th…",
+      "ts": 1796558400000,
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -10,6 +37,33 @@
       "ts": 1796533500000,
       "publishedAt": "2026-12-06T05:05:00.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving …",
+      "ts": 1796472000000,
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+      "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in intern…",
+      "ts": 1796472000000,
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending hi…",
+      "ts": 1796472000000,
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "OpenAI",
@@ -757,60 +811,6 @@
       "ts": 1796320800000,
       "publishedAt": "2026-12-03T18:00:00.000Z",
       "categoryId": "space"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of qua…",
-      "ts": 1796319830000,
-      "publishedAt": "2026-12-03T17:43:50.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "I Am Artemis: Patricia Ortiz",
-      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmos…",
-      "ts": 1796317200000,
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "The threats to space and the space industry in 2027",
-      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the spac…",
-      "ts": 1796316278000,
-      "publishedAt": "2026-12-03T16:44:38.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
-      "ts": 1796315147000,
-      "publishedAt": "2026-12-03T16:25:47.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a h…",
-      "ts": 1796313633000,
-      "publishedAt": "2026-12-03T16:00:33.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
-      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
-      "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
-      "ts": 1796313600000,
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [

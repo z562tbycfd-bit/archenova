@@ -1,7 +1,63 @@
 {
   "ok": true,
-  "updated": "2026-12-06T12:58:28.928Z",
+  "updated": "2026-12-06T21:11:37.251Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "AI can be new beginning for science, say Nobel medicine laureates",
+      "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
+      "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sun…",
+      "ts": 1796588988000,
+      "publishedAt": "2026-12-06T20:29:48.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How nickel water‑splitting electrodes work: Active layers seen in real time",
+      "url": "https://phys.org/news/2026-12-nickel-watersplitting-electrodes-layers-real.html",
+      "summary": "Researchers from the Interface Science Department at the Fritz Haber Institute of the Max Planck Society watched nickel electrodes in action during water splitting and identified which surface layers form during the acti…",
+      "ts": 1796587202000,
+      "publishedAt": "2026-12-06T20:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+      "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+      "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, h…",
+      "ts": 1796580002000,
+      "publishedAt": "2026-12-06T18:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+      "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
+      "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 8…",
+      "ts": 1796578201000,
+      "publishedAt": "2026-12-06T17:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Peripheral vision allows people to coordinate with bird flocks in VR",
+      "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html",
+      "summary": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process ha…",
+      "ts": 1796575202000,
+      "publishedAt": "2026-12-06T16:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+      "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+      "summary": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities…",
+      "ts": 1796569201000,
+      "publishedAt": "2026-12-06T15:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years",
+      "url": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
+      "summary": "For thousands of years, groups of Native Americans would drive frenzied herds of bison over cliff edges to their deaths. The gory massacre below would become a bounty of meat, fat and other spoils. Called bison jumping, …",
+      "ts": 1796566803000,
+      "publishedAt": "2026-12-06T14:20:03.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Tiny chest plates identify a whip spider family's first known fossils",
@@ -17,6 +73,70 @@
       "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model s…",
       "ts": 1796520601000,
       "publishedAt": "2026-12-06T01:30:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Cooperative organocatalysis in polymer science",
+      "url": "https://www.nature.com/articles/s41467-026-80351-9",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+      "url": "https://www.nature.com/articles/s41467-026-79781-2",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+      "url": "https://www.nature.com/articles/s41467-026-80030-9",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
+      "url": "https://www.nature.com/articles/s41467-026-80436-5",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Statistical significance of protein structure alignments",
+      "url": "https://www.nature.com/articles/s41467-026-79924-5",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Nonequilibrium polarization in triboelectric materials",
+      "url": "https://www.nature.com/articles/s41467-026-79877-9",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+      "url": "https://www.nature.com/articles/s41467-026-80128-0",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+      "url": "https://www.nature.com/articles/s41467-026-80347-5",
+      "summary": "",
+      "ts": 1796515200000,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
     },
     {
       "source": "Nature Communications",
@@ -681,126 +801,6 @@
       "summary": "The current El Niño warming pattern is the strongest ever recorded, the United Nations' weather and climate agency said Thursday, adding that it now looked set to last well into 2027.",
       "ts": 1796379601000,
       "publishedAt": "2026-12-04T10:20:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Arctic algae may ride out the polar night on food released by sea ice",
-      "url": "https://phys.org/news/2026-12-arctic-algae-polar-night-food.html",
-      "summary": "The MOSAiC expedition took the Polarstern research icebreaker to the Arctic Ocean, where it remained frozen to an ice floe and drifted with the sea ice from the fall of 2019 to the fall of 2020. International research te…",
-      "ts": 1796378424000,
-      "publishedAt": "2026-12-04T10:00:24.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "AI points researchers to novel coronaviruses in museum's frozen bats",
-      "url": "https://phys.org/news/2026-12-ai-coronaviruses-museum-frozen.html",
-      "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously kno…",
-      "ts": 1796378408000,
-      "publishedAt": "2026-12-04T10:00:08.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Arctic zooplankton: Surviving the polar night beneath sea ice",
-      "url": "https://phys.org/news/2026-12-arctic-zooplankton-surviving-polar-night.html",
-      "summary": "Arctic sea ice may appear static and lifeless during the polar night, but beneath it lies a surprisingly active ecosystem. Many species of zooplankton—small animals including crustaceans, krill and jellyfish—use the unde…",
-      "ts": 1796378401000,
-      "publishedAt": "2026-12-04T10:00:01.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Quantum Energetic Advantage before Computational Advantage in Boson Sampling",
-      "url": "http://link.aps.org/doi/10.1103/8jyg-m72v",
-      "summary": "Author(s): Ariane Soret, Nessim Dridi, Stephen C. Wein, Valérian Giesz, Shane Mansfield, and Pierre-Emmanuel Emeriau Understanding the energetic efficiency of quantum computers is essential for assessing their scalabilit…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Bootstrapping the Froissart Bound at Finite Energy",
-      "url": "http://link.aps.org/doi/10.1103/8dqf-qpd6",
-      "summary": "Author(s): Miguel Correia, Alessandro Georgoudis, and Andrea L. Guerrieri The Froissart-Martin bound has long provided the only universal constraint on the high-energy growth of total cross sections, but its asymptotic n…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Sound Propagation in Striped Supersolid Gases at Zero Temperature",
-      "url": "http://link.aps.org/doi/10.1103/w2f2-syng",
-      "summary": "Author(s): Elena Poli, Giovanni I. Martone, Sandro Stringari, and Alessio Recati The role of dimensionality in the identification of sound modes in many-body systems characterized by the spontaneous breaking of translati…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Observation of Fano Suppression in Scattering Resonances of Bosonic Erbium Atoms",
-      "url": "http://link.aps.org/doi/10.1103/yslh-q2xh",
-      "summary": "Author(s): L. Lafforgue, N. P. Mehta, J. J. A. Houwman, F. Claude, S. T. Rittenhouse, F. Ferlaino, and M. J. Mark Understanding the collisional properties of particles in the presence of strong couplings between scatteri…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Enhanced Viscous Adhesion Using Deformable Structure",
-      "url": "http://link.aps.org/doi/10.1103/yhmm-fwgy",
-      "summary": "Author(s): Mary Williams, Thomas Desmedt, Fabian Brau, and Pascal Damman We investigate the adhesion dynamics of flexible elastic structures contacting a rigid surface coated with a viscous fluid and retracted at a contr…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Exceedingly Large In-Plane Critical Field of Finite-Momentum Pairing State in Bulk Superlattices",
-      "url": "http://link.aps.org/doi/10.1103/qtf9-lpgg",
-      "summary": "Author(s): Junfa Lin, Ziqiao Wang, Hongyi Yan, Xiaoping Ma, Zihan Cui, Yu Zhang, Yuxuan Lei, Jie Liu, Rao Li, Chuanying Xi, Zengwei Zhu, Huakun Zuo, Gang Li, Yanzhao Liu, Huaixin Yang, Tian-Long Xia, Haiwen Liu, Yi Liu, …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Optical Conductivity Signatures of Strong Correlations and Multiband Electronic Structure in Infinite-Layer Nickelates",
-      "url": "http://link.aps.org/doi/10.1103/6mmg-k9yp",
-      "summary": "Author(s): Woo Jin Kim, Kyuho Lee, Eun Kyo Ko, Jaeseok Son, Yonghun Lee, Yijun Yu, Soon Jae Moon, Tae Won Noh, and Harold Y. Hwang Since the discovery of superconductivity in infinite-layer nickelates, there have been ex…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "In-Plane Orbital Magnetization with Layer Hybridization",
-      "url": "http://link.aps.org/doi/10.1103/k23n-yfdc",
-      "summary": "Author(s): Jin-Xin Hu, Zi-Ting Sun, and Yugui Yao The modern theory of orbital magnetization successfully describes the response of Bloch electrons to magnetic fields in fully periodic crystals, but it does not directly …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Robust Probes of the Anyonic Time-Domain Exchange Phase despite Its Splitting",
-      "url": "http://link.aps.org/doi/10.1103/lc2c-ydvj",
-      "summary": "Author(s): Inès Safi We study Abelian fractional quantum Hall edges with $N$ copropagating interacting channels and a local quantum point contact (QPC). An injected anyon generally does not acquire a universal statistica…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Quantum Anomalous Hall Metals with Interface-Governed Plateau Hierarchy",
-      "url": "http://link.aps.org/doi/10.1103/n961-7qx3",
-      "summary": "Author(s): Binbin Wang, Jiayuan Hu, Humian Zhou, Tongtong Jia, Zheng Sun, Chang Liu, Bo Zhang, Jiaqi Li, Dong Qian, Tingxin Li, X. C. Xie, Yunchuan Kong, Chui-Zhen Chen, and Di Xiao The quantization of Hall conductivity,…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "How Governing Equations Shape the Wave Scattering at Temporal Interfaces",
-      "url": "http://link.aps.org/doi/10.1103/hmzs-tcqj",
-      "summary": "Author(s): Zhaohui Dong, Xianfeng Chen, and Luqi Yuan Temporal photonics has been a vividly developing field in recent years. Despite its intriguing progresses, less attention are paid on the role of governing equations …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
-      "url": "http://link.aps.org/doi/10.1103/9vy6-cs4t",
-      "summary": "Author(s): Valentin Leeb, Peru d’Ornellas, Fernando de Juan, and Adolfo G. Grushin Altermagnetism (AM) and its associated spin-transport phenomena are typically linked to spin-split electronic band structures in bulk mat…",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z"
     }
   ],
   "sources": [
