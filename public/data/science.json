@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-06T21:11:37.251Z",
+  "updated": "2026-12-07T03:04:44.248Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
+      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
+      "summary": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the…",
+      "ts": 1796607002000,
+      "publishedAt": "2026-12-07T01:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+      "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding c…",
+      "ts": 1796595601000,
+      "publishedAt": "2026-12-06T22:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Gaia observes the movements of galaxies—millions of light-years away",
+      "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+      "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the …",
+      "ts": 1796592001000,
+      "publishedAt": "2026-12-06T21:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "AI can be new beginning for science, say Nobel medicine laureates",
@@ -777,30 +801,6 @@
       "summary": "Decades after volunteers planted nearly 280,000 trees to kick-start the regeneration of an island sanctuary, nature has stepped in to help finish the job, creating a towering forest canopy where an endangered bird now th…",
       "ts": 1796386204000,
       "publishedAt": "2026-12-04T12:10:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Record El Niño fuels extremes as global heat rises",
-      "url": "https://phys.org/news/2026-12-el-nio-fuels-extremes-global.html",
-      "summary": "Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Niño event is reshaping weather patterns—and its peak is yet to come.",
-      "ts": 1796380802000,
-      "publishedAt": "2026-12-04T10:40:02.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Sydney swelters under soaring heat",
-      "url": "https://phys.org/news/2026-12-sydney-swelters-soaring.html",
-      "summary": "Australia's largest city sweltered Friday as temperatures soared to 40°C (104 degrees Fahrenheit) in some areas, with authorities opening up libraries as places to cool down and total fire bans in force.",
-      "ts": 1796379603000,
-      "publishedAt": "2026-12-04T10:20:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "El Niño warming spell is strongest ever recorded: UN",
-      "url": "https://phys.org/news/2026-12-el-nio-strongest.html",
-      "summary": "The current El Niño warming pattern is the strongest ever recorded, the United Nations' weather and climate agency said Thursday, adding that it now looked set to last well into 2027.",
-      "ts": 1796379601000,
-      "publishedAt": "2026-12-04T10:20:01.000Z"
     }
   ],
   "sources": [
