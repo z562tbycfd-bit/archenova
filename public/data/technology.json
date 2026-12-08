@@ -1,7 +1,196 @@
 {
   "ok": true,
-  "updated": "2026-12-07T14:49:54.619Z",
+  "updated": "2026-12-08T04:03:29.632Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
+      "ts": 1796692234000,
+      "publishedAt": "2026-12-08T01:10:34.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Small Loop Deletions Reprogram Kinase Signaling Without Losing Catalytic Activity",
+      "url": "https://www.genengnews.com/topics/drug-discovery/small-loop-deletions-reprogram-kinase-signaling-without-losing-catalytic-activity/",
+      "summary": "Deleting three amino acids from an activation loop in SRC kinase, along with one substitution, narrowed the proteins it targets in cells while preserving catalytic efficiency. The post Small Loop Deletions Reprogram Kina…",
+      "ts": 1796685995000,
+      "publishedAt": "2026-12-07T23:26:35.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of th…",
+      "ts": 1796685136000,
+      "publishedAt": "2026-12-07T23:12:16.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotic…",
+      "ts": 1796684746000,
+      "publishedAt": "2026-12-07T23:05:46.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and …",
+      "ts": 1796681357000,
+      "publishedAt": "2026-12-07T22:09:17.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outs…",
+      "ts": 1796675829000,
+      "publishedAt": "2026-12-07T20:37:09.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp …",
+      "ts": 1796675790000,
+      "publishedAt": "2026-12-07T20:36:30.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movi…",
+      "ts": 1796675773000,
+      "publishedAt": "2026-12-07T20:36:13.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "ts": 1796675680000,
+      "publishedAt": "2026-12-07T20:34:40.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "ts": 1796675560000,
+      "publishedAt": "2026-12-07T20:32:40.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae ",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "ts": 1796675488000,
+      "publishedAt": "2026-12-07T20:31:28.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation …",
+      "ts": 1796675471000,
+      "publishedAt": "2026-12-07T20:31:11.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+      "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+      "ts": 1796675427000,
+      "publishedAt": "2026-12-07T20:30:27.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "New Microscope, Flamingo, Delivers Advanced 3D Microscopy in Portable Form",
+      "url": "https://www.genengnews.com/topics/translational-medicine/new-microscope-flamingo-delivers-advanced-3d-microscopy-in-portable-form/",
+      "summary": "Researchers have developed Flamingo, a portable, affordable, and customizable microscope that makes advanced 3D biological imaging more accessible, enabling global collaboration and new discoveries across diverse fields …",
+      "ts": 1796674688000,
+      "publishedAt": "2026-12-07T20:18:08.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "ts": 1796672675000,
+      "publishedAt": "2026-12-07T19:44:35.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be…",
+      "ts": 1796668101000,
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma",
+      "url": "https://www.genengnews.com/topics/cancer/hv1-sting-axis-identified-as-potential-therapeutic-target-in-glioblastoma/",
+      "summary": "Removing a protein, Hv1 proton channel, from immune cells in glioma-bearing mice prolonged survival, and pointed to the Hv1-STING axis as a potential target for central nervous system cancers. The post Hv1-STING Axis Ide…",
+      "ts": 1796663254000,
+      "publishedAt": "2026-12-07T17:07:34.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Satellites in the Thermosphere",
+      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong so…",
+      "ts": 1796662800000,
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+      "summary": "Researchers discovered in iguanas a previously unknown TRIM E3 ubiquitin ligase protein that in preclinical tests potentially suppressed several orthoflaviviruses responsible for major mosquito-borne human diseases, incl…",
+      "ts": 1796662101000,
+      "publishedAt": "2026-12-07T16:48:21.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "StockWatch: After Strong Phase III Results, Analysts Predict Billions in Sales for Argenx’s Empasiprubart",
+      "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/",
+      "summary": "Argenx has released data from the 154-patient Phase III EMPASSION trial (NCT06742190) showing that empasiprubart met the study’s primary endpoint by demonstrating non-inferiority to intravenous immunoglobulin (IVIg) in g…",
+      "ts": 1796661272000,
+      "publishedAt": "2026-12-07T16:34:32.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+      "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+      "ts": 1796656070000,
+      "publishedAt": "2026-12-07T15:07:50.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "STAT",
       "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
@@ -99,15 +288,6 @@
       "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph …",
       "ts": 1796619900000,
       "publishedAt": "2026-12-07T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "A Greener Anatahan",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "ts": 1796619600000,
-      "publishedAt": "2026-12-07T05:00:00.000Z",
       "categoryId": "space"
     },
     {
@@ -343,6 +523,15 @@
       "ts": 1796619600000,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "A Greener Anatahan",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "ts": 1796619600000,
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "categoryId": "space"
     },
     {
       "source": "STAT",
@@ -622,195 +811,6 @@
       "ts": 1796385600000,
       "publishedAt": "2026-12-04T12:00:00.000Z",
       "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-      "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refuge…",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-      "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-      "summary": "",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
-      "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
-      "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-      "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-      "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
-      "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO)…",
-      "ts": 1796371556000,
-      "publishedAt": "2026-12-04T08:05:56.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Course Advances Lung and Prostate Cancer Care",
-      "url": "http://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care",
-      "summary": "",
-      "ts": 1796371366000,
-      "publishedAt": "2026-12-04T08:02:46.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
-      "ts": 1796360700000,
-      "publishedAt": "2026-12-04T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Major Storm Soaks Southern California",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "ts": 1796360460000,
-      "publishedAt": "2026-12-04T05:01:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Can predation sustain life in the deep biosphere?",
-      "url": "https://arxiv.org/abs/2612.04401",
-      "summary": "arXiv:2612.04401v1 Announce Type: new Abstract: The deep biosphere supports abundant and diverse microbial communities despite scarce energy and nutrients. Genomic evidence suggests predation may allow some bacteria to p…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
-      "url": "https://arxiv.org/abs/2612.04555",
-      "summary": "arXiv:2612.04555v1 Announce Type: new Abstract: Oracle-guided biological sequence design must improve predicted function without moving outside the sequence distribution where the oracle is trustworthy. We introduce Gene…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Climate-driven agent-based scenario modeling of Puccinia menthae epidemics in oregano-growing areas of northern Chile",
-      "url": "https://arxiv.org/abs/2612.04700",
-      "summary": "arXiv:2612.04700v1 Announce Type: new Abstract: Rust fungi may affect oregano (Origanum vulgare) production in northern Chile, but climatic influences on local epidemic spread remain uncertain. We present a spatial stoch…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
-      "url": "https://arxiv.org/abs/2612.04736",
-      "summary": "arXiv:2612.04736v1 Announce Type: new Abstract: Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "On the rarity of technological life under major evolutionary transitions",
-      "url": "https://arxiv.org/abs/2612.04955",
-      "summary": "arXiv:2612.04955v1 Announce Type: new Abstract: Brandon Carter's hard-steps model argues that because technological life emerged on Earth on a timescale comparable to the Sun's main-sequence lifetime, technological life …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
-      "url": "https://arxiv.org/abs/2612.05256",
-      "summary": "arXiv:2612.05256v1 Announce Type: new Abstract: Transcriptional coactivators are modeled as uniform activators, yet deleting MED12 raises CD25 (IL2RA) in resting human CD4$^+$ T cells while lowering it after stimulation.…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
