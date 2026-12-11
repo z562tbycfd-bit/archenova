@@ -1,7 +1,87 @@
 {
   "ok": true,
-  "updated": "2026-12-11T14:08:26.562Z",
+  "updated": "2026-12-11T15:40:48.528Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
+      "ts": 1797003608000,
+      "publishedAt": "2026-12-11T15:40:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Is your dog your best friend?",
+      "url": "https://phys.org/news/2026-12-dog-friend.html",
+      "summary": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
+      "ts": 1797003601000,
+      "publishedAt": "2026-12-11T15:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A robot's quest for cake reveals how people decide which details can wait",
+      "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
+      "summary": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
+      "ts": 1797002407000,
+      "publishedAt": "2026-12-11T15:20:07.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Fishing pressure linked to shifts in reef species interactions",
+      "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
+      "summary": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
+      "ts": 1797002402000,
+      "publishedAt": "2026-12-11T15:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
+      "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
+      "summary": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
+      "ts": 1797001209000,
+      "publishedAt": "2026-12-11T15:00:09.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
+      "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
+      "summary": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
+      "ts": 1797001204000,
+      "publishedAt": "2026-12-11T15:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Particle accelerator test points to simpler cooling for future machines",
+      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+      "summary": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
+      "ts": 1797001056000,
+      "publishedAt": "2026-12-11T14:57:36.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Juking the stats: A new model examines police misreporting of crimes",
+      "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
+      "summary": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
+      "ts": 1797000001000,
+      "publishedAt": "2026-12-11T14:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Rock patterns on moon reveal hidden history, scientists find",
+      "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
+      "summary": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
+      "ts": 1796998806000,
+      "publishedAt": "2026-12-11T14:20:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
+      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+      "summary": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
+      "ts": 1796998804000,
+      "publishedAt": "2026-12-11T14:20:04.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
@@ -719,86 +799,6 @@
       "title": "Observation-driven joint forecasts of urban weather and air pollution across China",
       "url": "https://arxiv.org/abs/2612.16758",
       "summary": "arXiv:2612.16758v1 Announce Type: new Abstract: Timely urban warnings require weather and air-quality forecasts on a common timeline, but operational guidance often comes from separate numerical systems with fixed update…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Interfraction Error Identification In Transit Portal Dosimetry Time Series Using Spatio-Temporal Deep Learning",
-      "url": "https://arxiv.org/abs/2612.16790",
-      "summary": "arXiv:2612.16790v1 Announce Type: new Abstract: Objective: Major innovations in radiotherapy (RT) increase dose delivery complexity, making delivered dose verification more important. The electronic portal imaging device…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Photon statistics of spatially structured phase-conjugated light",
-      "url": "https://arxiv.org/abs/2612.16835",
-      "summary": "arXiv:2612.16835v1 Announce Type: new Abstract: Stimulated parametric down-conversion offers an all-optical approach to phase conjugation through nonlinear optical interactions. To characterize the photon statistics of s…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
-      "url": "https://arxiv.org/abs/2612.16840",
-      "summary": "arXiv:2612.16840v1 Announce Type: new Abstract: Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounde…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Unified Second-Order Differential Closure for Mean Velocity, Reynolds Stresses, and Wall Shear in Turbulent Boundary Layers",
-      "url": "https://arxiv.org/abs/2612.16855",
-      "summary": "arXiv:2612.16855v1 Announce Type: new Abstract: Mean velocity, Reynolds stresses, and wall shear in moderate-pressure-gradient turbulent boundary layers are often needed from local edge data. A 32-parameter second-order …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Vorticity of Magnetohydrodynamic Waves in a Straight Magnetic Flux Tube with a Field-Aligned Equilibrium Flow",
-      "url": "https://arxiv.org/abs/2612.16871",
-      "summary": "arXiv:2612.16871v1 Announce Type: new Abstract: We derive analytic expressions for the vorticity, defined as the curl of the velocity perturbation, and for the curl of the displacement, with arbitrary field and flow prof…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
-      "url": "https://arxiv.org/abs/2612.16885",
-      "summary": "arXiv:2612.16885v1 Announce Type: new Abstract: Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers' careers. While artificial intelligence (AI) …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
-      "url": "https://arxiv.org/abs/2612.16900",
-      "summary": "arXiv:2612.16900v1 Announce Type: new Abstract: Foundation models built on discrete tokens require collider data in the form of token sequences, yet existing tokenization studies have focused mostly on the constituents o…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Development of an S-band parallel-coupled polarizable transverse deflecting cavity",
-      "url": "https://arxiv.org/abs/2612.16906",
-      "summary": "arXiv:2612.16906v1 Announce Type: new Abstract: Transverse deflecting cavities (TDCs) are important tools for beam manipulation and diagnostics, as they imprint a time-dependent transverse kick on a charged bunch via rad…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Conformational Free Energies from Within-State Fluctuations",
-      "url": "https://arxiv.org/abs/2612.16911",
-      "summary": "arXiv:2612.16911v1 Announce Type: new Abstract: Free energy differences between conformational states of a molecular system determine their equilibrium populations and play a central role in governing the system's functi…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
-      "url": "https://arxiv.org/abs/2612.16965",
-      "summary": "arXiv:2612.16965v1 Announce Type: new Abstract: Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that …",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z"
     }

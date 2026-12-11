@@ -1,14 +1,18 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-11T14:08:34.171Z",
+  "generatedAt": "2026-12-11T15:40:56.079Z",
   "methodology": "deterministic-title-summary-triage",
   "disclaimer": "Classification, research questions and maturity labels are provisional automated triage, not independent scientific verification or measured engineering readiness.",
   "systems": [
     {
       "id": "resources",
       "evidenceIds": [
+        "signal:capability-expansion-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
+        "signal:capability-expansion-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
         "signal:civilization-engineering-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
         "signal:civilization-engineering-learning-transition-states-and-reaction-barriers-efficiently-through-uncertainty",
+        "report:energy-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
+        "report:energy-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
         "report:ai-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
         "report:ai-learning-transition-states-and-reaction-barriers-efficiently-through-uncertainty"
       ]
@@ -18,20 +22,17 @@
       "evidenceIds": [
         "signal:infrastructure-formation-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
         "signal:infrastructure-formation-multi-step-activation-in-network-level-signalling-models-node-reduction-orientab",
-        "signal:infrastructure-formation-stat-massachusetts-watchdog-demands-unitedhealth-other-firms-rein-in-health-spen",
         "report:ai-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
-        "report:bio-multi-step-activation-in-network-level-signalling-models-node-reduction-orientab",
-        "report:bio-stat-massachusetts-watchdog-demands-unitedhealth-other-firms-rein-in-health-spen"
+        "report:bio-multi-step-activation-in-network-level-signalling-models-node-reduction-orientab"
       ]
     },
     {
       "id": "knowledge",
       "evidenceIds": [
+        "signal:civilization-engineering-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
         "signal:civilization-engineering-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
         "signal:adaptive-capacity-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
         "signal:civilization-engineering-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
-        "signal:civilization-engineering-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
-        "signal:reality-discovery-in-rare-cosmic-pairing-a-white-dwarf-s-companion-was-likely-a-brown-dwarf-from-t",
         "signal:civilization-engineering-scientists-are-plotting-a-post-trump-comeback-can-they-agree-on-their-own-projec",
         "signal:adaptive-capacity-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "signal:adaptive-capacity-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
@@ -41,12 +42,10 @@
         "signal:reality-discovery-a-theoretical-framework-for-dye-functionalized-photosynthetic-reaction-centers",
         "signal:infrastructure-formation-generalized-mass-action-rescue-of-infinitesimal-homeostasis",
         "signal:adaptive-capacity-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment",
-        "signal:adaptive-capacity-multiomic-study-supports-testing-il-1-blockade-for-lung-precancer",
+        "report:general-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
         "report:ai-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
         "report:ai-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
         "report:ai-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
-        "report:ai-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
-        "report:ai-in-rare-cosmic-pairing-a-white-dwarf-s-companion-was-likely-a-brown-dwarf-from-t",
         "report:general-scientists-are-plotting-a-post-trump-comeback-can-they-agree-on-their-own-projec",
         "report:general-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "report:bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
@@ -55,33 +54,28 @@
         "report:ai-when-the-code-writes-itself-ai-agents-are-reshaping-the-development-of-complex-s",
         "report:quantum-a-theoretical-framework-for-dye-functionalized-photosynthetic-reaction-centers",
         "report:ai-generalized-mass-action-rescue-of-infinitesimal-homeostasis",
-        "report:bio-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment",
-        "report:general-multiomic-study-supports-testing-il-1-blockade-for-lung-precancer"
+        "report:bio-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment"
       ]
     },
     {
       "id": "capital",
       "evidenceIds": [
-        "signal:civilization-engineering-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
+        "signal:civilization-engineering-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
+        "signal:adaptive-capacity-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
         "signal:adaptive-capacity-temperature-configurable-light-emitting-diode-led-array-as-a-reconstructive-spec",
         "signal:civilization-engineering-massively-parallel-simulation-of-peptide-interactions",
-        "signal:civilization-engineering-top-50-nih-funded-institutions-of-fy-2026",
-        "signal:adaptive-capacity-stat-warren-buffett-called-health-care-an-economic-tapeworm-he-couldn-t-stop-it",
-        "report:ai-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
+        "report:ai-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
+        "report:bio-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
         "report:general-temperature-configurable-light-emitting-diode-led-array-as-a-reconstructive-spec",
-        "report:general-massively-parallel-simulation-of-peptide-interactions",
-        "report:general-top-50-nih-funded-institutions-of-fy-2026",
-        "report:bio-stat-warren-buffett-called-health-care-an-economic-tapeworm-he-couldn-t-stop-it"
+        "report:general-massively-parallel-simulation-of-peptide-interactions"
       ]
     },
     {
       "id": "governance",
       "evidenceIds": [
-        "signal:civilization-engineering-forces-on-a-baseball",
         "signal:civilization-engineering-iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-se",
         "signal:adaptive-capacity-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
         "signal:capability-expansion-breakdown-of-snell-s-law-with-spatially-dispersive-materials",
-        "report:general-forces-on-a-baseball",
         "report:ai-iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-se",
         "report:bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
         "report:general-breakdown-of-snell-s-law-with-spatially-dispersive-materials"
@@ -99,22 +93,797 @@
     {
       "id": "continuity",
       "evidenceIds": [
-        "signal:adaptive-capacity-hungry-and-burned-indonesian-orangutans-start-over-at-rehab-center",
         "signal:adaptive-capacity-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "signal:civilization-engineering-task-adaptation-preferentially-improves-shared-regulatory-effect-prediction-in-g",
-        "report:general-hungry-and-burned-indonesian-orangutans-start-over-at-rehab-center",
         "report:general-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "report:ai-task-adaptation-preferentially-improves-shared-regulatory-effect-prediction-in-g"
       ]
     }
   ],
   "counts": {
-    "signals": 100,
-    "reports": 100,
-    "classified": 58,
-    "needsReview": 200
+    "signals": 98,
+    "reports": 98,
+    "classified": 52,
+    "needsReview": 196
   },
   "records": [
+    {
+      "id": "signal:civilization-engineering-fresh-look-at-a-brazilian-fossil-sheds-light-on-how-bird-and-crocodile-lineages-",
+      "kind": "signal",
+      "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "publishedAt": "2026-12-11T15:40:08.000Z",
+      "evidence": {
+        "observation": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-is-your-dog-your-best-friend",
+      "kind": "signal",
+      "title": "Is your dog your best friend?",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dog-friend.html",
+      "publishedAt": "2026-12-11T15:40:01.000Z",
+      "evidence": {
+        "observation": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
+      "kind": "signal",
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T15:39:10.000Z",
+      "evidence": {
+        "observation": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "deal"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-low-subsonic",
+      "kind": "signal",
+      "title": "Low Subsonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
+      "publishedAt": "2026-12-11T15:22:22.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upo…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-transonic",
+      "kind": "signal",
+      "title": "Transonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
+      "publishedAt": "2026-12-11T15:22:06.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft d…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-low-supersonic",
+      "kind": "signal",
+      "title": "Low Supersonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
+      "publishedAt": "2026-12-11T15:21:51.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircra…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-high-supersonic",
+      "kind": "signal",
+      "title": "High Supersonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
+      "publishedAt": "2026-12-11T15:21:32.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircr…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-hypersonic-cruise",
+      "kind": "signal",
+      "title": "Hypersonic Cruise",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
+      "publishedAt": "2026-12-11T15:21:15.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the air…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-spacecraft-re-entry",
+      "kind": "signal",
+      "title": "Spacecraft Re-Entry",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
+      "publishedAt": "2026-12-11T15:20:58.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the a…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-mach-number-interactive",
+      "kind": "signal",
+      "title": "Mach Number Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
+      "publishedAt": "2026-12-11T15:20:39.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-a-robot-s-quest-for-cake-reveals-how-people-decide-which-details-can-wait",
+      "kind": "signal",
+      "title": "A robot's quest for cake reveals how people decide which details can wait",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
+      "publishedAt": "2026-12-11T15:20:07.000Z",
+      "evidence": {
+        "observation": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-fishing-pressure-linked-to-shifts-in-reef-species-interactions",
+      "kind": "signal",
+      "title": "Fishing pressure linked to shifts in reef species interactions",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
+      "publishedAt": "2026-12-11T15:20:02.000Z",
+      "evidence": {
+        "observation": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-mass-flow-choking",
+      "kind": "signal",
+      "title": "Mass Flow Choking",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
+      "publishedAt": "2026-12-11T15:19:52.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither creat…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-compressible-area-ratio-interactive",
+      "kind": "signal",
+      "title": "Compressible Area Ratio Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
+      "publishedAt": "2026-12-11T15:19:22.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-supersonic-wedge-flow-simulation",
+      "kind": "signal",
+      "title": "Supersonic Wedge Flow Simulation",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
+      "publishedAt": "2026-12-11T15:18:38.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
+      "kind": "signal",
+      "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
+      "publishedAt": "2026-12-11T15:00:09.000Z",
+      "evidence": {
+        "observation": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "battery",
+            "water"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
+      "kind": "signal",
+      "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
+      "publishedAt": "2026-12-11T15:00:04.000Z",
+      "evidence": {
+        "observation": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research",
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
+      "kind": "signal",
+      "title": "Particle accelerator test points to simpler cooling for future machines",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+      "publishedAt": "2026-12-11T14:57:36.000Z",
+      "evidence": {
+        "observation": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "material"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-stat-up-and-down-the-ladder-the-latest-comings-and-goings",
+      "kind": "signal",
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "source": "STAT",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:53:36.000Z",
+      "evidence": {
+        "observation": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
+      "kind": "signal",
+      "title": "Juking the stats: A new model examines police misreporting of crimes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
+      "publishedAt": "2026-12-11T14:40:01.000Z",
+      "evidence": {
+        "observation": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-whirling-arms-the-first-wind-tunnels",
+      "kind": "signal",
+      "title": "Whirling Arms & the First Wind Tunnels",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
+      "publishedAt": "2026-12-11T14:22:38.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-rock-patterns-on-moon-reveal-hidden-history-scientists-find",
+      "kind": "signal",
+      "title": "Rock patterns on moon reveal hidden history, scientists find",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
+      "publishedAt": "2026-12-11T14:20:06.000Z",
+      "evidence": {
+        "observation": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:infrastructure-formation-a-star-crossing-a-black-hole-s-gas-disk-may-trigger-recurring-x-ray-bursts",
+      "kind": "signal",
+      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+      "publishedAt": "2026-12-11T14:20:04.000Z",
+      "evidence": {
+        "observation": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
+      "kind": "signal",
+      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+      "source": "STAT",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:19:58.000Z",
+      "evidence": {
+        "observation": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "investment"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-wind-tunnels",
+      "kind": "signal",
+      "title": "Wind Tunnels",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
+      "publishedAt": "2026-12-11T14:19:32.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-control-rooms",
+      "kind": "signal",
+      "title": "Control Rooms",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
+      "publishedAt": "2026-12-11T14:19:08.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-wind-tunnel-design",
+      "kind": "signal",
+      "title": "Wind Tunnel Design",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
+      "publishedAt": "2026-12-11T14:18:49.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-wind-tunnel-theory",
+      "kind": "signal",
+      "title": "Wind Tunnel Theory",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
+      "publishedAt": "2026-12-11T14:18:25.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-wind-tunnel-parts",
+      "kind": "signal",
+      "title": "Wind Tunnel Parts",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
+      "publishedAt": "2026-12-11T14:18:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-low-speed-tunnel-operation",
+      "kind": "signal",
+      "title": "Low Speed Tunnel Operation",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
+      "publishedAt": "2026-12-11T14:17:45.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-types-of-wind-tunnel",
+      "kind": "signal",
+      "title": "Types of Wind Tunnel",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
+      "publishedAt": "2026-12-11T14:17:28.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-open-return-wind-tunnel-interactive",
+      "kind": "signal",
+      "title": "Open Return Wind Tunnel Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
+      "publishedAt": "2026-12-11T14:17:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-closed-return-wind-tunnel",
+      "kind": "signal",
+      "title": "Closed Return Wind Tunnel",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
+      "publishedAt": "2026-12-11T14:16:46.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-hera-s-asteroids-glimpsed-in-alignment",
+      "kind": "signal",
+      "title": "Hera’s asteroids glimpsed in alignment",
+      "source": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "publishedAt": "2026-12-11T14:00:37.000Z",
+      "evidence": {
+        "observation": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
     {
       "id": "signal:civilization-engineering-lizards-prefer-to-poop-seeds-in-sunny-spots-helping-light-seeking-plants-get-out",
       "kind": "signal",
@@ -171,26 +940,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-an-ai-smellorator-serves-up-made-to-order-scents",
-      "kind": "signal",
-      "title": "An AI ‘smellorator’ serves up made-to-order scents",
-      "source": "Science News",
-      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "evidence": {
-        "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
       "kind": "signal",
       "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
@@ -211,14 +960,14 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-rudders-interactive-biplane",
+      "id": "signal:civilization-engineering-an-ai-smellorator-serves-up-made-to-order-scents",
       "kind": "signal",
-      "title": "Rudders Interactive – Biplane",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rudders-interactive-biplane/",
-      "publishedAt": "2026-12-11T13:52:12.000Z",
+      "title": "An AI ‘smellorator’ serves up made-to-order scents",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
       "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Rudders Interactive-Biplane At the rear of the 1903 Wright Flyer one finds a pair of rudders. The rudders are movable surfaces which are controlled by the pilot. This slide shows what happ…",
+        "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -226,196 +975,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-wing-warping",
-      "kind": "signal",
-      "title": "Wing Warping",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/",
-      "publishedAt": "2026-12-11T13:51:52.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wing Warping One of the major breakthroughs of the Wright brothers was the ability to control and maneuver their aircraft. Roll control was provided by a unique idea called wing warping. T…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-engine-interactive",
-      "kind": "signal",
-      "title": "Engine Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-interactive/",
-      "publishedAt": "2026-12-11T13:51:33.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Engine Interactive Combustion This is an animated computer drawing of the Wright brothers’ 1903 aircraft engine. This machine powered the first, heavier than air, self-propelled, maneuvera…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-propellers",
-      "kind": "signal",
-      "title": "Propellers",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propellers/",
-      "publishedAt": "2026-12-11T13:51:12.000Z",
-      "evidence": {
-        "observation": "Motion At the rear of the 1903 Wright Flyer one finds a pair of pusher propellers. The propellers are long, thin, twisted pieces of wood which are spun at high speed. The propeller blade is shaped like an airfoil and the…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-aircraft-flown-as-a-kite",
-      "kind": "signal",
-      "title": "Aircraft Flown as a Kite",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-a-kite/",
-      "publishedAt": "2026-12-11T13:50:54.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as a Kite Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-        "maturity": "demonstration",
-        "maturityBasis": "A demonstration is reported; repeatability and deployment remain unverified.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-aircraft-flown-as-glider",
-      "kind": "signal",
-      "title": "Aircraft Flown as Glider",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-glider/",
-      "publishedAt": "2026-12-11T13:50:35.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as Glider Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-        "maturity": "demonstration",
-        "maturityBasis": "A demonstration is reported; repeatability and deployment remain unverified.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-glide-angle",
-      "kind": "signal",
-      "title": "Glide Angle",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/glide-angle/",
-      "publishedAt": "2026-12-11T13:50:19.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Glide Angle A glider is a special kind of aircraft that has no engine. Paper airplanes are the most obvious example, but gliders come in a wide range of shapes and sizes. Toy gliders, made…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-drag-to-lift-ratio",
-      "kind": "signal",
-      "title": "Drag to Lift Ratio",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-to-lift-ratio/",
-      "publishedAt": "2026-12-11T13:50:02.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Drag to Lift Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The flight…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-lift-to-drag-l-d-ratio",
-      "kind": "signal",
-      "title": "Lift to Drag (L/D) Ratio",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio-2/",
-      "publishedAt": "2026-12-11T13:49:45.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag (L/D) Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-1901-wind-tunnel-interactive",
-      "kind": "signal",
-      "title": "1901 Wind Tunnel Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-interactive/",
-      "publishedAt": "2026-12-11T13:48:57.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS This simulation works exactly the same way that the Wright Brother’s 1901 wind tunnel worked. The layout of the simulator shows an overhead view into the tunnel test section at the upper l…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -436,132 +995,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-computed-flows-at-angle-5",
-      "kind": "signal",
-      "title": "Computed Flows at Angle = 5",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-5/",
-      "publishedAt": "2026-12-11T13:21:43.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-computed-flows-at-angle-10",
-      "kind": "signal",
-      "title": "Computed Flows at Angle = 10",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-10/",
-      "publishedAt": "2026-12-11T13:21:18.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 10 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-half-scale-replica-of-wright-1902-aircraft",
-      "kind": "signal",
-      "title": "Half Scale Replica of Wright 1902 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/half-scale-replica-of-wright-1902-aircraft/",
-      "publishedAt": "2026-12-11T13:21:02.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Half Scale Replica of Wright 1902 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A half scale replica of the Wright’s 1902 aircr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-modeling-the-wright-1902-glider",
-      "kind": "signal",
-      "title": "Modeling the Wright 1902 Glider",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/modeling-the-wright-1902-glider/",
-      "publishedAt": "2026-12-11T13:20:44.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Modeling the Wright 1902 Glider Over a period of 12 years, the Orono Middle School has involved the sixth grade in an aerospace program that was designed by teachers Richard Glueck and Chr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-replica-of-wright-1903-aircraft",
-      "kind": "signal",
-      "title": "Replica of Wright 1903 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1903-aircraft/",
-      "publishedAt": "2026-12-11T13:20:26.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1903 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A scale replica of the Wright’s 1903 aircraft has been bui…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-replica-of-wright-1905-aircraft",
-      "kind": "signal",
-      "title": "Replica of Wright 1905 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1905-aircraft/",
-      "publishedAt": "2026-12-11T13:20:09.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1905 Aircraft The sites and sounds of Huffman Prairie in 1904-1905 are being recreated in Dover, Ohio, in the fall of 2004. Mark Dusenberry has built and flies a historic…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -654,103 +1087,6 @@
         "observation": "As South Australia scraps mandatory rainwater tanks for new homes, Flinders University researchers have developed an innovative system that could transform how households capture and use rainwater and stormwater. Rather …",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-forces-on-a-baseball",
-      "kind": "signal",
-      "title": "Forces on a Baseball",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/",
-      "publishedAt": "2026-12-11T12:59:54.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion. From Newton’s first law, we know that the moving ball will…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "governance",
-          "matchedTerms": [
-            "law"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "governance",
-          "question": "What accountable authority and correction rights are required?",
-          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
-          "falsification": "No enforceable accountability or correction pathway exists."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-drag-on-a-baseball",
-      "kind": "signal",
-      "title": "Drag on a Baseball",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/",
-      "publishedAt": "2026-12-11T12:58:56.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object. This resistance is called aerodynamic drag. Drag is present on all objects moving through t…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-fly-ball-results",
-      "kind": "signal",
-      "title": "Fly Ball Results",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/",
-      "publishedAt": "2026-12-11T12:58:37.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp. Press. Wind Drag Dist. 100 45 — — — — 0 669 100 45 CLE 60 29 0 .3 378 100 45 CLE 90 29 0 .3 387 100 45 CLE 35 29 0 .3 370 100 45 CLE 60 28 0 .3 384 100 45 CLE […]",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-curveball-trajectory",
-      "kind": "signal",
-      "title": "Curveball Trajectory",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/",
-      "publishedAt": "2026-12-11T12:58:20.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is gen…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
       "systems": [],
@@ -927,6 +1263,27 @@
       ]
     },
     {
+      "id": "signal:adaptive-capacity-ukraine-who-delivers-trauma-kits-amid-spike-in-casualties",
+      "kind": "signal",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "evidence": {
+        "observation": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "signal:civilization-engineering-toad-versus-road-ecuador-court-case-tests-rights-of-nature",
       "kind": "signal",
       "title": "Toad versus road: Ecuador court case tests rights of nature",
@@ -967,200 +1324,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-new-brazil-jaguar-reserve-secures-key-wildlife-corridor-with-bolivia",
-      "kind": "signal",
-      "title": "New Brazil jaguar reserve secures key wildlife corridor with Bolivia",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
-      "publishedAt": "2026-12-11T11:20:01.000Z",
-      "evidence": {
-        "observation": "Brazil on Thursday created a new jaguar refuge in the Pantanal wetlands that will link protected areas across Brazil and Bolivia in a zone larger than Belgium, a conservation group said in a statement.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-hungry-and-burned-indonesian-orangutans-start-over-at-rehab-center",
-      "kind": "signal",
-      "title": "Hungry and burned, Indonesian orangutans start over at rehab center",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
-      "publishedAt": "2026-12-11T11:00:02.000Z",
-      "evidence": {
-        "observation": "In a cage at a rehabilitation facility on Indonesian Borneo, an orangutan rescued from wildfires holds a sweet potato in one hand and reaches for a cucumber with the other. Bulking up is an important part of the recovery…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "continuity",
-          "matchedTerms": [
-            "recovery"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "continuity",
-          "question": "Can the capability recover or be substituted after disruption?",
-          "test": "Measure time to recovery, functional loss and substitutability under defined faults.",
-          "falsification": "Recovery or substitution fails declared service thresholds."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-mini-mrna-made-without-enzymes-could-simplify-manufacturing-for-personalized-can",
-      "kind": "signal",
-      "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
-      "publishedAt": "2026-12-11T10:40:07.000Z",
-      "evidence": {
-        "observation": "Researchers at McGill University have developed a new type of synthetic mini-mRNA that could help simplify the production of personalized cancer vaccines and other RNA-based therapies.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-rare-twin-cyclone-phenomenon-batters-maldives",
-      "kind": "signal",
-      "title": "Rare twin-cyclone phenomenon batters Maldives",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rare-twin-cyclone-phenomenon-batters.html",
-      "publishedAt": "2026-12-11T10:20:06.000Z",
-      "evidence": {
-        "observation": "A powerful cyclone driven by unusual tropical weather systems struck the Maldives on Friday, the first storm of its kind to hit the archipelago in nearly 150 years.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
-      "kind": "signal",
-      "title": "Mexico's fight against organized crime: Optimal budget balance, but too little funding, study finds",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-mexico-crime-optimal-funding.html",
-      "publishedAt": "2026-12-11T10:00:10.000Z",
-      "evidence": {
-        "observation": "For decades, organized crime has been a heavy burden on Mexico's society and economy. Existing countermeasures have largely failed to curb the continued growth of cartel violence. To succeed, they will require a signific…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "study"
-          ]
-        },
-        {
-          "system": "capital",
-          "matchedTerms": [
-            "funding"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        },
-        {
-          "system": "capital",
-          "question": "Does this justify allocation of scarce capital?",
-          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
-          "falsification": "Measured benefit fails to justify capital and risk."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-a-chemical-strategy-for-controlling-magnetic-orientation-in-solid-state-material",
-      "kind": "signal",
-      "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
-      "publishedAt": "2026-12-11T10:00:04.000Z",
-      "evidence": {
-        "observation": "Controlling the orientation of magnetism in materials is essential for developing versatile magnetic technologies, including memory devices and sensors. A key property governing this behavior is magnetic anisotropy, whic…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-in-rare-cosmic-pairing-a-white-dwarf-s-companion-was-likely-a-brown-dwarf-from-t",
-      "kind": "signal",
-      "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-      "publishedAt": "2026-12-11T10:00:01.000Z",
-      "evidence": {
-        "observation": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "evidence"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-four-not-quite-breakthroughs-that-will-shape-2027",
       "kind": "signal",
       "title": "Four not-quite-breakthroughs that will shape 2027",
@@ -1190,27 +1353,6 @@
       "publishedAt": "2026-12-11T10:00:00.000Z",
       "evidence": {
         "observation": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-el-ni-o-remains-dangerous-but-meteorologists-are-split-on-whether-it-s-strongest",
-      "kind": "signal",
-      "title": "El Niño remains dangerous, but meteorologists are split on whether it's strongest on record",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html",
-      "publishedAt": "2026-12-11T09:32:38.000Z",
-      "evidence": {
-        "observation": "The superstrong El Niño that's already wreaking havoc all over the world—including pummeling California with heavy rains—got a bit weirder in November. It intensified almost beyond belief in one area of the Pacific and w…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -2397,14 +2539,376 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-multiomic-study-supports-testing-il-1-blockade-for-lung-precancer",
-      "kind": "signal",
-      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
-      "publishedAt": "2026-12-10T22:54:58.000Z",
+      "id": "report:general-fresh-look-at-a-brazilian-fossil-sheds-light-on-how-bird-and-crocodile-lineages-",
+      "kind": "report",
+      "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "publishedAt": "2026-12-11T15:40:08.000Z",
       "evidence": {
-        "observation": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study S…",
+        "observation": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-is-your-dog-your-best-friend",
+      "kind": "report",
+      "title": "Is your dog your best friend?",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dog-friend.html",
+      "publishedAt": "2026-12-11T15:40:01.000Z",
+      "evidence": {
+        "observation": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
+      "kind": "report",
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T15:39:10.000Z",
+      "evidence": {
+        "observation": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "deal"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-low-subsonic",
+      "kind": "report",
+      "title": "Low Subsonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
+      "publishedAt": "2026-12-11T15:22:22.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upo…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-transonic",
+      "kind": "report",
+      "title": "Transonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
+      "publishedAt": "2026-12-11T15:22:06.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft d…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-low-supersonic",
+      "kind": "report",
+      "title": "Low Supersonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
+      "publishedAt": "2026-12-11T15:21:51.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircra…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-high-supersonic",
+      "kind": "report",
+      "title": "High Supersonic",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
+      "publishedAt": "2026-12-11T15:21:32.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircr…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-hypersonic-cruise",
+      "kind": "report",
+      "title": "Hypersonic Cruise",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
+      "publishedAt": "2026-12-11T15:21:15.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the air…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-spacecraft-re-entry",
+      "kind": "report",
+      "title": "Spacecraft Re-Entry",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
+      "publishedAt": "2026-12-11T15:20:58.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the a…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-mach-number-interactive",
+      "kind": "report",
+      "title": "Mach Number Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
+      "publishedAt": "2026-12-11T15:20:39.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-a-robot-s-quest-for-cake-reveals-how-people-decide-which-details-can-wait",
+      "kind": "report",
+      "title": "A robot's quest for cake reveals how people decide which details can wait",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
+      "publishedAt": "2026-12-11T15:20:07.000Z",
+      "evidence": {
+        "observation": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-fishing-pressure-linked-to-shifts-in-reef-species-interactions",
+      "kind": "report",
+      "title": "Fishing pressure linked to shifts in reef species interactions",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
+      "publishedAt": "2026-12-11T15:20:02.000Z",
+      "evidence": {
+        "observation": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-mass-flow-choking",
+      "kind": "report",
+      "title": "Mass Flow Choking",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
+      "publishedAt": "2026-12-11T15:19:52.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither creat…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-compressible-area-ratio-interactive",
+      "kind": "report",
+      "title": "Compressible Area Ratio Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
+      "publishedAt": "2026-12-11T15:19:22.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-supersonic-wedge-flow-simulation",
+      "kind": "report",
+      "title": "Supersonic Wedge Flow Simulation",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
+      "publishedAt": "2026-12-11T15:18:38.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
+      "kind": "report",
+      "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
+      "publishedAt": "2026-12-11T15:00:09.000Z",
+      "evidence": {
+        "observation": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "battery",
+            "water"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
+      "kind": "report",
+      "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
+      "publishedAt": "2026-12-11T15:00:04.000Z",
+      "evidence": {
+        "observation": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
@@ -2413,6 +2917,7 @@
         {
           "system": "knowledge",
           "matchedTerms": [
+            "research",
             "study"
           ]
         }
@@ -2431,68 +2936,48 @@
       ]
     },
     {
-      "id": "signal:infrastructure-formation-stat-massachusetts-watchdog-demands-unitedhealth-other-firms-rein-in-health-spen",
-      "kind": "signal",
-      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T22:51:21.000Z",
+      "id": "report:energy-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
+      "kind": "report",
+      "title": "Particle accelerator test points to simpler cooling for future machines",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+      "publishedAt": "2026-12-11T14:57:36.000Z",
       "evidence": {
-        "observation": "State regulators are pushing major insurers and a hospital system to limit costs.",
+        "observation": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
       "systems": [
         {
-          "system": "infrastructure",
+          "system": "resources",
           "matchedTerms": [
-            "hospital"
+            "material"
           ]
         }
       ],
       "researchQuestions": [
         {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
         }
       ],
       "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-proteomics-decoding-the-unread-layer",
-      "kind": "signal",
-      "title": "Proteomics Decoding the Unread Layer",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
-      "publishedAt": "2026-12-10T19:03:51.000Z",
-      "evidence": {
-        "observation": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering a…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
         "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
     {
-      "id": "signal:adaptive-capacity-preventing-heart-disease-means-acting-across-a-lifetime-guidelines-say-in-a-majo",
-      "kind": "signal",
-      "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+      "id": "report:general-stat-up-and-down-the-ladder-the-latest-comings-and-goings",
+      "kind": "report",
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:53:36.000Z",
       "evidence": {
-        "observation": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
+        "observation": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -2505,14 +2990,97 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-top-50-nih-funded-institutions-of-fy-2026",
-      "kind": "signal",
-      "title": "Top 50 NIH Funded Institutions of FY 2026",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
-      "publishedAt": "2026-12-10T18:42:27.000Z",
+      "id": "report:general-juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
+      "kind": "report",
+      "title": "Juking the stats: A new model examines police misreporting of crimes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
+      "publishedAt": "2026-12-11T14:40:01.000Z",
       "evidence": {
-        "observation": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year. Among those that will be watching closely …",
+        "observation": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-whirling-arms-the-first-wind-tunnels",
+      "kind": "report",
+      "title": "Whirling Arms & the First Wind Tunnels",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
+      "publishedAt": "2026-12-11T14:22:38.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-rock-patterns-on-moon-reveal-hidden-history-scientists-find",
+      "kind": "report",
+      "title": "Rock patterns on moon reveal hidden history, scientists find",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
+      "publishedAt": "2026-12-11T14:20:06.000Z",
+      "evidence": {
+        "observation": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-a-star-crossing-a-black-hole-s-gas-disk-may-trigger-recurring-x-ray-bursts",
+      "kind": "report",
+      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+      "publishedAt": "2026-12-11T14:20:04.000Z",
+      "evidence": {
+        "observation": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
+      "kind": "report",
+      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+      "source": "STAT",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:19:58.000Z",
+      "evidence": {
+        "observation": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -2521,83 +3089,7 @@
         {
           "system": "capital",
           "matchedTerms": [
-            "funding"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "capital",
-          "question": "Does this justify allocation of scarce capital?",
-          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
-          "falsification": "Measured benefit fails to justify capital and risk."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis",
-      "kind": "signal",
-      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
-      "publishedAt": "2026-12-10T18:37:01.000Z",
-      "evidence": {
-        "observation": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve pati…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-epigenomics-hits-the-mark",
-      "kind": "signal",
-      "title": "Epigenomics Hits the Mark",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-      "publishedAt": "2026-12-10T18:08:10.000Z",
-      "evidence": {
-        "observation": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineerin…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-stat-warren-buffett-called-health-care-an-economic-tapeworm-he-couldn-t-stop-it",
-      "kind": "signal",
-      "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T18:06:54.000Z",
-      "evidence": {
-        "observation": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "capital",
-          "matchedTerms": [
-            "economic"
+            "investment"
           ]
         }
       ],
@@ -2614,16 +3106,205 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis",
-      "kind": "signal",
-      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-      "publishedAt": "2026-12-10T17:03:42.000Z",
+      "id": "report:ai-wind-tunnels",
+      "kind": "report",
+      "title": "Wind Tunnels",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
+      "publishedAt": "2026-12-11T14:19:32.000Z",
       "evidence": {
-        "observation": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially poi…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-control-rooms",
+      "kind": "report",
+      "title": "Control Rooms",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
+      "publishedAt": "2026-12-11T14:19:08.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-wind-tunnel-design",
+      "kind": "report",
+      "title": "Wind Tunnel Design",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
+      "publishedAt": "2026-12-11T14:18:49.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-wind-tunnel-theory",
+      "kind": "report",
+      "title": "Wind Tunnel Theory",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
+      "publishedAt": "2026-12-11T14:18:25.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-wind-tunnel-parts",
+      "kind": "report",
+      "title": "Wind Tunnel Parts",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
+      "publishedAt": "2026-12-11T14:18:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-low-speed-tunnel-operation",
+      "kind": "report",
+      "title": "Low Speed Tunnel Operation",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
+      "publishedAt": "2026-12-11T14:17:45.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-types-of-wind-tunnel",
+      "kind": "report",
+      "title": "Types of Wind Tunnel",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
+      "publishedAt": "2026-12-11T14:17:28.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-open-return-wind-tunnel-interactive",
+      "kind": "report",
+      "title": "Open Return Wind Tunnel Interactive",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
+      "publishedAt": "2026-12-11T14:17:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-closed-return-wind-tunnel",
+      "kind": "report",
+      "title": "Closed Return Wind Tunnel",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
+      "publishedAt": "2026-12-11T14:16:46.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-hera-s-asteroids-glimpsed-in-alignment",
+      "kind": "report",
+      "title": "Hera’s asteroids glimpsed in alignment",
+      "source": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "publishedAt": "2026-12-11T14:00:37.000Z",
+      "evidence": {
+        "observation": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
       "systems": [],
@@ -2690,26 +3371,6 @@
       ]
     },
     {
-      "id": "report:ai-an-ai-smellorator-serves-up-made-to-order-scents",
-      "kind": "report",
-      "title": "An AI ‘smellorator’ serves up made-to-order scents",
-      "source": "Science News",
-      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "evidence": {
-        "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
       "kind": "report",
       "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
@@ -2730,14 +3391,14 @@
       ]
     },
     {
-      "id": "report:ai-rudders-interactive-biplane",
+      "id": "report:ai-an-ai-smellorator-serves-up-made-to-order-scents",
       "kind": "report",
-      "title": "Rudders Interactive – Biplane",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rudders-interactive-biplane/",
-      "publishedAt": "2026-12-11T13:52:12.000Z",
+      "title": "An AI ‘smellorator’ serves up made-to-order scents",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
       "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Rudders Interactive-Biplane At the rear of the 1903 Wright Flyer one finds a pair of rudders. The rudders are movable surfaces which are controlled by the pilot. This slide shows what happ…",
+        "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -2745,196 +3406,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-wing-warping",
-      "kind": "report",
-      "title": "Wing Warping",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/",
-      "publishedAt": "2026-12-11T13:51:52.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wing Warping One of the major breakthroughs of the Wright brothers was the ability to control and maneuver their aircraft. Roll control was provided by a unique idea called wing warping. T…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-engine-interactive",
-      "kind": "report",
-      "title": "Engine Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-interactive/",
-      "publishedAt": "2026-12-11T13:51:33.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Engine Interactive Combustion This is an animated computer drawing of the Wright brothers’ 1903 aircraft engine. This machine powered the first, heavier than air, self-propelled, maneuvera…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-propellers",
-      "kind": "report",
-      "title": "Propellers",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propellers/",
-      "publishedAt": "2026-12-11T13:51:12.000Z",
-      "evidence": {
-        "observation": "Motion At the rear of the 1903 Wright Flyer one finds a pair of pusher propellers. The propellers are long, thin, twisted pieces of wood which are spun at high speed. The propeller blade is shaped like an airfoil and the…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-aircraft-flown-as-a-kite",
-      "kind": "report",
-      "title": "Aircraft Flown as a Kite",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-a-kite/",
-      "publishedAt": "2026-12-11T13:50:54.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as a Kite Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-        "maturity": "demonstration",
-        "maturityBasis": "A demonstration is reported; repeatability and deployment remain unverified.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-aircraft-flown-as-glider",
-      "kind": "report",
-      "title": "Aircraft Flown as Glider",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-glider/",
-      "publishedAt": "2026-12-11T13:50:35.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as Glider Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-        "maturity": "demonstration",
-        "maturityBasis": "A demonstration is reported; repeatability and deployment remain unverified.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-glide-angle",
-      "kind": "report",
-      "title": "Glide Angle",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/glide-angle/",
-      "publishedAt": "2026-12-11T13:50:19.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Glide Angle A glider is a special kind of aircraft that has no engine. Paper airplanes are the most obvious example, but gliders come in a wide range of shapes and sizes. Toy gliders, made…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-drag-to-lift-ratio",
-      "kind": "report",
-      "title": "Drag to Lift Ratio",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-to-lift-ratio/",
-      "publishedAt": "2026-12-11T13:50:02.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Drag to Lift Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The flight…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-lift-to-drag-l-d-ratio",
-      "kind": "report",
-      "title": "Lift to Drag (L/D) Ratio",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio-2/",
-      "publishedAt": "2026-12-11T13:49:45.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag (L/D) Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-1901-wind-tunnel-interactive",
-      "kind": "report",
-      "title": "1901 Wind Tunnel Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-interactive/",
-      "publishedAt": "2026-12-11T13:48:57.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS This simulation works exactly the same way that the Wright Brother’s 1901 wind tunnel worked. The layout of the simulator shows an overhead view into the tunnel test section at the upper l…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -2955,132 +3426,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-computed-flows-at-angle-5",
-      "kind": "report",
-      "title": "Computed Flows at Angle = 5",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-5/",
-      "publishedAt": "2026-12-11T13:21:43.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-computed-flows-at-angle-10",
-      "kind": "report",
-      "title": "Computed Flows at Angle = 10",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-10/",
-      "publishedAt": "2026-12-11T13:21:18.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 10 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-half-scale-replica-of-wright-1902-aircraft",
-      "kind": "report",
-      "title": "Half Scale Replica of Wright 1902 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/half-scale-replica-of-wright-1902-aircraft/",
-      "publishedAt": "2026-12-11T13:21:02.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Half Scale Replica of Wright 1902 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A half scale replica of the Wright’s 1902 aircr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:space-modeling-the-wright-1902-glider",
-      "kind": "report",
-      "title": "Modeling the Wright 1902 Glider",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/modeling-the-wright-1902-glider/",
-      "publishedAt": "2026-12-11T13:20:44.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Modeling the Wright 1902 Glider Over a period of 12 years, the Orono Middle School has involved the sixth grade in an aerospace program that was designed by teachers Richard Glueck and Chr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-replica-of-wright-1903-aircraft",
-      "kind": "report",
-      "title": "Replica of Wright 1903 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1903-aircraft/",
-      "publishedAt": "2026-12-11T13:20:26.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1903 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A scale replica of the Wright’s 1903 aircraft has been bui…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-replica-of-wright-1905-aircraft",
-      "kind": "report",
-      "title": "Replica of Wright 1905 Aircraft",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1905-aircraft/",
-      "publishedAt": "2026-12-11T13:20:09.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1905 Aircraft The sites and sounds of Huffman Prairie in 1904-1905 are being recreated in Dover, Ohio, in the fall of 2004. Mark Dusenberry has built and flies a historic…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -3173,103 +3518,6 @@
         "observation": "As South Australia scraps mandatory rainwater tanks for new homes, Flinders University researchers have developed an innovative system that could transform how households capture and use rainwater and stormwater. Rather …",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-forces-on-a-baseball",
-      "kind": "report",
-      "title": "Forces on a Baseball",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/",
-      "publishedAt": "2026-12-11T12:59:54.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion. From Newton’s first law, we know that the moving ball will…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "governance",
-          "matchedTerms": [
-            "law"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "governance",
-          "question": "What accountable authority and correction rights are required?",
-          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
-          "falsification": "No enforceable accountability or correction pathway exists."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-drag-on-a-baseball",
-      "kind": "report",
-      "title": "Drag on a Baseball",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/",
-      "publishedAt": "2026-12-11T12:58:56.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object. This resistance is called aerodynamic drag. Drag is present on all objects moving through t…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-fly-ball-results",
-      "kind": "report",
-      "title": "Fly Ball Results",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/",
-      "publishedAt": "2026-12-11T12:58:37.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp. Press. Wind Drag Dist. 100 45 — — — — 0 669 100 45 CLE 60 29 0 .3 378 100 45 CLE 90 29 0 .3 387 100 45 CLE 35 29 0 .3 370 100 45 CLE 60 28 0 .3 384 100 45 CLE […]",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-curveball-trajectory",
-      "kind": "report",
-      "title": "Curveball Trajectory",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/",
-      "publishedAt": "2026-12-11T12:58:20.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is gen…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
       },
       "systems": [],
@@ -3447,6 +3695,27 @@
       ]
     },
     {
+      "id": "report:ai-ukraine-who-delivers-trauma-kits-amid-spike-in-casualties",
+      "kind": "report",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "evidence": {
+        "observation": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "report:general-toad-versus-road-ecuador-court-case-tests-rights-of-nature",
       "kind": "report",
       "title": "Toad versus road: Ecuador court case tests rights of nature",
@@ -3487,200 +3756,6 @@
       ]
     },
     {
-      "id": "report:ai-new-brazil-jaguar-reserve-secures-key-wildlife-corridor-with-bolivia",
-      "kind": "report",
-      "title": "New Brazil jaguar reserve secures key wildlife corridor with Bolivia",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
-      "publishedAt": "2026-12-11T11:20:01.000Z",
-      "evidence": {
-        "observation": "Brazil on Thursday created a new jaguar refuge in the Pantanal wetlands that will link protected areas across Brazil and Bolivia in a zone larger than Belgium, a conservation group said in a statement.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-hungry-and-burned-indonesian-orangutans-start-over-at-rehab-center",
-      "kind": "report",
-      "title": "Hungry and burned, Indonesian orangutans start over at rehab center",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
-      "publishedAt": "2026-12-11T11:00:02.000Z",
-      "evidence": {
-        "observation": "In a cage at a rehabilitation facility on Indonesian Borneo, an orangutan rescued from wildfires holds a sweet potato in one hand and reaches for a cucumber with the other. Bulking up is an important part of the recovery…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "continuity",
-          "matchedTerms": [
-            "recovery"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "continuity",
-          "question": "Can the capability recover or be substituted after disruption?",
-          "test": "Measure time to recovery, functional loss and substitutability under defined faults.",
-          "falsification": "Recovery or substitution fails declared service thresholds."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-mini-mrna-made-without-enzymes-could-simplify-manufacturing-for-personalized-can",
-      "kind": "report",
-      "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
-      "publishedAt": "2026-12-11T10:40:07.000Z",
-      "evidence": {
-        "observation": "Researchers at McGill University have developed a new type of synthetic mini-mRNA that could help simplify the production of personalized cancer vaccines and other RNA-based therapies.",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-rare-twin-cyclone-phenomenon-batters-maldives",
-      "kind": "report",
-      "title": "Rare twin-cyclone phenomenon batters Maldives",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rare-twin-cyclone-phenomenon-batters.html",
-      "publishedAt": "2026-12-11T10:20:06.000Z",
-      "evidence": {
-        "observation": "A powerful cyclone driven by unusual tropical weather systems struck the Maldives on Friday, the first storm of its kind to hit the archipelago in nearly 150 years.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-mexico-s-fight-against-organized-crime-optimal-budget-balance-but-too-little-fun",
-      "kind": "report",
-      "title": "Mexico's fight against organized crime: Optimal budget balance, but too little funding, study finds",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-mexico-crime-optimal-funding.html",
-      "publishedAt": "2026-12-11T10:00:10.000Z",
-      "evidence": {
-        "observation": "For decades, organized crime has been a heavy burden on Mexico's society and economy. Existing countermeasures have largely failed to curb the continued growth of cartel violence. To succeed, they will require a signific…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "study"
-          ]
-        },
-        {
-          "system": "capital",
-          "matchedTerms": [
-            "funding"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        },
-        {
-          "system": "capital",
-          "question": "Does this justify allocation of scarce capital?",
-          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
-          "falsification": "Measured benefit fails to justify capital and risk."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-a-chemical-strategy-for-controlling-magnetic-orientation-in-solid-state-material",
-      "kind": "report",
-      "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
-      "publishedAt": "2026-12-11T10:00:04.000Z",
-      "evidence": {
-        "observation": "Controlling the orientation of magnetism in materials is essential for developing versatile magnetic technologies, including memory devices and sensors. A key property governing this behavior is magnetic anisotropy, whic…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-in-rare-cosmic-pairing-a-white-dwarf-s-companion-was-likely-a-brown-dwarf-from-t",
-      "kind": "report",
-      "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-      "publishedAt": "2026-12-11T10:00:01.000Z",
-      "evidence": {
-        "observation": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "evidence"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:general-four-not-quite-breakthroughs-that-will-shape-2027",
       "kind": "report",
       "title": "Four not-quite-breakthroughs that will shape 2027",
@@ -3710,27 +3785,6 @@
       "publishedAt": "2026-12-11T10:00:00.000Z",
       "evidence": {
         "observation": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-el-ni-o-remains-dangerous-but-meteorologists-are-split-on-whether-it-s-strongest",
-      "kind": "report",
-      "title": "El Niño remains dangerous, but meteorologists are split on whether it's strongest on record",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html",
-      "publishedAt": "2026-12-11T09:32:38.000Z",
-      "evidence": {
-        "observation": "The superstrong El Niño that's already wreaking havoc all over the world—including pummeling California with heavy rains—got a bit weirder in November. It intensified almost beyond belief in one area of the Pacific and w…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -4906,244 +4960,6 @@
         "observation": "arXiv:2612.16931v1 Announce Type: cross Abstract: Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generaliz…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-multiomic-study-supports-testing-il-1-blockade-for-lung-precancer",
-      "kind": "report",
-      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
-      "publishedAt": "2026-12-10T22:54:58.000Z",
-      "evidence": {
-        "observation": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study S…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-stat-massachusetts-watchdog-demands-unitedhealth-other-firms-rein-in-health-spen",
-      "kind": "report",
-      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T22:51:21.000Z",
-      "evidence": {
-        "observation": "State regulators are pushing major insurers and a hospital system to limit costs.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "hospital"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-proteomics-decoding-the-unread-layer",
-      "kind": "report",
-      "title": "Proteomics Decoding the Unread Layer",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
-      "publishedAt": "2026-12-10T19:03:51.000Z",
-      "evidence": {
-        "observation": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering a…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-preventing-heart-disease-means-acting-across-a-lifetime-guidelines-say-in-a-majo",
-      "kind": "report",
-      "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T19:00:00.000Z",
-      "evidence": {
-        "observation": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-top-50-nih-funded-institutions-of-fy-2026",
-      "kind": "report",
-      "title": "Top 50 NIH Funded Institutions of FY 2026",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
-      "publishedAt": "2026-12-10T18:42:27.000Z",
-      "evidence": {
-        "observation": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year. Among those that will be watching closely …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "capital",
-          "matchedTerms": [
-            "funding"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "capital",
-          "question": "Does this justify allocation of scarce capital?",
-          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
-          "falsification": "Measured benefit fails to justify capital and risk."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis",
-      "kind": "report",
-      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
-      "publishedAt": "2026-12-10T18:37:01.000Z",
-      "evidence": {
-        "observation": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve pati…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-epigenomics-hits-the-mark",
-      "kind": "report",
-      "title": "Epigenomics Hits the Mark",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-      "publishedAt": "2026-12-10T18:08:10.000Z",
-      "evidence": {
-        "observation": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineerin…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-stat-warren-buffett-called-health-care-an-economic-tapeworm-he-couldn-t-stop-it",
-      "kind": "report",
-      "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-      "publishedAt": "2026-12-10T18:06:54.000Z",
-      "evidence": {
-        "observation": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "capital",
-          "matchedTerms": [
-            "economic"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "capital",
-          "question": "Does this justify allocation of scarce capital?",
-          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
-          "falsification": "Measured benefit fails to justify capital and risk."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis",
-      "kind": "report",
-      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-      "source": "Genetic Engineering News",
-      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-      "publishedAt": "2026-12-10T17:03:42.000Z",
-      "evidence": {
-        "observation": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially poi…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
       },
       "systems": [],

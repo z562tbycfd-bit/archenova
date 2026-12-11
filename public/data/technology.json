@@ -1,7 +1,223 @@
 {
   "ok": true,
-  "updated": "2026-12-11T14:08:34.024Z",
+  "updated": "2026-12-11T15:40:55.932Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+      "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+      "ts": 1797003550000,
+      "publishedAt": "2026-12-11T15:39:10.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Low Subsonic",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upo…",
+      "ts": 1797002542000,
+      "publishedAt": "2026-12-11T15:22:22.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Transonic",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft d…",
+      "ts": 1797002526000,
+      "publishedAt": "2026-12-11T15:22:06.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Low Supersonic",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircra…",
+      "ts": 1797002511000,
+      "publishedAt": "2026-12-11T15:21:51.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "High Supersonic",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircr…",
+      "ts": 1797002492000,
+      "publishedAt": "2026-12-11T15:21:32.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Hypersonic Cruise",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the air…",
+      "ts": 1797002475000,
+      "publishedAt": "2026-12-11T15:21:15.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Spacecraft Re-Entry",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the a…",
+      "ts": 1797002458000,
+      "publishedAt": "2026-12-11T15:20:58.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Mach Number Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low…",
+      "ts": 1797002439000,
+      "publishedAt": "2026-12-11T15:20:39.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Mass Flow Choking",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither creat…",
+      "ts": 1797002392000,
+      "publishedAt": "2026-12-11T15:19:52.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Compressible Area Ratio Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain…",
+      "ts": 1797002362000,
+      "publishedAt": "2026-12-11T15:19:22.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Supersonic Wedge Flow Simulation",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
+      "ts": 1797002318000,
+      "publishedAt": "2026-12-11T15:18:38.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
+      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+      "ts": 1797000816000,
+      "publishedAt": "2026-12-11T14:53:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Whirling Arms & the First Wind Tunnels",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
+      "ts": 1796998958000,
+      "publishedAt": "2026-12-11T14:22:38.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
+      "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
+      "ts": 1796998798000,
+      "publishedAt": "2026-12-11T14:19:58.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Wind Tunnels",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
+      "ts": 1796998772000,
+      "publishedAt": "2026-12-11T14:19:32.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Control Rooms",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
+      "ts": 1796998748000,
+      "publishedAt": "2026-12-11T14:19:08.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Wind Tunnel Design",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
+      "ts": 1796998729000,
+      "publishedAt": "2026-12-11T14:18:49.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Wind Tunnel Theory",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
+      "ts": 1796998705000,
+      "publishedAt": "2026-12-11T14:18:25.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Wind Tunnel Parts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
+      "ts": 1796998683000,
+      "publishedAt": "2026-12-11T14:18:03.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Low Speed Tunnel Operation",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
+      "ts": 1796998665000,
+      "publishedAt": "2026-12-11T14:17:45.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Types of Wind Tunnel",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
+      "ts": 1796998648000,
+      "publishedAt": "2026-12-11T14:17:28.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Open Return Wind Tunnel Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
+      "ts": 1796998623000,
+      "publishedAt": "2026-12-11T14:17:03.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Closed Return Wind Tunnel",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
+      "ts": 1796998606000,
+      "publishedAt": "2026-12-11T14:16:46.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "ESA",
+      "title": "Hera’s asteroids glimpsed in alignment",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "summary": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter …",
+      "ts": 1796997637000,
+      "publishedAt": "2026-12-11T14:00:37.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
@@ -217,6 +433,15 @@
       "ts": 1796991583000,
       "publishedAt": "2026-12-11T12:19:43.000Z",
       "categoryId": "energy-climate"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during…",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "STAT",
@@ -585,231 +810,6 @@
       "summary": "arXiv:2607.19452v3 Announce Type: replace-cross Abstract: Markov state models (MSMs) use short segments of molecular dynamics trajectories to estimate long-timescale kinetics and transition mechanisms. Standard MSMs use …",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Label-free cell counting and viability prediction with brightfield imaging and deep learning",
-      "url": "https://arxiv.org/abs/2610.10473",
-      "summary": "arXiv:2610.10473v3 Announce Type: replace-cross Abstract: Cell viability assessment is a core requirement in cell culture systems, with critical applications in biopharmaceutical manufacturing and drug development. Conve…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
-      "url": "https://arxiv.org/abs/2610.25898",
-      "summary": "arXiv:2610.25898v5 Announce Type: replace-cross Abstract: Identifying transitions between relatively stable patterns of neural activity helps reveal how the brain organizes continuous experience. Greedy State Boundary Se…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
-      "url": "https://arxiv.org/abs/2611.03963",
-      "summary": "arXiv:2611.03963v2 Announce Type: replace-cross Abstract: Protein-protein interactions underpin nearly all biological processes. Yet, designing proteins with desired interactions remains challenging due to the structural…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Do sEMG Foundation Models Improve Cross-Subject Generalisation?",
-      "url": "https://arxiv.org/abs/2611.08199",
-      "summary": "arXiv:2611.08199v2 Announce Type: replace-cross Abstract: sEMG foundation models have recently emerged as a promising framework for training neuromotor decoding models that transfer across users and tasks. However, they …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice",
-      "url": "https://arxiv.org/abs/2612.09021",
-      "summary": "arXiv:2612.09021v2 Announce Type: replace-cross Abstract: Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false ob…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Vision-language models as zero-shot annotators for animal pose estimation",
-      "url": "https://arxiv.org/abs/2612.13460",
-      "summary": "arXiv:2612.13460v2 Announce Type: replace-cross Abstract: Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation. Recent work suggests that vision-language models (VLMs) can…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
-      "url": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
-      "summary": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study S…",
-      "ts": 1796943298000,
-      "publishedAt": "2026-12-10T22:54:58.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-      "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-      "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-      "ts": 1796943081000,
-      "publishedAt": "2026-12-10T22:51:21.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Proteomics Decoding the Unread Layer",
-      "url": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
-      "summary": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering a…",
-      "ts": 1796929431000,
-      "publishedAt": "2026-12-10T19:03:51.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-      "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
-      "ts": 1796929200000,
-      "publishedAt": "2026-12-10T19:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Top 50 NIH Funded Institutions of FY 2026",
-      "url": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
-      "summary": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year. Among those that will be watching closely …",
-      "ts": 1796928147000,
-      "publishedAt": "2026-12-10T18:42:27.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
-      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
-      "summary": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve pati…",
-      "ts": 1796927821000,
-      "publishedAt": "2026-12-10T18:37:01.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Epigenomics Hits the Mark",
-      "url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineerin…",
-      "ts": 1796926090000,
-      "publishedAt": "2026-12-10T18:08:10.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-      "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-      "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-      "ts": 1796926014000,
-      "publishedAt": "2026-12-10T18:06:54.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
-      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
-      "summary": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially poi…",
-      "ts": 1796922222000,
-      "publishedAt": "2026-12-10T17:03:42.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omn…",
-      "ts": 1796922035000,
-      "publishedAt": "2026-12-10T17:00:35.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "ts": 1796921950000,
-      "publishedAt": "2026-12-10T16:59:10.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
-      "url": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
-      "summary": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineff…",
-      "ts": 1796920448000,
-      "publishedAt": "2026-12-10T16:34:08.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "SMSR Microscopy Pushing the Limits of What Is Seen… and Measured",
-      "url": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
-      "summary": "Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements. The post SMSR Microscopy Pushing the Limits of What Is Seen… and Measured appeared first on GEN - …",
-      "ts": 1796920236000,
-      "publishedAt": "2026-12-10T16:30:36.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "AI Drug Discovery Faces Its Reality Check",
-      "url": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
-      "summary": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appear…",
-      "ts": 1796918506000,
-      "publishedAt": "2026-12-10T16:01:46.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Democrats to target insurance execs",
-      "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
-      "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
-      "ts": 1796918045000,
-      "publishedAt": "2026-12-10T15:54:05.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
-      "url": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
-      "summary": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN…",
-      "ts": 1796917601000,
-      "publishedAt": "2026-12-10T15:46:41.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on Sp…",
-      "ts": 1796916966000,
-      "publishedAt": "2026-12-10T15:36:06.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
-      "url": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
-      "summary": "",
-      "ts": 1796916868000,
-      "publishedAt": "2026-12-10T15:34:28.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
-      "url": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
-      "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
-      "ts": 1796916650000,
-      "publishedAt": "2026-12-10T15:30:50.000Z",
       "categoryId": "bio"
     }
   ],
