@@ -33,21 +33,6 @@ export const senateAgenda =
   {
     "id": "agenda-3",
     "rank": 3,
-    "title": "New self‑cleaning materials could make solar panels more efficient",
-    "slug": "ai-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
-    "category": "AI",
-    "source": "Phys.org",
-    "score": 9.2,
-    "priority": "High",
-    "stage": "Open Deliberation",
-    "constitutionalQuestion": "How should this intelligence capability be governed?",
-    "whyItMatters": "This matters because energy availability, reliability, and scalability determine the freedom, complexity, and resilience of civilization-scale systems.",
-    "architectureHandoff": "Intelligence Infrastructure",
-    "status": "Open"
-  },
-  {
-    "id": "agenda-4",
-    "rank": 4,
     "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
     "slug": "energy-iaea-sees-commitment-to-operational-safety-at-russian-federation-s-novovoronezh-",
     "category": "Energy",
@@ -61,8 +46,8 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-5",
-    "rank": 5,
+    "id": "agenda-4",
+    "rank": 4,
     "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
     "slug": "ai-stat-niroda-therapeutics-launches-with-195-million-to-rival-vertex-s-journavx-wi",
     "category": "AI",
@@ -76,8 +61,8 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-6",
-    "rank": 6,
+    "id": "agenda-5",
+    "rank": 5,
     "title": "Population-Climate Exposure at Kilometre-Scale Resolution: A Multi-Hazard Geospatial Proxy Analysis of Nigeria",
     "slug": "general-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
     "category": "General",
@@ -91,8 +76,38 @@ export const senateAgenda =
     "status": "Open"
   },
   {
+    "id": "agenda-6",
+    "rank": 6,
+    "title": "Mars can help us better understand how the Earth's atmosphere functions",
+    "slug": "ai-mars-can-help-us-better-understand-how-the-earth-s-atmosphere-functions",
+    "category": "AI",
+    "source": "Phys.org",
+    "score": 9,
+    "priority": "High",
+    "stage": "Open Deliberation",
+    "constitutionalQuestion": "How should this intelligence capability be governed?",
+    "whyItMatters": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
+    "architectureHandoff": "Intelligence Infrastructure",
+    "status": "Open"
+  },
+  {
     "id": "agenda-7",
     "rank": 7,
+    "title": "Conducting DNA 'crash tests' reveals new transcriptional mechanisms",
+    "slug": "general-conducting-dna-crash-tests-reveals-new-transcriptional-mechanisms",
+    "category": "General",
+    "source": "Phys.org",
+    "score": 9,
+    "priority": "High",
+    "stage": "Open Deliberation",
+    "constitutionalQuestion": "How should this signal influence civilization?",
+    "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
+    "architectureHandoff": "Civilization Architecture",
+    "status": "Open"
+  },
+  {
+    "id": "agenda-8",
+    "rank": 8,
     "title": "A single genetic difference influences how female prairie voles respond to strangers",
     "slug": "ai-a-single-genetic-difference-influences-how-female-prairie-voles-respond-to-stran",
     "category": "AI",
@@ -106,8 +121,8 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-8",
-    "rank": 8,
+    "id": "agenda-9",
+    "rank": 9,
     "title": "Spacecraft Re-Entry",
     "slug": "ai-spacecraft-re-entry",
     "category": "AI",
@@ -121,8 +136,8 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-9",
-    "rank": 9,
+    "id": "agenda-10",
+    "rank": 10,
     "title": "Hera’s asteroids glimpsed in alignment",
     "slug": "space-hera-s-asteroids-glimpsed-in-alignment",
     "category": "Space",
@@ -136,8 +151,8 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-10",
-    "rank": 10,
+    "id": "agenda-11",
+    "rank": 11,
     "title": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
     "slug": "ai-climate-native-machine-learning-for-annual-power-conversion-efficiency-forecasti",
     "category": "AI",
@@ -151,25 +166,10 @@ export const senateAgenda =
     "status": "Open"
   },
   {
-    "id": "agenda-11",
-    "rank": 11,
-    "title": "Decoding Fraud Heritability from Cap to Throne: A Universal Law of Academic Ponzi Capitalism in Research Integrityology",
-    "slug": "bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
-    "category": "Bio",
-    "source": "arXiv Physics",
-    "score": 9,
-    "priority": "High",
-    "stage": "Open Deliberation",
-    "constitutionalQuestion": "Does this strengthen adaptive capacity?",
-    "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
-    "architectureHandoff": "Adaptive Capacity Systems",
-    "status": "Open"
-  },
-  {
     "id": "agenda-12",
     "rank": 12,
-    "title": "A General-Purpose Model for the Chemistry Discovery Cycle",
-    "slug": "bio-a-general-purpose-model-for-the-chemistry-discovery-cycle",
+    "title": "Decoding Fraud Heritability from Cap to Throne: A Universal Law of Academic Ponzi Capitalism in Research Integrityology",
+    "slug": "bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
     "category": "Bio",
     "source": "arXiv Physics",
     "score": 9,

@@ -1,7 +1,79 @@
 {
   "ok": true,
-  "updated": "2026-12-11T18:29:40.131Z",
+  "updated": "2026-12-11T19:45:47.857Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Mars can help us better understand how the Earth's atmosphere functions",
+      "url": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "summary": "Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air and the exchange of heat and energy between the surface and …",
+      "ts": 1797018009000,
+      "publishedAt": "2026-12-11T19:40:09.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Hornbills swallow fruit other birds can't, helping Asia's tropical forests regrow",
+      "url": "https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html",
+      "summary": "Scientists at the National University of Singapore (NUS) have found that the loss of threatened fruit-eating birds could significantly undermine the natural recovery of tropical forests. By examining the ecological roles…",
+      "ts": 1797018001000,
+      "publishedAt": "2026-12-11T19:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
+      "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+      "summary": "Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge amount of pressure to an ultrathin film of nickelate to enhan…",
+      "ts": 1797016808000,
+      "publishedAt": "2026-12-11T19:20:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A narrow view of technology risks overlooking valuable skills",
+      "url": "https://phys.org/news/2026-12-narrow-view-technology-overlooking-valuable.html",
+      "summary": "What does it really mean to be technically competent? When engineers and engineering students observed young girls tackling technical challenges, their perceptions of technical competence began to change. A new study fro…",
+      "ts": 1797016805000,
+      "publishedAt": "2026-12-11T19:20:05.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge",
+      "url": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+      "summary": "Alarming levels of ammonia, phosphates and nitrates have been detected in Cambridge's precious chalk streams this fall. Analysis by Anglia Ruskin University (ARU) found ammonia levels at one Cambridge location reached mo…",
+      "ts": 1797015610000,
+      "publishedAt": "2026-12-11T19:00:10.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Conducting DNA 'crash tests' reveals new transcriptional mechanisms",
+      "url": "https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html",
+      "summary": "A strand of DNA is like an incredibly busy and somewhat chaotic highway crowded with molecular machines that constantly collide with the genomic equivalent of roadblocks and traffic signs, as well as with each other.",
+      "ts": 1797015606000,
+      "publishedAt": "2026-12-11T19:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Wild worms reveal how collective behavior evolves",
+      "url": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "summary": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question t…",
+      "ts": 1797015603000,
+      "publishedAt": "2026-12-11T19:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Jordan Peterson linked casual sex to dark personality traits—psychologists assess the claim",
+      "url": "https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html",
+      "summary": "Social media viewers have been watching clips from conservative psychologist Jordan Peterson's interview on the \"Modern Wisdom\" podcast, in which he says people who prefer one-night stands are or will become psychopathic…",
+      "ts": 1797014408000,
+      "publishedAt": "2026-12-11T18:40:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points",
+      "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "summary": "New research reveals how much climate change could trigger dramatic changes beneath Antarctica's two largest ice shelves, highlighting the urgent need to cut carbon emissions to prevent long-term sea level rise. The Ross…",
+      "ts": 1797014401000,
+      "publishedAt": "2026-12-11T18:40:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Changing behavior: Experience matters more than intention",
@@ -727,78 +799,6 @@
       "title": "Physics-Informed Electron-Probe Metrology for Quantitative Performance Assessment in Scanning Electron Microscopy",
       "url": "https://arxiv.org/abs/2612.16231",
       "summary": "arXiv:2612.16231v1 Announce Type: new Abstract: Scanning electron microscope (SEM) performance is commonly assessed through image sharpness, resolution, or a characteristic probe diameter, yet these scalar measures do no…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A dual elastic network model of stress transmission in disordered fiber-matrix composites",
-      "url": "https://arxiv.org/abs/2612.16232",
-      "summary": "arXiv:2612.16232v1 Announce Type: new Abstract: Stress transmission in fiber-matrix composites depends on fiber area fraction, phase stiffness contrast, and fiber arrangement. We develop a dual elastic network model (DEN…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Numerical investigation of concentration and finite-extensibility effects on filament thinning in piezo-driven extensional rheometry",
-      "url": "https://arxiv.org/abs/2612.16235",
-      "summary": "arXiv:2612.16235v1 Announce Type: new Abstract: We numerically investigated the stretching, thinning, and breakup of filaments in very dilute aqueous polyethylene oxide (PEO) solutions under conditions representative of …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spider silk fibers: A unified micromechanical framework across molecular alignments and species",
-      "url": "https://arxiv.org/abs/2612.16261",
-      "summary": "arXiv:2612.16261v1 Announce Type: new Abstract: Major ampullate spider silk fibers exhibit outstanding mechanical properties, yet understanding the structure-property relationships remains challenging due to significant …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Earthquake magnitude clustering revealed by information gain",
-      "url": "https://arxiv.org/abs/2612.16266",
-      "summary": "arXiv:2612.16266v1 Announce Type: new Abstract: Quantifying spatiotemporal and magnitude correlations in seismicity is central to understanding earthquake physics. While spatiotemporal clustering is well established, mag…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Capillary instability of incompressible Herschel-Bulkley free cylindrical jets: dynamic shielding, two-dimensional yield localization, and two-wave interference",
-      "url": "https://arxiv.org/abs/2612.16284",
-      "summary": "arXiv:2612.16284v1 Announce Type: new Abstract: We study the capillary instability of an incompressible Herschel-Bulkley free cylindrical jet over $0 2$, jets exhibit a finite maximum penetration depth, an absolute dynam…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Human-AI co-design of a few-picometer-emittance synchrotron light source",
-      "url": "https://arxiv.org/abs/2612.16347",
-      "summary": "arXiv:2612.16347v1 Announce Type: new Abstract: Ultralow-emittance synchrotron light sources can deliver diffraction-limited hard x-rays, yet intrabeam scattering and chromatic nonlinearity constrain emittance, dynamic a…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "From Maxwell Equations to Oscillator Algebra: Vector Modes of Parabolic Graded-Index Fibers",
-      "url": "https://arxiv.org/abs/2612.16366",
-      "summary": "arXiv:2612.16366v1 Announce Type: new Abstract: We develop an operator formulation of vector modes in parabolic graded-index optical fibers, starting from the Maxwell equations in the weak-guidance regime. For a quadrati…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quantum Effects in Plasmas II: Nonequilibrium",
-      "url": "https://arxiv.org/abs/2612.16379",
-      "summary": "arXiv:2612.16379v1 Announce Type: new Abstract: In a recent article [M. Bonitz \\textit{et al.}, Phys. Plasmas \\textbf{33}, 100502 (2026), ``paper I''] an overview on quantum effects in plasmas in equilibrium was given th…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Semi-supervised conditional generative learning for accurate and diverse aerodynamic shape design",
-      "url": "https://arxiv.org/abs/2612.16451",
-      "summary": "arXiv:2612.16451v1 Announce Type: new Abstract: In the field of aerodynamic design, conditional generative models have attracted increasing attention due to their potential to improve design efficiency and reduce relianc…",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z"
     }

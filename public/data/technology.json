@@ -1,7 +1,43 @@
 {
   "ok": true,
-  "updated": "2026-12-11T18:29:46.958Z",
+  "updated": "2026-12-11T19:45:54.468Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "CDC measles death tally now matches what’s been reported by states",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+      "ts": 1797017803000,
+      "publishedAt": "2026-12-11T19:36:43.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Historical Wind Tunnel Gallery",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently use…",
+      "ts": 1797016948000,
+      "publishedAt": "2026-12-11T19:22:28.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+      "ts": 1797014168000,
+      "publishedAt": "2026-12-11T18:36:08.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a …",
+      "ts": 1797013387000,
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "categoryId": "ai-compute"
+    },
     {
       "source": "NASA",
       "title": "Basic Object Motion",
@@ -772,42 +808,6 @@
       "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
       "url": "https://arxiv.org/abs/2612.17289",
       "summary": "arXiv:2612.17289v1 Announce Type: new Abstract: Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, wher…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
-      "url": "https://arxiv.org/abs/2612.15593",
-      "summary": "arXiv:2612.15593v1 Announce Type: cross Abstract: Structure-based affinity predictors return one number, and an explanation can be added afterward using post-hoc attributions or attention weights that are not expressed i…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
-      "url": "https://arxiv.org/abs/2612.16195",
-      "summary": "arXiv:2612.16195v1 Announce Type: cross Abstract: Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
-      "url": "https://arxiv.org/abs/2612.16246",
-      "summary": "arXiv:2612.16246v1 Announce Type: cross Abstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in sca…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
-      "url": "https://arxiv.org/abs/2612.16337",
-      "summary": "arXiv:2612.16337v1 Announce Type: cross Abstract: Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how…",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "categoryId": "bio"

@@ -1,7 +1,738 @@
 {
   "ok": true,
-  "updated": "2026-12-11T18:29:47.040Z",
+  "updated": "2026-12-11T19:45:54.551Z",
   "items": [
+    {
+      "id": "civilization-engineering-mars-can-help-us-better-understand-how-the-earth-s-atmosphere-functions",
+      "title": "Mars can help us better understand how the Earth's atmosphere functions",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "originalUrl": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "url": "https://phys.org/news/2026-12-mars-earth-atmosphere-functions.html",
+      "category": "Civilization Engineering",
+      "summary": "Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air and the exchange of heat and energy between the surface and …",
+      "observation": "Atmospheric turbulence is the irregular motion of air that forms vortices of varying sizes. By studying these vortices we can learn about the motion of the air and the exchange of heat and energy between the surface and …",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May strengthen orbital sensing, communications, navigation, logistics, or off-Earth operations.",
+        "Could affect space governance, launch infrastructure, strategic coordination, and planetary observation.",
+        "May contribute to civilization becoming less dependent on a single planetary operating environment."
+      ],
+      "commentary": "Mars can help us better understand how the Earth's atmosphere functions should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 88,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant for satellites, launch systems, sensing, communications, navigation, orbital infrastructure, and expansion capability.",
+      "capitalImplication": "Capital implication: monitor for opportunities in satellites, launch, sensing, communications, space logistics, orbital services, and dual-use infrastructure.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "Energy Systems",
+        "Space Systems",
+        "Climate and Environment"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "design",
+        "realization",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Space",
+        "Science",
+        "Technology",
+        "Law & Governance"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "5–20 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 5–20 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:40:09.000Z",
+      "updatedAt": "2026-12-11T19:45:54.516Z",
+      "ts": 1797018009000
+    },
+    {
+      "id": "civilization-engineering-hornbills-swallow-fruit-other-birds-can-t-helping-asia-s-tropical-forests-regrow",
+      "title": "Hornbills swallow fruit other birds can't, helping Asia's tropical forests regrow",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html",
+      "originalUrl": "https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html",
+      "url": "https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html",
+      "category": "Civilization Engineering",
+      "summary": "Scientists at the National University of Singapore (NUS) have found that the loss of threatened fruit-eating birds could significantly undermine the natural recovery of tropical forests. By examining the ecological roles…",
+      "observation": "Scientists at the National University of Singapore (NUS) have found that the loss of threatened fruit-eating birds could significantly undermine the natural recovery of tropical forests. By examining the ecological roles…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Hornbills swallow fruit other birds can't, helping Asia's tropical forests regrow should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 75,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:40:01.000Z",
+      "updatedAt": "2026-12-11T19:45:54.517Z",
+      "ts": 1797018001000
+    },
+    {
+      "id": "adaptive-capacity-cdc-measles-death-tally-now-matches-what-s-been-reported-by-states",
+      "title": "CDC measles death tally now matches what’s been reported by states",
+      "source": "STAT",
+      "sourceUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "originalUrl": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "category": "Adaptive Capacity",
+      "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+      "observation": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "implications": [
+        "May expand diagnostic, therapeutic, preventive, or biological resilience capabilities.",
+        "Could affect healthcare institutions, regulation, clinical practice, and bio-manufacturing systems.",
+        "May influence healthspan, adaptive capacity, and the continuity of human capability."
+      ],
+      "commentary": "CDC measles death tally now matches what’s been reported by states should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 87,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant for diagnostics, therapeutics, biosecurity, healthcare delivery, longevity systems, and human adaptive capacity.",
+      "capitalImplication": "Capital implication: monitor for platform potential in diagnostics, therapeutics, biotechnology infrastructure, clinical workflows, medical data systems, and healthcare delivery.",
+      "civilizationFunction": "Adaptive Capacity",
+      "relatedTopics": [
+        "Health Systems",
+        "Governance and Law"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "realization",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Law & Governance"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "5–15 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 5–15 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Prepare now: track validation, regulation, prototype performance, industrial partnerships, and scaling pathways.",
+      "watchpoint": "Watch whether this moves from discovery into validation, clinical evidence, regulatory pathways, and adoption by healthcare institutions.",
+      "score": {
+        "realityDiscovery": 5.5,
+        "capabilityExpansion": 5.5,
+        "infrastructureImpact": 5.5,
+        "synchronizationImpact": 5.5,
+        "adaptiveCapacity": 8.9,
+        "civilizationImpact": 6.9,
+        "overall": 6.2
+      },
+      "publishedAt": "2026-12-11T19:36:43.000Z",
+      "updatedAt": "2026-12-11T19:45:54.517Z",
+      "ts": 1797017803000
+    },
+    {
+      "id": "civilization-engineering-historical-wind-tunnel-gallery",
+      "title": "Historical Wind Tunnel Gallery",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "originalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "category": "Civilization Engineering",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently use…",
+      "observation": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently use…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Historical Wind Tunnel Gallery should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:22:28.000Z",
+      "updatedAt": "2026-12-11T19:45:54.517Z",
+      "ts": 1797016948000
+    },
+    {
+      "id": "civilization-engineering-pressure-pushes-nickelate-superconductivity-close-to-liquid-nitrogen-s-boiling-p",
+      "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+      "originalUrl": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+      "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+      "category": "Civilization Engineering",
+      "summary": "Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge amount of pressure to an ultrathin film of nickelate to enhan…",
+      "observation": "Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge amount of pressure to an ultrathin film of nickelate to enhan…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 88,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "Quantum Systems"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:20:08.000Z",
+      "updatedAt": "2026-12-11T19:45:54.518Z",
+      "ts": 1797016808000
+    },
+    {
+      "id": "adaptive-capacity-a-narrow-view-of-technology-risks-overlooking-valuable-skills",
+      "title": "A narrow view of technology risks overlooking valuable skills",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-narrow-view-technology-overlooking-valuable.html",
+      "originalUrl": "https://phys.org/news/2026-12-narrow-view-technology-overlooking-valuable.html",
+      "url": "https://phys.org/news/2026-12-narrow-view-technology-overlooking-valuable.html",
+      "category": "Adaptive Capacity",
+      "summary": "What does it really mean to be technically competent? When engineers and engineering students observed young girls tackling technical challenges, their perceptions of technical competence began to change. A new study fro…",
+      "observation": "What does it really mean to be technically competent? When engineers and engineering students observed young girls tackling technical challenges, their perceptions of technical competence began to change. A new study fro…",
+      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "implications": [
+        "May influence the transition from adaptive capacity knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "A narrow view of technology risks overlooking valuable skills should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 88,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Adaptive Capacity",
+      "relatedTopics": [
+        "Security and Risk"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 5.9,
+        "capabilityExpansion": 5.5,
+        "infrastructureImpact": 5.5,
+        "synchronizationImpact": 5.5,
+        "adaptiveCapacity": 8.9,
+        "civilizationImpact": 7.2,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:20:05.000Z",
+      "updatedAt": "2026-12-11T19:45:54.518Z",
+      "ts": 1797016805000
+    },
+    {
+      "id": "civilization-engineering-survey-finds-high-levels-of-ammonia-phosphates-and-nitrates-across-streams-in-ca",
+      "title": "Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+      "originalUrl": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+      "url": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
+      "category": "Civilization Engineering",
+      "summary": "Alarming levels of ammonia, phosphates and nitrates have been detected in Cambridge's precious chalk streams this fall. Analysis by Anglia Ruskin University (ARU) found ammonia levels at one Cambridge location reached mo…",
+      "observation": "Alarming levels of ammonia, phosphates and nitrates have been detected in Cambridge's precious chalk streams this fall. Analysis by Anglia Ruskin University (ARU) found ammonia levels at one Cambridge location reached mo…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Survey finds high levels of ammonia, phosphates and nitrates across streams in Cambridge should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 88,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:00:10.000Z",
+      "updatedAt": "2026-12-11T19:45:54.519Z",
+      "ts": 1797015610000
+    },
+    {
+      "id": "civilization-engineering-conducting-dna-crash-tests-reveals-new-transcriptional-mechanisms",
+      "title": "Conducting DNA 'crash tests' reveals new transcriptional mechanisms",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html",
+      "originalUrl": "https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html",
+      "url": "https://phys.org/news/2026-12-dna-reveals-transcriptional-mechanisms.html",
+      "category": "Civilization Engineering",
+      "summary": "A strand of DNA is like an incredibly busy and somewhat chaotic highway crowded with molecular machines that constantly collide with the genomic equivalent of roadblocks and traffic signs, as well as with each other.",
+      "observation": "A strand of DNA is like an incredibly busy and somewhat chaotic highway crowded with molecular machines that constantly collide with the genomic equivalent of roadblocks and traffic signs, as well as with each other.",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May expand genome engineering, precision breeding, crop resilience, biological manufacturing, or synthetic biology capability.",
+        "Could affect food security, agricultural productivity, ecological governance, biotechnology regulation, and intellectual-property systems.",
+        "May strengthen civilization’s ability to intentionally modify biological systems while increasing biosafety, ethical, and governance requirements."
+      ],
+      "commentary": "Conducting DNA 'crash tests' reveals new transcriptional mechanisms should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant for genome engineering, precision breeding, synthetic biology, agricultural resilience, biological manufacturing, biosafety, and biotechnology governance.",
+      "capitalImplication": "Capital implication: monitor for platform potential in genome engineering, crop biotechnology, synthetic biology, bio-manufacturing, laboratory infrastructure, agricultural systems, and regulated biological applications.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "reasoning",
+        "design",
+        "realization",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Law & Governance",
+        "Capital",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "5–15 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 5–15 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Prepare now: track validation, regulation, prototype performance, industrial partnerships, and scaling pathways.",
+      "watchpoint": "Watch whether this moves from laboratory demonstration into reproducible biological performance, independent validation, biosafety review, regulatory acceptance, and real agricultural, medical, or industrial deployment.",
+      "score": {
+        "realityDiscovery": 6.6,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.6,
+        "overall": 6.5
+      },
+      "publishedAt": "2026-12-11T19:00:06.000Z",
+      "updatedAt": "2026-12-11T19:45:54.519Z",
+      "ts": 1797015606000
+    },
+    {
+      "id": "civilization-engineering-wild-worms-reveal-how-collective-behavior-evolves",
+      "title": "Wild worms reveal how collective behavior evolves",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "originalUrl": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "url": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "category": "Civilization Engineering",
+      "summary": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question t…",
+      "observation": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question t…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Wild worms reveal how collective behavior evolves should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T19:00:03.000Z",
+      "updatedAt": "2026-12-11T19:45:54.519Z",
+      "ts": 1797015603000
+    },
+    {
+      "id": "civilization-engineering-jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-asses",
+      "title": "Jordan Peterson linked casual sex to dark personality traits—psychologists assess the claim",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html",
+      "originalUrl": "https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html",
+      "url": "https://phys.org/news/2026-12-jordan-peterson-linked-casual-sex.html",
+      "category": "Civilization Engineering",
+      "summary": "Social media viewers have been watching clips from conservative psychologist Jordan Peterson's interview on the \"Modern Wisdom\" podcast, in which he says people who prefer one-night stands are or will become psychopathic…",
+      "observation": "Social media viewers have been watching clips from conservative psychologist Jordan Peterson's interview on the \"Modern Wisdom\" podcast, in which he says people who prefer one-night stands are or will become psychopathic…",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Jordan Peterson linked casual sex to dark personality traits—psychologists assess the claim should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "AI"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T18:40:08.000Z",
+      "updatedAt": "2026-12-11T19:45:54.520Z",
+      "ts": 1797014408000
+    },
+    {
+      "id": "adaptive-capacity-first-estimates-reveal-how-much-warming-could-push-antarctica-s-largest-ice-shel",
+      "title": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "originalUrl": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html",
+      "category": "Adaptive Capacity",
+      "summary": "New research reveals how much climate change could trigger dramatic changes beneath Antarctica's two largest ice shelves, highlighting the urgent need to cut carbon emissions to prevent long-term sea level rise. The Ross…",
+      "observation": "New research reveals how much climate change could trigger dramatic changes beneath Antarctica's two largest ice shelves, highlighting the urgent need to cut carbon emissions to prevent long-term sea level rise. The Ross…",
+      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "implications": [
+        "May improve environmental sensing, climate adaptation, resource management, or disaster resilience.",
+        "Could affect urban systems, water, food, public health, infrastructure, and regional stability.",
+        "May strengthen civilization's ability to operate under planetary uncertainty."
+      ],
+      "commentary": "First estimates reveal how much warming could push Antarctica's largest ice shelves past tipping points should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
+      "whyItMatters": "This matters because environmental change shapes the stability of food, water, infrastructure, health, security, and long-term adaptation capacity.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 82,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant for climate resilience, environmental monitoring, disaster response, resource systems, and adaptive governance.",
+      "capitalImplication": "Capital implication: monitor for opportunities in climate adaptation, resource monitoring, resilience infrastructure, environmental intelligence, and risk-management systems.",
+      "civilizationFunction": "Adaptive Capacity",
+      "relatedTopics": [
+        "Climate and Environment"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "reasoning",
+        "design",
+        "realization",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Law & Governance"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether the event produces sustained infrastructure disruption, public-health impacts, economic loss, governance stress, grid adaptation, emergency response, and measurable resilience investment.",
+      "score": {
+        "realityDiscovery": 5.9,
+        "capabilityExpansion": 5.5,
+        "infrastructureImpact": 5.5,
+        "synchronizationImpact": 5.5,
+        "adaptiveCapacity": 8.9,
+        "civilizationImpact": 7.2,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T18:40:01.000Z",
+      "updatedAt": "2026-12-11T19:45:54.520Z",
+      "ts": 1797014401000
+    },
+    {
+      "id": "civilization-engineering-stat-nih-to-study-ozempic-as-long-covid-treatment",
+      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "source": "STAT",
+      "sourceUrl": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "originalUrl": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "category": "Civilization Engineering",
+      "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+      "observation": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May expand diagnostic, therapeutic, preventive, or biological resilience capabilities.",
+        "Could affect healthcare institutions, regulation, clinical practice, and bio-manufacturing systems.",
+        "May influence healthspan, adaptive capacity, and the continuity of human capability."
+      ],
+      "commentary": "STAT+: NIH to study Ozempic as long Covid treatment should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 88,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant for diagnostics, therapeutics, biosecurity, healthcare delivery, longevity systems, and human adaptive capacity.",
+      "capitalImplication": "Capital implication: monitor for platform potential in diagnostics, therapeutics, biotechnology infrastructure, clinical workflows, medical data systems, and healthcare delivery.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "Health Systems"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "realization",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Law & Governance"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "5–15 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 5–15 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Prepare now: track validation, regulation, prototype performance, industrial partnerships, and scaling pathways.",
+      "watchpoint": "Watch whether this moves from discovery into validation, clinical evidence, regulatory pathways, and adoption by healthcare institutions.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T18:36:08.000Z",
+      "updatedAt": "2026-12-11T19:45:54.521Z",
+      "ts": 1797014168000
+    },
+    {
+      "id": "civilization-engineering-why-dim-software-factories-are-the-way-forward",
+      "title": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "originalUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "Civilization Engineering",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a …",
+      "observation": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a …",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "Why dim software factories are the way forward should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+      "confidence": 81,
+      "state": "OBSERVED",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "General"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Scientific Discovery",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "updatedAt": "2026-12-11T19:45:54.521Z",
+      "ts": 1797013387000
+    },
     {
       "id": "adaptive-capacity-changing-behavior-experience-matters-more-than-intention",
       "title": "Changing behavior: Experience matters more than intention",
@@ -55,7 +786,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T18:20:12.000Z",
-      "updatedAt": "2026-12-11T18:29:47.005Z",
+      "updatedAt": "2026-12-11T19:45:54.521Z",
       "ts": 1797013212000
     },
     {
@@ -110,7 +841,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T18:20:07.000Z",
-      "updatedAt": "2026-12-11T18:29:47.006Z",
+      "updatedAt": "2026-12-11T19:45:54.522Z",
       "ts": 1797013207000
     },
     {
@@ -165,7 +896,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T18:20:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.006Z",
+      "updatedAt": "2026-12-11T19:45:54.522Z",
       "ts": 1797013203000
     },
     {
@@ -225,7 +956,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T18:00:10.000Z",
-      "updatedAt": "2026-12-11T18:29:47.007Z",
+      "updatedAt": "2026-12-11T19:45:54.522Z",
       "ts": 1797012010000
     },
     {
@@ -281,7 +1012,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T18:00:02.000Z",
-      "updatedAt": "2026-12-11T18:29:47.007Z",
+      "updatedAt": "2026-12-11T19:45:54.523Z",
       "ts": 1797012002000
     },
     {
@@ -336,7 +1067,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:40:04.000Z",
-      "updatedAt": "2026-12-11T18:29:47.008Z",
+      "updatedAt": "2026-12-11T19:45:54.523Z",
       "ts": 1797010804000
     },
     {
@@ -394,7 +1125,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T17:40:01.000Z",
-      "updatedAt": "2026-12-11T18:29:47.008Z",
+      "updatedAt": "2026-12-11T19:45:54.523Z",
       "ts": 1797010801000
     },
     {
@@ -449,7 +1180,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:20:08.000Z",
-      "updatedAt": "2026-12-11T18:29:47.008Z",
+      "updatedAt": "2026-12-11T19:45:54.524Z",
       "ts": 1797009608000
     },
     {
@@ -504,7 +1235,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:20:06.000Z",
-      "updatedAt": "2026-12-11T18:29:47.009Z",
+      "updatedAt": "2026-12-11T19:45:54.524Z",
       "ts": 1797009606000
     },
     {
@@ -559,7 +1290,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:05:34.000Z",
-      "updatedAt": "2026-12-11T18:29:47.009Z",
+      "updatedAt": "2026-12-11T19:45:54.525Z",
       "ts": 1797008734000
     },
     {
@@ -614,7 +1345,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:04:57.000Z",
-      "updatedAt": "2026-12-11T18:29:47.010Z",
+      "updatedAt": "2026-12-11T19:45:54.525Z",
       "ts": 1797008697000
     },
     {
@@ -669,7 +1400,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:04:40.000Z",
-      "updatedAt": "2026-12-11T18:29:47.010Z",
+      "updatedAt": "2026-12-11T19:45:54.525Z",
       "ts": 1797008680000
     },
     {
@@ -724,7 +1455,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T17:04:24.000Z",
-      "updatedAt": "2026-12-11T18:29:47.010Z",
+      "updatedAt": "2026-12-11T19:45:54.526Z",
       "ts": 1797008664000
     },
     {
@@ -779,7 +1510,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T17:03:30.000Z",
-      "updatedAt": "2026-12-11T18:29:47.011Z",
+      "updatedAt": "2026-12-11T19:45:54.526Z",
       "ts": 1797008610000
     },
     {
@@ -834,7 +1565,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:03:11.000Z",
-      "updatedAt": "2026-12-11T18:29:47.011Z",
+      "updatedAt": "2026-12-11T19:45:54.527Z",
       "ts": 1797008591000
     },
     {
@@ -889,7 +1620,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-11T17:02:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.011Z",
+      "updatedAt": "2026-12-11T19:45:54.527Z",
       "ts": 1797008523000
     },
     {
@@ -944,7 +1675,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-11T17:01:46.000Z",
-      "updatedAt": "2026-12-11T18:29:47.012Z",
+      "updatedAt": "2026-12-11T19:45:54.527Z",
       "ts": 1797008506000
     },
     {
@@ -1004,7 +1735,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T17:01:11.000Z",
-      "updatedAt": "2026-12-11T18:29:47.012Z",
+      "updatedAt": "2026-12-11T19:45:54.527Z",
       "ts": 1797008471000
     },
     {
@@ -1064,7 +1795,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T17:00:31.000Z",
-      "updatedAt": "2026-12-11T18:29:47.012Z",
+      "updatedAt": "2026-12-11T19:45:54.528Z",
       "ts": 1797008431000
     },
     {
@@ -1119,7 +1850,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:00:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.013Z",
+      "updatedAt": "2026-12-11T19:45:54.528Z",
       "ts": 1797008403000
     },
     {
@@ -1174,7 +1905,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T17:00:01.000Z",
-      "updatedAt": "2026-12-11T18:29:47.013Z",
+      "updatedAt": "2026-12-11T19:45:54.529Z",
       "ts": 1797008401000
     },
     {
@@ -1231,240 +1962,8 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T16:51:15.000Z",
-      "updatedAt": "2026-12-11T18:29:47.013Z",
+      "updatedAt": "2026-12-11T19:45:54.529Z",
       "ts": 1797007875000
-    },
-    {
-      "id": "civilization-engineering-how-to-respond-to-your-child-s-meltdown-in-public",
-      "title": "How to respond to your child's meltdown in public",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-child-meltdown.html",
-      "originalUrl": "https://phys.org/news/2026-12-child-meltdown.html",
-      "url": "https://phys.org/news/2026-12-child-meltdown.html",
-      "category": "Civilization Engineering",
-      "summary": "The run-up to Christmas is often filled with excitement, but it can also be a hectic and stressful time for families.",
-      "observation": "The run-up to Christmas is often filled with excitement, but it can also be a hectic and stressful time for families.",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "How to respond to your child's meltdown in public should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 81,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.2,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.3,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T16:40:08.000Z",
-      "updatedAt": "2026-12-11T18:29:47.014Z",
-      "ts": 1797007208000
-    },
-    {
-      "id": "adaptive-capacity-surface-reaction-explains-why-olivine-locks-away-co-faster-than-models-predicted",
-      "title": "Surface reaction explains why olivine locks away CO₂ faster than models predicted",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
-      "originalUrl": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
-      "url": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
-      "category": "Adaptive Capacity",
-      "summary": "Carbon capture looks increasingly useful as one tool among others to deal with climate change. Carbon mineralization, storing carbon in rocks, is one way to do this, but models predict that rocks react with carbon dioxid…",
-      "observation": "Carbon capture looks increasingly useful as one tool among others to deal with climate change. Carbon mineralization, storing carbon in rocks, is one way to do this, but models predict that rocks react with carbon dioxid…",
-      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "implications": [
-        "May improve environmental sensing, climate adaptation, resource management, or disaster resilience.",
-        "Could affect urban systems, water, food, public health, infrastructure, and regional stability.",
-        "May strengthen civilization's ability to operate under planetary uncertainty."
-      ],
-      "commentary": "Surface reaction explains why olivine locks away CO₂ faster than models predicted should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "whyItMatters": "This matters because environmental change shapes the stability of food, water, infrastructure, health, security, and long-term adaptation capacity.",
-      "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-      "confidence": 80,
-      "state": "PROCESSING",
-      "strategicRelevance": "Strategically relevant for climate resilience, environmental monitoring, disaster response, resource systems, and adaptive governance.",
-      "capitalImplication": "Capital implication: monitor for opportunities in climate adaptation, resource monitoring, resilience infrastructure, environmental intelligence, and risk-management systems.",
-      "civilizationFunction": "Adaptive Capacity",
-      "relatedTopics": [
-        "Artificial Intelligence",
-        "Climate and Environment"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "reasoning",
-        "design",
-        "realization",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Law & Governance"
-      ],
-      "currentStage": "Applied Research",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Applied Research, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether the event produces sustained infrastructure disruption, public-health impacts, economic loss, governance stress, grid adaptation, emergency response, and measurable resilience investment.",
-      "score": {
-        "realityDiscovery": 5.5,
-        "capabilityExpansion": 5.5,
-        "infrastructureImpact": 5.5,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 8.9,
-        "civilizationImpact": 6.9,
-        "overall": 6.2
-      },
-      "publishedAt": "2026-12-11T16:40:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.014Z",
-      "ts": 1797007203000
-    },
-    {
-      "id": "adaptive-capacity-tracing-the-ocean-s-energy-reveals-clues-about-climate-modeling-discrepancy",
-      "title": "Tracing the ocean's energy reveals clues about climate modeling discrepancy",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
-      "originalUrl": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
-      "url": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
-      "category": "Adaptive Capacity",
-      "summary": "The tropical Pacific Ocean's sea surface temperature (SST) influences the average temperature worldwide, making it a central feature for scientists studying how and when climate changes. However, since the 1990s, climate…",
-      "observation": "The tropical Pacific Ocean's sea surface temperature (SST) influences the average temperature worldwide, making it a central feature for scientists studying how and when climate changes. However, since the 1990s, climate…",
-      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "implications": [
-        "May improve environmental sensing, climate adaptation, resource management, or disaster resilience.",
-        "Could affect urban systems, water, food, public health, infrastructure, and regional stability.",
-        "May strengthen civilization's ability to operate under planetary uncertainty."
-      ],
-      "commentary": "Tracing the ocean's energy reveals clues about climate modeling discrepancy should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "whyItMatters": "This matters because environmental change shapes the stability of food, water, infrastructure, health, security, and long-term adaptation capacity.",
-      "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-      "confidence": 87,
-      "state": "PROCESSING",
-      "strategicRelevance": "Strategically relevant for climate resilience, environmental monitoring, disaster response, resource systems, and adaptive governance.",
-      "capitalImplication": "Capital implication: monitor for opportunities in climate adaptation, resource monitoring, resilience infrastructure, environmental intelligence, and risk-management systems.",
-      "civilizationFunction": "Adaptive Capacity",
-      "relatedTopics": [
-        "Artificial Intelligence",
-        "Energy Systems",
-        "Climate and Environment"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "reasoning",
-        "design",
-        "realization",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Law & Governance"
-      ],
-      "currentStage": "Applied Research",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Applied Research, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether the event produces sustained infrastructure disruption, public-health impacts, economic loss, governance stress, grid adaptation, emergency response, and measurable resilience investment.",
-      "score": {
-        "realityDiscovery": 5.5,
-        "capabilityExpansion": 5.5,
-        "infrastructureImpact": 5.5,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 8.9,
-        "civilizationImpact": 6.9,
-        "overall": 6.2
-      },
-      "publishedAt": "2026-12-11T16:20:06.000Z",
-      "updatedAt": "2026-12-11T18:29:47.014Z",
-      "ts": 1797006006000
-    },
-    {
-      "id": "adaptive-capacity-a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef",
-      "title": "A severe heat wave—and more bleaching—likely for the Great Barrier Reef",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-severe-great-barrier-reef.html",
-      "originalUrl": "https://phys.org/news/2026-12-severe-great-barrier-reef.html",
-      "url": "https://phys.org/news/2026-12-severe-great-barrier-reef.html",
-      "category": "Adaptive Capacity",
-      "summary": "Summer has begun.",
-      "observation": "Summer has begun.",
-      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "implications": [
-        "May improve environmental sensing, climate adaptation, resource management, or disaster resilience.",
-        "Could affect urban systems, water, food, public health, infrastructure, and regional stability.",
-        "May strengthen civilization's ability to operate under planetary uncertainty."
-      ],
-      "commentary": "A severe heat wave—and more bleaching—likely for the Great Barrier Reef should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "whyItMatters": "This matters because environmental change shapes the stability of food, water, infrastructure, health, security, and long-term adaptation capacity.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 73,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant for climate resilience, environmental monitoring, disaster response, resource systems, and adaptive governance.",
-      "capitalImplication": "Capital implication: monitor for opportunities in climate adaptation, resource monitoring, resilience infrastructure, environmental intelligence, and risk-management systems.",
-      "civilizationFunction": "Adaptive Capacity",
-      "relatedTopics": [
-        "Climate and Environment"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "reasoning",
-        "design",
-        "realization",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Law & Governance"
-      ],
-      "currentStage": "Active System Stress",
-      "expectedHorizon": "Immediate / Ongoing",
-      "horizonRationale": "This signal is currently assessed as Active System Stress, placing it in the Immediate / Ongoing horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether the event produces sustained infrastructure disruption, public-health impacts, economic loss, governance stress, grid adaptation, emergency response, and measurable resilience investment.",
-      "score": {
-        "realityDiscovery": 5.5,
-        "capabilityExpansion": 5.5,
-        "infrastructureImpact": 5.5,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 8,
-        "civilizationImpact": 6.5,
-        "overall": 6
-      },
-      "publishedAt": "2026-12-11T16:20:01.000Z",
-      "updatedAt": "2026-12-11T18:29:47.014Z",
-      "ts": 1797006001000
     },
     {
       "id": "civilization-engineering-the-ai-avalanche-continues-to-sweep-over-math",
@@ -1518,121 +2017,8 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T16:15:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.015Z",
+      "updatedAt": "2026-12-11T19:45:54.530Z",
       "ts": 1797005703000
-    },
-    {
-      "id": "adaptive-capacity-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
-      "title": "Light-based test can detect pesticides in food and water in 15 minutes",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
-      "originalUrl": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
-      "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
-      "category": "Adaptive Capacity",
-      "summary": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to creat…",
-      "observation": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to creat…",
-      "implication": "This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "implications": [
-        "May influence the transition from adaptive capacity knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Light-based test can detect pesticides in food and water in 15 minutes should not be interpreted only as a news item. From the ArcheNova perspective, it is a Adaptive Capacity signal: This signal may improve civilization's ability to adapt under biological, environmental, or systemic uncertainty.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 87,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Adaptive Capacity",
-      "relatedTopics": [
-        "Climate and Environment"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 5.5,
-        "capabilityExpansion": 5.5,
-        "infrastructureImpact": 5.5,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 8.9,
-        "civilizationImpact": 6.9,
-        "overall": 6.2
-      },
-      "publishedAt": "2026-12-11T16:00:11.000Z",
-      "updatedAt": "2026-12-11T18:29:47.015Z",
-      "ts": 1797004811000
-    },
-    {
-      "id": "capability-expansion-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
-      "title": "New self‑cleaning materials could make solar panels more efficient",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
-      "originalUrl": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
-      "url": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
-      "category": "Capability Expansion",
-      "summary": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
-      "observation": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
-      "implication": "This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "implications": [
-        "May affect energy generation, storage, conversion, grid integration, or industrial resilience.",
-        "Could alter infrastructure costs, energy security, decarbonization pathways, and strategic independence.",
-        "May expand or constrain the operating freedom of civilization-scale systems."
-      ],
-      "commentary": "New self‑cleaning materials could make solar panels more efficient should not be interpreted only as a news item. From the ArcheNova perspective, it is a Capability Expansion signal: This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "whyItMatters": "This matters because energy availability, reliability, and scalability determine the freedom, complexity, and resilience of civilization-scale systems.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 74,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant for energy security, grid resilience, industrial scaling, storage systems, decarbonization, and long-term infrastructure independence.",
-      "capitalImplication": "Capital implication: monitor for investable pathways in generation, storage, grid systems, hydrogen, batteries, industrial energy, and resilience infrastructure.",
-      "civilizationFunction": "Capability Expansion",
-      "relatedTopics": [
-        "AI"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "design",
-        "realization",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Capital",
-        "Law & Governance"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "5–15 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 5–15 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Prepare now: track validation, regulation, prototype performance, industrial partnerships, and scaling pathways.",
-      "watchpoint": "Watch whether this moves from technical promise into stable operation, cost reduction, grid integration, and industrial-scale deployment.",
-      "score": {
-        "realityDiscovery": 5.9,
-        "capabilityExpansion": 7.9,
-        "infrastructureImpact": 6.3,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 5.5,
-        "civilizationImpact": 5.8,
-        "overall": 6.2
-      },
-      "publishedAt": "2026-12-11T16:00:03.000Z",
-      "updatedAt": "2026-12-11T18:29:47.016Z",
-      "ts": 1797004803000
     },
     {
       "id": "adaptive-capacity-this-gene-makes-roller-pigeons-do-backflips",
@@ -1691,7 +2077,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T16:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.016Z",
+      "updatedAt": "2026-12-11T19:45:54.530Z",
       "ts": 1797004800000
     },
     {
@@ -1746,118 +2132,8 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T15:50:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.016Z",
+      "updatedAt": "2026-12-11T19:45:54.530Z",
       "ts": 1797004200000
-    },
-    {
-      "id": "civilization-engineering-fresh-look-at-a-brazilian-fossil-sheds-light-on-how-bird-and-crocodile-lineages-",
-      "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-      "originalUrl": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-      "category": "Civilization Engineering",
-      "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
-      "observation": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 81,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.2,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.3,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T15:40:08.000Z",
-      "updatedAt": "2026-12-11T18:29:47.016Z",
-      "ts": 1797003608000
-    },
-    {
-      "id": "civilization-engineering-is-your-dog-your-best-friend",
-      "title": "Is your dog your best friend?",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-dog-friend.html",
-      "originalUrl": "https://phys.org/news/2026-12-dog-friend.html",
-      "url": "https://phys.org/news/2026-12-dog-friend.html",
-      "category": "Civilization Engineering",
-      "summary": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
-      "observation": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Is your dog your best friend? should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 88,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "AI"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.2,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.3,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T15:40:01.000Z",
-      "updatedAt": "2026-12-11T18:29:47.017Z",
-      "ts": 1797003601000
     },
     {
       "id": "civilization-engineering-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
@@ -1911,7 +2187,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T15:39:10.000Z",
-      "updatedAt": "2026-12-11T18:29:47.017Z",
+      "updatedAt": "2026-12-11T19:45:54.530Z",
       "ts": 1797003550000
     },
     {
@@ -1969,7 +2245,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.017Z",
+      "updatedAt": "2026-12-11T19:45:54.530Z",
       "ts": 1797003000000
     },
     {
@@ -2024,7 +2300,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:22:22.000Z",
-      "updatedAt": "2026-12-11T18:29:47.018Z",
+      "updatedAt": "2026-12-11T19:45:54.531Z",
       "ts": 1797002542000
     },
     {
@@ -2079,7 +2355,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:22:06.000Z",
-      "updatedAt": "2026-12-11T18:29:47.018Z",
+      "updatedAt": "2026-12-11T19:45:54.531Z",
       "ts": 1797002526000
     },
     {
@@ -2134,7 +2410,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:21:51.000Z",
-      "updatedAt": "2026-12-11T18:29:47.018Z",
+      "updatedAt": "2026-12-11T19:45:54.531Z",
       "ts": 1797002511000
     },
     {
@@ -2189,7 +2465,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:21:32.000Z",
-      "updatedAt": "2026-12-11T18:29:47.019Z",
+      "updatedAt": "2026-12-11T19:45:54.532Z",
       "ts": 1797002492000
     },
     {
@@ -2244,7 +2520,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:21:15.000Z",
-      "updatedAt": "2026-12-11T18:29:47.019Z",
+      "updatedAt": "2026-12-11T19:45:54.532Z",
       "ts": 1797002475000
     },
     {
@@ -2302,7 +2578,7 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-11T15:20:58.000Z",
-      "updatedAt": "2026-12-11T18:29:47.020Z",
+      "updatedAt": "2026-12-11T19:45:54.532Z",
       "ts": 1797002458000
     },
     {
@@ -2357,65 +2633,8 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T15:20:39.000Z",
-      "updatedAt": "2026-12-11T18:29:47.020Z",
+      "updatedAt": "2026-12-11T19:45:54.533Z",
       "ts": 1797002439000
-    },
-    {
-      "id": "capability-expansion-a-robot-s-quest-for-cake-reveals-how-people-decide-which-details-can-wait",
-      "title": "A robot's quest for cake reveals how people decide which details can wait",
-      "source": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-      "originalUrl": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-      "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-      "category": "Capability Expansion",
-      "summary": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
-      "observation": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
-      "implication": "This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "implications": [
-        "May strengthen advanced manufacturing, automation, materials processing, or production reliability.",
-        "Could influence industrial supply chains, infrastructure investment, and strategic production capacity.",
-        "May change how scientific knowledge is converted into repeatable material capability."
-      ],
-      "commentary": "A robot's quest for cake reveals how people decide which details can wait should not be interpreted only as a news item. From the ArcheNova perspective, it is a Capability Expansion signal: This signal may strengthen the conversion of knowledge into reproducible technical capability.",
-      "whyItMatters": "This matters because advanced civilization depends on the ability to convert knowledge into reproducible material capability, reliable production, and resilient supply systems.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 81,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant for industrial capability, robotics, materials processing, supply-chain resilience, production automation, and infrastructure formation.",
-      "capitalImplication": "Capital implication: monitor for commercialization pathways in automation, robotics, advanced materials, industrial software, manufacturing systems, and resilient supply-chain infrastructure.",
-      "civilizationFunction": "Capability Expansion",
-      "relatedTopics": [
-        "Manufacturing"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "reasoning",
-        "design",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Technology",
-        "Capital",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this moves from laboratory or prototype demonstration into repeatable production, industrial validation, and integration with real operating systems.",
-      "score": {
-        "realityDiscovery": 5.9,
-        "capabilityExpansion": 8.7,
-        "infrastructureImpact": 6.8,
-        "synchronizationImpact": 5.5,
-        "adaptiveCapacity": 5.5,
-        "civilizationImpact": 5.8,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T15:20:07.000Z",
-      "updatedAt": "2026-12-11T18:29:47.020Z",
-      "ts": 1797002407000
     },
     {
       "id": "reality-discovery-mass-flow-choking",
@@ -2469,7 +2688,7 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-11T15:19:52.000Z",
-      "updatedAt": "2026-12-11T18:29:47.021Z",
+      "updatedAt": "2026-12-11T19:45:54.533Z",
       "ts": 1797002392000
     },
     {
@@ -2524,63 +2743,8 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-11T15:19:22.000Z",
-      "updatedAt": "2026-12-11T18:29:47.021Z",
+      "updatedAt": "2026-12-11T19:45:54.533Z",
       "ts": 1797002362000
-    },
-    {
-      "id": "civilization-engineering-supersonic-wedge-flow-simulation",
-      "title": "Supersonic Wedge Flow Simulation",
-      "source": "NASA",
-      "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-      "originalUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-      "category": "Civilization Engineering",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
-      "observation": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Supersonic Wedge Flow Simulation should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 81,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.2,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.3,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T15:18:38.000Z",
-      "updatedAt": "2026-12-11T18:29:47.021Z",
-      "ts": 1797002318000
     },
     {
       "id": "civilization-engineering-stat-up-and-down-the-ladder-the-latest-comings-and-goings",
@@ -2634,7 +2798,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T14:53:36.000Z",
-      "updatedAt": "2026-12-11T18:29:47.022Z",
+      "updatedAt": "2026-12-11T19:45:54.534Z",
       "ts": 1797000816000
     },
     {
@@ -2690,7 +2854,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T14:19:58.000Z",
-      "updatedAt": "2026-12-11T18:29:47.022Z",
+      "updatedAt": "2026-12-11T19:45:54.534Z",
       "ts": 1796998798000
     },
     {
@@ -2748,63 +2912,8 @@
         "overall": 6.1
       },
       "publishedAt": "2026-12-11T14:00:37.000Z",
-      "updatedAt": "2026-12-11T18:29:47.022Z",
+      "updatedAt": "2026-12-11T19:45:54.534Z",
       "ts": 1796997637000
-    },
-    {
-      "id": "civilization-engineering-an-ai-smellorator-serves-up-made-to-order-scents",
-      "title": "An AI ‘smellorator’ serves up made-to-order scents",
-      "source": "Science News",
-      "sourceUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
-      "originalUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
-      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
-      "category": "Civilization Engineering",
-      "summary": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
-      "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "An AI ‘smellorator’ serves up made-to-order scents should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-      "confidence": 81,
-      "state": "PROCESSING",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "Artificial Intelligence"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Applied Research",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Applied Research, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.2,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.3,
-        "overall": 6.4
-      },
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.022Z",
-      "ts": 1796997600000
     },
     {
       "id": "civilization-engineering-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
@@ -2858,7 +2967,62 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T14:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.023Z",
+      "updatedAt": "2026-12-11T19:45:54.535Z",
+      "ts": 1796997600000
+    },
+    {
+      "id": "civilization-engineering-an-ai-smellorator-serves-up-made-to-order-scents",
+      "title": "An AI ‘smellorator’ serves up made-to-order scents",
+      "source": "Science News",
+      "sourceUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "originalUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "category": "Civilization Engineering",
+      "summary": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
+      "observation": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
+      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "implications": [
+        "May influence the transition from civilization engineering knowledge to applied capability.",
+        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+      ],
+      "commentary": "An AI ‘smellorator’ serves up made-to-order scents should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
+      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+      "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
+      "confidence": 81,
+      "state": "PROCESSING",
+      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
+      "civilizationFunction": "Civilization Engineering",
+      "relatedTopics": [
+        "Artificial Intelligence"
+      ],
+      "relatedOrgans": [
+        "observation",
+        "understanding",
+        "memory"
+      ],
+      "civilizationDomains": [
+        "Science",
+        "Technology",
+        "Education & Knowledge"
+      ],
+      "currentStage": "Applied Research",
+      "expectedHorizon": "10–30 Years",
+      "horizonRationale": "This signal is currently assessed as Applied Research, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
+      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
+      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+      "score": {
+        "realityDiscovery": 6.2,
+        "capabilityExpansion": 6.2,
+        "infrastructureImpact": 6.2,
+        "synchronizationImpact": 6.2,
+        "adaptiveCapacity": 6.2,
+        "civilizationImpact": 7.3,
+        "overall": 6.4
+      },
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "updatedAt": "2026-12-11T19:45:54.535Z",
       "ts": 1796997600000
     },
     {
@@ -2913,7 +3077,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T13:10:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.023Z",
+      "updatedAt": "2026-12-11T19:45:54.535Z",
       "ts": 1796994600000
     },
     {
@@ -2969,7 +3133,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T12:47:37.000Z",
-      "updatedAt": "2026-12-11T18:29:47.023Z",
+      "updatedAt": "2026-12-11T19:45:54.536Z",
       "ts": 1796993257000
     },
     {
@@ -3024,7 +3188,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T12:19:43.000Z",
-      "updatedAt": "2026-12-11T18:29:47.024Z",
+      "updatedAt": "2026-12-11T19:45:54.536Z",
       "ts": 1796991583000
     },
     {
@@ -3080,7 +3244,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T12:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.024Z",
+      "updatedAt": "2026-12-11T19:45:54.536Z",
       "ts": 1796990400000
     },
     {
@@ -3136,7 +3300,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T11:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.024Z",
+      "updatedAt": "2026-12-11T19:45:54.536Z",
       "ts": 1796988600000
     },
     {
@@ -3191,7 +3355,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T10:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.024Z",
+      "updatedAt": "2026-12-11T19:45:54.537Z",
       "ts": 1796983200000
     },
     {
@@ -3248,7 +3412,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T10:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.025Z",
+      "updatedAt": "2026-12-11T19:45:54.537Z",
       "ts": 1796983200000
     },
     {
@@ -3303,7 +3467,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.025Z",
+      "updatedAt": "2026-12-11T19:45:54.537Z",
       "ts": 1796981400000
     },
     {
@@ -3359,7 +3523,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.025Z",
+      "updatedAt": "2026-12-11T19:45:54.537Z",
       "ts": 1796981400000
     },
     {
@@ -3414,7 +3578,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.026Z",
+      "updatedAt": "2026-12-11T19:45:54.538Z",
       "ts": 1796981400000
     },
     {
@@ -3470,7 +3634,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.026Z",
+      "updatedAt": "2026-12-11T19:45:54.538Z",
       "ts": 1796981400000
     },
     {
@@ -3526,7 +3690,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.026Z",
+      "updatedAt": "2026-12-11T19:45:54.538Z",
       "ts": 1796981400000
     },
     {
@@ -3586,7 +3750,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.026Z",
+      "updatedAt": "2026-12-11T19:45:54.538Z",
       "ts": 1796965200000
     },
     {
@@ -3646,7 +3810,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.027Z",
+      "updatedAt": "2026-12-11T19:45:54.539Z",
       "ts": 1796965200000
     },
     {
@@ -3704,7 +3868,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.027Z",
+      "updatedAt": "2026-12-11T19:45:54.539Z",
       "ts": 1796965200000
     },
     {
@@ -3762,7 +3926,7 @@
         "overall": 6.3
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.027Z",
+      "updatedAt": "2026-12-11T19:45:54.539Z",
       "ts": 1796965200000
     },
     {
@@ -3823,7 +3987,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.027Z",
+      "updatedAt": "2026-12-11T19:45:54.540Z",
       "ts": 1796965200000
     },
     {
@@ -3881,7 +4045,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.028Z",
+      "updatedAt": "2026-12-11T19:45:54.540Z",
       "ts": 1796965200000
     },
     {
@@ -3936,7 +4100,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.028Z",
+      "updatedAt": "2026-12-11T19:45:54.540Z",
       "ts": 1796965200000
     },
     {
@@ -3991,7 +4155,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.028Z",
+      "updatedAt": "2026-12-11T19:45:54.541Z",
       "ts": 1796965200000
     },
     {
@@ -4050,7 +4214,7 @@
         "overall": 6.2
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.029Z",
+      "updatedAt": "2026-12-11T19:45:54.541Z",
       "ts": 1796965200000
     },
     {
@@ -4105,7 +4269,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.029Z",
+      "updatedAt": "2026-12-11T19:45:54.542Z",
       "ts": 1796965200000
     },
     {
@@ -4161,7 +4325,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.030Z",
+      "updatedAt": "2026-12-11T19:45:54.542Z",
       "ts": 1796965200000
     },
     {
@@ -4222,7 +4386,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.030Z",
+      "updatedAt": "2026-12-11T19:45:54.542Z",
       "ts": 1796965200000
     },
     {
@@ -4278,7 +4442,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.031Z",
+      "updatedAt": "2026-12-11T19:45:54.543Z",
       "ts": 1796965200000
     },
     {
@@ -4333,7 +4497,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.031Z",
+      "updatedAt": "2026-12-11T19:45:54.543Z",
       "ts": 1796965200000
     },
     {
@@ -4388,7 +4552,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.032Z",
+      "updatedAt": "2026-12-11T19:45:54.544Z",
       "ts": 1796965200000
     },
     {
@@ -4443,7 +4607,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.032Z",
+      "updatedAt": "2026-12-11T19:45:54.544Z",
       "ts": 1796965200000
     },
     {
@@ -4498,7 +4662,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.032Z",
+      "updatedAt": "2026-12-11T19:45:54.545Z",
       "ts": 1796965200000
     },
     {
@@ -4554,7 +4718,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.033Z",
+      "updatedAt": "2026-12-11T19:45:54.545Z",
       "ts": 1796965200000
     },
     {
@@ -4610,7 +4774,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.033Z",
+      "updatedAt": "2026-12-11T19:45:54.545Z",
       "ts": 1796965200000
     },
     {
@@ -4665,7 +4829,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.034Z",
+      "updatedAt": "2026-12-11T19:45:54.546Z",
       "ts": 1796965200000
     },
     {
@@ -4721,7 +4885,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.034Z",
+      "updatedAt": "2026-12-11T19:45:54.546Z",
       "ts": 1796965200000
     },
     {
@@ -4781,7 +4945,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.034Z",
+      "updatedAt": "2026-12-11T19:45:54.547Z",
       "ts": 1796965200000
     },
     {
@@ -4841,7 +5005,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.035Z",
+      "updatedAt": "2026-12-11T19:45:54.547Z",
       "ts": 1796965200000
     },
     {
@@ -4902,7 +5066,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.035Z",
+      "updatedAt": "2026-12-11T19:45:54.547Z",
       "ts": 1796965200000
     },
     {
@@ -4962,7 +5126,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.035Z",
+      "updatedAt": "2026-12-11T19:45:54.547Z",
       "ts": 1796965200000
     },
     {
@@ -5018,7 +5182,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.036Z",
+      "updatedAt": "2026-12-11T19:45:54.548Z",
       "ts": 1796965200000
     },
     {
@@ -5074,7 +5238,7 @@
         "overall": 6.7
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.036Z",
+      "updatedAt": "2026-12-11T19:45:54.548Z",
       "ts": 1796965200000
     },
     {
@@ -5134,7 +5298,7 @@
         "overall": 6.6
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.036Z",
+      "updatedAt": "2026-12-11T19:45:54.548Z",
       "ts": 1796965200000
     },
     {
@@ -5189,7 +5353,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.037Z",
+      "updatedAt": "2026-12-11T19:45:54.549Z",
       "ts": 1796965200000
     },
     {
@@ -5244,7 +5408,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.037Z",
+      "updatedAt": "2026-12-11T19:45:54.549Z",
       "ts": 1796965200000
     },
     {
@@ -5305,7 +5469,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.037Z",
+      "updatedAt": "2026-12-11T19:45:54.549Z",
       "ts": 1796965200000
     },
     {
@@ -5360,7 +5524,7 @@
         "overall": 6.4
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.038Z",
+      "updatedAt": "2026-12-11T19:45:54.550Z",
       "ts": 1796965200000
     },
     {
@@ -5415,7 +5579,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.038Z",
+      "updatedAt": "2026-12-11T19:45:54.550Z",
       "ts": 1796965200000
     },
     {
@@ -5470,172 +5634,7 @@
         "overall": 6.5
       },
       "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.038Z",
-      "ts": 1796965200000
-    },
-    {
-      "id": "civilization-engineering-massively-parallel-simulation-of-peptide-interactions",
-      "title": "Massively Parallel Simulation of Peptide Interactions",
-      "source": "arXiv q-bio",
-      "sourceUrl": "https://arxiv.org/abs/2612.17267",
-      "originalUrl": "https://arxiv.org/abs/2612.17267",
-      "url": "https://arxiv.org/abs/2612.17267",
-      "category": "Civilization Engineering",
-      "summary": "arXiv:2612.17267v1 Announce Type: new Abstract: Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited…",
-      "observation": "arXiv:2612.17267v1 Announce Type: new Abstract: Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited…",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Massively Parallel Simulation of Peptide Interactions should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 88,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.6,
-        "capabilityExpansion": 6.7,
-        "infrastructureImpact": 6.7,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.6,
-        "overall": 6.7
-      },
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.039Z",
-      "ts": 1796965200000
-    },
-    {
-      "id": "civilization-engineering-in-silico-analysis-of-visual-property-representations-across-cortical-regions-an",
-      "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
-      "source": "arXiv q-bio",
-      "sourceUrl": "https://arxiv.org/abs/2612.17289",
-      "originalUrl": "https://arxiv.org/abs/2612.17289",
-      "url": "https://arxiv.org/abs/2612.17289",
-      "category": "Civilization Engineering",
-      "summary": "arXiv:2612.17289v1 Announce Type: new Abstract: Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, wher…",
-      "observation": "arXiv:2612.17289v1 Announce Type: new Abstract: Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, wher…",
-      "implication": "This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "implications": [
-        "May influence the transition from civilization engineering knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics should not be interpreted only as a news item. From the ArcheNova perspective, it is a Civilization Engineering signal: This signal may connect scientific discovery, engineering implementation, institutions, and long-term civilizational capability.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "confidence": 88,
-      "state": "OBSERVED",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Civilization Engineering",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Scientific Discovery",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Scientific Discovery, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 6.6,
-        "capabilityExpansion": 6.2,
-        "infrastructureImpact": 6.2,
-        "synchronizationImpact": 6.2,
-        "adaptiveCapacity": 6.2,
-        "civilizationImpact": 7.6,
-        "overall": 6.5
-      },
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.039Z",
-      "ts": 1796965200000
-    },
-    {
-      "id": "infrastructure-formation-differentiable-renewal-networks-for-learning-interpretable-non-markovian-dynamic",
-      "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
-      "source": "arXiv q-bio",
-      "sourceUrl": "https://arxiv.org/abs/2612.16195",
-      "originalUrl": "https://arxiv.org/abs/2612.16195",
-      "url": "https://arxiv.org/abs/2612.16195",
-      "category": "Infrastructure Formation",
-      "summary": "arXiv:2612.16195v1 Announce Type: cross Abstract: Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially …",
-      "observation": "arXiv:2612.16195v1 Announce Type: cross Abstract: Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially …",
-      "implication": "This signal may contribute to the formation of durable systems, platforms, networks, or operational infrastructure.",
-      "implications": [
-        "May influence the transition from infrastructure formation knowledge to applied capability.",
-        "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-        "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-      ],
-      "commentary": "Differentiable renewal networks for learning interpretable non-Markovian dynamics should not be interpreted only as a news item. From the ArcheNova perspective, it is a Infrastructure Formation signal: This signal may contribute to the formation of durable systems, platforms, networks, or operational infrastructure.",
-      "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-      "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-      "confidence": 81,
-      "state": "PROCESSING",
-      "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-      "capitalImplication": "Capital implication: monitor until stronger engineering readiness, market formation, infrastructure relevance, or institutional demand becomes visible.",
-      "civilizationFunction": "Infrastructure Formation",
-      "relatedTopics": [
-        "General"
-      ],
-      "relatedOrgans": [
-        "observation",
-        "understanding",
-        "memory"
-      ],
-      "civilizationDomains": [
-        "Science",
-        "Technology",
-        "Education & Knowledge"
-      ],
-      "currentStage": "Applied Research",
-      "expectedHorizon": "10–30 Years",
-      "horizonRationale": "This signal is currently assessed as Applied Research, placing it in the 10–30 Years horizon based on its apparent maturity, deployment pathway, infrastructure dependence, and adoption requirements.",
-      "executionTiming": "Observe strategically: monitor scientific validation, engineering feasibility, institutional interest, and future infrastructure readiness.",
-      "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-      "score": {
-        "realityDiscovery": 5.5,
-        "capabilityExpansion": 5.5,
-        "infrastructureImpact": 8.7,
-        "synchronizationImpact": 5.9,
-        "adaptiveCapacity": 5.5,
-        "civilizationImpact": 6.5,
-        "overall": 6.3
-      },
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "updatedAt": "2026-12-11T18:29:47.040Z",
+      "updatedAt": "2026-12-11T19:45:54.551Z",
       "ts": 1796965200000
     }
   ]
