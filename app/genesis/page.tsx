@@ -1,50 +1,41 @@
 import type { Metadata } from "next";
-
 import Link from "next/link";
 
-import GenesisSymbol from "../components/genesis/GenesisSymbol";
+import { readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import path from "node:path";
 
+import GenesisSymbol from "../components/genesis/GenesisSymbol";
 import GenesisWorkspace from "../components/genesis/GenesisWorkspace";
 
 import {
   getPublishedGenesisRecords,
 } from "../../lib/genesis/records";
 
+import {
+  requirePageAuthorization,
+} from "../../lib/auth/authorization";
+
 /* ==========================================================
    ARCHENOVA / GENESIS
 
-   AUTONOMOUS FOUNDER ARCHITECTURE
+   AUTONOMOUS FOUNDER CREATION ENVIRONMENT
 
-   Stage 01 — Autonomous Creation Foundation
-
-   2026
-
-   Scientific Discovery
-   → Autonomous Creation
-   → Scientific and Engineering Capability
-   → Civilization Integration
-
-   Genesis extends the creative activity
-   of the founder through an independently
-   correctable computational architecture.
-
-   Foundation before automation.
-   Evidence before assertion.
-   Reality retains veto.
-
+   01. DISCOVER
+   02. INVENT
+   03. CONSTRUCT
+   04. SIMULATE
+   05. SYNTHESIZE
+   06. ARCHIVE
 ========================================================== */
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 export const metadata: Metadata = {
   title: "Genesis | ArcheNova",
-
-  description:
-    "The autonomous creation architecture of ArcheNova. Transforming scientific discovery into original hypotheses, spatial structures, computational models, and new civilizational possibilities.",
-
-  alternates: {
-    canonical:
-      "https://www.archenova.org/genesis/",
-  },
-
+  description: "Autonomous Founder Creation Environment.",
   robots: {
     index: false,
     follow: false,
@@ -52,337 +43,2071 @@ export const metadata: Metadata = {
 };
 
 /* ==========================================================
-   01. CREATION CONSTITUTION
+   CONFIGURATION
 ========================================================== */
 
-const CREATION_PRINCIPLES = [
-  {
-    number: "01",
-
-    title: "Reality Retains Veto.",
-
-    description:
-      "No hypothesis, model, institution, or creator stands above physical reality.",
-  },
-  {
-    number: "02",
-
-    title: "Creation Remains Correctable.",
-
-    description:
-      "Every original creation must remain open to criticism, revision, falsification, and replacement.",
-  },
-  {
-    number: "03",
-
-    title: "Possibility Requires Evidence.",
-
-    description:
-      "Conceptual possibility must remain distinct from demonstrated capability.",
-  },
-  {
-    number: "04",
-
-    title: "Independence Preserves Creation.",
-
-    description:
-      "Knowledge must remain portable, intelligible, and recoverable beyond any single external system.",
-  },
-] as const;
-
-/* ==========================================================
-   02. AUTONOMOUS FOUNDER ACTIVITY
-
-   These definitions establish the
-   architectural responsibilities.
-
-   They do not represent an operational
-   generation engine.
-
-========================================================== */
-
-const FOUNDER_ACTIVITIES = [
-  {
-    number: "01",
-
-    title: "Discovery.",
-
-    category: "SCIENTIFIC INTELLIGENCE",
-
-    description:
-      "Identify significant scientific discoveries, technological developments, unresolved questions, and emerging capabilities across the Signal environment.",
-
-    output:
-      "Relevant scientific evidence",
-  },
-  {
-    number: "02",
-
-    title: "Understanding.",
-
-    category: "ESSENTIAL PRINCIPLES",
-
-    description:
-      "Extract the physical principles, mathematical relationships, causal mechanisms, structural dependencies, and limitations underlying scientific observations.",
-
-    output:
-      "Structured scientific principles",
-  },
-  {
-    number: "03",
-
-    title: "Abstraction.",
-
-    category: "TRANSFERABLE KNOWLEDGE",
-
-    description:
-      "Separate transferable principles from their original experimental context while preserving the conditions under which those principles remain valid.",
-
-    output:
-      "Reusable conceptual structures",
-  },
-  {
-    number: "04",
-
-    title: "Generation.",
-
-    category: "GENERATIVE CREATION",
-
-    description:
-      "Transform scientific principles into spatial objects, structural diagrams, mathematical representations, and computational simulations.",
-
-    output:
-      "Inspectable creation objects",
-  },
-  {
-    number: "05",
-
-    title: "Synthesis.",
-
-    category: "CROSS-DOMAIN CREATION",
-
-    description:
-      "Explore compatible relationships between scientific domains and combine their underlying mechanisms into new structural and functional possibilities.",
-
-    output:
-      "Original design candidates",
-  },
-  {
-    number: "06",
-
-    title: "Evaluation.",
-
-    category: "CRITICAL CORRECTABILITY",
-
-    description:
-      "Distinguish supported knowledge from conjecture, identify unresolved constraints, and establish the evidence required for further verification.",
-
-    output:
-      "Explicit verification requirements",
-  },
-] as const;
-
-/* ==========================================================
-   03. GENERATIVE CAPABILITIES
-========================================================== */
-
-const GENERATIVE_CAPABILITIES = [
-  {
-    id: "spatial",
-
-    number: "01",
-
-    title: "Spatial Objects.",
-
-    category: "THREE-DIMENSIONAL CREATION",
-
-    description:
-      "Represent scientific and technological structures as inspectable spatial objects whose geometry, scale, components, and relationships can be examined and reconstructed.",
-
-    examples: [
-      "Molecular and crystalline structures",
-      "Mechanical and energy systems",
-      "Planetary and orbital architectures",
-      "Biological and computational structures",
-    ],
-  },
-  {
-    id: "diagram",
-
-    number: "02",
-
-    title: "Structural Diagrams.",
-
-    category: "RELATIONAL CREATION",
-
-    description:
-      "Express the causal, functional, informational, and physical relationships that determine how complex scientific and engineered systems operate.",
-
-    examples: [
-      "Causal relationships",
-      "Energy and material flows",
-      "System dependencies",
-      "Information and control architectures",
-    ],
-  },
-  {
-    id: "simulation",
-
-    number: "03",
-
-    title: "Dynamic Simulations.",
-
-    category: "COMPUTATIONAL CREATION",
-
-    description:
-      "Explore the behavior of mathematical and physical models under changing conditions, explicit assumptions, and independently inspectable parameters.",
-
-    examples: [
-      "Orbital and mechanical dynamics",
-      "Thermal and energy transfer",
-      "Wave and field behavior",
-      "System evolution and stability",
-    ],
-  },
-  {
-    id: "synthesis",
-
-    number: "04",
-
-    title: "Synthetic Creations.",
-
-    category: "CROSS-DOMAIN INVENTION",
-
-    description:
-      "Combine compatible structures, mechanisms, and scientific principles into original hypotheses, functional architectures, and candidate inventions.",
-
-    examples: [
-      "Integrated scientific instruments",
-      "Novel engineering architectures",
-      "Adaptive infrastructure",
-      "Civilizational system concepts",
-    ],
-  },
-] as const;
-
-/* ==========================================================
-   04. CAPABILITY TRANSFER
-
-   Integration destinations.
-
-   These links represent architectural
-   relationships, not completed automatic
-   transfer mechanisms.
-
-========================================================== */
-
-const CAPABILITY_DESTINATIONS = [
-  {
-    name: "Aetherion",
-
-    category: "PHYSICAL REALIZATION",
-
-    description:
-      "Translate creation candidates into experimental questions, prototypes, physical systems, and measurable realization pathways.",
-
-    href: "/aetherion/",
-  },
-  {
-    name: "Framework",
-
-    category: "ENGINEERING INTELLIGENCE",
-
-    description:
-      "Examine mathematical consistency, physical constraints, system architecture, reliability, safety, and engineering feasibility.",
-
-    href: "/framework/",
-  },
-  {
-    name: "Episteme",
-
-    category: "SCIENTIFIC INTELLIGENCE",
-
-    description:
-      "Deepen scientific understanding, examine causal explanations, challenge assumptions, and explore unresolved knowledge.",
-
-    href: "/episteme-dialogue/",
-  },
-] as const;
-
-/* ==========================================================
-   05. ARCHIVE POLICY
-
-   Founder-managed through source control.
-
-   No browser-side publication authority.
-   No automatic deletion of founder assets.
-
-   Actual archive enforcement will be
-   implemented in the Genesis Core.
-
-========================================================== */
-
-const ARCHIVE_POLICY = {
-  spaceLimit: 5,
-
-  archiveLimit: 100,
-
-  authority: "Founder",
-
-  management: "Source-controlled",
-
-  automaticOverwrite: false,
+const CONFIG = {
+  maximumSignals: 200,
+  maximumObjects: 24,
+  maximumComposition: 6,
+  maximumArchive: 100,
+  spaceArchiveLimit: 5,
 } as const;
 
+const MODES = [
+  { id: "discover", label: "Discover", symbol: "◎" },
+  { id: "invent", label: "Invent", symbol: "✧" },
+  { id: "construct", label: "Construct", symbol: "◇" },
+  { id: "simulate", label: "Simulate", symbol: "∿" },
+  { id: "synthesize", label: "Synthesize", symbol: "⊕" },
+  { id: "archive", label: "Archive", symbol: "▤" },
+] as const;
+
+type Mode = (typeof MODES)[number]["id"];
+
+type Query = Record<
+  string,
+  string | string[] | undefined
+>;
+
+type Vector = [number, number, number];
+
+type Geometry = {
+  vertices: Vector[];
+  edges: [number, number][];
+};
+
+type Signal = {
+  id: string;
+  title: string;
+  description: string;
+  url: string;
+  domain: string;
+  terms: string[];
+};
+
+type Creation = {
+  id: string;
+  title: string;
+  domain: string;
+  sources: Signal[];
+  terms: string[];
+  geometry: Geometry;
+  kind: "lattice" | "orbital" | "network" | "layered";
+  status: "exploratory";
+};
+
 /* ==========================================================
-   06. FOUNDATION STATUS
+   FOUNDER ARCHIVE
+
+   Source-controlled selection.
+
+   Future integration:
+   lib/genesis/archive/founderArchive.ts
+
+   Preserve complete creation snapshots,
+   not only dynamically generated IDs.
 ========================================================== */
 
-const FOUNDATION_STATUS = [
-  {
-    label: "Autonomous Creation Architecture",
+const FOUNDER_ARCHIVE: readonly Creation[] = [];
 
-    status: "DEFINED",
+/* ==========================================================
+   COMMON UTILITIES
+========================================================== */
+
+function first(
+  value: string | string[] | undefined,
+): string {
+  return Array.isArray(value)
+    ? value[0] || ""
+    : value || "";
+}
+
+function boundedNumber(
+  value: string | string[] | undefined,
+  fallback: number,
+  minimum: number,
+  maximum: number,
+): number {
+  const raw = first(value);
+
+  if (!raw) return fallback;
+
+  const parsed = Number(raw);
+
+  if (!Number.isFinite(parsed)) {
+    return fallback;
+  }
+
+  return Math.min(
+    maximum,
+    Math.max(minimum, parsed),
+  );
+}
+
+function asRecord(
+  value: unknown,
+): Record<string, unknown> {
+  return typeof value === "object" &&
+    value !== null &&
+    !Array.isArray(value)
+    ? value as Record<string, unknown>
+    : {};
+}
+
+function text(value: unknown): string {
+  return typeof value === "string"
+    ? value
+        .replace(/<[^>]*>/g, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+    : "";
+}
+
+function safeUrl(value: unknown): string {
+  try {
+    const url = new URL(text(value));
+
+    return url.protocol === "https:" ||
+      url.protocol === "http:"
+      ? url.href
+      : "";
+  } catch {
+    return "";
+  }
+}
+
+function hash(value: string): string {
+  return createHash("sha256")
+    .update(value)
+    .digest("hex")
+    .slice(0, 24);
+}
+
+function modeHref(
+  mode: Mode,
+  object?: string,
+): string {
+  const query = new URLSearchParams({
+    mode,
+  });
+
+  if (object) {
+    query.set("object", object);
+  }
+
+  return `/genesis/?${query.toString()}#genesis-field`;
+}
+
+/* ==========================================================
+   01. DISCOVER
+
+   Signal ingestion and exploratory
+   scientific relationship extraction.
+========================================================== */
+
+const DOMAIN_RULES = [
+  {
+    name: "Physics",
+    terms: [
+      "quantum", "gravity", "photon",
+      "magnetic", "particle", "wave",
+      "superconduct", "relativity",
+    ],
   },
   {
-    label: "Signal Intelligence Engine",
-
-    status: "AWAITING INTEGRATION",
+    name: "Space",
+    terms: [
+      "orbit", "planet", "galaxy",
+      "spacecraft", "cosmic", "satellite",
+      "astronomy", "telescope",
+    ],
   },
   {
-    label: "Generative Object Engine",
-
-    status: "AWAITING INTEGRATION",
+    name: "Energy",
+    terms: [
+      "energy", "battery", "fusion",
+      "hydrogen", "thermal", "solar",
+      "electric", "power",
+    ],
   },
   {
-    label: "Daily Generation Pipeline",
-
-    status: "AWAITING INTEGRATION",
+    name: "Materials",
+    terms: [
+      "material", "crystal", "lattice",
+      "polymer", "graphene", "alloy",
+      "semiconductor", "catalyst",
+    ],
   },
   {
-    label: "Founder Creation Archive",
-
-    status: "AWAITING INTEGRATION",
+    name: "Life Systems",
+    terms: [
+      "protein", "cell", "gene",
+      "immune", "tissue", "biology",
+      "organism", "metabolic",
+    ],
   },
   {
-    label: "Cross-domain Composition",
-
-    status: "AWAITING INTEGRATION",
+    name: "Intelligence",
+    terms: [
+      "intelligence", "algorithm",
+      "computation", "neural",
+      "machine learning", "reasoning",
+    ],
+  },
+  {
+    name: "Engineering",
+    terms: [
+      "robot", "mechanical", "control",
+      "sensor", "manufacturing",
+      "engineering", "infrastructure",
+    ],
   },
 ] as const;
 
+const STOP_WORDS = new Set([
+  "about", "after", "among", "based",
+  "being", "between", "could", "first",
+  "found", "their", "these", "those",
+  "which", "where", "while", "would",
+  "research", "researchers", "scientists",
+  "science", "study", "studies",
+  "results", "using", "through",
+  "according", "published", "however",
+  "article", "journal", "university",
+]);
+
+function classify(content: string): string {
+  const normalized = content.toLowerCase();
+
+  const ranked = DOMAIN_RULES.map(
+    (domain) => ({
+      name: domain.name,
+      score: domain.terms.reduce(
+        (score, term) =>
+          score + Number(
+            normalized.includes(term),
+          ),
+        0,
+      ),
+    }),
+  ).sort((a, b) => b.score - a.score);
+
+  return ranked[0]?.score > 0
+    ? ranked[0].name
+    : "Unclassified";
+}
+
+function extractTerms(
+  content: string,
+): string[] {
+  const words =
+    content.toLowerCase()
+      .match(/[a-z][a-z0-9-]{4,}/g) || [];
+
+  const frequencies = new Map<
+    string,
+    number
+  >();
+
+  for (const word of words) {
+    if (STOP_WORDS.has(word)) continue;
+
+    frequencies.set(
+      word,
+      (frequencies.get(word) || 0) + 1,
+    );
+  }
+
+  return Array.from(frequencies.entries())
+    .sort(
+      (a, b) =>
+        b[1] - a[1] ||
+        a[0].localeCompare(b[0]),
+    )
+    .slice(0, 40)
+    .map(([word]) => word);
+}
+
+async function loadSignals(): Promise<{
+  signals: Signal[];
+  error: string | null;
+}> {
+  try {
+    const raw = await readFile(
+      path.join(
+        process.cwd(),
+        "public",
+        "data",
+        "signals.json",
+      ),
+      "utf8",
+    );
+
+    const parsed: unknown = JSON.parse(raw);
+    const root = asRecord(parsed);
+
+    const items = Array.isArray(parsed)
+      ? parsed
+      : Array.isArray(root.signals)
+        ? root.signals
+        : Array.isArray(root.items)
+          ? root.items
+          : Array.isArray(root.data)
+            ? root.data
+            : null;
+
+    if (!items) {
+      throw new Error("Unsupported Signal format");
+    }
+
+    const signals: Signal[] = [];
+    const seen = new Set<string>();
+
+    for (const item of items.slice(
+      0,
+      CONFIG.maximumSignals,
+    )) {
+      const record = asRecord(item);
+
+      const title = (
+        text(record.title) ||
+        text(record.headline) ||
+        text(record.name)
+      ).slice(0, 400);
+
+      if (!title) continue;
+
+      const description = [
+        text(record.description),
+        text(record.summary),
+        text(record.abstract),
+        text(record.content),
+        text(record.excerpt),
+      ].filter(Boolean)
+        .join(" ")
+        .slice(0, 10000);
+
+      const url = safeUrl(
+        record.url ||
+        record.link ||
+        record.sourceUrl,
+      );
+
+      const id = hash(
+        url || title.toLowerCase(),
+      );
+
+      if (seen.has(id)) continue;
+
+      seen.add(id);
+
+      const content =
+        `${title} ${title} ${description}`;
+
+      signals.push({
+        id,
+        title,
+        description,
+        url,
+        domain: classify(content),
+        terms: extractTerms(content),
+      });
+    }
+
+    return {
+      signals,
+      error: null,
+    };
+  } catch {
+    return {
+      signals: [],
+      error: "Signal data is unavailable.",
+    };
+  }
+}
+
 /* ==========================================================
-   07. GENESIS PAGE
+   02. INVENT
+
+   Deterministic candidate generation.
+
+   Shared terms indicate exploratory
+   relationships, not physical compatibility.
 ========================================================== */
 
-export default function GenesisPage() {
+function sharedTerms(
+  firstSignal: Signal,
+  secondSignal: Signal,
+): string[] {
+  const terms = new Set(
+    secondSignal.terms,
+  );
+
+  return firstSignal.terms.filter(
+    (term) => terms.has(term),
+  );
+}
+
+function findRelationships(
+  signals: Signal[],
+) {
+  const candidates: {
+    a: Signal;
+    b: Signal;
+    terms: string[];
+    score: number;
+  }[] = [];
+
+  for (let i = 0; i < signals.length; i++) {
+    for (
+      let j = i + 1;
+      j < signals.length;
+      j++
+    ) {
+      const a = signals[i];
+      const b = signals[j];
+
+      if (
+        a.domain === b.domain ||
+        a.domain === "Unclassified" ||
+        b.domain === "Unclassified"
+      ) {
+        continue;
+      }
+
+      const terms = sharedTerms(a, b);
+
+      if (terms.length < 2) continue;
+
+      const union = new Set([
+        ...a.terms,
+        ...b.terms,
+      ]);
+
+      candidates.push({
+        a,
+        b,
+        terms: terms.slice(0, 10),
+        score:
+          terms.length /
+          Math.max(1, union.size),
+      });
+    }
+  }
+
+  return candidates.sort(
+    (a, b) => b.score - a.score,
+  );
+}
+
+/* ==========================================================
+   03. CONSTRUCT
+
+   Procedural three-dimensional geometry.
+
+   These are exploratory geometric
+   representations, not measured structures.
+========================================================== */
+
+function latticeGeometry(
+  size: number,
+): Geometry {
+  const vertices: Vector[] = [];
+  const edges: [number, number][] = [];
+
+  const index = (
+    x: number,
+    y: number,
+    z: number,
+  ) => x * size * size + y * size + z;
+
+  const offset = (size - 1) / 2;
+
+  for (let x = 0; x < size; x++) {
+    for (let y = 0; y < size; y++) {
+      for (let z = 0; z < size; z++) {
+        vertices.push([
+          (x - offset) * 0.85,
+          (y - offset) * 0.85,
+          (z - offset) * 0.85,
+        ]);
+
+        const current = index(x, y, z);
+
+        if (x > 0) {
+          edges.push([
+            current,
+            index(x - 1, y, z),
+          ]);
+        }
+
+        if (y > 0) {
+          edges.push([
+            current,
+            index(x, y - 1, z),
+          ]);
+        }
+
+        if (z > 0) {
+          edges.push([
+            current,
+            index(x, y, z - 1),
+          ]);
+        }
+      }
+    }
+  }
+
+  return { vertices, edges };
+}
+
+function orbitalGeometry(
+  rings: number,
+): Geometry {
+  const vertices: Vector[] = [];
+  const edges: [number, number][] = [];
+
+  const segments = 48;
+
+  for (let ring = 0; ring < rings; ring++) {
+    const tilt =
+      ring * Math.PI / rings;
+
+    const start = vertices.length;
+
+    const radius = 1.2 + ring * 0.12;
+
+    for (let i = 0; i < segments; i++) {
+      const angle =
+        i / segments * Math.PI * 2;
+
+      vertices.push([
+        Math.cos(angle) * radius,
+        Math.sin(angle) *
+          radius * Math.cos(tilt),
+        Math.sin(angle) *
+          radius * Math.sin(tilt),
+      ]);
+
+      edges.push([
+        start + i,
+        start + (i + 1) % segments,
+      ]);
+    }
+  }
+
+  return { vertices, edges };
+}
+
+function networkGeometry(
+  count: number,
+): Geometry {
+  const vertices: Vector[] = [
+    [0, 0, 0],
+  ];
+
+  const edges: [number, number][] = [];
+
+  const goldenAngle =
+    Math.PI * (3 - Math.sqrt(5));
+
+  for (let i = 0; i < count; i++) {
+    const y =
+      1 - 2 * (i + 0.5) / count;
+
+    const radius =
+      Math.sqrt(1 - y * y);
+
+    const angle = i * goldenAngle;
+
+    vertices.push([
+      Math.cos(angle) * radius * 1.5,
+      y * 1.5,
+      Math.sin(angle) * radius * 1.5,
+    ]);
+
+    edges.push([0, i + 1]);
+
+    if (i > 0) {
+      edges.push([i, i + 1]);
+    }
+  }
+
+  return { vertices, edges };
+}
+
+function layeredGeometry(
+  layers: number,
+): Geometry {
+  const vertices: Vector[] = [];
+  const edges: [number, number][] = [];
+
+  const segments = 32;
+
+  for (let layer = 0; layer < layers; layer++) {
+    const start = vertices.length;
+
+    const y =
+      (layer - (layers - 1) / 2) * 0.5;
+
+    for (let i = 0; i < segments; i++) {
+      const angle =
+        i / segments * Math.PI * 2;
+
+      vertices.push([
+        Math.cos(angle) * 1.2,
+        y,
+        Math.sin(angle) * 1.2,
+      ]);
+
+      edges.push([
+        start + i,
+        start + (i + 1) % segments,
+      ]);
+
+      if (layer > 0 && i % 4 === 0) {
+        edges.push([
+          start + i,
+          start + i - segments,
+        ]);
+      }
+    }
+  }
+
+  return { vertices, edges };
+}
+
+function createGeometry(
+  domain: string,
+  complexity: number,
+): {
+  kind: Creation["kind"];
+  geometry: Geometry;
+} {
+  if (
+    domain === "Physics" ||
+    domain === "Space"
+  ) {
+    return {
+      kind: "orbital",
+      geometry: orbitalGeometry(
+        3 + complexity % 4,
+      ),
+    };
+  }
+
+  if (
+    domain === "Materials" ||
+    domain === "Engineering"
+  ) {
+    return {
+      kind: "lattice",
+      geometry: latticeGeometry(
+        3 + complexity % 2,
+      ),
+    };
+  }
+
+  if (domain === "Energy") {
+    return {
+      kind: "layered",
+      geometry: layeredGeometry(
+        4 + complexity % 3,
+      ),
+    };
+  }
+
+  return {
+    kind: "network",
+    geometry: networkGeometry(
+      12 + complexity % 12,
+    ),
+  };
+}
+
+function generateCreations(
+  signals: Signal[],
+): Creation[] {
+  const relationships =
+    findRelationships(signals);
+
+  const creations: Creation[] = [];
+  const used = new Set<string>();
+
+  for (const relation of relationships) {
+    if (
+      creations.length >=
+      CONFIG.maximumObjects
+    ) {
+      break;
+    }
+
+    const domainPair = [
+      relation.a.domain,
+      relation.b.domain,
+    ].sort().join(":");
+
+    if (used.has(domainPair)) continue;
+
+    used.add(domainPair);
+
+    const generated = createGeometry(
+      relation.a.domain,
+      relation.terms.length,
+    );
+
+    creations.push({
+      id: hash(JSON.stringify([
+        relation.a.id,
+        relation.b.id,
+        relation.terms,
+        "genesis-v1",
+      ])),
+
+      title:
+        `${relation.a.domain} × ${relation.b.domain}`,
+
+      domain: relation.a.domain,
+
+      sources: [
+        relation.a,
+        relation.b,
+      ],
+
+      terms: relation.terms,
+
+      geometry: generated.geometry,
+
+      kind: generated.kind,
+
+      status: "exploratory",
+    });
+  }
+
+  /*
+   * Individual Signal representations
+   * supplement cross-domain candidates.
+   */
+
+  for (const signal of signals) {
+    if (
+      creations.length >=
+      CONFIG.maximumObjects
+    ) {
+      break;
+    }
+
+    if (signal.domain === "Unclassified") {
+      continue;
+    }
+
+    const generated = createGeometry(
+      signal.domain,
+      signal.terms.length,
+    );
+
+    creations.push({
+      id: hash(
+        `${signal.id}:${signal.terms.join(":")}:v1`,
+      ),
+      title: signal.title,
+      domain: signal.domain,
+      sources: [signal],
+      terms: signal.terms.slice(0, 10),
+      geometry: generated.geometry,
+      kind: generated.kind,
+      status: "exploratory",
+    });
+  }
+
+  return creations;
+}
+
+/* ==========================================================
+   SPATIAL PROJECTION
+
+   Rotation and scaling of actual
+   three-dimensional coordinates.
+
+   SVG projection, no WebGL dependency.
+========================================================== */
+
+function projectVector(
+  vertex: Vector,
+  rotation: number,
+  elevation: number,
+  zoom: number,
+) {
+  const [x, y, z] = vertex;
+
+  const a = rotation * Math.PI / 180;
+  const b = elevation * Math.PI / 180;
+
+  const rotatedX =
+    x * Math.cos(a) -
+    z * Math.sin(a);
+
+  const rotatedZ =
+    x * Math.sin(a) +
+    z * Math.cos(a);
+
+  const rotatedY =
+    y * Math.cos(b) -
+    rotatedZ * Math.sin(b);
+
+  const depth =
+    y * Math.sin(b) +
+    rotatedZ * Math.cos(b);
+
+  return {
+    x: 300 + rotatedX * 82 * zoom,
+    y: 210 - rotatedY * 82 * zoom,
+    depth,
+  };
+}
+
+function SpatialObject({
+  geometry,
+  rotation = 35,
+  elevation = 25,
+  zoom = 1,
+  label = "Exploratory geometry",
+}: {
+  geometry: Geometry;
+  rotation?: number;
+  elevation?: number;
+  zoom?: number;
+  label?: string;
+}) {
+  const points = geometry.vertices.map(
+    (vertex) =>
+      projectVector(
+        vertex,
+        rotation,
+        elevation,
+        zoom,
+      ),
+  );
+
+  return (
+    <svg
+      viewBox="0 0 600 420"
+      className="genesis-spatial"
+      role="img"
+      aria-label={label}
+    >
+
+      <g
+        fill="none"
+        stroke="currentColor"
+        opacity=".10"
+      >
+        <ellipse
+          cx="300"
+          cy="210"
+          rx="245"
+          ry="105"
+        />
+
+        <path d="M30 210H570 M300 20V400" />
+
+        <circle
+          cx="300"
+          cy="210"
+          r="175"
+        />
+      </g>
+
+      <g
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.15"
+      >
+        {geometry.edges.map(
+          ([a, b], index) => {
+            const start = points[a];
+            const end = points[b];
+
+            if (!start || !end) return null;
+
+            return (
+              <line
+                key={index}
+                x1={start.x}
+                y1={start.y}
+                x2={end.x}
+                y2={end.y}
+                opacity={Math.max(
+                  0.2,
+                  Math.min(
+                    0.9,
+                    0.55 +
+                    (start.depth + end.depth) * 0.1,
+                  ),
+                )}
+              />
+            );
+          },
+        )}
+      </g>
+
+      <g fill="currentColor">
+        {points.map((point, index) => (
+          <circle
+            key={index}
+            cx={point.x}
+            cy={point.y}
+            r="2.2"
+            opacity={Math.max(
+              0.25,
+              Math.min(
+                0.95,
+                0.6 + point.depth * 0.15,
+              ),
+            )}
+          />
+        ))}
+      </g>
+
+    </svg>
+  );
+}
+
+/* ==========================================================
+   04. SIMULATE
+
+   Executable damped oscillator model.
+
+   Independent reference model.
+   Not inferred from Signal geometry.
+
+   m x'' + c x' + k x = 0
+
+   Numerical integration: RK4.
+========================================================== */
+
+function simulateOscillator(
+  mass: number,
+  stiffness: number,
+  damping: number,
+  duration: number,
+) {
+  const steps = 800;
+  const dt = duration / steps;
+
+  let x = 1;
+  let v = 0;
+
+  const samples: {
+    t: number;
+    x: number;
+    v: number;
+    energy: number;
+  }[] = [];
+
+  const acceleration = (
+    position: number,
+    velocity: number,
+  ) =>
+    -(stiffness * position +
+      damping * velocity) / mass;
+
+  for (let i = 0; i <= steps; i++) {
+    samples.push({
+      t: i * dt,
+      x,
+      v,
+      energy:
+        0.5 * mass * v * v +
+        0.5 * stiffness * x * x,
+    });
+
+    if (i === steps) break;
+
+    const k1x = v;
+    const k1v = acceleration(x, v);
+
+    const k2x = v + dt * k1v / 2;
+    const k2v = acceleration(
+      x + dt * k1x / 2,
+      v + dt * k1v / 2,
+    );
+
+    const k3x = v + dt * k2v / 2;
+    const k3v = acceleration(
+      x + dt * k2x / 2,
+      v + dt * k2v / 2,
+    );
+
+    const k4x = v + dt * k3v;
+    const k4v = acceleration(
+      x + dt * k3x,
+      v + dt * k3v,
+    );
+
+    x += dt / 6 * (
+      k1x + 2 * k2x + 2 * k3x + k4x
+    );
+
+    v += dt / 6 * (
+      k1v + 2 * k2v + 2 * k3v + k4v
+    );
+  }
+
+  return samples;
+}
+
+function SimulationPanel({
+  query,
+}: {
+  query: Query;
+}) {
+  const mass = boundedNumber(
+    query.mass, 1, 0.5, 20,
+  );
+
+  const stiffness = boundedNumber(
+    query.stiffness, 10, 0.1, 50,
+  );
+
+  const damping = boundedNumber(
+    query.damping, 0.5, 0, 10,
+  );
+
+  const duration = boundedNumber(
+    query.duration, 10, 1, 20,
+  );
+
+  const samples = simulateOscillator(
+    mass,
+    stiffness,
+    damping,
+    duration,
+  );
+
+  const amplitude = Math.max(
+    1,
+    ...samples.map(
+      (sample) => Math.abs(sample.x),
+    ),
+  );
+
+  const initialEnergy =
+    samples[0].energy;
+
+  const finalEnergy =
+    samples[samples.length - 1].energy;
+
+  const displacement = samples.map(
+    (sample) => [
+      40 + sample.t / duration * 520,
+      150 - sample.x / amplitude * 110,
+    ].join(","),
+  ).join(" ");
+
+  const energy = samples.map(
+    (sample) => [
+      40 + sample.t / duration * 520,
+      270 -
+        sample.energy /
+        Math.max(initialEnergy, 0.0001) *
+        230,
+    ].join(","),
+  ).join(" ");
+
+  return (
+    <div className="genesis-glass genesis-panel">
+
+      <div className="genesis-panel-heading">
+        <div>
+          <span className="genesis-label">
+            REFERENCE MODEL / RK4
+          </span>
+
+          <h2>Dynamic Experiment</h2>
+        </div>
+      </div>
+
+      <p className="genesis-equation">
+        mẍ + cẋ + kx = 0
+      </p>
+
+      <svg
+        viewBox="0 0 600 310"
+        className="genesis-chart"
+        role="img"
+        aria-label="Displacement and normalized energy over time"
+      >
+        <g
+          stroke="currentColor"
+          fill="none"
+          opacity=".15"
+        >
+          {[40, 95, 150, 205, 270].map(
+            (y) => (
+              <path
+                key={y}
+                d={`M40 ${y}H560`}
+              />
+            ),
+          )}
+
+          <path d="M40 25V270H560" />
+        </g>
+
+        <polyline
+          points={displacement}
+          fill="none"
+          stroke="#d6e6f2"
+          strokeWidth="1.8"
+        />
+
+        <polyline
+          points={energy}
+          fill="none"
+          stroke="#879cab"
+          strokeWidth="1.4"
+          strokeDasharray="5 4"
+        />
+
+        <g
+          fill="currentColor"
+          fontSize="10"
+          opacity=".7"
+        >
+          <text x="40" y="290">0 s</text>
+          <text x="530" y="290">
+            {duration} s
+          </text>
+          <text x="45" y="18">
+            Displacement / Normalized Energy
+          </text>
+        </g>
+      </svg>
+
+      <form
+        action="/genesis/#genesis-field"
+        method="get"
+        className="genesis-controls"
+      >
+        <input
+          type="hidden"
+          name="mode"
+          value="simulate"
+        />
+
+        {[
+          {
+            name: "mass",
+            label: "Mass / kg",
+            value: mass,
+            min: 0.5,
+            max: 20,
+          },
+          {
+            name: "stiffness",
+            label: "Stiffness / N·m⁻¹",
+            value: stiffness,
+            min: 0.1,
+            max: 50,
+          },
+          {
+            name: "damping",
+            label: "Damping / N·s·m⁻¹",
+            value: damping,
+            min: 0,
+            max: 10,
+          },
+          {
+            name: "duration",
+            label: "Duration / s",
+            value: duration,
+            min: 1,
+            max: 20,
+          },
+        ].map((field) => (
+          <label key={field.name}>
+            <span>{field.label}</span>
+
+            <input
+              type="number"
+              name={field.name}
+              defaultValue={field.value}
+              min={field.min}
+              max={field.max}
+              step="0.1"
+              required
+            />
+          </label>
+        ))}
+
+        <button
+          className="genesis-button"
+          type="submit"
+        >
+          Run Simulation
+        </button>
+      </form>
+
+      <div className="genesis-metrics">
+        <div>
+          <span>Natural Frequency</span>
+          <strong>
+            {(
+              Math.sqrt(stiffness / mass) /
+              (2 * Math.PI)
+            ).toFixed(3)} Hz
+          </strong>
+        </div>
+
+        <div>
+          <span>Damping Ratio</span>
+          <strong>
+            {(
+              damping /
+              (2 * Math.sqrt(stiffness * mass))
+            ).toFixed(3)}
+          </strong>
+        </div>
+
+        <div>
+          <span>Remaining Energy</span>
+          <strong>
+            {(
+              finalEnergy /
+              initialEnergy * 100
+            ).toFixed(2)}%
+          </strong>
+        </div>
+      </div>
+
+      <p className="genesis-note">
+        Initial displacement: 1 m.
+        Initial velocity: 0 m/s.
+        Independent reference model;
+        not a validated model of a Signal object.
+      </p>
+
+    </div>
+  );
+}
+
+/* ==========================================================
+   05. SYNTHESIZE
+
+   Geometric composition of selected
+   creation objects.
+
+   Composition does not establish
+   functional or physical compatibility.
+========================================================== */
+
+function composeGeometry(
+  objects: Creation[],
+  spacing: number,
+  layout: string,
+): Geometry {
+  const vertices: Vector[] = [];
+  const edges: [number, number][] = [];
+
+  const count = objects.length;
+
+  objects.forEach((object, index) => {
+    const offset = vertices.length;
+
+    const angle =
+      index / Math.max(1, count) *
+      Math.PI * 2;
+
+    const centerX =
+      layout === "linear"
+        ? (index - (count - 1) / 2) *
+          spacing
+        : count === 1
+          ? 0
+          : Math.cos(angle) * spacing;
+
+    const centerZ =
+      layout === "linear" || count === 1
+        ? 0
+        : Math.sin(angle) * spacing;
+
+    object.geometry.vertices.forEach(
+      ([x, y, z]) => {
+        vertices.push([
+          x * 0.55 + centerX,
+          y * 0.55,
+          z * 0.55 + centerZ,
+        ]);
+      },
+    );
+
+    object.geometry.edges.forEach(
+      ([a, b]) => {
+        edges.push([
+          offset + a,
+          offset + b,
+        ]);
+      },
+    );
+  });
+
+  return { vertices, edges };
+}
+
+function CompositionStudio({
+  objects,
+  query,
+}: {
+  objects: Creation[];
+  query: Query;
+}) {
+  const requested = Array.isArray(
+    query.selected,
+  )
+    ? query.selected
+    : query.selected
+      ? [query.selected]
+      : [];
+
+  const selectedIds = Array.from(
+    new Set(requested),
+  ).slice(0, CONFIG.maximumComposition);
+
+  const selected = selectedIds
+    .map((id) =>
+      objects.find(
+        (object) => object.id === id,
+      ),
+    )
+    .filter(
+      (object): object is Creation =>
+        object !== undefined,
+    );
+
+  const spacing = boundedNumber(
+    query.spacing, 1.5, 0.5, 3,
+  );
+
+  const rotation = boundedNumber(
+    query.rotation, 35, 0, 360,
+  );
+
+  const layout =
+    first(query.layout) === "linear"
+      ? "linear"
+      : "radial";
+
+  const geometry = composeGeometry(
+    selected,
+    spacing,
+    layout,
+  );
+
+  const extent = Math.max(
+    1.5,
+    ...geometry.vertices.map(
+      ([x, y, z]) =>
+        Math.sqrt(x * x + y * y + z * z),
+    ),
+  );
+
+  return (
+    <form
+      action="/genesis/#genesis-field"
+      method="get"
+      className="genesis-composition"
+    >
+      <input
+        type="hidden"
+        name="mode"
+        value="synthesize"
+      />
+
+      <div className="genesis-glass genesis-panel">
+
+        <span className="genesis-label">
+          COMPOSITION STUDIO
+        </span>
+
+        <h2>
+          {selected.length > 0
+            ? `Composition / ${selected.length} Objects`
+            : "New Composition"}
+        </h2>
+
+        {selected.length > 0 ? (
+          <SpatialObject
+            geometry={geometry}
+            rotation={rotation}
+            zoom={Math.min(
+              1.2,
+              2.1 / extent,
+            )}
+            label="Combined exploratory geometry"
+          />
+        ) : (
+          <div className="genesis-empty-field">
+            <span>⊕</span>
+            <p>Select creation objects below.</p>
+          </div>
+        )}
+
+        <div className="genesis-controls">
+
+          <label>
+            <span>Arrangement</span>
+
+            <select
+              name="layout"
+              defaultValue={layout}
+            >
+              <option value="radial">
+                Radial
+              </option>
+
+              <option value="linear">
+                Linear
+              </option>
+            </select>
+          </label>
+
+          <label>
+            <span>Spacing</span>
+
+            <input
+              name="spacing"
+              type="number"
+              min="0.5"
+              max="3"
+              step="0.1"
+              defaultValue={spacing}
+            />
+          </label>
+
+          <label>
+            <span>Rotation / °</span>
+
+            <input
+              name="rotation"
+              type="number"
+              min="0"
+              max="360"
+              step="5"
+              defaultValue={rotation}
+            />
+          </label>
+
+          <button
+            className="genesis-button"
+            type="submit"
+          >
+            Compose Objects
+          </button>
+
+        </div>
+
+        <p className="genesis-note">
+          Geometric composition only.
+          Functional compatibility is unverified.
+        </p>
+
+      </div>
+
+      <div className="genesis-panel-heading">
+        <h2>Object Library</h2>
+
+        <span className="genesis-label">
+          MAXIMUM {CONFIG.maximumComposition} OBJECTS
+        </span>
+      </div>
+
+      <div className="genesis-gallery">
+
+        {objects.map((object) => (
+          <label
+            key={object.id}
+            className="genesis-glass genesis-selectable"
+          >
+            <div className="genesis-card-top">
+              <span className="genesis-label">
+                {object.domain}
+              </span>
+
+              <input
+                type="checkbox"
+                name="selected"
+                value={object.id}
+                defaultChecked={
+                  selectedIds.includes(object.id)
+                }
+              />
+            </div>
+
+            <SpatialObject
+              geometry={object.geometry}
+              zoom={0.85}
+              label={object.title}
+            />
+
+            <h3>{object.title}</h3>
+
+          </label>
+        ))}
+
+      </div>
+
+      <button
+        type="submit"
+        className="genesis-button"
+      >
+        Apply Composition
+      </button>
+
+    </form>
+  );
+}
+
+/* ==========================================================
+   CREATION INSPECTION
+========================================================== */
+
+function SourceList({
+  sources,
+}: {
+  sources: Signal[];
+}) {
+  return (
+    <div className="genesis-sources">
+
+      {sources.map((source) => (
+        <div key={source.id}>
+
+          <span className="genesis-label">
+            {source.domain}
+          </span>
+
+          {source.url ? (
+            <a
+              href={source.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {source.title} ↗
+            </a>
+          ) : (
+            <strong>{source.title}</strong>
+          )}
+
+          {source.description && (
+            <p>
+              {source.description.slice(0, 600)}
+            </p>
+          )}
+
+        </div>
+      ))}
+
+    </div>
+  );
+}
+
+function CreationCard({
+  object,
+}: {
+  object: Creation;
+}) {
+  return (
+    <article className="genesis-glass genesis-object">
+
+      <div className="genesis-card-top">
+
+        <span className="genesis-label">
+          {object.domain}
+        </span>
+
+        <span className="genesis-label">
+          EXPLORATORY
+        </span>
+
+      </div>
+
+      <Link
+        href={modeHref(
+          "construct",
+          object.id,
+        )}
+        className="genesis-object-view"
+        aria-label={`Inspect ${object.title}`}
+      >
+        <SpatialObject
+          geometry={object.geometry}
+          zoom={0.9}
+          label={object.title}
+        />
+      </Link>
+
+      <h3>{object.title}</h3>
+
+      <div className="genesis-terms">
+        {object.terms.slice(0, 5).map(
+          (term) => (
+            <span key={term}>{term}</span>
+          ),
+        )}
+      </div>
+
+      <div className="genesis-object-actions">
+
+        <Link
+          href={modeHref(
+            "construct",
+            object.id,
+          )}
+        >
+          Inspect ↗
+        </Link>
+
+        <Link
+          href={
+            `/genesis/?mode=synthesize&selected=${encodeURIComponent(object.id)}#genesis-field`
+          }
+        >
+          Compose +
+        </Link>
+
+      </div>
+
+      <details>
+        <summary>Sources</summary>
+
+        <SourceList
+          sources={object.sources}
+        />
+      </details>
+
+    </article>
+  );
+}
+
+function ConstructionPanel({
+  object,
+  query,
+}: {
+  object: Creation;
+  query: Query;
+}) {
+  const rotation = boundedNumber(
+    query.rotation, 35, 0, 360,
+  );
+
+  const elevation = boundedNumber(
+    query.elevation, 25, -90, 90,
+  );
+
+  const zoom = boundedNumber(
+    query.zoom, 1, 0.4, 1.8,
+  );
+
+  return (
+    <div className="genesis-glass genesis-panel">
+
+      <span className="genesis-label">
+        SPATIAL CONSTRUCTION
+      </span>
+
+      <h2>{object.title}</h2>
+
+      <SpatialObject
+        geometry={object.geometry}
+        rotation={rotation}
+        elevation={elevation}
+        zoom={zoom}
+        label={object.title}
+      />
+
+      <form
+        action="/genesis/#genesis-field"
+        method="get"
+        className="genesis-controls"
+      >
+        <input
+          type="hidden"
+          name="mode"
+          value="construct"
+        />
+
+        <input
+          type="hidden"
+          name="object"
+          value={object.id}
+        />
+
+        {[
+          {
+            name: "rotation",
+            label: "Rotation / °",
+            value: rotation,
+            min: 0,
+            max: 360,
+            step: 5,
+          },
+          {
+            name: "elevation",
+            label: "Elevation / °",
+            value: elevation,
+            min: -90,
+            max: 90,
+            step: 5,
+          },
+          {
+            name: "zoom",
+            label: "Scale",
+            value: zoom,
+            min: 0.4,
+            max: 1.8,
+            step: 0.1,
+          },
+        ].map((field) => (
+          <label key={field.name}>
+            <span>{field.label}</span>
+
+            <input
+              name={field.name}
+              type="number"
+              min={field.min}
+              max={field.max}
+              step={field.step}
+              defaultValue={field.value}
+            />
+          </label>
+        ))}
+
+        <button
+          type="submit"
+          className="genesis-button"
+        >
+          Apply View
+        </button>
+      </form>
+
+      <div className="genesis-metrics">
+        <div>
+          <span>Vertices</span>
+          <strong>
+            {object.geometry.vertices.length}
+          </strong>
+        </div>
+
+        <div>
+          <span>Connections</span>
+          <strong>
+            {object.geometry.edges.length}
+          </strong>
+        </div>
+
+        <div>
+          <span>Geometry</span>
+          <strong>{object.kind}</strong>
+        </div>
+      </div>
+
+      <div className="genesis-object-actions">
+
+        <Link
+          href={
+            `/genesis/?mode=synthesize&selected=${encodeURIComponent(object.id)}#genesis-field`
+          }
+        >
+          Add to Composition +
+        </Link>
+
+        <Link href={modeHref("discover")}>
+          Return to Field
+        </Link>
+
+      </div>
+
+      <details>
+        <summary>Scientific Sources</summary>
+
+        <SourceList
+          sources={object.sources}
+        />
+      </details>
+
+      <p className="genesis-note">
+        Procedural geometry inspired by Signal
+        classification. Not a measured structure.
+      </p>
+
+    </div>
+  );
+}
+
+/* ==========================================================
+   INVENTION CANDIDATES
+========================================================== */
+
+function InventionField({
+  objects,
+}: {
+  objects: Creation[];
+}) {
+  const candidates = objects.filter(
+    (object) => object.sources.length > 1,
+  );
+
+  if (candidates.length === 0) {
+    return (
+      <div className="genesis-glass genesis-empty-field">
+        No cross-domain candidates available.
+      </div>
+    );
+  }
+
+  return (
+    <div className="genesis-gallery">
+
+      {candidates.map((object) => (
+        <article
+          key={object.id}
+          className="genesis-glass genesis-object"
+        >
+          <span className="genesis-label">
+            HYPOTHESIS CANDIDATE
+          </span>
+
+          <SpatialObject
+            geometry={object.geometry}
+            zoom={0.85}
+            label={object.title}
+          />
+
+          <h3>{object.title}</h3>
+
+          <p>
+            Investigate whether the mechanisms
+            described by these sources can be
+            integrated through their shared
+            relationships to{" "}
+            {object.terms.slice(0, 3).join(", ")}.
+          </p>
+
+          <div className="genesis-terms">
+            {object.terms.map((term) => (
+              <span key={term}>{term}</span>
+            ))}
+          </div>
+
+          <details>
+            <summary>Source Evidence</summary>
+
+            <SourceList
+              sources={object.sources}
+            />
+          </details>
+
+          <details>
+            <summary>Verification</summary>
+
+            <p>
+              Establish governing mechanisms,
+              compatible variables, dimensional
+              consistency, and a falsifiable
+              experimental criterion.
+            </p>
+          </details>
+
+          <div className="genesis-object-actions">
+            <Link
+              href={modeHref(
+                "construct",
+                object.id,
+              )}
+            >
+              Construct ↗
+            </Link>
+
+            <Link
+              href={
+                `/genesis/?mode=synthesize&selected=${encodeURIComponent(object.id)}#genesis-field`
+              }
+            >
+              Compose +
+            </Link>
+          </div>
+
+        </article>
+      ))}
+
+    </div>
+  );
+}
+
+/* ==========================================================
+   06. ARCHIVE
+
+   Founder-controlled creation snapshots
+   and existing original Genesis records.
+========================================================== */
+
+function ArchiveField() {
+  const archived = FOUNDER_ARCHIVE.slice(
+    0,
+    CONFIG.maximumArchive,
+  );
+
   const records =
     getPublishedGenesisRecords();
 
   return (
+    <div className="genesis-archive">
+
+      <div className="genesis-panel-heading">
+
+        <h2>Founder Collection</h2>
+
+        <span className="genesis-label">
+          {archived.length} / {CONFIG.maximumArchive}
+        </span>
+
+      </div>
+
+      {archived.length === 0 ? (
+        <div className="genesis-glass genesis-empty-field">
+
+          <span>◇</span>
+
+          <p>No selected creation snapshots.</p>
+
+        </div>
+      ) : (
+        <div className="genesis-gallery">
+
+          {archived.map((object) => (
+            <CreationCard
+              key={object.id}
+              object={object}
+            />
+          ))}
+
+        </div>
+      )}
+
+      <div className="genesis-panel-heading">
+        <h2>Original Records</h2>
+
+        <span className="genesis-label">
+          {records.length} RECORDS
+        </span>
+      </div>
+
+      <div className="genesis-gallery">
+
+        {records.map((record) => (
+          <article
+            key={record.id}
+            className="genesis-glass genesis-object"
+          >
+            <span className="genesis-label">
+              {record.creationType}
+            </span>
+
+            <h3>{record.title}</h3>
+
+            <p>
+              {record.content.originalCreation}
+            </p>
+
+            <small>
+              {record.stage} · V{record.version}
+            </small>
+
+            <small>
+              {record.author}
+            </small>
+          </article>
+        ))}
+
+      </div>
+
+    </div>
+  );
+}
+
+/* ==========================================================
+   GENESIS / MAIN ENVIRONMENT
+========================================================== */
+
+export default async function GenesisPage({
+  searchParams,
+}: {
+  searchParams?: Query;
+}) {
+  await requirePageAuthorization();
+
+  const query = searchParams || {};
+
+  const requestedMode = first(query.mode);
+
+  const mode: Mode =
+    MODES.find(
+      (item) => item.id === requestedMode,
+    )?.id || "discover";
+
+  const {
+    signals,
+    error,
+  } = await loadSignals();
+
+  const generated =
+    generateCreations(signals);
+
+  const objects = Array.from(
+    new Map(
+      [
+        ...generated,
+        ...FOUNDER_ARCHIVE.slice(
+          0,
+          CONFIG.maximumArchive,
+        ),
+      ].map((object) => [
+        object.id,
+        object,
+      ]),
+    ).values(),
+  );
+
+  const selectedObject =
+    objects.find(
+      (object) =>
+        object.id === first(query.object),
+    ) || objects[0];
+
+  const domains = Array.from(
+    new Set(
+      generated.map(
+        (object) => object.domain,
+      ),
+    ),
+  ).sort();
+
+  const selectedDomain =
+    first(query.domain);
+
+  const visibleObjects = generated.filter(
+    (object) =>
+      !selectedDomain ||
+      selectedDomain === "all" ||
+      object.domain === selectedDomain,
+  );
+
+  return (
     <main
       id="genesis-top"
-      className="an-genesis-page an-genesis-autonomous"
+      className="an-genesis-page genesis-environment"
     >
 
       <div
@@ -392,2269 +2117,857 @@ export default function GenesisPage() {
 
       <div className="an-genesis-page__container">
 
-        {/* ================================================
-            NAVIGATION
-        ================================================ */}
+        {/* NAVIGATION */}
 
-        <nav
-          className="an-genesis-page__navigation"
-          aria-label="Genesis navigation"
-        >
+        <nav className="an-genesis-page__navigation">
+
           <Link href="/home/#archenova-genesis">
             ← ArcheNova Space
           </Link>
 
           <span>GENESIS</span>
+
         </nav>
 
-        {/* ================================================
-            GENESIS IDENTITY
-        ================================================ */}
+        {/* COMPACT IDENTITY */}
 
-        <header className="an-genesis-page__hero">
+        <header className="genesis-header">
 
-          <GenesisSymbol />
-
-          <p className="an-genesis__eyebrow">
-            ARCHENOVA / AUTONOMOUS CREATION
-          </p>
-
-          <h1>Genesis.</h1>
-
-          <p className="an-genesis__statement">
-            The Origin of New Possibilities.
-          </p>
-
-          <div
-            className="an-genesis__rule"
-            aria-hidden="true"
-          />
-
-          <p className="an-genesis__lead">
-            An autonomous creation architecture
-            designed to extend the scientific,
-            intellectual, and constructive activity
-            of the founder.
-          </p>
-
-          <p className="an-genesis-auto__hero-secondary">
-            Transforming scientific discovery into
-            original principles, spatial structures,
-            computational models, and new possibilities
-            for civilization.
-          </p>
-
-          <div className="an-genesis-auto__identity">
-
-            <span>
-              SCIENTIFIC DISCOVERY
-            </span>
-
-            <span aria-hidden="true">
-              ·
-            </span>
-
-            <span>
-              AUTONOMOUS CREATION
-            </span>
-
-            <span aria-hidden="true">
-              ·
-            </span>
-
-            <span>
-              CIVILIZATION
-            </span>
-
+          <div className="genesis-symbol">
+            <GenesisSymbol />
           </div>
 
-          <div className="an-genesis-auto__foundation-label">
+          <div>
+            <p className="an-genesis__eyebrow">
+              AUTONOMOUS FOUNDER ACTIVITY
+            </p>
 
-            <span
-              className="an-genesis-auto__status-dot"
-              aria-hidden="true"
-            />
+            <h1>Genesis.</h1>
+          </div>
 
-            AUTONOMOUS ARCHITECTURE / FOUNDATION
+          <div className="genesis-header-status">
+
+            <span>
+              {signals.length} SIGNALS
+            </span>
+
+            <span>
+              {generated.length} OBJECTS
+            </span>
 
           </div>
 
         </header>
 
-        {/* ================================================
-            INTERNAL NAVIGATION
-        ================================================ */}
+        {/* FUNCTIONAL MODE SELECTOR */}
 
         <nav
-          className="an-genesis-auto__navigation"
-          aria-label="Genesis sections"
+          className="genesis-toolbar"
+          aria-label="Genesis creation modes"
         >
 
-          <a href="#genesis-architecture">
-            Architecture
-          </a>
+          {MODES.map((item) => (
+            <Link
+              key={item.id}
+              href={modeHref(item.id)}
+              aria-current={
+                mode === item.id
+                  ? "page"
+                  : undefined
+              }
+              className={
+                mode === item.id
+                  ? "genesis-mode genesis-mode--active"
+                  : "genesis-mode"
+              }
+            >
 
-          <a href="#genesis-founder-activity">
-            Founder Activity
-          </a>
+              <span
+                className="genesis-mode-symbol"
+                aria-hidden="true"
+              >
+                {item.symbol}
+              </span>
 
-          <a href="#genesis-daily">
-            Daily Genesis
-          </a>
+              <span>{item.label}</span>
 
-          <a href="#genesis-generation">
-            Creation
-          </a>
-
-          <a href="#genesis-founder-archive">
-            Archive
-          </a>
-
-          <a href="#genesis-founder-workspace">
-            Workspace
-          </a>
-
-          <a href="#genesis-transfer">
-            Integration
-          </a>
+            </Link>
+          ))}
 
         </nav>
 
-        {/* ================================================
-            AUTONOMOUS CIVILIZATION ARCHITECTURE
-        ================================================ */}
+        {/* ACTIVE CREATION ENVIRONMENT */}
 
         <section
-          id="genesis-architecture"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-architecture-title"
+          id="genesis-field"
+          className="genesis-field"
+          aria-label="Active creation environment"
         >
 
-          <p className="an-genesis__eyebrow">
-            CIVILIZATION CREATION ARCHITECTURE
-          </p>
-
-          <h2 id="genesis-architecture-title">
-            From Discovery to Civilization.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Scientific knowledge becomes a source
-            of new possibilities when its underlying
-            principles can be understood, reconstructed,
-            combined, tested, and transformed into
-            independently correctable capabilities.
-          </p>
-
-          <div className="an-genesis-auto__architecture">
-
-            <div className="an-genesis-auto__architecture-node">
-
-              <span>
-                SCIENTIFIC INPUT
-              </span>
-
-              <h3>Signal</h3>
-
-              <p>
-                Scientific and Technological Discovery
-              </p>
-
-            </div>
-
-            <div
-              className="an-genesis-auto__connector"
-              aria-hidden="true"
-            />
-
-            <div
-              className="
-                an-genesis-auto__architecture-node
-                an-genesis-auto__architecture-node--genesis
-              "
+          {error && (
+            <p
+              role="status"
+              className="genesis-notice"
             >
+              {error}
+            </p>
+          )}
 
-              <span>
-                AUTONOMOUS FOUNDER ACTIVITY
-              </span>
+          {/* 01. DISCOVER */}
 
-              <h3>Genesis</h3>
+          {mode === "discover" && (
+            <>
 
-              <p>
-                Understand · Generate · Synthesize · Create
-              </p>
+              <div className="genesis-panel-heading">
 
-              <div className="an-genesis-auto__architecture-tags">
+                <div>
+                  <span className="genesis-label">
+                    DAILY GENESIS
+                  </span>
 
-                <span>Spatial Objects</span>
+                  <h2>Creation Field</h2>
+                </div>
 
-                <span>Structural Diagrams</span>
+                <form
+                  action="/genesis/#genesis-field"
+                  method="get"
+                  className="genesis-filter"
+                >
+                  <input
+                    type="hidden"
+                    name="mode"
+                    value="discover"
+                  />
 
-                <span>Dynamic Simulations</span>
+                  <select
+                    name="domain"
+                    aria-label="Scientific domain"
+                    defaultValue={
+                      selectedDomain || "all"
+                    }
+                  >
+                    <option value="all">
+                      All Domains
+                    </option>
 
-                <span>Original Concepts</span>
+                    {domains.map((domain) => (
+                      <option
+                        key={domain}
+                        value={domain}
+                      >
+                        {domain}
+                      </option>
+                    ))}
+                  </select>
+
+                  <button
+                    type="submit"
+                    className="genesis-button"
+                  >
+                    Apply
+                  </button>
+
+                </form>
 
               </div>
 
-            </div>
-
-            <div
-              className="an-genesis-auto__connector"
-              aria-hidden="true"
-            />
-
-            <div className="an-genesis-auto__architecture-branches">
-
-              {CAPABILITY_DESTINATIONS.map((destination) => (
-
-                <Link
-                  key={destination.name}
-                  href={destination.href}
-                  className="an-genesis-auto__architecture-branch"
-                >
-
-                  <span>
-                    {destination.category}
-                  </span>
-
-                  <h3>
-                    {destination.name}
-                  </h3>
-
-                  <small aria-hidden="true">
-                    ↗
-                  </small>
-
-                </Link>
-
-              ))}
-
-            </div>
-
-            <div
-              className="an-genesis-auto__connector"
-              aria-hidden="true"
-            />
-
-            <div
-              className="
-                an-genesis-auto__architecture-node
-                an-genesis-auto__architecture-node--oryvanth
-              "
-            >
-
-              <span>
-                CIVILIZATION INTEGRATION
-              </span>
-
-              <h3>Oryvanth</h3>
-
-              <p>
-                Integrating independently verified
-                capabilities into civilization.
-              </p>
-
-            </div>
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            AUTONOMOUS FOUNDER ACTIVITY
-        ================================================ */}
-
-        <section
-          id="genesis-founder-activity"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-founder-activity-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            AUTONOMOUS FOUNDER ACTIVITY
-          </p>
-
-          <h2 id="genesis-founder-activity-title">
-            Creation Beyond Continuous Presence.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Genesis is designed to extend the
-            founder&apos;s creative process beyond
-            the limits of continuous manual activity.
-            Its purpose is not to replace the founder,
-            but to computationally express the
-            principles through which new knowledge,
-            structures, and possibilities emerge.
-          </p>
-
-          <div className="an-genesis-auto__activity-grid">
-
-            {FOUNDER_ACTIVITIES.map((activity) => (
-
-              <article
-                key={activity.number}
-                className="an-genesis-auto__glass an-genesis-auto__activity"
-              >
-
-                <div className="an-genesis-auto__card-header">
-
-                  <span className="an-genesis__number">
-                    {activity.number}
-                  </span>
-
-                  <span className="an-genesis-auto__category">
-                    {activity.category}
-                  </span>
-
+              {visibleObjects.length === 0 ? (
+                <div className="genesis-glass genesis-empty-field">
+                  No creation objects available.
                 </div>
-
-                <h3>{activity.title}</h3>
-
-                <p>{activity.description}</p>
-
-                <div className="an-genesis-auto__output">
-
-                  <span>
-                    INTENDED OUTPUT
-                  </span>
-
-                  <p>
-                    {activity.output}
-                  </p>
-
-                </div>
-
-              </article>
-
-            ))}
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            DAILY GENESIS
-
-            Reserved integration surface.
-
-            Future generated objects will be
-            connected here through the
-            server-side Genesis generation
-            pipeline.
-
-        ================================================ */}
-
-        <section
-          id="genesis-daily"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-daily-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            CONTINUOUS GENERATIVE EXPLORATION
-          </p>
-
-          <h2 id="genesis-daily-title">
-            Daily Genesis.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            A continuously renewable creation
-            environment designed to transform
-            incoming scientific Signals into
-            inspectable structures, models,
-            simulations, and original concepts.
-          </p>
-
-          <div className="an-genesis-auto__glass an-genesis-auto__generation-surface">
-
-            <div
-              className="an-genesis-auto__orbital-symbol"
-              aria-hidden="true"
-            >
-
-              <span />
-
-              <span />
-
-              <span />
-
-              <i />
-
-            </div>
-
-            <p className="an-genesis-auto__category">
-              GENERATIVE ENVIRONMENT
-            </p>
-
-            <h3>
-              Awaiting First Generation.
-            </h3>
-
-            <p>
-              The autonomous creation environment
-              has been defined. Generated scientific
-              objects will appear here after the
-              Signal intelligence and generation
-              engines are connected.
-            </p>
-
-            <div className="an-genesis-auto__foundation-label">
-
-              GENERATION ENGINE NOT YET CONNECTED
-
-            </div>
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            GENERATIVE CREATION CAPABILITIES
-        ================================================ */}
-
-        <section
-          id="genesis-generation"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-generation-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            GENERATIVE CREATION
-          </p>
-
-          <h2 id="genesis-generation-title">
-            Knowledge Becomes Structure.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Scientific information is not the final
-            product. Genesis is designed to transform
-            knowledge into structures that can be
-            examined, reconstructed, combined,
-            and subjected to independent verification.
-          </p>
-
-          <div className="an-genesis-auto__capability-grid">
-
-            {GENERATIVE_CAPABILITIES.map((capability) => (
-
-              <article
-                key={capability.id}
-                className="an-genesis-auto__glass an-genesis-auto__capability"
-              >
-
-                <div className="an-genesis-auto__card-header">
-
-                  <span className="an-genesis__number">
-                    {capability.number}
-                  </span>
-
-                  <span className="an-genesis-auto__category">
-                    {capability.category}
-                  </span>
-
-                </div>
-
-                {/* Abstract capability symbol */}
-
-                <div
-                  className="an-genesis-auto__visual"
-                  aria-hidden="true"
-                >
-
-                  <svg
-                    viewBox="0 0 240 140"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="0.8"
-                  >
-
-                    {capability.id === "spatial" && (
-
-                      <g>
-
-                        <path
-                          d="M120 16 L180 48 L180 98 L120 126 L60 98 L60 48 Z"
-                        />
-
-                        <path
-                          d="M60 48 L120 80 L180 48 M120 80 V126 M120 16 V80"
-                        />
-
-                        <path
-                          d="M60 98 L120 66 L180 98"
-                          opacity=".35"
-                        />
-
-                        <ellipse
-                          cx="120"
-                          cy="71"
-                          rx="100"
-                          ry="29"
-                          transform="rotate(-18 120 71)"
-                          opacity=".3"
-                        />
-
-                        <circle
-                          cx="120"
-                          cy="80"
-                          r="3"
-                          fill="currentColor"
-                        />
-
-                      </g>
-
-                    )}
-
-                    {capability.id === "diagram" && (
-
-                      <g>
-
-                        <path
-                          d="M120 20 L45 65 L120 115 L195 65 Z"
-                        />
-
-                        <path
-                          d="M120 20 V115 M45 65 H195"
-                        />
-
-                        <path
-                          d="M45 65 L25 105 M195 65 L215 105"
-                          opacity=".4"
-                        />
-
-                        {[
-                          [120, 20],
-                          [45, 65],
-                          [120, 65],
-                          [195, 65],
-                          [120, 115],
-                          [25, 105],
-                          [215, 105],
-                        ].map(([x, y], index) => (
-
-                          <circle
-                            key={index}
-                            cx={x}
-                            cy={y}
-                            r="4"
-                            fill="#111418"
-                          />
-
-                        ))}
-
-                      </g>
-
-                    )}
-
-                    {capability.id === "simulation" && (
-
-                      <g>
-
-                        <path
-                          d="M22 18 V118 H222"
-                          opacity=".45"
-                        />
-
-                        <path
-                          d="M22 43 H222 M22 68 H222 M22 93 H222 M72 18 V118 M122 18 V118 M172 18 V118"
-                          opacity=".12"
-                        />
-
-                        <path
-                          d="M22 101 C55 101 65 30 100 30 S150 98 176 63 S205 30 222 20"
-                        />
-
-                        <path
-                          d="M22 106 C60 92 75 70 105 78 S166 50 222 44"
-                          opacity=".35"
-                        />
-
-                        <path
-                          d="M22 109 C80 108 145 84 222 65"
-                          strokeDasharray="3 5"
-                          opacity=".3"
-                        />
-
-                      </g>
-
-                    )}
-
-                    {capability.id === "synthesis" && (
-
-                      <g>
-
-                        <ellipse
-                          cx="120"
-                          cy="70"
-                          rx="91"
-                          ry="27"
-                        />
-
-                        <ellipse
-                          cx="120"
-                          cy="70"
-                          rx="91"
-                          ry="27"
-                          transform="rotate(60 120 70)"
-                        />
-
-                        <ellipse
-                          cx="120"
-                          cy="70"
-                          rx="91"
-                          ry="27"
-                          transform="rotate(-60 120 70)"
-                        />
-
-                        <circle
-                          cx="120"
-                          cy="70"
-                          r="17"
-                          opacity=".6"
-                        />
-
-                        <circle
-                          cx="120"
-                          cy="70"
-                          r="4"
-                          fill="currentColor"
-                        />
-
-                      </g>
-
-                    )}
-
-                  </svg>
-
-                </div>
-
-                <h3>{capability.title}</h3>
-
-                <p>{capability.description}</p>
-
-                <ul className="an-genesis-auto__examples">
-
-                  {capability.examples.map((example) => (
-
-                    <li key={example}>
-                      {example}
-                    </li>
-
+              ) : (
+                <div className="genesis-gallery">
+
+                  {visibleObjects.map((object) => (
+                    <CreationCard
+                      key={object.id}
+                      object={object}
+                    />
                   ))}
 
-                </ul>
+                </div>
+              )}
 
-                <span className="an-genesis-auto__category">
+            </>
+          )}
 
-                  CAPABILITY DEFINITION
+          {/* 02. INVENT */}
 
-                </span>
-
-              </article>
-
-            ))}
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            FOUNDER ARCHIVE
-
-            Future connection:
-            founder-controlled creation snapshots.
-
-            The existing original records
-            repository remains independent.
-
-        ================================================ */}
-
-        <section
-          id="genesis-founder-archive"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-founder-archive-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            FOUNDER-CONTROLLED CREATION ARCHIVE
-          </p>
-
-          <h2 id="genesis-founder-archive-title">
-            Preserve What Matters.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Autonomous creation remains renewable.
-            Founder-selected creations remain
-            intentionally preserved. Daily generation
-            must not erase the structures, knowledge,
-            and possibilities that the founder has
-            chosen to retain.
-          </p>
-
-          <div className="an-genesis-auto__archive-grid">
-
-            <article className="an-genesis-auto__glass an-genesis-auto__archive-metric">
-
-              <span className="an-genesis-auto__category">
-                AR CHENOVA SPACE
-              </span>
-
-              <strong>
-                {ARCHIVE_POLICY.spaceLimit}
-              </strong>
-
-              <h3>
-                Latest Selected Creations.
-              </h3>
-
-              <p>
-                The most recent founder-selected
-                creations are intended to appear
-                within ArcheNova Space.
-              </p>
-
-            </article>
-
-            <article className="an-genesis-auto__glass an-genesis-auto__archive-metric">
-
-              <span className="an-genesis-auto__category">
-                GENESIS ARCHIVE
-              </span>
-
-              <strong>
-                {ARCHIVE_POLICY.archiveLimit}
-              </strong>
-
-              <h3>
-                Preserved Creations.
-              </h3>
-
-              <p>
-                The dedicated Genesis archive is
-                designed to preserve up to one
-                hundred founder-selected objects.
-              </p>
-
-            </article>
-
-          </div>
-
-          <div className="an-genesis-auto__glass an-genesis-auto__archive-policy">
-
-            <div>
-
-              <span>
-                SELECTION AUTHORITY
-              </span>
-
-              <strong>
-                {ARCHIVE_POLICY.authority}
-              </strong>
-
-            </div>
-
-            <div>
-
-              <span>
-                MANAGEMENT
-              </span>
-
-              <strong>
-                {ARCHIVE_POLICY.management}
-              </strong>
-
-            </div>
-
-            <div>
-
-              <span>
-                AUTOMATIC OVERWRITE
-              </span>
-
-              <strong>
-                {ARCHIVE_POLICY.automaticOverwrite
-                  ? "Permitted"
-                  : "Prohibited"}
-              </strong>
-
-            </div>
-
-          </div>
-
-          <div className="an-genesis-auto__glass an-genesis-auto__empty">
-
-            <span aria-hidden="true">
-              ◈
-            </span>
-
-            <h3>
-              Awaiting Archive Integration.
-            </h3>
-
-            <p>
-              Founder-selected creation snapshots
-              will appear here after the
-              source-controlled archive is connected.
-            </p>
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            FOUNDER CREATION WORKSPACE
-
-            Existing workspace preserved.
-
-            Future composition engines will
-            extend this environment without
-            removing existing functionality.
-
-        ================================================ */}
-
-        <section
-          id="genesis-founder-workspace"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-founder-workspace-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            FOUNDER CREATION ENVIRONMENT
-          </p>
-
-          <h2 id="genesis-founder-workspace-title">
-            Create Beyond Existing Structures.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Autonomous creation expands the field
-            of possibilities. The founder retains
-            the authority to select, challenge,
-            reconstruct, and combine those
-            possibilities into new original creations.
-          </p>
-
-          <div className="an-genesis-auto__composition">
-
-            {[
-              "Select",
-              "Combine",
-              "Reconstruct",
-              "Evaluate",
-              "Create",
-            ].map((operation, index) => (
-
-              <div
-                key={operation}
-                className="an-genesis-auto__composition-step"
-              >
-
-                <span>
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-
-                <strong>
-                  {operation}
-                </strong>
-
+          {mode === "invent" && (
+            <>
+              <div className="genesis-panel-heading">
+                <h2>Invention Field</h2>
               </div>
 
-            ))}
-
-          </div>
-
-          <p className="an-genesis-auto__note">
-            Object composition is a future integration.
-            The existing Genesis workspace remains
-            available below.
-          </p>
-
-        </section>
-
-        <GenesisWorkspace />
-
-        {/* ================================================
-            CAPABILITY TRANSFER
-        ================================================ */}
-
-        <section
-          id="genesis-transfer"
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-transfer-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            CAPABILITY TRANSFER
-          </p>
-
-          <h2 id="genesis-transfer-title">
-            Creation Becomes Capability.
-          </h2>
-
-          <p className="an-genesis-auto__lead">
-            Genesis originates new possibilities.
-            Their scientific meaning, engineering
-            feasibility, and physical realization
-            require independent examination before
-            integration into Oryvanth Civilization.
-          </p>
-
-          <div className="an-genesis-auto__transfer-grid">
-
-            {CAPABILITY_DESTINATIONS.map((destination) => (
-
-              <article
-                key={destination.name}
-                className="an-genesis-auto__glass an-genesis-auto__transfer"
-              >
-
-                <span className="an-genesis-auto__category">
-                  {destination.category}
-                </span>
-
-                <h3>
-                  {destination.name}
-                </h3>
-
-                <p>
-                  {destination.description}
-                </p>
-
-                <Link
-                  href={destination.href}
-                  className="an-genesis-auto__transfer-link"
-                >
-
-                  Explore Environment
-
-                  <span aria-hidden="true">
-                    ↗
-                  </span>
-
-                </Link>
-
-              </article>
-
-            ))}
-
-          </div>
-
-          <div className="an-genesis-auto__glass an-genesis-auto__civilization">
-
-            <p className="an-genesis__eyebrow">
-              CIVILIZATION INTEGRATION
-            </p>
-
-            <h3>
-              Oryvanth.
-            </h3>
-
-            <p>
-              The integration of independently
-              examined capabilities into a coherent,
-              correctable, and enduring civilization.
-            </p>
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            FOUNDATIONAL CONSTITUTION
-
-            Original principles preserved.
-
-        ================================================ */}
-
-        <section
-          className="an-genesis-page__principles"
-          aria-labelledby="genesis-principles-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            FOUNDATIONAL CONSTITUTION
-          </p>
-
-          <h2 id="genesis-principles-title">
-            Principles of Creation.
-          </h2>
-
-          <div className="an-genesis-page__principle-grid">
-
-            {CREATION_PRINCIPLES.map((principle) => (
-
-              <article
-                key={principle.number}
-                className="an-genesis__capability"
-              >
-
-                <span className="an-genesis__number">
-                  {principle.number}
-                </span>
-
-                <h3>{principle.title}</h3>
-
-                <p>{principle.description}</p>
-
-              </article>
-
-            ))}
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            ORIGINAL KNOWLEDGE REPOSITORY
-
-            Existing records and data
-            contracts remain unchanged.
-
-        ================================================ */}
-
-        <section
-          className="an-genesis-page__repository"
-          aria-labelledby="genesis-repository-title"
-        >
-
-          <p className="an-genesis__eyebrow">
-            ORIGINAL KNOWLEDGE REPOSITORY
-          </p>
-
-          <h2 id="genesis-repository-title">
-            The Archive of Possibilities.
-          </h2>
-
-          <p>
-            A persistent record of original intellectual
-            creation, its evidence, limitations,
-            and development.
-          </p>
-
-          <div className="an-genesis-page__repository-count">
-            {records.length} PUBLISHED RECORDS
-          </div>
-
-          {records.length === 0 ? (
-
-            <div className="an-genesis-page__empty">
-
-              <span aria-hidden="true">◈</span>
-
-              <h3>The Beginning.</h3>
-
-              <p>
-                Original creation begins with the unknown.
-                No published Genesis records have been
-                established yet.
-              </p>
-
-            </div>
-
-          ) : (
-
-            <div className="an-genesis-page__records">
-
-              {records.map((record) => (
-
-                <article
-                  key={record.id}
-                  className="an-genesis__capability"
-                >
-
-                  <span className="an-genesis__number">
-                    {record.creationType}
-                  </span>
-
-                  <h3>{record.title}</h3>
-
-                  <p>{record.content.originalCreation}</p>
-
-                  <p>{record.stage}</p>
-
-                  <small>
-                    {record.author} · V{record.version}
-                  </small>
-
-                </article>
-
-              ))}
-
-            </div>
-
+              <InventionField
+                objects={generated}
+              />
+            </>
+          )}
+
+          {/* 03. CONSTRUCT */}
+
+          {mode === "construct" && (
+            selectedObject ? (
+              <>
+
+                <ConstructionPanel
+                  object={selectedObject}
+                  query={query}
+                />
+
+                <div className="genesis-panel-heading">
+                  <h2>Object Library</h2>
+                </div>
+
+                <div className="genesis-gallery">
+
+                  {objects.map((object) => (
+                    <CreationCard
+                      key={object.id}
+                      object={object}
+                    />
+                  ))}
+
+                </div>
+
+              </>
+            ) : (
+              <div className="genesis-glass genesis-empty-field">
+                No object available.
+              </div>
+            )
+          )}
+
+          {/* 04. SIMULATE */}
+
+          {mode === "simulate" && (
+            <SimulationPanel query={query} />
+          )}
+
+          {/* 05. SYNTHESIZE */}
+
+          {mode === "synthesize" && (
+            <CompositionStudio
+              objects={objects}
+              query={query}
+            />
+          )}
+
+          {/* 06. ARCHIVE */}
+
+          {mode === "archive" && (
+            <ArchiveField />
           )}
 
         </section>
 
-        {/* ================================================
-            FOUNDATION TRANSPARENCY
-        ================================================ */}
+        {/* EXISTING FOUNDER WORKSPACE */}
 
-        <section
-          className="an-genesis-auto__section"
-          aria-labelledby="genesis-foundation-title"
+        <details className="genesis-glass genesis-workspace">
+
+          <summary>
+            Original Creation Workspace
+          </summary>
+
+          <GenesisWorkspace />
+
+        </details>
+
+        {/* CAPABILITY DESTINATIONS */}
+
+        <nav
+          className="genesis-transfer"
+          aria-label="Capability destinations"
         >
 
-          <p className="an-genesis__eyebrow">
-            ARCHITECTURAL TRANSPARENCY
-          </p>
+          <Link href="/aetherion/">
+            Aetherion <span>↗</span>
+          </Link>
 
-          <h2 id="genesis-foundation-title">
-            Foundation Before Automation.
-          </h2>
+          <Link href="/framework/">
+            Framework <span>↗</span>
+          </Link>
 
-          <p className="an-genesis-auto__lead">
-            Architectural intent must remain distinct
-            from operational capability. Genesis
-            advances through explicit implementation,
-            verification, and correction.
-          </p>
+          <Link href="/episteme-dialogue/">
+            Episteme <span>↗</span>
+          </Link>
 
-          <div className="an-genesis-auto__glass an-genesis-auto__status-panel">
+        </nav>
 
-            {FOUNDATION_STATUS.map((item) => (
-
-              <div
-                key={item.label}
-                className="an-genesis-auto__status-row"
-              >
-
-                <span>
-                  {item.label}
-                </span>
-
-                <small>
-                  {item.status}
-                </small>
-
-              </div>
-
-            ))}
-
-          </div>
-
-        </section>
-
-        {/* ================================================
-            ORIGINAL CIVILIZATION FOOTER
-        ================================================ */}
-
-        <footer className="an-genesis-page__footer">
+        <footer className="genesis-footer">
 
           <span>ARCHENOVA</span>
 
-          <h2>
-            Create Beyond the Known.
-          </h2>
-
-          <p>
-            Observe Reality.
-            Discover Principles.
-            Create New Possibilities.
-          </p>
-
-          <Link
-            href="/home/#archenova-genesis"
-            className="an-genesis__enter"
-          >
-            Return to ArcheNova Space
+          <Link href="/home/">
+            Return to Space
           </Link>
 
         </footer>
 
       </div>
 
-      {/* ================================================
-          AUTONOMOUS CREATION ENVIRONMENT
-
-          Scoped native CSS.
-
-          Existing Genesis styles remain
-          unchanged outside this foundation.
-
-          No client-side dependency required.
-
-      ================================================ */}
+      {/* ==================================================
+          GENESIS / OPTICAL CREATION ENVIRONMENT
+      ================================================== */}
 
       <style>{`
 
-        .an-genesis-autonomous {
-          --genesis-auto-text:
-            rgba(242,246,249,.92);
-
-          --genesis-auto-secondary:
-            rgba(224,234,241,.68);
-
-          --genesis-auto-muted:
-            rgba(220,231,239,.48);
-
-          --genesis-auto-border:
-            rgba(235,244,251,.10);
+        .genesis-environment {
+          --g-text: rgba(245,249,252,.94);
+          --g-secondary: rgba(226,235,242,.74);
+          --g-muted: rgba(221,232,240,.53);
+          --g-border: rgba(235,244,251,.10);
+          --g-glass: rgba(0,0,0,.18);
         }
 
-        .an-genesis-autonomous
-        .an-genesis-auto__hero-secondary {
-          width: min(100%,680px);
-
-          margin: 20px auto 0;
-
-          color:
-            var(--genesis-auto-secondary);
-
-          font-size:
-            clamp(13px,1.3vw,16px);
-
-          font-weight: 350;
-
-          line-height: 1.9;
-
-          text-align: center;
+        .genesis-environment *,
+        .genesis-environment *::before,
+        .genesis-environment *::after {
+          box-sizing: border-box;
         }
 
-        .an-genesis-auto__identity {
+        .genesis-header {
           display: flex;
-
-          flex-wrap: wrap;
-
           align-items: center;
-
-          justify-content: center;
-
-          gap: 12px;
-
-          margin: 28px auto 0;
-
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          font-weight: 550;
-
-          letter-spacing: .15em;
-
-          line-height: 1.8;
+          gap: 24px;
+          padding: clamp(28px,5vw,64px) 0;
         }
 
-        .an-genesis-auto__foundation-label {
+        .genesis-symbol {
+          width: clamp(65px,10vw,120px);
+          flex-shrink: 0;
+        }
+
+        .genesis-header h1 {
+          margin: 8px 0 0;
+          color: var(--g-text);
+          font-size: clamp(44px,7vw,90px);
+          font-weight: 250;
+          letter-spacing: -.065em;
+          line-height: 1;
+        }
+
+        .genesis-header-status {
           display: flex;
-
-          align-items: center;
-
-          justify-content: center;
-
-          gap: 9px;
-
-          width: fit-content;
-
-          max-width: 100%;
-
-          margin: 24px auto 0;
-
-          padding: 10px 16px;
-
-          border:
-            1px solid rgba(235,244,251,.08);
-
-          border-radius: 999px;
-
-          background:
-            rgba(0,0,0,.12);
-
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          font-weight: 550;
-
+          flex-direction: column;
+          gap: 10px;
+          margin-left: auto;
+          color: var(--g-muted);
+          font-size: 9px;
           letter-spacing: .13em;
-
-          line-height: 1.7;
-
-          text-align: center;
+          text-align: right;
         }
 
-        .an-genesis-auto__status-dot {
-          width: 5px;
+        /* FUNCTIONAL TOOLBAR */
 
-          height: 5px;
-
-          flex: 0 0 5px;
-
-          border-radius: 50%;
-
-          background:
-            rgba(225,235,242,.55);
-        }
-
-        /* INTERNAL NAVIGATION */
-
-        .an-genesis-auto__navigation {
-          display: flex;
-
-          flex-wrap: wrap;
-
-          align-items: center;
-
-          justify-content: center;
-
+        .genesis-toolbar {
+          display: grid;
+          grid-template-columns:
+            repeat(6,minmax(0,1fr));
           gap: 8px;
-
-          width: 100%;
-
-          margin: 0 auto;
-
-          padding: 16px 0;
-
-          border-top:
-            1px solid var(--genesis-auto-border);
-
-          border-bottom:
-            1px solid var(--genesis-auto-border);
+          padding: 8px;
+          border: 1px solid var(--g-border);
+          border-radius: 22px;
+          background: rgba(0,0,0,.12);
+          backdrop-filter: blur(14px);
         }
 
-        .an-genesis-auto__navigation a {
-          display: inline-flex;
-
+        .genesis-mode {
+          display: flex;
+          flex-direction: column;
           align-items: center;
-
           justify-content: center;
-
-          min-height: 40px;
-
-          padding: 8px 14px;
-
-          border:
-            1px solid transparent;
-
-          border-radius: 999px;
-
-          color:
-            var(--genesis-auto-secondary);
-
+          gap: 9px;
+          min-width: 0;
+          min-height: 85px;
+          padding: 12px 5px;
+          border: 1px solid transparent;
+          border-radius: 16px;
+          color: var(--g-muted);
           font-size: 11px;
-
           text-decoration: none;
-
           transition:
-            color .25s ease,
-            border-color .25s ease,
-            background .25s ease;
+            background .2s ease,
+            color .2s ease,
+            border-color .2s ease;
         }
 
-        /* SECTION ARCHITECTURE */
-
-        .an-genesis-auto__section {
-          width: 100%;
-
-          min-width: 0;
-
-          margin:
-            clamp(65px,9vw,130px) auto;
-
-          scroll-margin-top: 32px;
+        .genesis-mode-symbol {
+          font-size: 27px;
+          font-weight: 300;
+          line-height: 1;
         }
 
-        .an-genesis-auto__section > h2 {
-          max-width: 900px;
-
-          margin: 14px 0 0;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(30px,4.6vw,62px);
-
-          font-weight: 280;
-
-          line-height: 1.15;
-
-          letter-spacing: -.045em;
-
-          text-wrap: balance;
-        }
-
-        .an-genesis-auto__lead {
-          max-width: 760px;
-
-          margin: 20px 0 32px;
-
-          color:
-            var(--genesis-auto-secondary);
-
-          font-size:
-            clamp(13px,1.2vw,15px);
-
-          font-weight: 350;
-
-          line-height: 1.9;
-        }
-
-        /* TRANSPARENT BLACK GLASS */
-
-        .an-genesis-auto__glass {
-          position: relative;
-
-          min-width: 0;
-
-          padding:
-            clamp(23px,3vw,38px);
-
-          border:
-            1px solid var(--genesis-auto-border);
-
-          border-radius: 24px;
-
+        .genesis-mode--active {
+          color: var(--g-text);
+          border-color:
+            rgba(235,244,251,.17);
           background:
-            rgba(0,0,0,.18);
+            rgba(235,244,251,.055);
+        }
 
+        /* CREATION FIELD */
+
+        .genesis-field {
+          width: 100%;
+          min-width: 0;
+          margin: 45px 0 65px;
+          scroll-margin-top: 20px;
+        }
+
+        .genesis-panel-heading {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 16px;
+          margin: 28px 0 20px;
+        }
+
+        .genesis-panel-heading h2,
+        .genesis-panel h2 {
+          margin: 8px 0;
+          color: var(--g-text);
+          font-size: clamp(27px,4vw,48px);
+          font-weight: 280;
+          letter-spacing: -.04em;
+          overflow-wrap: anywhere;
+        }
+
+        .genesis-label {
+          color: var(--g-muted);
+          font-size: 9px;
+          letter-spacing: .12em;
+          line-height: 1.6;
+        }
+
+        .genesis-glass {
+          min-width: 0;
+          border: 1px solid var(--g-border);
+          border-radius: 24px;
+          background: var(--g-glass);
           -webkit-backdrop-filter:
             blur(12px) saturate(100%);
-
           backdrop-filter:
             blur(12px) saturate(100%);
-
           box-shadow:
             inset 0 1px 0 rgba(255,255,255,.025),
             0 12px 40px rgba(0,0,0,.10);
         }
 
-        .an-genesis-auto__glass h3 {
-          margin: 18px 0 12px;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(23px,2.6vw,35px);
-
-          font-weight: 300;
-
-          letter-spacing: -.035em;
-
-          line-height: 1.25;
+        .genesis-gallery {
+          display: grid;
+          grid-template-columns:
+            repeat(3,minmax(0,1fr));
+          align-items: start;
+          gap: 16px;
         }
 
-        .an-genesis-auto__glass p {
-          color:
-            var(--genesis-auto-secondary);
+        .genesis-object,
+        .genesis-selectable {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+          padding: clamp(16px,2vw,25px);
+          min-width: 0;
+        }
 
-          font-size: 13px;
-
+        .genesis-object h3,
+        .genesis-selectable h3 {
+          margin: 0;
+          color: var(--g-text);
+          font-size: clamp(16px,2vw,23px);
           font-weight: 350;
-
-          line-height: 1.85;
-
+          line-height: 1.45;
+          letter-spacing: -.025em;
           overflow-wrap: anywhere;
         }
 
-        .an-genesis-auto__category {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          font-weight: 550;
-
-          letter-spacing: .13em;
-
-          line-height: 1.7;
+        .genesis-object p,
+        .genesis-panel p,
+        .genesis-sources p {
+          color: var(--g-secondary);
+          font-size: 13px;
+          line-height: 1.85;
+          overflow-wrap: anywhere;
         }
 
-        /* CIVILIZATION ARCHITECTURE */
-
-        .an-genesis-auto__architecture {
-          display: flex;
-
-          flex-direction: column;
-
-          align-items: center;
-
-          width: 100%;
-
-          margin-top: 38px;
-
-          padding:
-            clamp(24px,5vw,60px);
-
-          border:
-            1px solid var(--genesis-auto-border);
-
-          border-radius: 28px;
-
-          background:
-            rgba(0,0,0,.12);
-        }
-
-        .an-genesis-auto__architecture-node {
-          width: min(100%,620px);
-
-          padding:
-            clamp(22px,3vw,36px);
-
-          border:
-            1px solid rgba(235,244,251,.10);
-
-          border-radius: 20px;
-
-          background:
-            rgba(0,0,0,.18);
-
-          text-align: center;
-        }
-
-        .an-genesis-auto__architecture-node > span,
-        .an-genesis-auto__architecture-branch > span {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          font-weight: 550;
-
-          letter-spacing: .15em;
-
-          line-height: 1.8;
-        }
-
-        .an-genesis-auto__architecture-node h3 {
-          margin: 12px 0;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(30px,4vw,52px);
-
-          font-weight: 250;
-
-          letter-spacing: -.04em;
-        }
-
-        .an-genesis-auto__architecture-node p {
-          margin: 0;
-
-          color:
-            var(--genesis-auto-secondary);
-
-          font-size: 12px;
-
-          line-height: 1.8;
-        }
-
-        .an-genesis-auto__architecture-node--genesis {
-          border-color:
-            rgba(235,244,251,.19);
-
-          background:
-            linear-gradient(
-              145deg,
-              rgba(255,255,255,.025),
-              transparent 70%
-            ),
-            rgba(0,0,0,.22);
-
-          box-shadow:
-            0 0 70px rgba(185,210,230,.025);
-        }
-
-        .an-genesis-auto__architecture-node--genesis h3 {
-          font-size:
-            clamp(42px,6vw,72px);
-        }
-
-        .an-genesis-auto__architecture-tags {
-          display: flex;
-
-          flex-wrap: wrap;
-
-          justify-content: center;
-
-          gap: 8px;
-
-          margin-top: 22px;
-        }
-
-        .an-genesis-auto__architecture-tags span {
-          padding: 7px 10px;
-
-          border:
-            1px solid rgba(235,244,251,.08);
-
-          border-radius: 999px;
-
-          color:
-            var(--genesis-auto-secondary);
-
+        .genesis-object small {
+          color: var(--g-muted);
           font-size: 10px;
         }
 
-        .an-genesis-auto__connector {
-          position: relative;
-
-          width: 1px;
-
-          height: 34px;
-
-          background:
-            linear-gradient(
-              transparent,
-              rgba(235,244,251,.30)
-            );
-        }
-
-        .an-genesis-auto__connector::after {
-          content: "";
-
-          position: absolute;
-
-          bottom: 0;
-
-          left: -2px;
-
-          width: 5px;
-
-          height: 5px;
-
-          border-right:
-            1px solid rgba(235,244,251,.40);
-
-          border-bottom:
-            1px solid rgba(235,244,251,.40);
-
-          transform: rotate(45deg);
-        }
-
-        .an-genesis-auto__architecture-branches {
-          display: grid;
-
-          grid-template-columns:
-            repeat(3,minmax(0,1fr));
-
-          gap: 12px;
-
-          width: 100%;
-        }
-
-        .an-genesis-auto__architecture-branch {
-          position: relative;
-
-          display: block;
-
-          min-width: 0;
-
-          padding: 24px 14px;
-
-          border:
-            1px solid var(--genesis-auto-border);
-
-          border-radius: 18px;
-
-          background:
-            rgba(0,0,0,.18);
-
-          text-align: center;
-
-          text-decoration: none;
-
-          transition:
-            border-color .25s ease,
-            background .25s ease;
-        }
-
-        .an-genesis-auto__architecture-branch h3 {
-          margin: 12px 0;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(19px,2.5vw,30px);
-
-          font-weight: 300;
-
-          overflow-wrap: anywhere;
-        }
-
-        .an-genesis-auto__architecture-branch small {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 16px;
-        }
-
-        /* FOUNDER ACTIVITY */
-
-        .an-genesis-auto__activity-grid {
-          display: grid;
-
-          grid-template-columns:
-            repeat(3,minmax(0,1fr));
-
-          gap: 16px;
-        }
-
-        .an-genesis-auto__activity {
+        .genesis-card-top {
           display: flex;
-
-          flex-direction: column;
-        }
-
-        .an-genesis-auto__card-header {
-          display: flex;
-
-          align-items: flex-start;
-
+          align-items: center;
           justify-content: space-between;
-
-          gap: 12px;
+          gap: 8px;
         }
 
-        .an-genesis-auto__card-header
-        .an-genesis-auto__category {
-          text-align: right;
-        }
-
-        .an-genesis-auto__output {
-          margin-top: auto;
-
-          padding-top: 20px;
-        }
-
-        .an-genesis-auto__output > span {
+        .genesis-object-view {
           display: block;
-
-          padding-top: 16px;
-
-          border-top:
-            1px solid var(--genesis-auto-border);
-
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          letter-spacing: .13em;
+          text-decoration: none;
         }
 
-        .an-genesis-auto__output p {
-          margin: 8px 0 0;
+        /* SPATIAL RENDERING */
 
-          color:
-            var(--genesis-auto-text);
-
-          font-size: 12px;
-        }
-
-        /* DAILY GENERATION */
-
-        .an-genesis-auto__generation-surface {
-          display: flex;
-
-          flex-direction: column;
-
-          align-items: center;
-
-          justify-content: center;
-
-          min-height: 360px;
-
-          padding:
-            clamp(30px,6vw,70px);
-
-          text-align: center;
-        }
-
-        .an-genesis-auto__generation-surface > p {
-          max-width: 530px;
-        }
-
-        .an-genesis-auto__orbital-symbol {
-          position: relative;
-
-          width: 124px;
-
-          height: 124px;
-
-          margin: 0 auto 28px;
-        }
-
-        .an-genesis-auto__orbital-symbol span {
-          position: absolute;
-
-          top: 40px;
-
-          left: 4px;
-
-          width: 116px;
-
-          height: 44px;
-
-          border:
-            1px solid rgba(235,244,251,.23);
-
-          border-radius: 50%;
-        }
-
-        .an-genesis-auto__orbital-symbol span:nth-child(1) {
-          transform: rotate(0deg);
-        }
-
-        .an-genesis-auto__orbital-symbol span:nth-child(2) {
-          transform: rotate(60deg);
-        }
-
-        .an-genesis-auto__orbital-symbol span:nth-child(3) {
-          transform: rotate(-60deg);
-        }
-
-        .an-genesis-auto__orbital-symbol i {
-          position: absolute;
-
-          top: 59px;
-
-          left: 59px;
-
-          width: 6px;
-
-          height: 6px;
-
-          border-radius: 50%;
-
-          background:
-            rgba(235,244,251,.65);
-
-          box-shadow:
-            0 0 24px rgba(235,244,251,.16);
-        }
-
-        /* GENERATIVE CAPABILITIES */
-
-        .an-genesis-auto__capability-grid {
-          display: grid;
-
-          grid-template-columns:
-            repeat(2,minmax(0,1fr));
-
-          gap: 18px;
-        }
-
-        .an-genesis-auto__capability {
-          display: flex;
-
-          flex-direction: column;
-        }
-
-        .an-genesis-auto__visual {
-          display: flex;
-
-          align-items: center;
-
-          justify-content: center;
-
-          min-height: 180px;
-
-          margin: 20px 0 4px;
-
-          border:
-            1px solid rgba(235,244,251,.055);
-
+        .genesis-spatial {
+          display: block;
+          width: 100%;
+          height: auto;
+          aspect-ratio: 10 / 7;
+          color: rgba(210,230,245,.83);
           border-radius: 18px;
-
           background:
             radial-gradient(
               ellipse at center,
-              rgba(195,220,240,.025),
-              transparent 70%
+              rgba(180,210,235,.035),
+              transparent 75%
             ),
             rgba(0,0,0,.10);
-
-          color:
-            rgba(216,232,243,.66);
         }
 
-        .an-genesis-auto__visual svg {
-          display: block;
-
-          width: min(100%,260px);
-
-          height: auto;
-
-          padding: 15px;
+        .genesis-panel > .genesis-spatial {
+          max-height: 560px;
+          margin: 20px auto;
         }
 
-        .an-genesis-auto__examples {
-          display: grid;
+        .genesis-terms {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+        }
 
-          gap: 9px;
+        .genesis-terms span {
+          max-width: 100%;
+          padding: 5px 9px;
+          border: 1px solid var(--g-border);
+          border-radius: 999px;
+          color: var(--g-secondary);
+          font-size: 10px;
+          overflow-wrap: anywhere;
+        }
 
-          margin: 18px 0 24px;
-
-          padding: 18px 0 0;
-
+        .genesis-object-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          padding-top: 14px;
           border-top:
-            1px solid var(--genesis-auto-border);
-
-          list-style: none;
+            1px solid var(--g-border);
         }
 
-        .an-genesis-auto__examples li {
-          position: relative;
-
-          padding-left: 13px;
-
-          color:
-            var(--genesis-auto-secondary);
-
-          font-size: 12px;
-
-          line-height: 1.7;
-        }
-
-        .an-genesis-auto__examples li::before {
-          content: "";
-
-          position: absolute;
-
-          top: .7em;
-
-          left: 0;
-
-          width: 3px;
-
-          height: 3px;
-
-          border-radius: 50%;
-
-          background:
-            rgba(235,244,251,.40);
-        }
-
-        .an-genesis-auto__capability >
-        .an-genesis-auto__category {
-          margin-top: auto;
-        }
-
-        /* FOUNDER ARCHIVE */
-
-        .an-genesis-auto__archive-grid {
-          display: grid;
-
-          grid-template-columns:
-            repeat(2,minmax(0,1fr));
-
-          gap: 18px;
-        }
-
-        .an-genesis-auto__archive-metric strong {
-          display: block;
-
-          margin: 18px 0 8px;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(65px,9vw,112px);
-
-          font-weight: 220;
-
-          letter-spacing: -.07em;
-
-          line-height: 1;
-        }
-
-        .an-genesis-auto__archive-policy {
-          display: grid;
-
-          grid-template-columns:
-            repeat(3,minmax(0,1fr));
-
-          gap: 24px;
-
-          margin-top: 18px;
-        }
-
-        .an-genesis-auto__archive-policy > div {
-          display: flex;
-
-          flex-direction: column;
-
-          gap: 10px;
-
-          min-width: 0;
-        }
-
-        .an-genesis-auto__archive-policy span {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 8px;
-
-          letter-spacing: .13em;
-        }
-
-        .an-genesis-auto__archive-policy strong {
-          color:
-            var(--genesis-auto-text);
-
-          font-size: 14px;
-
-          font-weight: 400;
-
-          overflow-wrap: anywhere;
-        }
-
-        .an-genesis-auto__empty {
-          margin-top: 18px;
-
-          padding:
-            clamp(35px,5vw,60px);
-
-          text-align: center;
-        }
-
-        .an-genesis-auto__empty > span {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 32px;
-        }
-
-        .an-genesis-auto__empty p {
-          max-width: 500px;
-
-          margin-inline: auto;
-        }
-
-        /* FOUNDER COMPOSITION */
-
-        .an-genesis-auto__composition {
-          display: grid;
-
-          grid-template-columns:
-            repeat(5,minmax(0,1fr));
-
-          gap: 10px;
-        }
-
-        .an-genesis-auto__composition-step {
-          display: flex;
-
-          flex-direction: column;
-
+        .genesis-object-actions a {
+          display: inline-flex;
           align-items: center;
-
-          justify-content: center;
-
-          gap: 14px;
-
-          min-height: 110px;
-
-          padding: 18px 10px;
-
-          border:
-            1px solid var(--genesis-auto-border);
-
-          border-radius: 18px;
-
-          background:
-            rgba(0,0,0,.15);
-
-          text-align: center;
-        }
-
-        .an-genesis-auto__composition-step span {
-          color:
-            var(--genesis-auto-muted);
-
-          font-size: 9px;
-
-          letter-spacing: .13em;
-        }
-
-        .an-genesis-auto__composition-step strong {
-          color:
-            var(--genesis-auto-text);
-
-          font-size:
-            clamp(13px,1.6vw,19px);
-
-          font-weight: 350;
-
-          overflow-wrap: anywhere;
-        }
-
-        .an-genesis-auto__note {
-          margin: 18px 0 0;
-
-          color:
-            var(--genesis-auto-muted);
-
+          min-height: 36px;
+          padding: 7px 13px;
+          border: 1px solid var(--g-border);
+          border-radius: 999px;
+          color: var(--g-secondary);
           font-size: 11px;
-
-          line-height: 1.8;
-        }
-
-        /* CAPABILITY TRANSFER */
-
-        .an-genesis-auto__transfer-grid {
-          display: grid;
-
-          grid-template-columns:
-            repeat(3,minmax(0,1fr));
-
-          gap: 16px;
-        }
-
-        .an-genesis-auto__transfer {
-          display: flex;
-
-          flex-direction: column;
-        }
-
-        .an-genesis-auto__transfer-link {
-          display: flex;
-
-          align-items: center;
-
-          justify-content: space-between;
-
-          gap: 14px;
-
-          margin-top: auto;
-
-          padding-top: 22px;
-
-          color:
-            var(--genesis-auto-text);
-
-          font-size: 11px;
-
           text-decoration: none;
         }
 
-        .an-genesis-auto__transfer-link span {
-          font-size: 18px;
+        /* WORKBENCH */
+
+        .genesis-panel {
+          padding: clamp(22px,4vw,50px);
         }
 
-        .an-genesis-auto__civilization {
-          margin-top: 18px;
+        .genesis-controls {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: flex-end;
+          gap: 14px;
+          margin: 25px 0;
+        }
 
-          padding:
-            clamp(35px,6vw,75px);
+        .genesis-controls label {
+          display: flex;
+          flex-direction: column;
+          gap: 9px;
+          flex: 1 1 125px;
+          min-width: 0;
+        }
 
+        .genesis-controls label > span {
+          color: var(--g-muted);
+          font-size: 11px;
+        }
+
+        .genesis-environment input[type="number"],
+        .genesis-environment select {
+          width: 100%;
+          min-width: 0;
+          min-height: 44px;
+          padding: 10px 13px;
+          border: 1px solid var(--g-border);
+          border-radius: 12px;
+          background: rgba(0,0,0,.22);
+          color: var(--g-text);
+          color-scheme: dark;
+          font-size: 16px;
+        }
+
+        .genesis-environment input[type="checkbox"] {
+          width: 19px;
+          height: 19px;
+          accent-color: #a6bac9;
+          cursor: pointer;
+        }
+
+        .genesis-button {
+          min-height: 44px;
+          padding: 11px 20px;
+          border: 1px solid
+            rgba(235,244,251,.17);
+          border-radius: 12px;
+          background: rgba(235,244,251,.055);
+          color: var(--g-text);
+          font-size: 12px;
+          cursor: pointer;
+          transition: background .2s ease;
+        }
+
+        .genesis-filter {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
+
+        .genesis-filter select {
+          width: auto;
+          max-width: 220px;
+        }
+
+        /* COMPUTATIONAL EXPERIMENT */
+
+        .genesis-equation {
+          font-family: Georgia, serif;
+          font-size: clamp(22px,4vw,36px)
+            !important;
           text-align: center;
         }
 
-        .an-genesis-auto__civilization h3 {
-          font-size:
-            clamp(42px,7vw,86px);
+        .genesis-chart {
+          display: block;
+          width: 100%;
+          height: auto;
+          color: var(--g-secondary);
+          background: rgba(0,0,0,.10);
+          border-radius: 16px;
+        }
 
+        .genesis-metrics {
+          display: grid;
+          grid-template-columns:
+            repeat(3,minmax(0,1fr));
+          gap: 12px;
+          margin: 24px 0;
+        }
+
+        .genesis-metrics > div {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          padding: 18px;
+          border: 1px solid var(--g-border);
+          border-radius: 16px;
+        }
+
+        .genesis-metrics span {
+          color: var(--g-muted);
+          font-size: 10px;
+        }
+
+        .genesis-metrics strong {
+          color: var(--g-text);
+          font-size: clamp(15px,2vw,24px);
+          font-weight: 350;
+          overflow-wrap: anywhere;
+        }
+
+        /* COMPOSITION */
+
+        .genesis-composition {
+          display: grid;
+          gap: 18px;
+        }
+
+        .genesis-selectable {
+          cursor: pointer;
+        }
+
+        .genesis-selectable:has(
+          input[type="checkbox"]:checked
+        ) {
+          border-color:
+            rgba(220,238,251,.48);
+          background:
+            rgba(220,238,251,.035);
+        }
+
+        /* SOURCE INSPECTION */
+
+        .genesis-environment details {
+          min-width: 0;
+        }
+
+        .genesis-object details,
+        .genesis-panel details {
+          padding-top: 13px;
+          border-top:
+            1px solid var(--g-border);
+        }
+
+        .genesis-environment summary {
+          color: var(--g-secondary);
+          font-size: 12px;
+          line-height: 1.7;
+          cursor: pointer;
+        }
+
+        .genesis-sources {
+          display: grid;
+          gap: 20px;
+          margin: 20px 0 8px;
+        }
+
+        .genesis-sources > div {
+          display: flex;
+          flex-direction: column;
+          gap: 9px;
+        }
+
+        .genesis-sources a,
+        .genesis-sources strong {
+          color: var(--g-text);
+          font-size: 13px;
+          font-weight: 400;
+          line-height: 1.7;
+          overflow-wrap: anywhere;
+        }
+
+        .genesis-note {
+          color: var(--g-muted) !important;
+          font-size: 11px !important;
+          line-height: 1.8;
+        }
+
+        /* ARCHIVE */
+
+        .genesis-archive {
+          display: grid;
+          gap: 18px;
+        }
+
+        .genesis-empty-field {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 14px;
+          min-height: 230px;
+          padding: 30px;
+          color: var(--g-secondary);
+          font-size: 13px;
+          text-align: center;
+        }
+
+        .genesis-empty-field > span {
+          color: var(--g-muted);
+          font-size: 45px;
           font-weight: 250;
         }
 
-        .an-genesis-auto__civilization p {
-          max-width: 580px;
-
-          margin-inline: auto;
-        }
-
-        /* ARCHITECTURAL TRANSPARENCY */
-
-        .an-genesis-auto__status-panel {
-          padding:
-            clamp(18px,3vw,32px);
-        }
-
-        .an-genesis-auto__status-row {
-          display: flex;
-
-          align-items: center;
-
-          justify-content: space-between;
-
-          gap: 20px;
-
-          padding: 17px 0;
-
-          border-bottom:
-            1px solid rgba(235,244,251,.07);
-        }
-
-        .an-genesis-auto__status-row:last-child {
-          border-bottom: 0;
-        }
-
-        .an-genesis-auto__status-row > span {
-          color:
-            var(--genesis-auto-secondary);
-
+        .genesis-notice {
+          padding: 16px;
+          border: 1px solid var(--g-border);
+          border-radius: 14px;
+          color: var(--g-secondary);
           font-size: 12px;
-
-          line-height: 1.7;
         }
 
-        .an-genesis-auto__status-row small {
-          color:
-            var(--genesis-auto-muted);
+        .genesis-workspace {
+          padding: clamp(20px,3vw,35px);
+          margin-bottom: 40px;
+        }
 
-          font-size: 8px;
+        .genesis-workspace[open] > summary {
+          margin-bottom: 30px;
+        }
 
+        /* DESTINATIONS */
+
+        .genesis-transfer {
+          display: grid;
+          grid-template-columns:
+            repeat(3,minmax(0,1fr));
+          gap: 12px;
+          margin: 40px 0;
+        }
+
+        .genesis-transfer a {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 20px;
+          border: 1px solid var(--g-border);
+          border-radius: 16px;
+          background: rgba(0,0,0,.12);
+          color: var(--g-secondary);
+          font-size: 13px;
+          text-decoration: none;
+        }
+
+        .genesis-footer {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 15px;
+          padding: 35px 0;
+          border-top:
+            1px solid var(--g-border);
+          color: var(--g-muted);
+          font-size: 10px;
           letter-spacing: .1em;
-
-          line-height: 1.7;
-
-          text-align: right;
         }
 
-        /* INTERACTION */
+        .genesis-footer a {
+          color: var(--g-secondary);
+          text-decoration: none;
+        }
 
-        .an-genesis-auto__navigation a:focus-visible,
-        .an-genesis-auto__architecture-branch:focus-visible,
-        .an-genesis-auto__transfer-link:focus-visible {
+        /* ACCESSIBILITY */
+
+        .genesis-environment a:focus-visible,
+        .genesis-environment button:focus-visible,
+        .genesis-environment input:focus-visible,
+        .genesis-environment select:focus-visible,
+        .genesis-environment summary:focus-visible {
           outline:
-            2px solid rgba(235,244,251,.65);
-
+            2px solid rgba(220,235,245,.75);
           outline-offset: 4px;
         }
 
         @media (hover: hover) and (pointer: fine) {
-
-          .an-genesis-auto__navigation a:hover,
-          .an-genesis-auto__architecture-branch:hover {
-            border-color:
-              rgba(235,244,251,.19);
-
-            background:
-              rgba(255,255,255,.025);
-
-            color:
-              rgba(250,252,254,.96);
+          .genesis-mode:hover,
+          .genesis-button:hover,
+          .genesis-object-actions a:hover,
+          .genesis-transfer a:hover {
+            color: var(--g-text);
+            background: rgba(235,244,251,.07);
           }
-
-          .an-genesis-auto__transfer-link:hover {
-            color: #fff;
-          }
-
         }
 
         /* TABLET */
 
-        @media (max-width: 1000px) {
+        @media (max-width: 1050px) {
 
-          .an-genesis-auto__activity-grid {
-            grid-template-columns:
-              repeat(2,minmax(0,1fr));
-          }
-
-          .an-genesis-auto__transfer-grid {
+          .genesis-gallery {
             grid-template-columns:
               repeat(2,minmax(0,1fr));
           }
@@ -2665,108 +2978,94 @@ export default function GenesisPage() {
 
         @media (max-width: 700px) {
 
-          .an-genesis-auto__section {
-            margin: 68px auto;
+          .genesis-header {
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 28px 0;
           }
 
-          .an-genesis-auto__section > h2 {
-            font-size:
-              clamp(29px,7.8vw,44px);
+          .genesis-header-status {
+            flex-direction: row;
+            width: 100%;
+            margin: 0;
+            text-align: left;
           }
 
-          .an-genesis-auto__glass {
-            padding: 23px;
-
-            border-radius: 21px;
-          }
-
-          .an-genesis-auto__activity-grid,
-          .an-genesis-auto__capability-grid,
-          .an-genesis-auto__archive-grid,
-          .an-genesis-auto__transfer-grid {
+          .genesis-toolbar {
             grid-template-columns:
-              minmax(0,1fr);
-
-            gap: 13px;
+              repeat(3,minmax(0,1fr));
+            gap: 5px;
+            padding: 6px;
+            border-radius: 19px;
           }
 
-          .an-genesis-auto__architecture {
-            padding: 18px;
-
-            border-radius: 23px;
-          }
-
-          .an-genesis-auto__architecture-branches {
-            grid-template-columns:
-              minmax(0,1fr);
-
-            gap: 9px;
-          }
-
-          .an-genesis-auto__architecture-branch {
-            padding: 18px;
-          }
-
-          .an-genesis-auto__architecture-branch h3 {
-            font-size: 25px;
-          }
-
-          .an-genesis-auto__archive-policy {
-            grid-template-columns:
-              minmax(0,1fr);
-
-            gap: 20px;
-          }
-
-          .an-genesis-auto__composition {
-            grid-template-columns:
-              repeat(2,minmax(0,1fr));
-          }
-
-          .an-genesis-auto__composition-step:last-child {
-            grid-column: 1 / -1;
-          }
-
-          .an-genesis-auto__generation-surface {
-            min-height: 330px;
-          }
-
-          .an-genesis-auto__navigation {
-            gap: 4px;
-          }
-
-          .an-genesis-auto__navigation a {
-            padding: 8px 10px;
-
+          .genesis-mode {
+            min-height: 68px;
+            gap: 7px;
             font-size: 10px;
           }
 
-          .an-genesis-auto__identity {
-            gap: 8px;
-
-            font-size: 7px;
+          .genesis-mode-symbol {
+            font-size: 23px;
           }
 
-          .an-genesis-auto__status-row {
-            align-items: flex-start;
+          .genesis-field {
+            margin: 30px 0 45px;
+          }
 
+          .genesis-gallery {
+            grid-template-columns:
+              minmax(0,1fr);
+            gap: 13px;
+          }
+
+          .genesis-glass {
+            border-radius: 20px;
+          }
+
+          .genesis-panel {
+            padding: 20px;
+          }
+
+          .genesis-metrics {
+            grid-template-columns:
+              minmax(0,1fr);
+          }
+
+          .genesis-metrics > div {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+          }
+
+          .genesis-controls {
             gap: 12px;
           }
 
-          .an-genesis-auto__status-row > span {
-            flex: 1;
+          .genesis-controls .genesis-button {
+            flex-basis: 100%;
           }
 
-          .an-genesis-auto__status-row small {
-            max-width: 105px;
+          .genesis-transfer {
+            grid-template-columns:
+              minmax(0,1fr);
+          }
+
+          .genesis-filter {
+            width: 100%;
+          }
+
+          .genesis-filter select {
+            flex: 1;
+            max-width: none;
           }
 
         }
 
         @media (prefers-reduced-motion: reduce) {
 
-          .an-genesis-auto__navigation a,
-          .an-genesis-auto__architecture-branch {
+          .genesis-mode,
+          .genesis-button {
             transition: none;
           }
 
@@ -2777,24 +3076,3 @@ export default function GenesisPage() {
     </main>
   );
 }
-
-/* ==========================================================
-   ARCHITECTURAL BOUNDARY
-
-   Stage 01 defines the autonomous
-   creation environment.
-
-   No automatic generation, simulation,
-   archive enforcement, or capability
-   transfer is claimed to be operational
-   until its corresponding engine has
-   been implemented and verified.
-
-   Founder authority remains independent.
-
-   Generated possibility remains distinct
-   from demonstrated physical capability.
-
-   Reality retains veto.
-
-========================================================== */

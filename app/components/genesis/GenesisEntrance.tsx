@@ -6,32 +6,15 @@ import { useId } from "react";
 /* ==========================================================
    ARCHENOVA / GENESIS
 
-   INTEGRATED ORIGINAL CREATION ENVIRONMENT
+   AUTONOMOUS FOUNDER ACTIVITY
 
-   The Origin of New Possibilities.
-
-   Integrated components:
-
-   - GenesisSymbol
-   - GenesisEntrance
-
-   Shared environments:
-
-   - ArcheNova HOME
-   - Independent Genesis page
-
-   Design principles:
-
-   - Independent intellectual creation
-   - Obsidian glass aesthetics
-   - Living symbolic architecture
-   - Responsive presentation
-   - Reduced-motion compatibility
-   - No external image dependency
+   Optical architecture:
+   - Translucent black
+   - Fine structural lines
+   - Subtle illumination
 
    CSS ownership:
    styles/globals.css
-
 ========================================================== */
 
 
@@ -44,8 +27,8 @@ const STARS = Array.from(
   (_, index) => ({
     x: (index * 137.508) % 360,
     y: (index * 79.731) % 320,
-    radius: index % 8 === 0 ? 1 : 0.45,
-    opacity: 0.12 + (index % 6) * 0.08,
+    radius: index % 8 === 0 ? 0.7 : 0.35,
+    opacity: 0.08 + (index % 6) * 0.035,
   }),
 );
 
@@ -53,17 +36,13 @@ const STARS = Array.from(
 /* ==========================================================
    GENESIS / LIVING SYMBOL
 
-   The emergence of new possibilities
-   from fundamental structures.
+   Translucent black.
+   Fine geometry.
+   Quiet structural depth.
 
    Shared by:
-
    - GenesisEntrance
    - /genesis/
-
-   Unique SVG identifiers prevent collisions
-   between multiple symbol instances.
-
 ========================================================== */
 
 export function GenesisSymbol() {
@@ -85,21 +64,23 @@ export function GenesisSymbol() {
       >
 
         {/* ==============================================
-            SYMBOL MATERIALS
+            TRANSLUCENT MATERIALS
         ============================================== */}
 
         <defs>
+
           <radialGradient id={ambientId}>
+
             <stop
               offset="0%"
-              stopColor="#999999"
-              stopOpacity="0.23"
+              stopColor="#555555"
+              stopOpacity="0.10"
             />
 
             <stop
               offset="45%"
-              stopColor="#333333"
-              stopOpacity="0.12"
+              stopColor="#222222"
+              stopOpacity="0.055"
             />
 
             <stop
@@ -107,50 +88,64 @@ export function GenesisSymbol() {
               stopColor="#000000"
               stopOpacity="0"
             />
+
           </radialGradient>
+
 
           <radialGradient
             id={surfaceId}
             cx="32%"
             cy="25%"
           >
+
             <stop
               offset="0%"
-              stopColor="#454545"
+              stopColor="#383838"
+              stopOpacity="0.24"
             />
 
             <stop
               offset="45%"
-              stopColor="#171717"
+              stopColor="#141414"
+              stopOpacity="0.18"
             />
 
             <stop
               offset="100%"
-              stopColor="#030303"
+              stopColor="#000000"
+              stopOpacity="0.10"
             />
+
           </radialGradient>
 
+
           <radialGradient id={coreId}>
+
             <stop
               offset="0%"
-              stopColor="#b0b0b0"
+              stopColor="#888888"
+              stopOpacity="0.36"
             />
 
             <stop
               offset="35%"
-              stopColor="#555555"
+              stopColor="#333333"
+              stopOpacity="0.22"
             />
 
             <stop
               offset="100%"
-              stopColor="#080808"
+              stopColor="#000000"
+              stopOpacity="0.10"
             />
+
           </radialGradient>
+
         </defs>
 
 
         {/* ==============================================
-            DEEP SPACE
+            QUIET STELLAR ENVIRONMENT
         ============================================== */}
 
         <circle
@@ -161,6 +156,7 @@ export function GenesisSymbol() {
         />
 
         <g className="an-genesis-symbol__stars">
+
           {STARS.map((star, index) => (
             <circle
               key={index}
@@ -168,9 +164,10 @@ export function GenesisSymbol() {
               cy={star.y}
               r={star.radius}
               opacity={star.opacity}
-              fill="#b0b0b0"
+              fill="#aaaaaa"
             />
           ))}
+
         </g>
 
 
@@ -180,10 +177,11 @@ export function GenesisSymbol() {
 
         <g
           fill="none"
-          stroke="#777777"
-          strokeWidth="0.5"
-          opacity="0.28"
+          stroke="#999999"
+          strokeWidth="0.3"
+          opacity="0.18"
         >
+
           {[66, 88, 112, 140].map((radius) => (
             <circle
               key={radius}
@@ -192,17 +190,19 @@ export function GenesisSymbol() {
               r={radius}
             />
           ))}
+
         </g>
 
 
         {/* ==============================================
-            PRIMARY POSSIBILITY ORBITS
+            PRIMARY ORBITS
         ============================================== */}
 
         <g className="
           an-genesis-symbol__orbit
           an-genesis-symbol__orbit--primary
         ">
+
           <ellipse
             cx="180"
             cy="160"
@@ -210,9 +210,9 @@ export function GenesisSymbol() {
             ry="38"
             transform="rotate(-35 180 160)"
             fill="none"
-            stroke="#a0a0a0"
-            strokeWidth="0.7"
-            opacity="0.52"
+            stroke="#b0b0b0"
+            strokeWidth="0.4"
+            opacity="0.48"
           />
 
           <ellipse
@@ -222,28 +222,31 @@ export function GenesisSymbol() {
             ry="46"
             transform="rotate(35 180 160)"
             fill="none"
-            stroke="#777777"
-            strokeWidth="0.6"
-            opacity="0.42"
+            stroke="#999999"
+            strokeWidth="0.35"
+            opacity="0.35"
           />
 
           <circle
             cx="296"
             cy="78"
-            r="2.2"
-            fill="#b8b8b8"
+            r="1.3"
+            fill="#b0b0b0"
+            opacity="0.65"
           />
+
         </g>
 
 
         {/* ==============================================
-            SECONDARY POSSIBILITY ORBITS
+            SECONDARY ORBITS
         ============================================== */}
 
         <g className="
           an-genesis-symbol__orbit
           an-genesis-symbol__orbit--secondary
         ">
+
           <ellipse
             cx="180"
             cy="160"
@@ -251,9 +254,9 @@ export function GenesisSymbol() {
             ry="30"
             transform="rotate(85 180 160)"
             fill="none"
-            stroke="#888888"
-            strokeWidth="0.65"
-            opacity="0.46"
+            stroke="#a0a0a0"
+            strokeWidth="0.35"
+            opacity="0.40"
           />
 
           <ellipse
@@ -263,18 +266,16 @@ export function GenesisSymbol() {
             ry="55"
             transform="rotate(-12 180 160)"
             fill="none"
-            stroke="#777777"
-            strokeWidth="0.6"
-            opacity="0.35"
+            stroke="#888888"
+            strokeWidth="0.3"
+            opacity="0.28"
           />
+
         </g>
 
 
         {/* ==============================================
-            ORIGINAL STRUCTURE
-
-            The emergence of an original creation
-            from interconnected fundamental principles.
+            TRANSLUCENT ORIGINAL STRUCTURE
         ============================================== */}
 
         <g className="an-genesis-symbol__structure">
@@ -284,13 +285,18 @@ export function GenesisSymbol() {
             cy="160"
             r="51"
             fill={`url(#${surfaceId})`}
-            stroke="#777777"
-            strokeWidth="0.7"
+            stroke="#999999"
+            strokeWidth="0.4"
+            strokeOpacity="0.36"
           />
+
+
+          {/* STRUCTURAL CONNECTIONS */}
 
           {Array.from(
             { length: 12 },
             (_, index) => {
+
               const angle =
                 (index * Math.PI) / 6;
 
@@ -302,27 +308,32 @@ export function GenesisSymbol() {
 
               return (
                 <g key={index}>
+
                   <line
                     x1="180"
                     y1="160"
                     x2={x}
                     y2={y}
-                    stroke="#888888"
-                    strokeWidth="0.6"
-                    opacity="0.32"
+                    stroke="#999999"
+                    strokeWidth="0.3"
+                    opacity="0.20"
                   />
 
                   <circle
                     cx={x}
                     cy={y}
-                    r="1.8"
+                    r="1.1"
                     fill="#b0b0b0"
-                    opacity="0.75"
+                    opacity="0.52"
                   />
+
                 </g>
               );
             },
           )}
+
+
+          {/* FUNDAMENTAL GEOMETRY */}
 
           <path
             d="
@@ -341,15 +352,18 @@ export function GenesisSymbol() {
               M180 160
               L155 175
             "
-            fill="#0b0b0b"
+            fill="#080808"
+            fillOpacity="0.18"
             stroke="#b0b0b0"
-            strokeWidth="0.9"
+            strokeWidth="0.5"
+            strokeOpacity="0.72"
             strokeLinejoin="round"
+            strokeLinecap="round"
           />
 
 
           {/* ============================================
-              LIVING CREATION CORE
+              QUIET CREATION CORE
           ============================================ */}
 
           <circle
@@ -359,14 +373,16 @@ export function GenesisSymbol() {
             r="10"
             fill={`url(#${coreId})`}
             stroke="#999999"
-            strokeWidth="0.5"
+            strokeWidth="0.3"
+            strokeOpacity="0.42"
           />
 
           <circle
             cx="180"
             cy="160"
-            r="2.2"
-            fill="#d0d0d0"
+            r="1.6"
+            fill="#c0c0c0"
+            opacity="0.75"
           />
 
         </g>
@@ -378,90 +394,72 @@ export function GenesisSymbol() {
 
 
 /* ==========================================================
-   GENESIS / CREATION CAPABILITIES
+   GENESIS / FOUNDER OPERATIONS
 ========================================================== */
 
-const GENESIS_CAPABILITIES = [
+const GENESIS_OPERATIONS = [
   {
-    number: "01",
-
-    title: "Principle Discovery",
-
-    description:
-      "Explore the fundamental structures underlying reality.",
+    id: "discover",
+    symbol: "◎",
+    title: "Discover",
   },
   {
-    number: "02",
-
-    title: "Knowledge Synthesis",
-
-    description:
-      "Connect knowledge across scientific and technological boundaries.",
+    id: "invent",
+    symbol: "✧",
+    title: "Invent",
   },
   {
-    number: "03",
-
-    title: "Original Creation",
-
-    description:
-      "Develop original hypotheses, models, inventions, and principles.",
+    id: "construct",
+    symbol: "◇",
+    title: "Construct",
   },
   {
-    number: "04",
-
-    title: "Reality Validation",
-
-    description:
-      "Expose every creation to evidence, experimentation, and correction.",
+    id: "simulate",
+    symbol: "∿",
+    title: "Simulate",
   },
   {
-    number: "05",
-
-    title: "Possibility Architecture",
-
-    description:
-      "Translate validated principles into new possibilities for civilization.",
+    id: "synthesize",
+    symbol: "⊕",
+    title: "Synthesize",
+  },
+  {
+    id: "archive",
+    symbol: "▤",
+    title: "Archive",
   },
 ] as const;
 
 
 /* ==========================================================
-   GENESIS / HOME ENTRANCE
+   GENESIS / SPACE ENTRANCE
 
-   Independent Original Creation Environment.
+   Minimal founder operation environment.
 
-   Positioned between:
-
-   Observatory
-       ↓
-   Genesis
-       ↓
-   Architecture
-
+   Existing global CSS architecture preserved.
 ========================================================== */
 
 export default function GenesisEntrance() {
   return (
     <div className="an-genesis__entrance">
 
-        <header className="an-genesis__intro">
+      {/* IDENTITY */}
+
+      <header className="an-genesis__intro">
 
         <p className="an-genesis__eyebrow">
-          ARCHENOVA ORIGINAL CREATION ENVIRONMENT
+          AUTONOMOUS FOUNDER ACTIVITY
         </p>
 
-         </header>
+      </header>
 
-      {/* ==============================================
-          LIVING GENESIS SYMBOL
-      ============================================== */}
+
+      {/* LIVING SYMBOL */}
 
       <GenesisSymbol />
 
 
-      {/* ==============================================
-          GENESIS IDENTITY
-      ============================================== */}
+      {/* GENESIS */}
 
       <header className="an-genesis__intro">
 
@@ -469,76 +467,55 @@ export default function GenesisEntrance() {
           Genesis.
         </h2>
 
-        <p className="an-genesis__statement">
-          The Origin of New Possibilities.
-        </p>
-
         <div
           className="an-genesis__rule"
           aria-hidden="true"
         />
 
-        <p className="an-genesis__lead">
-          Beyond the boundaries of existing knowledge —
-          creating original principles, testable hypotheses,
-          and new possibilities for civilization.
-        </p>
-
       </header>
 
 
-      {/* ==============================================
-          ORIGINAL CREATION CAPABILITIES
-      ============================================== */}
+      {/* FOUNDER OPERATIONS */}
 
-      <div className="an-genesis__capabilities">
+      <div
+        className="an-genesis__capabilities"
+        aria-label="Founder operations"
+      >
 
-        {GENESIS_CAPABILITIES.map((item) => (
-          <article
-            key={item.number}
+        {GENESIS_OPERATIONS.map((operation) => (
+          <Link
+            key={operation.id}
+            href={`/genesis/?mode=${operation.id}#genesis-field`}
             className="an-genesis__capability"
+            prefetch={false}
+            style={{
+              textDecoration: "none",
+              color: "inherit",
+              textAlign: "center",
+            }}
           >
 
-            <span className="an-genesis__number">
-              {item.number}
+            <span
+              className="an-genesis__number"
+              aria-hidden="true"
+            >
+              {operation.symbol}
             </span>
 
-            <h3>{item.title}</h3>
+            <h3>{operation.title}</h3>
 
-            <p>{item.description}</p>
-
-          </article>
+          </Link>
         ))}
 
       </div>
 
 
-      {/* ==============================================
-          KNOWLEDGE → CREATION → POSSIBILITY
-      ============================================== */}
-
-      <div className="an-genesis__transition">
-
-        <span>KNOWLEDGE</span>
-
-        <span aria-hidden="true">→</span>
-
-        <span>CREATION</span>
-
-        <span aria-hidden="true">→</span>
-
-        <span>POSSIBILITY</span>
-
-      </div>
-
-
-      {/* ==============================================
-          INDEPENDENT GENESIS ENVIRONMENT
-      ============================================== */}
+      {/* CREATION ENVIRONMENT */}
 
       <Link
         href="/genesis/"
         className="an-genesis__enter"
+        prefetch={false}
       >
 
         <span>Enter Genesis</span>
@@ -546,15 +523,6 @@ export default function GenesisEntrance() {
         <span aria-hidden="true">↗</span>
 
       </Link>
-
-
-      {/* ==============================================
-          GENESIS SIGNATURE
-      ============================================== */}
-
-      <footer className="an-genesis__signature">
-        INDEPENDENT THOUGHT · ORIGINAL CREATION
-      </footer>
 
     </div>
   );
