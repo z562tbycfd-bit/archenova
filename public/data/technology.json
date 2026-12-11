@@ -1,815 +1,815 @@
 {
   "ok": true,
-  "updated": "2026-12-05T14:56:58.355Z",
+  "updated": "2026-12-11T14:06:38.040Z",
   "items": [
     {
-      "source": "IAEA News",
-      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
-      "summary": "",
-      "ts": 1796453841000,
-      "publishedAt": "2026-12-05T06:57:21.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
       "source": "NASA",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
-      "ts": 1796447100000,
-      "publishedAt": "2026-12-05T05:05:00.000Z",
+      "title": "Strain Gage",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/strain-gage/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Strain Gage Modern wind tunnels typically use electrical strain gages to determine forces on the model. Multiple gages can be used to determine all the three forces and three moments. On t…",
+      "ts": 1796997946000,
+      "publishedAt": "2026-12-11T14:05:46.000Z",
       "categoryId": "space"
     },
     {
       "source": "NASA",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover —…",
-      "ts": 1796430006000,
-      "publishedAt": "2026-12-05T00:20:06.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-      "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-      "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
-      "ts": 1796412867000,
-      "publishedAt": "2026-12-04T19:34:27.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
-      "ts": 1796410747000,
-      "publishedAt": "2026-12-04T18:59:07.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Artemis III Crew Inspects Orion",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as th…",
-      "ts": 1796404779000,
-      "publishedAt": "2026-12-04T17:19:39.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: FDA approves first drug for CNS lymphoma ",
-      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
-      "ts": 1796404657000,
-      "publishedAt": "2026-12-04T17:17:37.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
-      "ts": 1796404298000,
-      "publishedAt": "2026-12-04T17:11:38.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
-      "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
-      "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
-      "ts": 1796400060000,
-      "publishedAt": "2026-12-04T16:01:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "ts": 1796400000000,
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. …",
-      "ts": 1796397747000,
-      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "title": "Hot-Wire Velocity Probe",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hot-Wire Velocity Probe In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation includes s…",
+      "ts": 1796997932000,
+      "publishedAt": "2026-12-11T14:05:32.000Z",
       "categoryId": "space"
     },
     {
       "source": "NASA",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected…",
-      "ts": 1796396482000,
-      "publishedAt": "2026-12-04T15:01:22.000Z",
+      "title": "Smoke Flow and Tufts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Smoke Flow and Tufts In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. In some wind tunnel tests, flow visualiz…",
+      "ts": 1796997913000,
+      "publishedAt": "2026-12-11T14:05:13.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Surface Oil Flow",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS The figure at the top of the page shows two flow visualization techniques, tufts and surface oil flows. The low-speed inlet shown in the photo uses tufts, which are described on a separate…",
+      "ts": 1796997897000,
+      "publishedAt": "2026-12-11T14:04:57.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Schlieren Systems",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/schlieren-systems/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Schlieren Systems This page describes an older flow visualization technique called schlieren photography. Schlieren photography is similar to the shadowgraph technique and relies on the fa…",
+      "ts": 1796997877000,
+      "publishedAt": "2026-12-11T14:04:37.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Laser Sheet",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/laser-sheet/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Laser Sheet The figure shows an F-16XL wind tunnel model in the NASA Langley Basic Aerodynamic Research Tunnel (BART). The flow over the top of the aircraft has been illuminated by three l…",
+      "ts": 1796997861000,
+      "publishedAt": "2026-12-11T14:04:21.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Laser Doppler Velocimetry – LDV",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/laser-doppler/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Laser Doppler Velocimetry – LDV In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation in…",
+      "ts": 1796997844000,
+      "publishedAt": "2026-12-11T14:04:04.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Five Hole Probe – Flow Direction",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/five-hole-probe/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Five Hole Probe – Flow Direction This page shows two photographs of a five-hole probe. The probe is used for diagnostic wind tunnel testing and in-flight testing to determine the flow dire…",
+      "ts": 1796997827000,
+      "publishedAt": "2026-12-11T14:03:47.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Inlet Instrumentation – 40-Probe Rake",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlet-instrumentation-40-probe-rake/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Inlet Instrumentation – 40-Probe Rake In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Model instrumentation c…",
+      "ts": 1796997810000,
+      "publishedAt": "2026-12-11T14:03:30.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Application of Newton’s Third Law – Action and Reaction",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Application of Newton’s Third Law—Action and Reaction Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His third law…",
+      "ts": 1796997728000,
+      "publishedAt": "2026-12-11T14:02:08.000Z",
       "categoryId": "space"
     },
     {
       "source": "STAT",
-      "title": "STAT+: Up and down the ladder: The latest comings and goings",
-      "url": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss",
-      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-      "ts": 1796396395000,
-      "publishedAt": "2026-12-04T14:59:55.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-      "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
-      "ts": 1796394740000,
-      "publishedAt": "2026-12-04T14:32:20.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Gearing up for the first FDA-approved psychedelics",
-      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-      "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
-      "ts": 1796394339000,
-      "publishedAt": "2026-12-04T14:25:39.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "New NIH proposal would get research in public much earlier",
-      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-      "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
-      "ts": 1796390191000,
-      "publishedAt": "2026-12-04T13:16:31.000Z",
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
+      "ts": 1796997600000,
+      "publishedAt": "2026-12-11T14:00:00.000Z",
       "categoryId": "bio"
     },
     {
       "source": "MIT Technology Review",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r…",
-      "ts": 1796389800000,
-      "publishedAt": "2026-12-04T13:10:00.000Z",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli…",
+      "ts": 1796994600000,
+      "publishedAt": "2026-12-11T13:10:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "CMS delays consequential rule on trans youth care",
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
+      "ts": 1796993257000,
+      "publishedAt": "2026-12-11T12:47:37.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+      "summary": "",
+      "ts": 1796991583000,
+      "publishedAt": "2026-12-11T12:19:43.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+      "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+      "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
+      "ts": 1796988600000,
+      "publishedAt": "2026-12-11T11:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a…",
+      "ts": 1796983200000,
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the …",
+      "ts": 1796983200000,
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
+      "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
+      "summary": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science.",
+      "ts": 1796981400000,
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
+      "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
+      "summary": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS.",
+      "ts": 1796981400000,
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
+      "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
+      "summary": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin.",
+      "ts": 1796981400000,
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+      "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+      "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+      "ts": 1796981400000,
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "The new villain in GTA 6 is health care",
+      "url": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss",
+      "summary": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system.",
+      "ts": 1796981400000,
+      "publishedAt": "2026-12-11T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "PerturbScope: A Teacher-Audited Multi-Agent System for Single-Cell Perturbation Prediction",
+      "url": "https://arxiv.org/abs/2612.15571",
+      "summary": "arXiv:2612.15571v1 Announce Type: new Abstract: Single-cell perturbation screens measure how compounds reshape transcription, yet profiling every drug across doses and contexts is impractical. Models must therefore predi…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
+      "url": "https://arxiv.org/abs/2612.15587",
+      "summary": "arXiv:2612.15587v1 Announce Type: new Abstract: The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortica…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+      "url": "https://arxiv.org/abs/2612.15732",
+      "summary": "arXiv:2612.15732v1 Announce Type: new Abstract: Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNA…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis",
+      "url": "https://arxiv.org/abs/2612.15808",
+      "summary": "arXiv:2612.15808v1 Announce Type: new Abstract: Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenes…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
+      "url": "https://arxiv.org/abs/2612.15930",
+      "summary": "arXiv:2612.15930v1 Announce Type: new Abstract: In conservation biology, the potential loss of biodiversity due to rapid extinction events in the near future is a topical issue. Biodiversity can be measured in various wa…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Multi-step activation in network-level signalling models:node reduction, orientability and travelling fronts",
+      "url": "https://arxiv.org/abs/2612.16014",
+      "summary": "arXiv:2612.16014v1 Announce Type: new Abstract: Network-level models of signalling pathways represent each protein by one activity variable and each interaction by an activating or inhibiting edge. Results at this level,…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "url": "https://arxiv.org/abs/2612.16089",
+      "summary": "arXiv:2612.16089v1 Announce Type: new Abstract: Protein Language Models (pLMs) such as Evolutionary Scale Modeling-2 (ESM-2) have become widely used tools to predict how mutations affect protein stability ($\\Delta\\Delta …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Generalized Mass-Action Rescue of Infinitesimal Homeostasis",
+      "url": "https://arxiv.org/abs/2612.16113",
+      "summary": "arXiv:2612.16113v1 Announce Type: new Abstract: We study whether generalized mass-action kinetics can produce infinitesimal homeostasis in reaction networks that fail under classical mass-action kinetics. We focus on two…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "From stochastic patch dynamics to Levins' time-dependent metapopulation model",
+      "url": "https://arxiv.org/abs/2612.16245",
+      "summary": "arXiv:2612.16245v1 Announce Type: new Abstract: We derive Levins' time-dependent metapopulation model from a birth--death process with time-dependent colonisation and local extinction rates. If $Y_n(t)$ denotes the numbe…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+      "url": "https://arxiv.org/abs/2612.16348",
+      "summary": "arXiv:2612.16348v1 Announce Type: new Abstract: Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-cond…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Beyond homogeneous mixing: saturation and shielding in epidemic models",
+      "url": "https://arxiv.org/abs/2612.16652",
+      "summary": "arXiv:2612.16652v1 Announce Type: new Abstract: We investigate how departures from the homogeneous-mixing assumption can be incorporated into low-dimensional epidemic models without introducing explicit spatial or networ…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
+      "url": "https://arxiv.org/abs/2612.16764",
+      "summary": "arXiv:2612.16764v1 Announce Type: new Abstract: We investigate adaptive mechanical networks composed of nonlinear mechanical neurons coupled through memristive synapses with internal memory variables. Learning emerges fr…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Mixed updating unlocks cooperation on star graphs",
+      "url": "https://arxiv.org/abs/2612.17061",
+      "summary": "arXiv:2612.17061v1 Announce Type: new Abstract: Population structure and the governing updating rules decide whether selection favors cooperation. The updating rules most studied in evolutionary graph theory are Birth-de…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "An amodal code for occluded objects emerges in primate visual cortex",
+      "url": "https://arxiv.org/abs/2612.17160",
+      "summary": "arXiv:2612.17160v1 Announce Type: new Abstract: Objects in natural scenes are often partially occluded by other objects, yet primates recognize them readily and perceive them as complete. How the neural population codes …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Massively Parallel Simulation of Peptide Interactions",
+      "url": "https://arxiv.org/abs/2612.17267",
+      "summary": "arXiv:2612.17267v1 Announce Type: new Abstract: Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+      "url": "https://arxiv.org/abs/2612.17289",
+      "summary": "arXiv:2612.17289v1 Announce Type: new Abstract: Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, wher…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "PACT: A Self-Explaining Scoring Function for Protein-Ligand Binding Affinity with Context-Dependent Interaction Terms",
+      "url": "https://arxiv.org/abs/2612.15593",
+      "summary": "arXiv:2612.15593v1 Announce Type: cross Abstract: Structure-based affinity predictors return one number, and an explanation can be added afterward using post-hoc attributions or attention weights that are not expressed i…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+      "url": "https://arxiv.org/abs/2612.16195",
+      "summary": "arXiv:2612.16195v1 Announce Type: cross Abstract: Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+      "url": "https://arxiv.org/abs/2612.16246",
+      "summary": "arXiv:2612.16246v1 Announce Type: cross Abstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in sca…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
+      "url": "https://arxiv.org/abs/2612.16337",
+      "summary": "arXiv:2612.16337v1 Announce Type: cross Abstract: Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
+      "url": "https://arxiv.org/abs/2612.16931",
+      "summary": "arXiv:2612.16931v1 Announce Type: cross Abstract: Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generaliz…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+      "url": "https://arxiv.org/abs/2612.17275",
+      "summary": "arXiv:2612.17275v1 Announce Type: cross Abstract: Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions bu…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "url": "https://arxiv.org/abs/2612.17340",
+      "summary": "arXiv:2612.17340v1 Announce Type: cross Abstract: All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Physical disturbance expands the climate space of annual plant dominance in grasslands",
+      "url": "https://arxiv.org/abs/2607.08251",
+      "summary": "arXiv:2607.08251v3 Announce Type: replace Abstract: Disturbance regimes and changing nutrient inputs are affecting the structure and functioning of plant communities. Life-history theory predicts that disturbance should …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Dendritic organization shapes the readout of neural population codes",
+      "url": "https://arxiv.org/abs/2607.24990",
+      "summary": "arXiv:2607.24990v2 Announce Type: replace Abstract: A population's ability to distinguish stimuli depends on which afferents are sampled and how their signals are combined within dendrites. We separated these contributio…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Adaptive therapy under parametric, structural, and measurement uncertainty",
+      "url": "https://arxiv.org/abs/2608.18387",
+      "summary": "arXiv:2608.18387v2 Announce Type: replace Abstract: Adaptive therapy has emerged as a promising treatment strategy that exploits within-tumour competition to delay disease progression. Implementation, however, typically …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Geometric and algebraic inference in humans and neural networks",
+      "url": "https://arxiv.org/abs/2611.00387",
+      "summary": "arXiv:2611.00387v2 Announce Type: replace Abstract: Humans possess a remarkable ability to draw inferences from limited data. While some inferences are made intuitively from past experience, others require online reasoni…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Recurrent thalamocortical dynamics coordinate the preservation, use and integration of sensory history",
+      "url": "https://arxiv.org/abs/2611.28799",
+      "summary": "arXiv:2611.28799v3 Announce Type: replace Abstract: A sensory stimulus informs the current decision and reshapes the neural state through which later stimuli are processed. How does a single circuit preserve earlier expe…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Covariant visual operations in deep networks and modelling of biological vision",
+      "url": "https://arxiv.org/abs/2611.37089",
+      "summary": "arXiv:2611.37089v3 Announce Type: replace Abstract: In visual data, there may in general be substantial variabilities as caused by geometric image transformations. Unless these variabilities are explicitly accounted for,…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Dynamic Vine Copulas: Detecting and Quantifying Time-Varying Multivariate Dependence",
+      "url": "https://arxiv.org/abs/2605.03061",
+      "summary": "arXiv:2605.03061v3 Announce Type: replace-cross Abstract: Multivariate dependence can change even when rank correlations remain constant, and different pairs of variables may change at different times. We define a dynami…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "PepALD: Macrocyclic Peptide Generation via Autoregressive Latent Diffusion",
+      "url": "https://arxiv.org/abs/2606.14510",
+      "summary": "arXiv:2606.14510v2 Announce Type: replace-cross Abstract: Macrocyclic peptides are promising therapeutic candidates for intracellular targets, but their design requires simultaneous control over non-natural monomer chemi…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
+      "url": "https://arxiv.org/abs/2607.06629",
+      "summary": "arXiv:2607.06629v3 Announce Type: replace-cross Abstract: Brain age - the age inferred from a physiological recording - is an emerging biomarker whose deviation from chronological age tracks neurological and psychiatric …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Markov state models revisited: Principles and algorithms for unbiased observables",
+      "url": "https://arxiv.org/abs/2607.19452",
+      "summary": "arXiv:2607.19452v3 Announce Type: replace-cross Abstract: Markov state models (MSMs) use short segments of molecular dynamics trajectories to estimate long-timescale kinetics and transition mechanisms. Standard MSMs use …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Label-free cell counting and viability prediction with brightfield imaging and deep learning",
+      "url": "https://arxiv.org/abs/2610.10473",
+      "summary": "arXiv:2610.10473v3 Announce Type: replace-cross Abstract: Cell viability assessment is a core requirement in cell culture systems, with critical applications in biopharmaceutical manufacturing and drug development. Conve…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
+      "url": "https://arxiv.org/abs/2610.25898",
+      "summary": "arXiv:2610.25898v5 Announce Type: replace-cross Abstract: Identifying transitions between relatively stable patterns of neural activity helps reveal how the brain organizes continuous experience. Greedy State Boundary Se…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "ProteoCraft: Protein Design as Proposal-Verification Search",
+      "url": "https://arxiv.org/abs/2611.03963",
+      "summary": "arXiv:2611.03963v2 Announce Type: replace-cross Abstract: Protein-protein interactions underpin nearly all biological processes. Yet, designing proteins with desired interactions remains challenging due to the structural…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Do sEMG Foundation Models Improve Cross-Subject Generalisation?",
+      "url": "https://arxiv.org/abs/2611.08199",
+      "summary": "arXiv:2611.08199v2 Announce Type: replace-cross Abstract: sEMG foundation models have recently emerged as a promising framework for training neuromotor decoding models that transfer across users and tasks. However, they …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice",
+      "url": "https://arxiv.org/abs/2612.09021",
+      "summary": "arXiv:2612.09021v2 Announce Type: replace-cross Abstract: Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false ob…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Vision-language models as zero-shot annotators for animal pose estimation",
+      "url": "https://arxiv.org/abs/2612.13460",
+      "summary": "arXiv:2612.13460v2 Announce Type: replace-cross Abstract: Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation. Recent work suggests that vision-language models (VLMs) can…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "categoryId": "bio"
     },
     {
       "source": "Genetic Engineering News",
-      "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
-      "url": "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/",
-      "summary": "Dilated Spatial Context for the Tumor Microenvironment (DiSCoTME) integrates histology images with spatial transcriptomics for an approach that could help researchers investigate how local tissue environments relate to c…",
-      "ts": 1796386681000,
-      "publishedAt": "2026-12-04T12:18:01.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "United Nations News",
-      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-      "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Gaza: Suspected meningitis cases quadruple",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-      "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plumm…",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-      "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-      "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refuge…",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-      "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
-      "ts": 1796385600000,
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for …",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-      "summary": "",
-      "ts": 1796378400000,
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
-      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-      "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "title": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer",
+      "url": "https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/",
+      "summary": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study S…",
+      "ts": 1796943298000,
+      "publishedAt": "2026-12-10T22:54:58.000Z",
       "categoryId": "bio"
     },
     {
       "source": "STAT",
-      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+      "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
+      "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
+      "ts": 1796943081000,
+      "publishedAt": "2026-12-10T22:51:21.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Proteomics Decoding the Unread Layer",
+      "url": "https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/",
+      "summary": "Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics Decoding the Unread Layer appeared first on GEN - Genetic Engineering a…",
+      "ts": 1796929431000,
+      "publishedAt": "2026-12-10T19:03:51.000Z",
       "categoryId": "bio"
     },
     {
       "source": "STAT",
-      "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
-      "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
-      "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
+      "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
+      "ts": 1796929200000,
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Top 50 NIH Funded Institutions of FY 2026",
+      "url": "https://www.genengnews.com/industry-news/top-50-nih-funded-institutions-of-fy-2026/",
+      "summary": "Advocates anticipate relief from the new Congress as nearly half of the largest recipients of agency grants continued to see their funding reduced from the previous fiscal year. Among those that will be watching closely …",
+      "ts": 1796928147000,
+      "publishedAt": "2026-12-10T18:42:27.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis",
+      "url": "https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/",
+      "summary": "Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve pati…",
+      "ts": 1796927821000,
+      "publishedAt": "2026-12-10T18:37:01.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Epigenomics Hits the Mark",
+      "url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+      "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineerin…",
+      "ts": 1796926090000,
+      "publishedAt": "2026-12-10T18:08:10.000Z",
       "categoryId": "bio"
     },
     {
       "source": "STAT",
-      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-      "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
+      "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
+      "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
+      "ts": 1796926014000,
+      "publishedAt": "2026-12-10T18:06:54.000Z",
       "categoryId": "bio"
     },
     {
-      "source": "STAT",
-      "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-      "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
+      "source": "Genetic Engineering News",
+      "title": "Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis",
+      "url": "https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/",
+      "summary": "Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially poi…",
+      "ts": 1796922222000,
+      "publishedAt": "2026-12-10T17:03:42.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
-      "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-      "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
-      "ts": 1796376600000,
-      "publishedAt": "2026-12-04T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO)…",
-      "ts": 1796371556000,
-      "publishedAt": "2026-12-04T08:05:56.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Course Advances Lung and Prostate Cancer Care",
-      "url": "http://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care",
-      "summary": "",
-      "ts": 1796371366000,
-      "publishedAt": "2026-12-04T08:02:46.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
-      "ts": 1796360700000,
-      "publishedAt": "2026-12-04T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Major Storm Soaks Southern California",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "ts": 1796360460000,
-      "publishedAt": "2026-12-04T05:01:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Can predation sustain life in the deep biosphere?",
-      "url": "https://arxiv.org/abs/2612.04401",
-      "summary": "arXiv:2612.04401v1 Announce Type: new Abstract: The deep biosphere supports abundant and diverse microbial communities despite scarce energy and nutrients. Genomic evidence suggests predation may allow some bacteria to p…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
-      "url": "https://arxiv.org/abs/2612.04555",
-      "summary": "arXiv:2612.04555v1 Announce Type: new Abstract: Oracle-guided biological sequence design must improve predicted function without moving outside the sequence distribution where the oracle is trustworthy. We introduce Gene…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Climate-driven agent-based scenario modeling of Puccinia menthae epidemics in oregano-growing areas of northern Chile",
-      "url": "https://arxiv.org/abs/2612.04700",
-      "summary": "arXiv:2612.04700v1 Announce Type: new Abstract: Rust fungi may affect oregano (Origanum vulgare) production in northern Chile, but climatic influences on local epidemic spread remain uncertain. We present a spatial stoch…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
-      "url": "https://arxiv.org/abs/2612.04736",
-      "summary": "arXiv:2612.04736v1 Announce Type: new Abstract: Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "On the rarity of technological life under major evolutionary transitions",
-      "url": "https://arxiv.org/abs/2612.04955",
-      "summary": "arXiv:2612.04955v1 Announce Type: new Abstract: Brandon Carter's hard-steps model argues that because technological life emerged on Earth on a timescale comparable to the Sun's main-sequence lifetime, technological life …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Mediator kinase-module and SAGA core subunits reverse transcriptional control across human T cell states",
-      "url": "https://arxiv.org/abs/2612.05256",
-      "summary": "arXiv:2612.05256v1 Announce Type: new Abstract: Transcriptional coactivators are modeled as uniform activators, yet deleting MED12 raises CD25 (IL2RA) in resting human CD4$^+$ T cells while lowering it after stimulation.…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Inference of Dominance effects from Evolving Diploid Populations",
-      "url": "https://arxiv.org/abs/2612.05379",
-      "summary": "arXiv:2612.05379v1 Announce Type: new Abstract: Inferring multilocus fitness landscapes in diploid populations requires disentangling additive, dominance, and epistatic effects, yet many approaches in current use are com…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A Biological Reinterpretation of Next-Generation Elasticity: The Most Frequent Life Histories in Generational Cycles",
-      "url": "https://arxiv.org/abs/2612.05471",
-      "summary": "arXiv:2612.05471v1 Announce Type: new Abstract: Understanding how individual life histories collectively shape the long-term structure of populations is a fundamental problem in population biology. In this study, we esta…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
-      "url": "https://arxiv.org/abs/2612.05765",
-      "summary": "arXiv:2612.05765v1 Announce Type: new Abstract: For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamica…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
-      "url": "https://arxiv.org/abs/2612.05808",
-      "summary": "arXiv:2612.05808v1 Announce Type: new Abstract: Wrist actigraphy can describe nocturnal rest-activity organization beyond average activity, but within-night state transitions remain under-studied in population samples. U…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A new definition of biological fitness",
-      "url": "https://arxiv.org/abs/2612.05847",
-      "summary": "arXiv:2612.05847v1 Announce Type: new Abstract: Many biologically intuitive ideas are given mathematical articulation with a new very abstract definition that matches the level at which biologists commonly use the term `…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
-      "url": "https://arxiv.org/abs/2612.06250",
-      "summary": "arXiv:2612.06250v1 Announce Type: new Abstract: In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in t…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
-      "url": "https://arxiv.org/abs/2612.06262",
-      "summary": "arXiv:2612.06262v1 Announce Type: new Abstract: The Dynamical Emergence Theory of consciousness (Moyal, Fekete, & Edelman 2020) identifies a system's basic phenomenal experience with its self-diagnosis --- a process wher…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-      "url": "https://arxiv.org/abs/2612.06281",
-      "summary": "arXiv:2612.06281v1 Announce Type: new Abstract: We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. W…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Ultrametric Network Phylogenetic Diversity and the Greedy Algorithm",
-      "url": "https://arxiv.org/abs/2612.04446",
-      "summary": "arXiv:2612.04446v1 Announce Type: cross Abstract: Phylogenetic diversity (PD) measures the amount of evolutionary history represented by a set of species. On phylogenetic trees, a set of $k$ species maximizing PD can be …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
-      "url": "https://arxiv.org/abs/2612.04584",
-      "summary": "arXiv:2612.04584v1 Announce Type: cross Abstract: Brain activity measured with functional magnetic resonance imaging (fMRI) can be represented at multiple spatial resolutions via different brain atlases. However, machine…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
-      "url": "https://arxiv.org/abs/2612.05311",
-      "summary": "arXiv:2612.05311v1 Announce Type: cross Abstract: Cerebellar-like circuits combine input streams that differ in how many stimuli they carry and in how reliable they are, and their expanded layers contain purely selective…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
-      "url": "https://arxiv.org/abs/2612.05334",
-      "summary": "arXiv:2612.05334v1 Announce Type: cross Abstract: Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. W…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "SVIPE: Sequentially Verified Prior Elicitation for Guaranteed Knowledge-Driven Bayesian Inference",
-      "url": "https://arxiv.org/abs/2612.05696",
-      "summary": "arXiv:2612.05696v1 Announce Type: cross Abstract: Prior elicitation from large language models offers a scalable alternative to expert driven Bayesian workflow, but no existing framework offers formal guarantees that eli…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
-      "url": "https://arxiv.org/abs/2612.05830",
-      "summary": "arXiv:2612.05830v1 Announce Type: cross Abstract: Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separa…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
-      "url": "https://arxiv.org/abs/2612.06012",
-      "summary": "arXiv:2612.06012v1 Announce Type: cross Abstract: True random numbers underpin digital privacy, but they must be drawn from an unpredictable physical process whose random aspects can be privately observed. We show that D…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
-      "url": "https://arxiv.org/abs/2612.06084",
-      "summary": "arXiv:2612.06084v1 Announce Type: cross Abstract: An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Flexible inference of evolutionary accumulation dynamics using uncertain observational data",
-      "url": "https://arxiv.org/abs/2502.05872",
-      "summary": "arXiv:2502.05872v5 Announce Type: replace Abstract: Understanding and predicting evolutionary accumulation pathways is a key objective in many fields of research, ranging from classical evolutionary biology to diverse ap…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
-      "url": "https://arxiv.org/abs/2511.08292",
-      "summary": "arXiv:2511.08292v3 Announce Type: replace Abstract: Encoding the distance between locations in space is essential for accurate navigation. Grid cells, a functional class of neurons in medial entorhinal cortex, are believ…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "MorpheusAI: agents autonomously generate, execute and refine virtual tissue models",
-      "url": "https://arxiv.org/abs/2611.05413",
-      "summary": "arXiv:2611.05413v2 Announce Type: replace Abstract: Virtual tissue models link observations to mechanistic hypotheses, but building them demands expertise in biology, mathematics and programming. Large language model age…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Ranking honeybee breeder colonies: a probabilistic method using vine copulas to consider multiple criteria",
-      "url": "https://arxiv.org/abs/2611.31322",
-      "summary": "arXiv:2611.31322v2 Announce Type: replace Abstract: Ranking honeybee colonies according to multiple performance criteria is central to selection in bee breeding, but deterministic scores provide limited information about…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Resolving cell states in spatial transcriptomics with SCATTER",
-      "url": "https://arxiv.org/abs/2611.34798",
-      "summary": "arXiv:2611.34798v2 Announce Type: replace Abstract: A spatial transcriptomic spot can capture transcripts from multiple cell types, making local expression changes difficult to distinguish from changes in cell-type compo…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Encoding syntactic objects and Merge operations in function spaces",
-      "url": "https://arxiv.org/abs/2507.13501",
-      "summary": "arXiv:2507.13501v3 Announce Type: replace-cross Abstract: We provide a mathematical argument showing that, given a representation of lexical items as functions (wavelets, for instance) in some function space, it is possi…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers",
-      "url": "https://arxiv.org/abs/2508.08289",
-      "summary": "arXiv:2508.08289v4 Announce Type: replace-cross Abstract: Attention is widely described as an associative memory, yet that metaphor alone does not predict how a layer behaves under intervention. Classical conditioning su…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "EvoLen: Evolution-Guided Tokenization for DNA Language Model",
-      "url": "https://arxiv.org/abs/2604.08698",
-      "summary": "arXiv:2604.08698v4 Announce Type: replace-cross Abstract: Tokens serve as the basic units of representation in DNA language models (DNALMs), yet their design remains underexplored. Unlike natural language, DNA lacks inhe…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A tailored polymer filling enables rapid and gated colloid transport through mesoporous membranes",
-      "url": "https://arxiv.org/abs/2608.27995",
-      "summary": "arXiv:2608.27995v2 Announce Type: replace-cross Abstract: Polymer-functionalized mesopores are an emerging technology for colloid separation, sensing and delivery. Their remarkable potential is exemplified by nuclear por…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "The price of knowing how a network computes",
-      "url": "https://arxiv.org/abs/2611.08469",
-      "summary": "arXiv:2611.08469v3 Announce Type: replace-cross Abstract: Whether an artificial neural network is safe, correctly explained or conscious depends on how it computes, not only on what it outputs. Such claims are tested by …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
-      "url": "https://arxiv.org/abs/2611.36789",
-      "summary": "arXiv:2611.36789v2 Announce Type: replace-cross Abstract: We prove that every finite weakly reversible reaction network, modelled as a continuous-time Markov chain with stochastic mass-action kinetics, is positive recurr…",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "url": "https://arxiv.org/abs/2611.38107",
-      "summary": "arXiv:2611.38107v2 Announce Type: replace-cross Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Commitment depth and the lifetime of nearly irreversible decisions in stochastic reaction networks",
-      "url": "https://arxiv.org/abs/2612.00935",
-      "summary": "arXiv:2612.00935v2 Announce Type: replace-cross Abstract: Models of biochemical decisions often contain irreversible reactions, although the underlying chemistry is reversible. We add to every irreversible reaction of a …",
-      "ts": 1796360400000,
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "ts": 1796342400000,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "categoryId": "ai-compute"
     },
     {
       "source": "NVIDIA",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I s…",
-      "ts": 1796341986000,
-      "publishedAt": "2026-12-03T23:53:06.000Z",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omn…",
+      "ts": 1796922035000,
+      "publishedAt": "2026-12-10T17:00:35.000Z",
       "categoryId": "ai-compute"
     },
     {
-      "source": "NVIDIA",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a …",
-      "ts": 1796341313000,
-      "publishedAt": "2026-12-03T23:41:53.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years.…",
-      "ts": 1796332468000,
-      "publishedAt": "2026-12-03T21:14:28.000Z",
-      "categoryId": "space"
+      "source": "IAEA News",
+      "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "ts": 1796921950000,
+      "publishedAt": "2026-12-10T16:59:10.000Z",
+      "categoryId": "energy-climate"
     },
     {
       "source": "Genetic Engineering News",
-      "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
-      "url": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
-      "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumor may act as a cooperative ecosystem, and pointing to potential cancer vulnerability…",
-      "ts": 1796327637000,
-      "publishedAt": "2026-12-03T19:53:57.000Z",
+      "title": "BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline",
+      "url": "https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/",
+      "summary": "Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineff…",
+      "ts": 1796920448000,
+      "publishedAt": "2026-12-10T16:34:08.000Z",
       "categoryId": "bio"
     },
     {
       "source": "Genetic Engineering News",
-      "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
-      "url": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
-      "summary": "Talus Bio will use the funding to further develop its Ptarmigan AI models and to scale MARMOT, its proprietary proteomics platform for measuring how compounds interact with proteins. The post Talus Bio Raises $14M to Sca…",
-      "ts": 1796327553000,
-      "publishedAt": "2026-12-03T19:52:33.000Z",
+      "title": "SMSR Microscopy Pushing the Limits of What Is Seen… and Measured",
+      "url": "https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/",
+      "summary": "Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements. The post SMSR Microscopy Pushing the Limits of What Is Seen… and Measured appeared first on GEN - …",
+      "ts": 1796920236000,
+      "publishedAt": "2026-12-10T16:30:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "url": "https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/",
+      "summary": "From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appear…",
+      "ts": 1796918506000,
+      "publishedAt": "2026-12-10T16:01:46.000Z",
       "categoryId": "bio"
     },
     {
       "source": "STAT",
-      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
-      "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
-      "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
-      "ts": 1796326730000,
-      "publishedAt": "2026-12-03T19:38:50.000Z",
+      "title": "STAT+: Democrats to target insurance execs",
+      "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
+      "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
+      "ts": 1796918045000,
+      "publishedAt": "2026-12-10T15:54:05.000Z",
       "categoryId": "bio"
     },
     {
-      "source": "NASA",
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "ts": 1796326020000,
-      "publishedAt": "2026-12-03T19:27:00.000Z",
-      "categoryId": "space"
-    },
-    {
       "source": "Genetic Engineering News",
-      "title": "Doing More with Less: When Constraints Shape Bioprocessing Decisions",
-      "url": "https://www.genengnews.com/resources/ebooks/doing-more-with-less-when-constraints-shape-bioprocessing-decisions/",
-      "summary": "This eBook examines how bioprocessing teams are navigating these dynamics. It explores where emerging constraints are emerging, how different intensification strategies are being applied, and what it takes to make decisi…",
-      "ts": 1796322703000,
-      "publishedAt": "2026-12-03T18:31:43.000Z",
+      "title": "Tunable RNA Boosts Gene Function in Haploinsufficiencies",
+      "url": "https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/",
+      "summary": "Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN…",
+      "ts": 1796917601000,
+      "publishedAt": "2026-12-10T15:46:41.000Z",
       "categoryId": "bio"
     },
     {
       "source": "SpaceNews",
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Ci…",
-      "ts": 1796321940000,
-      "publishedAt": "2026-12-03T18:19:00.000Z",
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on Sp…",
+      "ts": 1796916966000,
+      "publishedAt": "2026-12-10T15:36:06.000Z",
       "categoryId": "space"
     },
     {
-      "source": "NASA",
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of …",
-      "ts": 1796320800000,
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "categoryId": "space"
+      "source": "IAEA News",
+      "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
+      "url": "http://www.iaea.org/newscenter/news/partnership-for-nuclear-security-iaea-and-eu-train-experts",
+      "summary": "",
+      "ts": 1796916868000,
+      "publishedAt": "2026-12-10T15:34:28.000Z",
+      "categoryId": "energy-climate"
     },
     {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of qua…",
-      "ts": 1796319830000,
-      "publishedAt": "2026-12-03T17:43:50.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "I Am Artemis: Patricia Ortiz",
-      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmos…",
-      "ts": 1796317200000,
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "categoryId": "space"
+      "source": "STAT",
+      "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
+      "url": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+      "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
+      "ts": 1796916650000,
+      "publishedAt": "2026-12-10T15:30:50.000Z",
+      "categoryId": "bio"
     },
     {
       "source": "SpaceNews",
-      "title": "The threats to space and the space industry in 2027",
-      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the spac…",
-      "ts": 1796316278000,
-      "publishedAt": "2026-12-03T16:44:38.000Z",
+      "title": "A new test for Space Force acquisition",
+      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A ne…",
+      "ts": 1796914983000,
+      "publishedAt": "2026-12-10T15:03:03.000Z",
       "categoryId": "space"
     },
     {
       "source": "STAT",
-      "title": "STAT+: Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-      "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
-      "ts": 1796315147000,
-      "publishedAt": "2026-12-03T16:25:47.000Z",
+      "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
+      "summary": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development.",
+      "ts": 1796914892000,
+      "publishedAt": "2026-12-10T15:01:32.000Z",
       "categoryId": "bio"
     },
     {
-      "source": "NVIDIA",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a h…",
-      "ts": 1796313633000,
-      "publishedAt": "2026-12-03T16:00:33.000Z",
+      "source": "OpenAI",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "ts": 1796914800000,
+      "publishedAt": "2026-12-10T15:00:00.000Z",
       "categoryId": "ai-compute"
     },
     {
       "source": "STAT",
-      "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
-      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
-      "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
-      "ts": 1796313600000,
-      "publishedAt": "2026-12-03T16:00:00.000Z",
+      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+      "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
+      "ts": 1796913220000,
+      "publishedAt": "2026-12-10T14:33:40.000Z",
       "categoryId": "bio"
     },
     {
-      "source": "NASA",
-      "title": "Astronaut Installs IROSA",
-      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, i…",
-      "ts": 1796312436000,
-      "publishedAt": "2026-12-03T15:40:36.000Z",
-      "categoryId": "space"
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
+      "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
+      "ts": 1796912992000,
+      "publishedAt": "2026-12-10T14:29:52.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "ts": 1796911200000,
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+      "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+      "summary": "",
+      "ts": 1796911193000,
+      "publishedAt": "2026-12-10T13:59:53.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2…",
+      "ts": 1796908200000,
+      "publishedAt": "2026-12-10T13:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
+      "summary": "",
+      "ts": 1796908125000,
+      "publishedAt": "2026-12-10T13:08:45.000Z",
+      "categoryId": "energy-climate"
     },
     {
       "source": "STAT",
-      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
-      "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
-      "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…",
-      "ts": 1796312237000,
-      "publishedAt": "2026-12-03T15:37:17.000Z",
+      "title": "How AI could reshape IVF treatments",
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
+      "ts": 1796906799000,
+      "publishedAt": "2026-12-10T12:46:39.000Z",
       "categoryId": "bio"
     }
   ],
