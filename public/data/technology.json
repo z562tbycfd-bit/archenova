@@ -1,7 +1,115 @@
 {
   "ok": true,
-  "updated": "2026-12-11T15:40:55.932Z",
+  "updated": "2026-12-11T18:29:46.958Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "Basic Object Motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
+      "ts": 1797008734000,
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Motion of Free Falling Object",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An…",
+      "ts": 1797008697000,
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Free Fall without Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the obje…",
+      "ts": 1797008680000,
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Falling Object with Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the …",
+      "ts": 1797008664000,
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Aircraft Motion – Newton’s first law",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi…",
+      "ts": 1797008610000,
+      "publishedAt": "2026-12-11T17:03:30.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Aircraft Translations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, …",
+      "ts": 1797008591000,
+      "publishedAt": "2026-12-11T17:03:11.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Airplane Parts and Function",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to…",
+      "ts": 1797008523000,
+      "publishedAt": "2026-12-11T17:02:03.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Fuselage",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on…",
+      "ts": 1797008506000,
+      "publishedAt": "2026-12-11T17:01:46.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Winglets",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the …",
+      "ts": 1797008471000,
+      "publishedAt": "2026-12-11T17:01:11.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Ailerons",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as th…",
+      "ts": 1797008431000,
+      "publishedAt": "2026-12-11T17:00:31.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+      "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links wit…",
+      "ts": 1797007875000,
+      "publishedAt": "2026-12-11T16:51:15.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+      "summary": "",
+      "ts": 1797004200000,
+      "publishedAt": "2026-12-11T15:50:00.000Z",
+      "categoryId": "energy-climate"
+    },
     {
       "source": "STAT",
       "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
@@ -10,6 +118,15 @@
       "ts": 1797003550000,
       "publishedAt": "2026-12-11T15:39:10.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "summary": "",
+      "ts": 1797003000000,
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "categoryId": "energy-climate"
     },
     {
       "source": "NASA",
@@ -691,123 +808,6 @@
       "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
       "url": "https://arxiv.org/abs/2612.16337",
       "summary": "arXiv:2612.16337v1 Announce Type: cross Abstract: Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-      "url": "https://arxiv.org/abs/2612.16931",
-      "summary": "arXiv:2612.16931v1 Announce Type: cross Abstract: Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generaliz…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
-      "url": "https://arxiv.org/abs/2612.17275",
-      "summary": "arXiv:2612.17275v1 Announce Type: cross Abstract: Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions bu…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "url": "https://arxiv.org/abs/2612.17340",
-      "summary": "arXiv:2612.17340v1 Announce Type: cross Abstract: All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Physical disturbance expands the climate space of annual plant dominance in grasslands",
-      "url": "https://arxiv.org/abs/2607.08251",
-      "summary": "arXiv:2607.08251v3 Announce Type: replace Abstract: Disturbance regimes and changing nutrient inputs are affecting the structure and functioning of plant communities. Life-history theory predicts that disturbance should …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Dendritic organization shapes the readout of neural population codes",
-      "url": "https://arxiv.org/abs/2607.24990",
-      "summary": "arXiv:2607.24990v2 Announce Type: replace Abstract: A population's ability to distinguish stimuli depends on which afferents are sampled and how their signals are combined within dendrites. We separated these contributio…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Adaptive therapy under parametric, structural, and measurement uncertainty",
-      "url": "https://arxiv.org/abs/2608.18387",
-      "summary": "arXiv:2608.18387v2 Announce Type: replace Abstract: Adaptive therapy has emerged as a promising treatment strategy that exploits within-tumour competition to delay disease progression. Implementation, however, typically …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Geometric and algebraic inference in humans and neural networks",
-      "url": "https://arxiv.org/abs/2611.00387",
-      "summary": "arXiv:2611.00387v2 Announce Type: replace Abstract: Humans possess a remarkable ability to draw inferences from limited data. While some inferences are made intuitively from past experience, others require online reasoni…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Recurrent thalamocortical dynamics coordinate the preservation, use and integration of sensory history",
-      "url": "https://arxiv.org/abs/2611.28799",
-      "summary": "arXiv:2611.28799v3 Announce Type: replace Abstract: A sensory stimulus informs the current decision and reshapes the neural state through which later stimuli are processed. How does a single circuit preserve earlier expe…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Covariant visual operations in deep networks and modelling of biological vision",
-      "url": "https://arxiv.org/abs/2611.37089",
-      "summary": "arXiv:2611.37089v3 Announce Type: replace Abstract: In visual data, there may in general be substantial variabilities as caused by geometric image transformations. Unless these variabilities are explicitly accounted for,…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Dynamic Vine Copulas: Detecting and Quantifying Time-Varying Multivariate Dependence",
-      "url": "https://arxiv.org/abs/2605.03061",
-      "summary": "arXiv:2605.03061v3 Announce Type: replace-cross Abstract: Multivariate dependence can change even when rank correlations remain constant, and different pairs of variables may change at different times. We define a dynami…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "PepALD: Macrocyclic Peptide Generation via Autoregressive Latent Diffusion",
-      "url": "https://arxiv.org/abs/2606.14510",
-      "summary": "arXiv:2606.14510v2 Announce Type: replace-cross Abstract: Macrocyclic peptides are promising therapeutic candidates for intracellular targets, but their design requires simultaneous control over non-natural monomer chemi…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "STST-JEPA: Shallow-Target Spatio-Temporal Joint Embedding Prediction Architecture For EEG Self-Supervised Learning",
-      "url": "https://arxiv.org/abs/2607.06629",
-      "summary": "arXiv:2607.06629v3 Announce Type: replace-cross Abstract: Brain age - the age inferred from a physiological recording - is an emerging biomarker whose deviation from chronological age tracks neurological and psychiatric …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Markov state models revisited: Principles and algorithms for unbiased observables",
-      "url": "https://arxiv.org/abs/2607.19452",
-      "summary": "arXiv:2607.19452v3 Announce Type: replace-cross Abstract: Markov state models (MSMs) use short segments of molecular dynamics trajectories to estimate long-timescale kinetics and transition mechanisms. Standard MSMs use …",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "categoryId": "bio"

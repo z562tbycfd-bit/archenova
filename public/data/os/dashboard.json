@@ -1,8 +1,8 @@
 {
   "runtime": {
     "status": "online",
-    "updatedAt": "2026-12-11T15:40:56.019Z",
-    "synchronizedAt": "2026-12-11T15:40:56.019Z",
+    "updatedAt": "2026-12-11T18:29:47.042Z",
+    "synchronizedAt": "2026-12-11T18:29:47.042Z",
     "sourceHealth": {
       "science": true,
       "engineering": true,
@@ -18,107 +18,109 @@
   "feeds": {
     "science": {
       "latest": {
-        "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
-        "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
+        "title": "Changing behavior: Experience matters more than intention",
+        "summary": "Since 2024, Harm Veling has held the chair in Consumption and Healthy Lifestyles at Wageningen University & Research. Together with his research group, he investigates promising strategies for encouraging healthy and sus…",
         "category": "SCIENCE",
         "source": "Phys.org",
-        "sourceUrl": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-        "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-        "publishedAt": "2026-12-11T15:40:08.000Z",
-        "updatedAt": "2026-12-11T15:40:56.020Z",
+        "sourceUrl": "https://phys.org/news/2026-12-behavior-intention.html",
+        "url": "https://phys.org/news/2026-12-behavior-intention.html",
+        "publishedAt": "2026-12-11T18:20:12.000Z",
+        "updatedAt": "2026-12-11T18:29:47.042Z",
         "state": "OBSERVED",
-        "signalCategory": "Civilization Engineering",
-        "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+        "signalCategory": "Adaptive Capacity",
+        "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
         "implications": [
-          "May influence the transition from civilization engineering knowledge to applied capability.",
-          "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-          "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          "May expand diagnostic, therapeutic, preventive, or biological resilience capabilities.",
+          "Could affect healthcare institutions, regulation, clinical practice, and bio-manufacturing systems.",
+          "May influence healthspan, adaptive capacity, and the continuity of human capability."
         ],
         "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-        "confidence": 81,
+        "confidence": 87,
         "relatedTopics": [
-          "General"
+          "Health Systems"
         ],
         "relatedOrgans": [
           "observation",
           "understanding",
+          "realization",
           "memory"
         ],
         "civilizationDomains": [
           "Science",
           "Technology",
-          "Education & Knowledge"
+          "Law & Governance"
         ],
         "currentStage": "Scientific Discovery",
-        "expectedHorizon": "10–30 Years",
-        "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-        "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+        "expectedHorizon": "5–15 Years",
+        "strategicRelevance": "Strategically relevant for diagnostics, therapeutics, biosecurity, healthcare delivery, longevity systems, and human adaptive capacity.",
+        "watchpoint": "Watch whether this moves from discovery into validation, clinical evidence, regulatory pathways, and adoption by healthcare institutions.",
         "score": {
-          "realityDiscovery": 6.2,
-          "capabilityExpansion": 6.2,
-          "infrastructureImpact": 6.2,
-          "synchronizationImpact": 6.2,
-          "adaptiveCapacity": 6.2,
-          "civilizationImpact": 7.3,
-          "overall": 6.4
+          "realityDiscovery": 5.5,
+          "capabilityExpansion": 5.5,
+          "infrastructureImpact": 5.5,
+          "synchronizationImpact": 5.5,
+          "adaptiveCapacity": 8.9,
+          "civilizationImpact": 6.9,
+          "overall": 6.2
         }
       },
       "items": [
         {
-          "title": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
-          "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lin…",
+          "title": "Changing behavior: Experience matters more than intention",
+          "summary": "Since 2024, Harm Veling has held the chair in Consumption and Healthy Lifestyles at Wageningen University & Research. Together with his research group, he investigates promising strategies for encouraging healthy and sus…",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-          "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
-          "publishedAt": "2026-12-11T15:40:08.000Z",
-          "updatedAt": "2026-12-11T15:40:56.020Z",
+          "sourceUrl": "https://phys.org/news/2026-12-behavior-intention.html",
+          "url": "https://phys.org/news/2026-12-behavior-intention.html",
+          "publishedAt": "2026-12-11T18:20:12.000Z",
+          "updatedAt": "2026-12-11T18:29:47.042Z",
           "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
           "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+            "May expand diagnostic, therapeutic, preventive, or biological resilience capabilities.",
+            "Could affect healthcare institutions, regulation, clinical practice, and bio-manufacturing systems.",
+            "May influence healthspan, adaptive capacity, and the continuity of human capability."
           ],
           "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
+          "confidence": 87,
           "relatedTopics": [
-            "General"
+            "Health Systems"
           ],
           "relatedOrgans": [
             "observation",
             "understanding",
+            "realization",
             "memory"
           ],
           "civilizationDomains": [
             "Science",
             "Technology",
-            "Education & Knowledge"
+            "Law & Governance"
           ],
           "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "expectedHorizon": "5–15 Years",
+          "strategicRelevance": "Strategically relevant for diagnostics, therapeutics, biosecurity, healthcare delivery, longevity systems, and human adaptive capacity.",
+          "watchpoint": "Watch whether this moves from discovery into validation, clinical evidence, regulatory pathways, and adoption by healthcare institutions.",
           "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 6.9,
+            "overall": 6.2
           }
         },
         {
-          "title": "Is your dog your best friend?",
-          "summary": "When my dog, Zola, suddenly died, I didn't just lose a daily routine; I lost the subtle anchor that was holding my days together. As a researcher studying human-animal connections, I know the data on pet attachment and g…",
+          "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
+          "summary": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution.",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-dog-friend.html",
-          "url": "https://phys.org/news/2026-12-dog-friend.html",
-          "publishedAt": "2026-12-11T15:40:01.000Z",
-          "updatedAt": "2026-12-11T15:40:56.020Z",
+          "sourceUrl": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
+          "url": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
+          "publishedAt": "2026-12-11T18:20:07.000Z",
+          "updatedAt": "2026-12-11T18:29:47.043Z",
           "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
@@ -147,84 +149,134 @@
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
           "score": {
-            "realityDiscovery": 6.2,
+            "realityDiscovery": 6.6,
             "capabilityExpansion": 6.2,
             "infrastructureImpact": 6.2,
             "synchronizationImpact": 6.2,
             "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
+            "civilizationImpact": 7.6,
+            "overall": 6.5
           }
         },
         {
-          "title": "A robot's quest for cake reveals how people decide which details can wait",
-          "summary": "Getting to a faraway city rarely starts with the details. Instead of planning every movement of your legs, you first pick the main part of the journey—say, the fastest train to your destination—and only later work out ho…",
+          "title": "How does bird flu spread to mammals? A molecular clue to how new variants emerge",
+          "summary": "Scientists at the Indian Institute of Science (IISc) have uncovered a molecular mechanism that may help explain the emergence and spread of highly pathogenic bird flu viruses across different animal species.",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-          "url": "https://phys.org/news/2026-12-robot-quest-cake-reveals-people.html",
-          "publishedAt": "2026-12-11T15:20:07.000Z",
-          "updatedAt": "2026-12-11T15:40:56.021Z",
+          "sourceUrl": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html",
+          "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html",
+          "publishedAt": "2026-12-11T18:20:03.000Z",
+          "updatedAt": "2026-12-11T18:29:47.043Z",
           "state": "OBSERVED",
-          "signalCategory": "Capability Expansion",
-          "whyItMatters": "This matters because advanced civilization depends on the ability to convert knowledge into reproducible material capability, reliable production, and resilient supply systems.",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
-            "May strengthen advanced manufacturing, automation, materials processing, or production reliability.",
-            "Could influence industrial supply chains, infrastructure investment, and strategic production capacity.",
-            "May change how scientific knowledge is converted into repeatable material capability."
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
           "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
+          "confidence": 75,
           "relatedTopics": [
-            "Manufacturing"
+            "AI"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.6,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.6,
+            "overall": 6.5
+          }
+        },
+        {
+          "title": "A single genetic difference influences how female prairie voles respond to strangers",
+          "summary": "How much can a one-letter difference in the genetic code influence social behavior? New research from Emory University indicates it can measurably influence how female prairie voles first behave when meeting an unfamilia…",
+          "category": "SCIENCE",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-genetic-difference-female-prairie-voles.html",
+          "url": "https://phys.org/news/2026-12-genetic-difference-female-prairie-voles.html",
+          "publishedAt": "2026-12-11T18:00:10.000Z",
+          "updatedAt": "2026-12-11T18:29:47.044Z",
+          "state": "OBSERVED",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
+          "implications": [
+            "May expand genome engineering, precision breeding, crop resilience, biological manufacturing, or synthetic biology capability.",
+            "Could affect food security, agricultural productivity, ecological governance, biotechnology regulation, and intellectual-property systems.",
+            "May strengthen civilization’s ability to intentionally modify biological systems while increasing biosafety, ethical, and governance requirements."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 88,
+          "relatedTopics": [
+            "Biotechnology"
           ],
           "relatedOrgans": [
             "observation",
             "understanding",
             "reasoning",
             "design",
+            "realization",
             "memory"
           ],
           "civilizationDomains": [
+            "Science",
             "Technology",
+            "Law & Governance",
             "Capital",
             "Education & Knowledge"
           ],
           "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant for industrial capability, robotics, materials processing, supply-chain resilience, production automation, and infrastructure formation.",
-          "watchpoint": "Watch whether this moves from laboratory or prototype demonstration into repeatable production, industrial validation, and integration with real operating systems.",
+          "expectedHorizon": "5–15 Years",
+          "strategicRelevance": "Strategically relevant for genome engineering, precision breeding, synthetic biology, agricultural resilience, biological manufacturing, biosafety, and biotechnology governance.",
+          "watchpoint": "Watch whether this moves from laboratory demonstration into reproducible biological performance, independent validation, biosafety review, regulatory acceptance, and real agricultural, medical, or industrial deployment.",
           "score": {
             "realityDiscovery": 5.9,
-            "capabilityExpansion": 8.7,
-            "infrastructureImpact": 6.8,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
             "synchronizationImpact": 5.5,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 5.8,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 7.2,
             "overall": 6.4
           }
         },
         {
-          "title": "Fishing pressure linked to shifts in reef species interactions",
-          "summary": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
+          "title": "Mass atrocities don't just happen—this new model shows which countries are most at risk",
+          "summary": "Mass atrocity experts tend to have few things to celebrate—and 2026 has been no exception. Mass violence against civilians has continued in Sudan, Ukraine and the Middle East, among other locations.",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-          "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-          "publishedAt": "2026-12-11T15:20:02.000Z",
-          "updatedAt": "2026-12-11T15:40:56.021Z",
+          "sourceUrl": "https://phys.org/news/2026-12-mass-atrocities-dont-countries.html",
+          "url": "https://phys.org/news/2026-12-mass-atrocities-dont-countries.html",
+          "publishedAt": "2026-12-11T18:00:02.000Z",
+          "updatedAt": "2026-12-11T18:29:47.044Z",
           "state": "PROCESSING",
-          "signalCategory": "Civilization Engineering",
+          "signalCategory": "Adaptive Capacity",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "May influence the transition from adaptive capacity knowledge to applied capability.",
             "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
             "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
           "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-          "confidence": 75,
+          "confidence": 81,
           "relatedTopics": [
-            "General"
+            "Artificial Intelligence",
+            "Security and Risk"
           ],
           "relatedOrgans": [
             "observation",
@@ -241,41 +293,87 @@
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
           "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
+            "realityDiscovery": 5.9,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 7.2,
             "overall": 6.4
           }
         },
         {
-          "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
-          "summary": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
+          "title": "Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority",
+          "summary": "Older members of the LGBTQ+ community are twice as likely to experience abuse as other New Zealanders in the same age group, according to the first report on the issue.",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
-          "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
-          "publishedAt": "2026-12-11T15:00:09.000Z",
-          "updatedAt": "2026-12-11T15:40:56.021Z",
+          "sourceUrl": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
+          "url": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
+          "publishedAt": "2026-12-11T17:40:04.000Z",
+          "updatedAt": "2026-12-11T18:29:47.044Z",
           "state": "OBSERVED",
-          "signalCategory": "Capability Expansion",
-          "whyItMatters": "This matters because energy availability, reliability, and scalability determine the freedom, complexity, and resilience of civilization-scale systems.",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
-            "May affect energy generation, storage, conversion, grid integration, or industrial resilience.",
-            "Could alter infrastructure costs, energy security, decarbonization pathways, and strategic independence.",
-            "May expand or constrain the operating freedom of civilization-scale systems."
+            "May influence the transition from adaptive capacity knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
           "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
           "confidence": 88,
           "relatedTopics": [
-            "Energy Systems",
+            "Security and Risk"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 5.9,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 7.2,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "25 years of Italian data reveal how local terrain shapes climate extremes",
+          "summary": "When people talk about climate change, the conversation usually revolves around global averages—a fraction of a degree here, a rising sea level there. Those big-picture numbers matter, of course. Yet when you look at how…",
+          "category": "SCIENCE",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+          "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+          "publishedAt": "2026-12-11T17:40:01.000Z",
+          "updatedAt": "2026-12-11T18:29:47.045Z",
+          "state": "OBSERVED",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because environmental change shapes the stability of food, water, infrastructure, health, security, and long-term adaptation capacity.",
+          "implications": [
+            "May improve environmental sensing, climate adaptation, resource management, or disaster resilience.",
+            "Could affect urban systems, water, food, public health, infrastructure, and regional stability.",
+            "May strengthen civilization's ability to operate under planetary uncertainty."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 87,
+          "relatedTopics": [
             "Climate and Environment"
           ],
           "relatedOrgans": [
             "observation",
             "understanding",
+            "reasoning",
             "design",
             "realization",
             "memory"
@@ -283,33 +381,32 @@
           "civilizationDomains": [
             "Science",
             "Technology",
-            "Capital",
             "Law & Governance"
           ],
           "currentStage": "Scientific Discovery",
-          "expectedHorizon": "5–15 Years",
-          "strategicRelevance": "Strategically relevant for energy security, grid resilience, industrial scaling, storage systems, decarbonization, and long-term infrastructure independence.",
-          "watchpoint": "Watch whether this moves from technical promise into stable operation, cost reduction, grid integration, and industrial-scale deployment.",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant for climate resilience, environmental monitoring, disaster response, resource systems, and adaptive governance.",
+          "watchpoint": "Watch whether the event produces sustained infrastructure disruption, public-health impacts, economic loss, governance stress, grid adaptation, emergency response, and measurable resilience investment.",
           "score": {
             "realityDiscovery": 5.5,
-            "capabilityExpansion": 8.7,
-            "infrastructureImpact": 6.8,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
             "synchronizationImpact": 5.5,
-            "adaptiveCapacity": 6.4,
-            "civilizationImpact": 5.9,
-            "overall": 6.5
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 6.9,
+            "overall": 6.2
           }
         },
         {
-          "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
-          "summary": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
+          "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+          "summary": "Bread is a major staple of diets around the world today. The origins of this technology tend to be associated with the emergence of grains like wheat, barley and rye in the Levant and their expansion across Europe. Howev…",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
-          "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
-          "publishedAt": "2026-12-11T15:00:04.000Z",
-          "updatedAt": "2026-12-11T15:40:56.022Z",
-          "state": "VALIDATING",
+          "sourceUrl": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+          "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+          "publishedAt": "2026-12-11T17:20:08.000Z",
+          "updatedAt": "2026-12-11T18:29:47.045Z",
+          "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
@@ -317,7 +414,99 @@
             "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
             "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
-          "uncertainty": "The signal remains dependent on prototype performance, independent validation, scaling economics, regulatory conditions, and repeatability outside controlled environments.",
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
+          "relatedTopics": [
+            "Climate and Environment"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.2,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.3,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "Why some billionaires promise to give it all—or nearly all—away",
+          "summary": "The billionaires who in recent years signed the Giving Pledge, a written promise to give most of their wealth to charity during their lifetimes or after they die, were more likely than the original group that did this to…",
+          "category": "SCIENCE",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-billionaires.html",
+          "url": "https://phys.org/news/2026-12-billionaires.html",
+          "publishedAt": "2026-12-11T17:20:06.000Z",
+          "updatedAt": "2026-12-11T18:29:47.046Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 75,
+          "relatedTopics": [
+            "AI"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.2,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.3,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what's possible",
+          "summary": "Liberia has brought civics—the study of citizenship and how societies are governed—back into the classroom.",
+          "category": "SCIENCE",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-kids-democracy-citizenship-school-insights.html",
+          "url": "https://phys.org/news/2026-12-kids-democracy-citizenship-school-insights.html",
+          "publishedAt": "2026-12-11T17:00:03.000Z",
+          "updatedAt": "2026-12-11T18:29:47.046Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
           "confidence": 88,
           "relatedTopics": [
             "General"
@@ -332,154 +521,10 @@
             "Technology",
             "Education & Knowledge"
           ],
-          "currentStage": "Prototype / Pilot",
-          "expectedHorizon": "3–10 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.6,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.6,
-            "overall": 6.5
-          }
-        },
-        {
-          "title": "Particle accelerator test points to simpler cooling for future machines",
-          "summary": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
-          "category": "SCIENCE",
-          "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-          "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-          "publishedAt": "2026-12-11T14:57:36.000Z",
-          "updatedAt": "2026-12-11T15:40:56.022Z",
-          "state": "OBSERVED",
-          "signalCategory": "Capability Expansion",
-          "whyItMatters": "This matters because energy availability, reliability, and scalability determine the freedom, complexity, and resilience of civilization-scale systems.",
-          "implications": [
-            "May affect energy generation, storage, conversion, grid integration, or industrial resilience.",
-            "Could alter infrastructure costs, energy security, decarbonization pathways, and strategic independence.",
-            "May expand or constrain the operating freedom of civilization-scale systems."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 80,
-          "relatedTopics": [
-            "Energy Systems"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "design",
-            "realization",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Capital",
-            "Law & Governance"
-          ],
           "currentStage": "Scientific Discovery",
-          "expectedHorizon": "5–15 Years",
-          "strategicRelevance": "Strategically relevant for energy security, grid resilience, industrial scaling, storage systems, decarbonization, and long-term infrastructure independence.",
-          "watchpoint": "Watch whether this moves from technical promise into stable operation, cost reduction, grid integration, and industrial-scale deployment.",
-          "score": {
-            "realityDiscovery": 5.9,
-            "capabilityExpansion": 7.9,
-            "infrastructureImpact": 6.3,
-            "synchronizationImpact": 5.5,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 5.8,
-            "overall": 6.2
-          }
-        },
-        {
-          "title": "Juking the stats: A new model examines police misreporting of crimes",
-          "summary": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
-          "category": "SCIENCE",
-          "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
-          "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
-          "publishedAt": "2026-12-11T14:40:01.000Z",
-          "updatedAt": "2026-12-11T15:40:56.023Z",
-          "state": "PROCESSING",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
-          "confidence": 88,
-          "relatedTopics": [
-            "Artificial Intelligence"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Applied Research",
           "expectedHorizon": "10–30 Years",
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.6,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.6,
-            "overall": 6.5
-          }
-        },
-        {
-          "title": "Rock patterns on moon reveal hidden history, scientists find",
-          "summary": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
-          "category": "SCIENCE",
-          "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-          "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-          "publishedAt": "2026-12-11T14:20:06.000Z",
-          "updatedAt": "2026-12-11T15:40:56.023Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
-          "implications": [
-            "May strengthen orbital sensing, communications, navigation, logistics, or off-Earth operations.",
-            "Could affect space governance, launch infrastructure, strategic coordination, and planetary observation.",
-            "May contribute to civilization becoming less dependent on a single planetary operating environment."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 75,
-          "relatedTopics": [
-            "Space Systems"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "design",
-            "realization",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Space",
-            "Science",
-            "Technology",
-            "Law & Governance"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "5–20 Years",
-          "strategicRelevance": "Strategically relevant for satellites, launch systems, sensing, communications, navigation, orbital infrastructure, and expansion capability.",
-          "watchpoint": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration.",
           "score": {
             "realityDiscovery": 6.2,
             "capabilityExpansion": 6.2,
@@ -491,63 +536,14 @@
           }
         },
         {
-          "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-          "summary": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
+          "title": "Why do meteor showers happen at the same time every year?",
+          "summary": "If you lie beneath the stars on a clear night, you will eventually see a meteor—a brief flash of light as a grain of dust crashes into Earth's atmosphere. On any night of the year, once your eyes adjust to the darkness, …",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-          "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-          "publishedAt": "2026-12-11T14:20:04.000Z",
-          "updatedAt": "2026-12-11T15:40:56.024Z",
-          "state": "OBSERVED",
-          "signalCategory": "Infrastructure Formation",
-          "whyItMatters": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
-          "implications": [
-            "May strengthen orbital sensing, communications, navigation, logistics, or off-Earth operations.",
-            "Could affect space governance, launch infrastructure, strategic coordination, and planetary observation.",
-            "May contribute to civilization becoming less dependent on a single planetary operating environment."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 75,
-          "relatedTopics": [
-            "Space Systems"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "design",
-            "realization",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Space",
-            "Science",
-            "Technology",
-            "Law & Governance"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "5–20 Years",
-          "strategicRelevance": "Strategically relevant for satellites, launch systems, sensing, communications, navigation, orbital infrastructure, and expansion capability.",
-          "watchpoint": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration.",
-          "score": {
-            "realityDiscovery": 5.9,
-            "capabilityExpansion": 5.5,
-            "infrastructureImpact": 8.7,
-            "synchronizationImpact": 5.9,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 6.8,
-            "overall": 6.4
-          }
-        },
-        {
-          "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
-          "summary": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like to bask in sunny, open habitats, which …",
-          "category": "SCIENCE",
-          "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-          "url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-          "publishedAt": "2026-12-11T14:00:08.000Z",
-          "updatedAt": "2026-12-11T15:40:56.024Z",
+          "sourceUrl": "https://phys.org/news/2026-12-meteor-showers-year.html",
+          "url": "https://phys.org/news/2026-12-meteor-showers-year.html",
+          "publishedAt": "2026-12-11T17:00:01.000Z",
+          "updatedAt": "2026-12-11T18:29:47.046Z",
           "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
@@ -586,15 +582,15 @@
           }
         },
         {
-          "title": "Japanese pickle waste has probiotic effects on broiler chicks",
-          "summary": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a research team at Hiroshima University ha…",
+          "title": "How to respond to your child's meltdown in public",
+          "summary": "The run-up to Christmas is often filled with excitement, but it can also be a hectic and stressful time for families.",
           "category": "SCIENCE",
           "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-          "url": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-          "publishedAt": "2026-12-11T14:00:02.000Z",
-          "updatedAt": "2026-12-11T15:40:56.024Z",
-          "state": "DEPLOYING",
+          "sourceUrl": "https://phys.org/news/2026-12-child-meltdown.html",
+          "url": "https://phys.org/news/2026-12-child-meltdown.html",
+          "publishedAt": "2026-12-11T16:40:08.000Z",
+          "updatedAt": "2026-12-11T18:29:47.047Z",
+          "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
@@ -602,10 +598,10 @@
             "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
             "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
-          "uncertainty": "The capability appears to have entered deployment or operational use. The principal uncertainty concerns scale, durability, cost, institutional adoption, and long-term system effects.",
-          "confidence": 88,
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
           "relatedTopics": [
-            "AI"
+            "General"
           ],
           "relatedOrgans": [
             "observation",
@@ -617,32 +613,32 @@
             "Technology",
             "Education & Knowledge"
           ],
-          "currentStage": "Scaling / Infrastructure",
-          "expectedHorizon": "0–3 Years",
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
           "score": {
             "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.7,
-            "infrastructureImpact": 6.7,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
             "synchronizationImpact": 6.2,
             "adaptiveCapacity": 6.2,
             "civilizationImpact": 7.3,
-            "overall": 6.6
+            "overall": 6.4
           }
         }
       ]
     },
     "engineering": {
       "latest": {
-        "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-        "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+        "title": "Basic Object Motion",
+        "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
         "category": "ENGINEERING",
-        "source": "STAT",
-        "sourceUrl": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-        "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-        "publishedAt": "2026-12-11T15:39:10.000Z",
-        "updatedAt": "2026-12-11T15:40:56.025Z",
+        "source": "NASA",
+        "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+        "publishedAt": "2026-12-11T17:05:34.000Z",
+        "updatedAt": "2026-12-11T18:29:47.047Z",
         "state": "OBSERVED",
         "signalCategory": "Civilization Engineering",
         "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
@@ -671,25 +667,163 @@
         "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
         "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
         "score": {
-          "realityDiscovery": 6.6,
+          "realityDiscovery": 6.2,
           "capabilityExpansion": 6.2,
           "infrastructureImpact": 6.2,
           "synchronizationImpact": 6.2,
           "adaptiveCapacity": 6.2,
-          "civilizationImpact": 7.6,
-          "overall": 6.5
+          "civilizationImpact": 7.3,
+          "overall": 6.4
         }
       },
       "items": [
         {
-          "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-          "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+          "title": "Basic Object Motion",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
           "category": "ENGINEERING",
-          "source": "STAT",
-          "sourceUrl": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-          "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-          "publishedAt": "2026-12-11T15:39:10.000Z",
-          "updatedAt": "2026-12-11T15:40:56.025Z",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "publishedAt": "2026-12-11T17:05:34.000Z",
+          "updatedAt": "2026-12-11T18:29:47.047Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
+          "relatedTopics": [
+            "AI"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.2,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.3,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "Motion of Free Falling Object",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An…",
+          "category": "ENGINEERING",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+          "publishedAt": "2026-12-11T17:04:57.000Z",
+          "updatedAt": "2026-12-11T18:29:47.048Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
+          "relatedTopics": [
+            "General"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.2,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.3,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "Free Fall without Air Resistance",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the obje…",
+          "category": "ENGINEERING",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+          "publishedAt": "2026-12-11T17:04:40.000Z",
+          "updatedAt": "2026-12-11T18:29:47.048Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
+          "relatedTopics": [
+            "AI"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.2,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.3,
+            "overall": 6.4
+          }
+        },
+        {
+          "title": "Falling Object with Air Resistance",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the …",
+          "category": "ENGINEERING",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+          "publishedAt": "2026-12-11T17:04:24.000Z",
+          "updatedAt": "2026-12-11T18:29:47.048Z",
           "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
@@ -728,14 +862,60 @@
           }
         },
         {
-          "title": "Low Subsonic",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upo…",
+          "title": "Aircraft Motion – Newton’s first law",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi…",
           "category": "ENGINEERING",
           "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
-          "publishedAt": "2026-12-11T15:22:22.000Z",
-          "updatedAt": "2026-12-11T15:40:56.025Z",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+          "publishedAt": "2026-12-11T17:03:30.000Z",
+          "updatedAt": "2026-12-11T18:29:47.049Z",
+          "state": "OBSERVED",
+          "signalCategory": "Civilization Engineering",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 81,
+          "relatedTopics": [
+            "Governance and Law"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 6.6,
+            "capabilityExpansion": 6.2,
+            "infrastructureImpact": 6.2,
+            "synchronizationImpact": 6.2,
+            "adaptiveCapacity": 6.2,
+            "civilizationImpact": 7.6,
+            "overall": 6.5
+          }
+        },
+        {
+          "title": "Aircraft Translations",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, …",
+          "category": "ENGINEERING",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+          "publishedAt": "2026-12-11T17:03:11.000Z",
+          "updatedAt": "2026-12-11T18:29:47.049Z",
           "state": "OBSERVED",
           "signalCategory": "Civilization Engineering",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
@@ -774,24 +954,24 @@
           }
         },
         {
-          "title": "Transonic",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft d…",
+          "title": "Airplane Parts and Function",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to…",
           "category": "ENGINEERING",
           "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
-          "publishedAt": "2026-12-11T15:22:06.000Z",
-          "updatedAt": "2026-12-11T15:40:56.026Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+          "publishedAt": "2026-12-11T17:02:03.000Z",
+          "updatedAt": "2026-12-11T18:29:47.049Z",
+          "state": "PROCESSING",
+          "signalCategory": "Infrastructure Formation",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "May influence the transition from infrastructure formation knowledge to applied capability.",
             "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
             "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
+          "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
+          "confidence": 80,
           "relatedTopics": [
             "AI"
           ],
@@ -805,39 +985,39 @@
             "Technology",
             "Education & Knowledge"
           ],
-          "currentStage": "Scientific Discovery",
+          "currentStage": "Applied Research",
           "expectedHorizon": "10–30 Years",
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
           "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 7.9,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 5.5,
+            "civilizationImpact": 6.5,
+            "overall": 6.1
           }
         },
         {
-          "title": "Low Supersonic",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircra…",
+          "title": "Fuselage",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on…",
           "category": "ENGINEERING",
           "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
-          "publishedAt": "2026-12-11T15:21:51.000Z",
-          "updatedAt": "2026-12-11T15:40:56.026Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+          "publishedAt": "2026-12-11T17:01:46.000Z",
+          "updatedAt": "2026-12-11T18:29:47.050Z",
+          "state": "PROCESSING",
+          "signalCategory": "Infrastructure Formation",
           "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
           "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
+            "May influence the transition from infrastructure formation knowledge to applied capability.",
             "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
             "Requires continued observation to determine whether the signal develops into durable civilizational capability."
           ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
+          "uncertainty": "The underlying direction is plausible, but engineering maturity, reproducibility, integration cost, safety, and institutional adoption remain uncertain.",
+          "confidence": 80,
           "relatedTopics": [
             "AI"
           ],
@@ -851,389 +1031,214 @@
             "Technology",
             "Education & Knowledge"
           ],
-          "currentStage": "Scientific Discovery",
+          "currentStage": "Applied Research",
           "expectedHorizon": "10–30 Years",
           "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
           "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
           "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 7.9,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 5.5,
+            "civilizationImpact": 6.5,
+            "overall": 6.1
           }
         },
         {
-          "title": "High Supersonic",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircr…",
+          "title": "Winglets",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the …",
           "category": "ENGINEERING",
           "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
-          "publishedAt": "2026-12-11T15:21:32.000Z",
-          "updatedAt": "2026-12-11T15:40:56.026Z",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+          "publishedAt": "2026-12-11T17:01:11.000Z",
+          "updatedAt": "2026-12-11T18:29:47.050Z",
           "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
           "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "AI"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
-          }
-        },
-        {
-          "title": "Hypersonic Cruise",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the air…",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
-          "publishedAt": "2026-12-11T15:21:15.000Z",
-          "updatedAt": "2026-12-11T15:40:56.027Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "AI"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
-          }
-        },
-        {
-          "title": "Spacecraft Re-Entry",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the a…",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
-          "publishedAt": "2026-12-11T15:20:58.000Z",
-          "updatedAt": "2026-12-11T15:40:56.027Z",
-          "state": "OBSERVED",
-          "signalCategory": "Reality Discovery",
-          "whyItMatters": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
-          "implications": [
-            "May strengthen orbital sensing, communications, navigation, logistics, or off-Earth operations.",
-            "Could affect space governance, launch infrastructure, strategic coordination, and planetary observation.",
-            "May contribute to civilization becoming less dependent on a single planetary operating environment."
+            "May expand genome engineering, precision breeding, crop resilience, biological manufacturing, or synthetic biology capability.",
+            "Could affect food security, agricultural productivity, ecological governance, biotechnology regulation, and intellectual-property systems.",
+            "May strengthen civilization’s ability to intentionally modify biological systems while increasing biosafety, ethical, and governance requirements."
           ],
           "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
           "confidence": 80,
           "relatedTopics": [
-            "Space Systems"
+            "Biotechnology"
           ],
           "relatedOrgans": [
             "observation",
             "understanding",
+            "reasoning",
             "design",
             "realization",
             "memory"
           ],
           "civilizationDomains": [
-            "Space",
+            "Science",
+            "Technology",
+            "Law & Governance",
+            "Capital",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "5–15 Years",
+          "strategicRelevance": "Strategically relevant for genome engineering, precision breeding, synthetic biology, agricultural resilience, biological manufacturing, biosafety, and biotechnology governance.",
+          "watchpoint": "Watch whether this moves from laboratory demonstration into reproducible biological performance, independent validation, biosafety review, regulatory acceptance, and real agricultural, medical, or industrial deployment.",
+          "score": {
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 6.9,
+            "overall": 6.2
+          }
+        },
+        {
+          "title": "Ailerons",
+          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as th…",
+          "category": "ENGINEERING",
+          "source": "NASA",
+          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+          "publishedAt": "2026-12-11T17:00:31.000Z",
+          "updatedAt": "2026-12-11T18:29:47.050Z",
+          "state": "OBSERVED",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because biological engineering can reshape food security, medicine, agriculture, manufacturing, ecological resilience, and civilization’s relationship with living systems.",
+          "implications": [
+            "May expand genome engineering, precision breeding, crop resilience, biological manufacturing, or synthetic biology capability.",
+            "Could affect food security, agricultural productivity, ecological governance, biotechnology regulation, and intellectual-property systems.",
+            "May strengthen civilization’s ability to intentionally modify biological systems while increasing biosafety, ethical, and governance requirements."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 80,
+          "relatedTopics": [
+            "Biotechnology"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "reasoning",
+            "design",
+            "realization",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Law & Governance",
+            "Capital",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "5–15 Years",
+          "strategicRelevance": "Strategically relevant for genome engineering, precision breeding, synthetic biology, agricultural resilience, biological manufacturing, biosafety, and biotechnology governance.",
+          "watchpoint": "Watch whether this moves from laboratory demonstration into reproducible biological performance, independent validation, biosafety review, regulatory acceptance, and real agricultural, medical, or industrial deployment.",
+          "score": {
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 5.5,
+            "synchronizationImpact": 5.5,
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 6.9,
+            "overall": 6.2
+          }
+        },
+        {
+          "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+          "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links wit…",
+          "category": "ENGINEERING",
+          "source": "Genetic Engineering News",
+          "sourceUrl": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+          "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+          "publishedAt": "2026-12-11T16:51:15.000Z",
+          "updatedAt": "2026-12-11T18:29:47.050Z",
+          "state": "OBSERVED",
+          "signalCategory": "Synchronization Systems",
+          "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
+          "implications": [
+            "May expand diagnostic, therapeutic, preventive, or biological resilience capabilities.",
+            "Could affect healthcare institutions, regulation, clinical practice, and bio-manufacturing systems.",
+            "May influence healthspan, adaptive capacity, and the continuity of human capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 82,
+          "relatedTopics": [
+            "Biotechnology",
+            "Health Systems"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "realization",
+            "memory"
+          ],
+          "civilizationDomains": [
             "Science",
             "Technology",
             "Law & Governance"
           ],
           "currentStage": "Scientific Discovery",
-          "expectedHorizon": "5–20 Years",
-          "strategicRelevance": "Strategically relevant for satellites, launch systems, sensing, communications, navigation, orbital infrastructure, and expansion capability.",
-          "watchpoint": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration.",
+          "expectedHorizon": "5–15 Years",
+          "strategicRelevance": "Strategically relevant for diagnostics, therapeutics, biosecurity, healthcare delivery, longevity systems, and human adaptive capacity.",
+          "watchpoint": "Watch whether this moves from discovery into validation, clinical evidence, regulatory pathways, and adoption by healthcare institutions.",
           "score": {
-            "realityDiscovery": 7.9,
+            "realityDiscovery": 5.5,
+            "capabilityExpansion": 5.5,
+            "infrastructureImpact": 6.5,
+            "synchronizationImpact": 8.8,
+            "adaptiveCapacity": 6.4,
+            "civilizationImpact": 6.7,
+            "overall": 6.5
+          }
+        },
+        {
+          "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+          "summary": "Analysis is currently being processed.",
+          "category": "ENGINEERING",
+          "source": "IAEA News",
+          "sourceUrl": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+          "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+          "publishedAt": "2026-12-11T15:50:00.000Z",
+          "updatedAt": "2026-12-11T18:29:47.051Z",
+          "state": "OBSERVED",
+          "signalCategory": "Adaptive Capacity",
+          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
+          "implications": [
+            "May influence the transition from adaptive capacity knowledge to applied capability.",
+            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
+            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
+          ],
+          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
+          "confidence": 73,
+          "relatedTopics": [
+            "Climate and Environment"
+          ],
+          "relatedOrgans": [
+            "observation",
+            "understanding",
+            "memory"
+          ],
+          "civilizationDomains": [
+            "Science",
+            "Technology",
+            "Education & Knowledge"
+          ],
+          "currentStage": "Scientific Discovery",
+          "expectedHorizon": "10–30 Years",
+          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
+          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
+          "score": {
+            "realityDiscovery": 5.5,
             "capabilityExpansion": 5.5,
             "infrastructureImpact": 5.5,
             "synchronizationImpact": 5.5,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 6.3,
-            "overall": 6.1
-          }
-        },
-        {
-          "title": "Mach Number Interactive",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low…",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
-          "publishedAt": "2026-12-11T15:20:39.000Z",
-          "updatedAt": "2026-12-11T15:40:56.027Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "AI"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
-          }
-        },
-        {
-          "title": "Mass Flow Choking",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither creat…",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
-          "publishedAt": "2026-12-11T15:19:52.000Z",
-          "updatedAt": "2026-12-11T15:40:56.028Z",
-          "state": "OBSERVED",
-          "signalCategory": "Reality Discovery",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from reality discovery knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "AI"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 8.7,
-            "capabilityExpansion": 5.5,
-            "infrastructureImpact": 5.5,
-            "synchronizationImpact": 5.9,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 6.3,
-            "overall": 6.3
-          }
-        },
-        {
-          "title": "Compressible Area Ratio Interactive",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain…",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
-          "publishedAt": "2026-12-11T15:19:22.000Z",
-          "updatedAt": "2026-12-11T15:40:56.028Z",
-          "state": "OBSERVED",
-          "signalCategory": "Reality Discovery",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from reality discovery knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "AI"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 8.7,
-            "capabilityExpansion": 5.5,
-            "infrastructureImpact": 5.5,
-            "synchronizationImpact": 5.9,
-            "adaptiveCapacity": 5.5,
-            "civilizationImpact": 6.3,
-            "overall": 6.3
-          }
-        },
-        {
-          "title": "Supersonic Wedge Flow Simulation",
-          "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
-          "category": "ENGINEERING",
-          "source": "NASA",
-          "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-          "publishedAt": "2026-12-11T15:18:38.000Z",
-          "updatedAt": "2026-12-11T15:40:56.029Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "General"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.2,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.3,
-            "overall": 6.4
-          }
-        },
-        {
-          "title": "STAT+: Up and down the ladder: The latest comings and goings",
-          "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-          "category": "ENGINEERING",
-          "source": "STAT",
-          "sourceUrl": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
-          "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
-          "publishedAt": "2026-12-11T14:53:36.000Z",
-          "updatedAt": "2026-12-11T15:40:56.029Z",
-          "state": "OBSERVED",
-          "signalCategory": "Civilization Engineering",
-          "whyItMatters": "This matters because it may influence how knowledge becomes capability, how capability becomes infrastructure, and how infrastructure affects future civilization options.",
-          "implications": [
-            "May influence the transition from civilization engineering knowledge to applied capability.",
-            "Could affect institutional priorities, infrastructure investment, governance, or long-term coordination.",
-            "Requires continued observation to determine whether the signal develops into durable civilizational capability."
-          ],
-          "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-          "confidence": 81,
-          "relatedTopics": [
-            "General"
-          ],
-          "relatedOrgans": [
-            "observation",
-            "understanding",
-            "memory"
-          ],
-          "civilizationDomains": [
-            "Science",
-            "Technology",
-            "Education & Knowledge"
-          ],
-          "currentStage": "Scientific Discovery",
-          "expectedHorizon": "10–30 Years",
-          "strategicRelevance": "Strategically relevant as an early monitoring signal for research prioritization, opportunity mapping, institutional awareness, and future capability development.",
-          "watchpoint": "Watch whether this signal moves from observation into validation, implementation, infrastructure adoption, or institutional coordination.",
-          "score": {
-            "realityDiscovery": 6.6,
-            "capabilityExpansion": 6.2,
-            "infrastructureImpact": 6.2,
-            "synchronizationImpact": 6.2,
-            "adaptiveCapacity": 6.2,
-            "civilizationImpact": 7.6,
-            "overall": 6.5
+            "adaptiveCapacity": 8.9,
+            "civilizationImpact": 6.9,
+            "overall": 6.2
           }
         }
       ]
@@ -1247,7 +1252,7 @@
         "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168984",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
         "publishedAt": "2026-12-11T12:00:00.000Z",
-        "updatedAt": "2026-12-11T15:40:56.029Z",
+        "updatedAt": "2026-12-11T18:29:47.051Z",
         "state": "OBSERVED",
         "signalCategory": "Adaptive Capacity",
         "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",
@@ -1295,7 +1300,7 @@
           "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168984",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
           "publishedAt": "2026-12-11T12:00:00.000Z",
-          "updatedAt": "2026-12-11T15:40:56.029Z",
+          "updatedAt": "2026-12-11T18:29:47.051Z",
           "state": "OBSERVED",
           "signalCategory": "Adaptive Capacity",
           "whyItMatters": "This matters because biological resilience, health infrastructure, and adaptive medicine directly affect human capability, institutional stability, and long-term societal continuity.",

@@ -1,38 +1,41 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-11T15:40:56.079Z",
+  "generatedAt": "2026-12-11T18:29:47.100Z",
   "methodology": "deterministic-title-summary-triage",
   "disclaimer": "Classification, research questions and maturity labels are provisional automated triage, not independent scientific verification or measured engineering readiness.",
   "systems": [
     {
       "id": "resources",
       "evidenceIds": [
-        "signal:capability-expansion-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
-        "signal:capability-expansion-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
-        "signal:civilization-engineering-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
+        "signal:adaptive-capacity-tracing-the-ocean-s-energy-reveals-clues-about-climate-modeling-discrepancy",
+        "signal:adaptive-capacity-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
+        "signal:capability-expansion-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
+        "signal:adaptive-capacity-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
         "signal:civilization-engineering-learning-transition-states-and-reaction-barriers-efficiently-through-uncertainty",
-        "report:energy-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
-        "report:energy-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
-        "report:ai-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
+        "report:energy-tracing-the-ocean-s-energy-reveals-clues-about-climate-modeling-discrepancy",
+        "report:general-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
+        "report:ai-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
+        "report:general-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
         "report:ai-learning-transition-states-and-reaction-barriers-efficiently-through-uncertainty"
       ]
     },
     {
       "id": "infrastructure",
       "evidenceIds": [
-        "signal:infrastructure-formation-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
         "signal:infrastructure-formation-multi-step-activation-in-network-level-signalling-models-node-reduction-orientab",
-        "report:ai-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
         "report:bio-multi-step-activation-in-network-level-signalling-models-node-reduction-orientab"
       ]
     },
     {
       "id": "knowledge",
       "evidenceIds": [
-        "signal:civilization-engineering-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
-        "signal:civilization-engineering-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
-        "signal:adaptive-capacity-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
-        "signal:civilization-engineering-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
+        "signal:adaptive-capacity-changing-behavior-experience-matters-more-than-intention",
+        "signal:civilization-engineering-shifts-in-airflow-sculpt-dunes-and-skins-in-drying-droplets",
+        "signal:civilization-engineering-how-does-bird-flu-spread-to-mammals-a-molecular-clue-to-how-new-variants-emerge",
+        "signal:adaptive-capacity-a-single-genetic-difference-influences-how-female-prairie-voles-respond-to-stran",
+        "signal:civilization-engineering-can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-o",
+        "signal:synchronization-systems-parkinson-s-related-protein-changes-linked-to-early-cognitive-decline-and-potent",
+        "signal:adaptive-capacity-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
         "signal:civilization-engineering-scientists-are-plotting-a-post-trump-comeback-can-they-agree-on-their-own-projec",
         "signal:adaptive-capacity-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "signal:adaptive-capacity-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
@@ -41,11 +44,13 @@
         "signal:reality-discovery-when-the-code-writes-itself-ai-agents-are-reshaping-the-development-of-complex-s",
         "signal:reality-discovery-a-theoretical-framework-for-dye-functionalized-photosynthetic-reaction-centers",
         "signal:infrastructure-formation-generalized-mass-action-rescue-of-infinitesimal-homeostasis",
-        "signal:adaptive-capacity-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment",
-        "report:general-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
-        "report:ai-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
-        "report:ai-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
-        "report:ai-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
+        "report:ai-changing-behavior-experience-matters-more-than-intention",
+        "report:ai-shifts-in-airflow-sculpt-dunes-and-skins-in-drying-droplets",
+        "report:ai-how-does-bird-flu-spread-to-mammals-a-molecular-clue-to-how-new-variants-emerge",
+        "report:ai-a-single-genetic-difference-influences-how-female-prairie-voles-respond-to-stran",
+        "report:general-can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-o",
+        "report:ai-parkinson-s-related-protein-changes-linked-to-early-cognitive-decline-and-potent",
+        "report:general-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
         "report:general-scientists-are-plotting-a-post-trump-comeback-can-they-agree-on-their-own-projec",
         "report:general-population-climate-exposure-at-kilometre-scale-resolution-a-multi-hazard-geospat",
         "report:bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
@@ -53,17 +58,18 @@
         "report:bio-a-general-purpose-model-for-the-chemistry-discovery-cycle",
         "report:ai-when-the-code-writes-itself-ai-agents-are-reshaping-the-development-of-complex-s",
         "report:quantum-a-theoretical-framework-for-dye-functionalized-photosynthetic-reaction-centers",
-        "report:ai-generalized-mass-action-rescue-of-infinitesimal-homeostasis",
-        "report:bio-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment"
+        "report:ai-generalized-mass-action-rescue-of-infinitesimal-homeostasis"
       ]
     },
     {
       "id": "capital",
       "evidenceIds": [
+        "signal:adaptive-capacity-surface-reaction-explains-why-olivine-locks-away-co-faster-than-models-predicted",
         "signal:civilization-engineering-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
         "signal:adaptive-capacity-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
         "signal:adaptive-capacity-temperature-configurable-light-emitting-diode-led-array-as-a-reconstructive-spec",
         "signal:civilization-engineering-massively-parallel-simulation-of-peptide-interactions",
+        "report:ai-surface-reaction-explains-why-olivine-locks-away-co-faster-than-models-predicted",
         "report:ai-stat-biontech-s-deal-with-founders-new-startup-falls-apart",
         "report:bio-stat-pharmalittle-we-re-reading-about-u-k-pharma-rebates-novo-nordisk-leadership",
         "report:general-temperature-configurable-light-emitting-diode-led-array-as-a-reconstructive-spec",
@@ -73,9 +79,15 @@
     {
       "id": "governance",
       "evidenceIds": [
+        "signal:civilization-engineering-aircraft-motion-newton-s-first-law",
+        "signal:adaptive-capacity-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
+        "signal:civilization-engineering-iaea-sees-commitment-to-operational-safety-at-russian-federation-s-novovoronezh-",
         "signal:civilization-engineering-iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-se",
         "signal:adaptive-capacity-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
         "signal:capability-expansion-breakdown-of-snell-s-law-with-spatially-dispersive-materials",
+        "report:ai-aircraft-motion-newton-s-first-law",
+        "report:general-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
+        "report:energy-iaea-sees-commitment-to-operational-safety-at-russian-federation-s-novovoronezh-",
         "report:ai-iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-se",
         "report:bio-decoding-fraud-heritability-from-cap-to-throne-a-universal-law-of-academic-ponzi",
         "report:general-breakdown-of-snell-s-law-with-spatially-dispersive-materials"
@@ -84,9 +96,9 @@
     {
       "id": "coordination",
       "evidenceIds": [
-        "signal:infrastructure-formation-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
+        "signal:adaptive-capacity-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
         "signal:civilization-engineering-mixed-updating-unlocks-cooperation-on-star-graphs",
-        "report:ai-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
+        "report:general-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
         "report:general-mixed-updating-unlocks-cooperation-on-star-graphs"
       ]
     },
@@ -101,12 +113,847 @@
     }
   ],
   "counts": {
-    "signals": 98,
-    "reports": 98,
-    "classified": 52,
-    "needsReview": 196
+    "signals": 100,
+    "reports": 100,
+    "classified": 62,
+    "needsReview": 200
   },
   "records": [
+    {
+      "id": "signal:adaptive-capacity-changing-behavior-experience-matters-more-than-intention",
+      "kind": "signal",
+      "title": "Changing behavior: Experience matters more than intention",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-behavior-intention.html",
+      "publishedAt": "2026-12-11T18:20:12.000Z",
+      "evidence": {
+        "observation": "Since 2024, Harm Veling has held the chair in Consumption and Healthy Lifestyles at Wageningen University & Research. Together with his research group, he investigates promising strategies for encouraging healthy and sus…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-shifts-in-airflow-sculpt-dunes-and-skins-in-drying-droplets",
+      "kind": "signal",
+      "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
+      "publishedAt": "2026-12-11T18:20:07.000Z",
+      "evidence": {
+        "observation": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-how-does-bird-flu-spread-to-mammals-a-molecular-clue-to-how-new-variants-emerge",
+      "kind": "signal",
+      "title": "How does bird flu spread to mammals? A molecular clue to how new variants emerge",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html",
+      "publishedAt": "2026-12-11T18:20:03.000Z",
+      "evidence": {
+        "observation": "Scientists at the Indian Institute of Science (IISc) have uncovered a molecular mechanism that may help explain the emergence and spread of highly pathogenic bird flu viruses across different animal species.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-a-single-genetic-difference-influences-how-female-prairie-voles-respond-to-stran",
+      "kind": "signal",
+      "title": "A single genetic difference influences how female prairie voles respond to strangers",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-genetic-difference-female-prairie-voles.html",
+      "publishedAt": "2026-12-11T18:00:10.000Z",
+      "evidence": {
+        "observation": "How much can a one-letter difference in the genetic code influence social behavior? New research from Emory University indicates it can measurably influence how female prairie voles first behave when meeting an unfamilia…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-mass-atrocities-don-t-just-happen-this-new-model-shows-which-countries-are-most-",
+      "kind": "signal",
+      "title": "Mass atrocities don't just happen—this new model shows which countries are most at risk",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-mass-atrocities-dont-countries.html",
+      "publishedAt": "2026-12-11T18:00:02.000Z",
+      "evidence": {
+        "observation": "Mass atrocity experts tend to have few things to celebrate—and 2026 has been no exception. Mass violence against civilians has continued in Sudan, Ukraine and the Middle East, among other locations.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority",
+      "kind": "signal",
+      "title": "Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
+      "publishedAt": "2026-12-11T17:40:04.000Z",
+      "evidence": {
+        "observation": "Older members of the LGBTQ+ community are twice as likely to experience abuse as other New Zealanders in the same age group, according to the first report on the issue.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-25-years-of-italian-data-reveal-how-local-terrain-shapes-climate-extremes",
+      "kind": "signal",
+      "title": "25 years of Italian data reveal how local terrain shapes climate extremes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+      "publishedAt": "2026-12-11T17:40:01.000Z",
+      "evidence": {
+        "observation": "When people talk about climate change, the conversation usually revolves around global averages—a fraction of a degree here, a rising sea level there. Those big-picture numbers matter, of course. Yet when you look at how…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-once-mistaken-for-fungi-buried-loaves-reveal-indigenous-breadmaking-in-the-amazo",
+      "kind": "signal",
+      "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+      "publishedAt": "2026-12-11T17:20:08.000Z",
+      "evidence": {
+        "observation": "Bread is a major staple of diets around the world today. The origins of this technology tend to be associated with the emergence of grains like wheat, barley and rye in the Levant and their expansion across Europe. Howev…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-why-some-billionaires-promise-to-give-it-all-or-nearly-all-away",
+      "kind": "signal",
+      "title": "Why some billionaires promise to give it all—or nearly all—away",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-billionaires.html",
+      "publishedAt": "2026-12-11T17:20:06.000Z",
+      "evidence": {
+        "observation": "The billionaires who in recent years signed the Giving Pledge, a written promise to give most of their wealth to charity during their lifetimes or after they die, were more likely than the original group that did this to…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-basic-object-motion",
+      "kind": "signal",
+      "title": "Basic Object Motion",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-motion-of-free-falling-object",
+      "kind": "signal",
+      "title": "Motion of Free Falling Object",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-free-fall-without-air-resistance",
+      "kind": "signal",
+      "title": "Free Fall without Air Resistance",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the obje…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-falling-object-with-air-resistance",
+      "kind": "signal",
+      "title": "Falling Object with Air Resistance",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-aircraft-motion-newton-s-first-law",
+      "kind": "signal",
+      "title": "Aircraft Motion – Newton’s first law",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "publishedAt": "2026-12-11T17:03:30.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "law"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-aircraft-translations",
+      "kind": "signal",
+      "title": "Aircraft Translations",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "publishedAt": "2026-12-11T17:03:11.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:infrastructure-formation-airplane-parts-and-function",
+      "kind": "signal",
+      "title": "Airplane Parts and Function",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "publishedAt": "2026-12-11T17:02:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:infrastructure-formation-fuselage",
+      "kind": "signal",
+      "title": "Fuselage",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "publishedAt": "2026-12-11T17:01:46.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-winglets",
+      "kind": "signal",
+      "title": "Winglets",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "publishedAt": "2026-12-11T17:01:11.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-ailerons",
+      "kind": "signal",
+      "title": "Ailerons",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+      "publishedAt": "2026-12-11T17:00:31.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as th…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-o",
+      "kind": "signal",
+      "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what's possible",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-kids-democracy-citizenship-school-insights.html",
+      "publishedAt": "2026-12-11T17:00:03.000Z",
+      "evidence": {
+        "observation": "Liberia has brought civics—the study of citizenship and how societies are governed—back into the classroom.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-why-do-meteor-showers-happen-at-the-same-time-every-year",
+      "kind": "signal",
+      "title": "Why do meteor showers happen at the same time every year?",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-meteor-showers-year.html",
+      "publishedAt": "2026-12-11T17:00:01.000Z",
+      "evidence": {
+        "observation": "If you lie beneath the stars on a clear night, you will eventually see a meteor—a brief flash of light as a grain of dust crashes into Earth's atmosphere. On any night of the year, once your eyes adjust to the darkness, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:synchronization-systems-parkinson-s-related-protein-changes-linked-to-early-cognitive-decline-and-potent",
+      "kind": "signal",
+      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+      "publishedAt": "2026-12-11T16:51:15.000Z",
+      "evidence": {
+        "observation": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links wit…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-how-to-respond-to-your-child-s-meltdown-in-public",
+      "kind": "signal",
+      "title": "How to respond to your child's meltdown in public",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-child-meltdown.html",
+      "publishedAt": "2026-12-11T16:40:08.000Z",
+      "evidence": {
+        "observation": "The run-up to Christmas is often filled with excitement, but it can also be a hectic and stressful time for families.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-surface-reaction-explains-why-olivine-locks-away-co-faster-than-models-predicted",
+      "kind": "signal",
+      "title": "Surface reaction explains why olivine locks away CO₂ faster than models predicted",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
+      "publishedAt": "2026-12-11T16:40:03.000Z",
+      "evidence": {
+        "observation": "Carbon capture looks increasingly useful as one tool among others to deal with climate change. Carbon mineralization, storing carbon in rocks, is one way to do this, but models predict that rocks react with carbon dioxid…",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "deal"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-tracing-the-ocean-s-energy-reveals-clues-about-climate-modeling-discrepancy",
+      "kind": "signal",
+      "title": "Tracing the ocean's energy reveals clues about climate modeling discrepancy",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
+      "publishedAt": "2026-12-11T16:20:06.000Z",
+      "evidence": {
+        "observation": "The tropical Pacific Ocean's sea surface temperature (SST) influences the average temperature worldwide, making it a central feature for scientists studying how and when climate changes. However, since the 1990s, climate…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "energy"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef",
+      "kind": "signal",
+      "title": "A severe heat wave—and more bleaching—likely for the Great Barrier Reef",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-severe-great-barrier-reef.html",
+      "publishedAt": "2026-12-11T16:20:01.000Z",
+      "evidence": {
+        "observation": "Summer has begun.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-the-ai-avalanche-continues-to-sweep-over-math",
+      "kind": "signal",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "publishedAt": "2026-12-11T16:15:03.000Z",
+      "evidence": {
+        "observation": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Maga…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
+      "kind": "signal",
+      "title": "Light-based test can detect pesticides in food and water in 15 minutes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
+      "publishedAt": "2026-12-11T16:00:11.000Z",
+      "evidence": {
+        "observation": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to creat…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "water",
+            "food"
+          ]
+        },
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
+      "kind": "signal",
+      "title": "New self‑cleaning materials could make solar panels more efficient",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
+      "publishedAt": "2026-12-11T16:00:03.000Z",
+      "evidence": {
+        "observation": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "solar"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-this-gene-makes-roller-pigeons-do-backflips",
+      "kind": "signal",
+      "title": "This gene makes roller pigeons do backflips",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "evidence": {
+        "observation": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
+      "kind": "signal",
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+      "publishedAt": "2026-12-11T15:50:00.000Z",
+      "evidence": {
+        "observation": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "water"
+          ]
+        },
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
     {
       "id": "signal:civilization-engineering-fresh-look-at-a-brazilian-fossil-sheds-light-on-how-bird-and-crocodile-lineages-",
       "kind": "signal",
@@ -176,6 +1023,39 @@
           "question": "Does this justify allocation of scarce capital?",
           "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
           "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-iaea-sees-commitment-to-operational-safety-at-russian-federation-s-novovoronezh-",
+      "kind": "signal",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "evidence": {
+        "observation": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
         }
       ],
       "warnings": [
@@ -351,27 +1231,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-fishing-pressure-linked-to-shifts-in-reef-species-interactions",
-      "kind": "signal",
-      "title": "Fishing pressure linked to shifts in reef species interactions",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-      "publishedAt": "2026-12-11T15:20:02.000Z",
-      "evidence": {
-        "observation": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:reality-discovery-mass-flow-choking",
       "kind": "signal",
       "title": "Mass Flow Choking",
@@ -435,110 +1294,6 @@
       ]
     },
     {
-      "id": "signal:capability-expansion-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
-      "kind": "signal",
-      "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
-      "publishedAt": "2026-12-11T15:00:09.000Z",
-      "evidence": {
-        "observation": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "battery",
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
-      "kind": "signal",
-      "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
-      "publishedAt": "2026-12-11T15:00:04.000Z",
-      "evidence": {
-        "observation": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research",
-            "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
-      "kind": "signal",
-      "title": "Particle accelerator test points to simpler cooling for future machines",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-      "publishedAt": "2026-12-11T14:57:36.000Z",
-      "evidence": {
-        "observation": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "material"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-stat-up-and-down-the-ladder-the-latest-comings-and-goings",
       "kind": "signal",
       "title": "STAT+: Up and down the ladder: The latest comings and goings",
@@ -547,89 +1302,6 @@
       "publishedAt": "2026-12-11T14:53:36.000Z",
       "evidence": {
         "observation": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
-      "kind": "signal",
-      "title": "Juking the stats: A new model examines police misreporting of crimes",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
-      "publishedAt": "2026-12-11T14:40:01.000Z",
-      "evidence": {
-        "observation": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-whirling-arms-the-first-wind-tunnels",
-      "kind": "signal",
-      "title": "Whirling Arms & the First Wind Tunnels",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
-      "publishedAt": "2026-12-11T14:22:38.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-rock-patterns-on-moon-reveal-hidden-history-scientists-find",
-      "kind": "signal",
-      "title": "Rock patterns on moon reveal hidden history, scientists find",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-      "publishedAt": "2026-12-11T14:20:06.000Z",
-      "evidence": {
-        "observation": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:infrastructure-formation-a-star-crossing-a-black-hole-s-gas-disk-may-trigger-recurring-x-ray-bursts",
-      "kind": "signal",
-      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-      "publishedAt": "2026-12-11T14:20:04.000Z",
-      "evidence": {
-        "observation": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -675,195 +1347,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-wind-tunnels",
-      "kind": "signal",
-      "title": "Wind Tunnels",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
-      "publishedAt": "2026-12-11T14:19:32.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-control-rooms",
-      "kind": "signal",
-      "title": "Control Rooms",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
-      "publishedAt": "2026-12-11T14:19:08.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-wind-tunnel-design",
-      "kind": "signal",
-      "title": "Wind Tunnel Design",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
-      "publishedAt": "2026-12-11T14:18:49.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-wind-tunnel-theory",
-      "kind": "signal",
-      "title": "Wind Tunnel Theory",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
-      "publishedAt": "2026-12-11T14:18:25.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-wind-tunnel-parts",
-      "kind": "signal",
-      "title": "Wind Tunnel Parts",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
-      "publishedAt": "2026-12-11T14:18:03.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-low-speed-tunnel-operation",
-      "kind": "signal",
-      "title": "Low Speed Tunnel Operation",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
-      "publishedAt": "2026-12-11T14:17:45.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-types-of-wind-tunnel",
-      "kind": "signal",
-      "title": "Types of Wind Tunnel",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
-      "publishedAt": "2026-12-11T14:17:28.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-open-return-wind-tunnel-interactive",
-      "kind": "signal",
-      "title": "Open Return Wind Tunnel Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
-      "publishedAt": "2026-12-11T14:17:03.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-closed-return-wind-tunnel",
-      "kind": "signal",
-      "title": "Closed Return Wind Tunnel",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
-      "publishedAt": "2026-12-11T14:16:46.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:reality-discovery-hera-s-asteroids-glimpsed-in-alignment",
       "kind": "signal",
       "title": "Hera’s asteroids glimpsed in alignment",
@@ -880,81 +1363,6 @@
       "researchQuestions": [],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-lizards-prefer-to-poop-seeds-in-sunny-spots-helping-light-seeking-plants-get-out",
-      "kind": "signal",
-      "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-      "publishedAt": "2026-12-11T14:00:08.000Z",
-      "evidence": {
-        "observation": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like to bask in sunny, open habitats, which …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
-      "kind": "signal",
-      "title": "Japanese pickle waste has probiotic effects on broiler chicks",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-      "publishedAt": "2026-12-11T14:00:02.000Z",
-      "evidence": {
-        "observation": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a research team at Hiroshima University ha…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
-      "kind": "signal",
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "evidence": {
-        "observation": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -980,14 +1388,14 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-baby-monkey-punch-global-internet-sensation-dies-in-japan",
+      "id": "signal:civilization-engineering-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
       "kind": "signal",
-      "title": "Baby monkey Punch, global internet sensation, dies in Japan",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html",
-      "publishedAt": "2026-12-11T13:40:01.000Z",
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
       "evidence": {
-        "observation": "Punch, a Japanese baby monkey who became a global online sensation for clutching a soft toy, has died, officials said Friday.",
+        "observation": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -995,61 +1403,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
-      "kind": "signal",
-      "title": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
-      "publishedAt": "2026-12-11T13:20:06.000Z",
-      "evidence": {
-        "observation": "A research group including Professor Keisuke Fukushi of the Institute of Nature and Environmental Technology, Kanazawa University; Takahiro Kawai (a graduate student at the time of the research); and Professor Yoshio Tak…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-ancient-burials-on-alor-island-show-tooth-removal-tradition-reached-farther-into",
-      "kind": "signal",
-      "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
-      "publishedAt": "2026-12-11T13:20:01.000Z",
-      "evidence": {
-        "observation": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -1077,27 +1430,6 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-better-way-to-capture-rainwater-for-your-garden",
-      "kind": "signal",
-      "title": "Better way to capture rainwater for your garden",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-capture-rainwater-garden.html",
-      "publishedAt": "2026-12-11T13:00:12.000Z",
-      "evidence": {
-        "observation": "As South Australia scraps mandatory rainwater tanks for new homes, Flinders University researchers have developed an innovative system that could transform how households capture and use rainwater and stormwater. Rather …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:infrastructure-formation-cms-delays-consequential-rule-on-trans-youth-care",
       "kind": "signal",
       "title": "CMS delays consequential rule on trans youth care",
@@ -1114,98 +1446,6 @@
       "researchQuestions": [],
       "warnings": [
         "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:infrastructure-formation-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
-      "kind": "signal",
-      "title": "Volunteer community network in Kenya aims to keep schoolchildren and elephants safe on shared landscape",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html",
-      "publishedAt": "2026-12-11T12:40:06.000Z",
-      "evidence": {
-        "observation": "A pilot program intended to help schoolchildren and elephants safely share landscapes in northern Kenya is proving beneficial. The program, a collaboration between Naibunga Lower Conservancy, Loisaba Conservancy and San …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "network"
-          ]
-        },
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "collaboration"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        },
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
-      "kind": "signal",
-      "title": "Diversity and dominance jointly explain how efficiently Danube River zooplankton use resources",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-diversity-dominance-jointly-efficiently-danube.html",
-      "publishedAt": "2026-12-11T12:20:03.000Z",
-      "evidence": {
-        "observation": "A four-year study of zooplankton communities in the middle section of the Danube River suggests that diversity and dominance are jointly associated with resource use efficiency in large rivers. Beneath the river's surfac…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "resource"
-          ]
-        },
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        },
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -1243,26 +1483,6 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-where-the-heat-is-visualizing-osaka-s-urban-heat-island",
-      "kind": "signal",
-      "title": "Where the heat is: Visualizing Osaka's urban heat island",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-visualizing-osaka-urban-island.html",
-      "publishedAt": "2026-12-11T12:00:04.000Z",
-      "evidence": {
-        "observation": "Megacities may be modern marvels of human ingenuity and conquest of nature, but as global warming worsens, their effects on the local climate are beginning to overshadow these achievements.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:adaptive-capacity-ukraine-who-delivers-trauma-kits-amid-spike-in-casualties",
       "kind": "signal",
       "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
@@ -1279,26 +1499,6 @@
       "researchQuestions": [],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-toad-versus-road-ecuador-court-case-tests-rights-of-nature",
-      "kind": "signal",
-      "title": "Toad versus road: Ecuador court case tests rights of nature",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-toad-road-ecuador-court-case.html",
-      "publishedAt": "2026-12-11T11:40:03.000Z",
-      "evidence": {
-        "observation": "A small, black toad is at the center of a dispute over an Ecuador highway that landed at the country's Constitutional Court on Thursday.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -2463,35 +2663,14 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-a-lightweight-decoder-guided-coupled-attention-u-net-for-curvilinear-structure-s",
-      "kind": "signal",
-      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16246",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "id": "report:ai-changing-behavior-experience-matters-more-than-intention",
+      "kind": "report",
+      "title": "Changing behavior: Experience matters more than intention",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-behavior-intention.html",
+      "publishedAt": "2026-12-11T18:20:12.000Z",
       "evidence": {
-        "observation": "arXiv:2612.16246v1 Announce Type: cross Abstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in sca…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment",
-      "kind": "signal",
-      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16337",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.16337v1 Announce Type: cross Abstract: Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how…",
+        "observation": "Since 2024, Harm Veling has held the chair in Consumption and Healthy Lifestyles at Wageningen University & Research. Together with his research group, he investigates promising strategies for encouraging healthy and sus…",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
@@ -2500,7 +2679,7 @@
         {
           "system": "knowledge",
           "matchedTerms": [
-            "experiment"
+            "research"
           ]
         }
       ],
@@ -2518,14 +2697,154 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-training-mask-design-influences-generalization-more-than-training-accuracy-in-ne",
-      "kind": "signal",
-      "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16931",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "id": "report:ai-shifts-in-airflow-sculpt-dunes-and-skins-in-drying-droplets",
+      "kind": "report",
+      "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
+      "publishedAt": "2026-12-11T18:20:07.000Z",
       "evidence": {
-        "observation": "arXiv:2612.16931v1 Announce Type: cross Abstract: Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generaliz…",
+        "observation": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-how-does-bird-flu-spread-to-mammals-a-molecular-clue-to-how-new-variants-emerge",
+      "kind": "report",
+      "title": "How does bird flu spread to mammals? A molecular clue to how new variants emerge",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html",
+      "publishedAt": "2026-12-11T18:20:03.000Z",
+      "evidence": {
+        "observation": "Scientists at the Indian Institute of Science (IISc) have uncovered a molecular mechanism that may help explain the emergence and spread of highly pathogenic bird flu viruses across different animal species.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-a-single-genetic-difference-influences-how-female-prairie-voles-respond-to-stran",
+      "kind": "report",
+      "title": "A single genetic difference influences how female prairie voles respond to strangers",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-genetic-difference-female-prairie-voles.html",
+      "publishedAt": "2026-12-11T18:00:10.000Z",
+      "evidence": {
+        "observation": "How much can a one-letter difference in the genetic code influence social behavior? New research from Emory University indicates it can measurably influence how female prairie voles first behave when meeting an unfamilia…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-mass-atrocities-don-t-just-happen-this-new-model-shows-which-countries-are-most-",
+      "kind": "report",
+      "title": "Mass atrocities don't just happen—this new model shows which countries are most at risk",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-mass-atrocities-dont-countries.html",
+      "publishedAt": "2026-12-11T18:00:02.000Z",
+      "evidence": {
+        "observation": "Mass atrocity experts tend to have few things to celebrate—and 2026 has been no exception. Mass violence against civilians has continued in Sudan, Ukraine and the Middle East, among other locations.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority",
+      "kind": "report",
+      "title": "Older LGBTQ+ people face twice the risk of abuse—prevention should be a priority",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-older-lgbtq-people-abuse-priority.html",
+      "publishedAt": "2026-12-11T17:40:04.000Z",
+      "evidence": {
+        "observation": "Older members of the LGBTQ+ community are twice as likely to experience abuse as other New Zealanders in the same age group, according to the first report on the issue.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-25-years-of-italian-data-reveal-how-local-terrain-shapes-climate-extremes",
+      "kind": "report",
+      "title": "25 years of Italian data reveal how local terrain shapes climate extremes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-years-italian-reveal-local-terrain.html",
+      "publishedAt": "2026-12-11T17:40:01.000Z",
+      "evidence": {
+        "observation": "When people talk about climate change, the conversation usually revolves around global averages—a fraction of a degree here, a rising sea level there. Those big-picture numbers matter, of course. Yet when you look at how…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -2535,6 +2854,647 @@
       "warnings": [
         "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-once-mistaken-for-fungi-buried-loaves-reveal-indigenous-breadmaking-in-the-amazo",
+      "kind": "report",
+      "title": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+      "publishedAt": "2026-12-11T17:20:08.000Z",
+      "evidence": {
+        "observation": "Bread is a major staple of diets around the world today. The origins of this technology tend to be associated with the emergence of grains like wheat, barley and rye in the Levant and their expansion across Europe. Howev…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-why-some-billionaires-promise-to-give-it-all-or-nearly-all-away",
+      "kind": "report",
+      "title": "Why some billionaires promise to give it all—or nearly all—away",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-billionaires.html",
+      "publishedAt": "2026-12-11T17:20:06.000Z",
+      "evidence": {
+        "observation": "The billionaires who in recent years signed the Giving Pledge, a written promise to give most of their wealth to charity during their lifetimes or after they die, were more likely than the original group that did this to…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-basic-object-motion",
+      "kind": "report",
+      "title": "Basic Object Motion",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-motion-of-free-falling-object",
+      "kind": "report",
+      "title": "Motion of Free Falling Object",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-free-fall-without-air-resistance",
+      "kind": "report",
+      "title": "Free Fall without Air Resistance",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the obje…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-falling-object-with-air-resistance",
+      "kind": "report",
+      "title": "Falling Object with Air Resistance",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-aircraft-motion-newton-s-first-law",
+      "kind": "report",
+      "title": "Aircraft Motion – Newton’s first law",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "publishedAt": "2026-12-11T17:03:30.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "law"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-aircraft-translations",
+      "kind": "report",
+      "title": "Aircraft Translations",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "publishedAt": "2026-12-11T17:03:11.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-airplane-parts-and-function",
+      "kind": "report",
+      "title": "Airplane Parts and Function",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "publishedAt": "2026-12-11T17:02:03.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-fuselage",
+      "kind": "report",
+      "title": "Fuselage",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "publishedAt": "2026-12-11T17:01:46.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-winglets",
+      "kind": "report",
+      "title": "Winglets",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "publishedAt": "2026-12-11T17:01:11.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-ailerons",
+      "kind": "report",
+      "title": "Ailerons",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
+      "publishedAt": "2026-12-11T17:00:31.000Z",
+      "evidence": {
+        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as th…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-o",
+      "kind": "report",
+      "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what's possible",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-kids-democracy-citizenship-school-insights.html",
+      "publishedAt": "2026-12-11T17:00:03.000Z",
+      "evidence": {
+        "observation": "Liberia has brought civics—the study of citizenship and how societies are governed—back into the classroom.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-why-do-meteor-showers-happen-at-the-same-time-every-year",
+      "kind": "report",
+      "title": "Why do meteor showers happen at the same time every year?",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-meteor-showers-year.html",
+      "publishedAt": "2026-12-11T17:00:01.000Z",
+      "evidence": {
+        "observation": "If you lie beneath the stars on a clear night, you will eventually see a meteor—a brief flash of light as a grain of dust crashes into Earth's atmosphere. On any night of the year, once your eyes adjust to the darkness, …",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-parkinson-s-related-protein-changes-linked-to-early-cognitive-decline-and-potent",
+      "kind": "report",
+      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
+      "source": "Genetic Engineering News",
+      "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
+      "publishedAt": "2026-12-11T16:51:15.000Z",
+      "evidence": {
+        "observation": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links wit…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-how-to-respond-to-your-child-s-meltdown-in-public",
+      "kind": "report",
+      "title": "How to respond to your child's meltdown in public",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-child-meltdown.html",
+      "publishedAt": "2026-12-11T16:40:08.000Z",
+      "evidence": {
+        "observation": "The run-up to Christmas is often filled with excitement, but it can also be a hectic and stressful time for families.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-surface-reaction-explains-why-olivine-locks-away-co-faster-than-models-predicted",
+      "kind": "report",
+      "title": "Surface reaction explains why olivine locks away CO₂ faster than models predicted",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
+      "publishedAt": "2026-12-11T16:40:03.000Z",
+      "evidence": {
+        "observation": "Carbon capture looks increasingly useful as one tool among others to deal with climate change. Carbon mineralization, storing carbon in rocks, is one way to do this, but models predict that rocks react with carbon dioxid…",
+        "maturity": "announcement",
+        "maturityBasis": "Agreement or institutional action does not establish an operational result.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "capital",
+          "matchedTerms": [
+            "deal"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "capital",
+          "question": "Does this justify allocation of scarce capital?",
+          "test": "Compare risk-adjusted cost and opportunity cost against realistic alternatives.",
+          "falsification": "Measured benefit fails to justify capital and risk."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-tracing-the-ocean-s-energy-reveals-clues-about-climate-modeling-discrepancy",
+      "kind": "report",
+      "title": "Tracing the ocean's energy reveals clues about climate modeling discrepancy",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ocean-energy-reveals-clues-climate.html",
+      "publishedAt": "2026-12-11T16:20:06.000Z",
+      "evidence": {
+        "observation": "The tropical Pacific Ocean's sea surface temperature (SST) influences the average temperature worldwide, making it a central feature for scientists studying how and when climate changes. However, since the 1990s, climate…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "energy"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef",
+      "kind": "report",
+      "title": "A severe heat wave—and more bleaching—likely for the Great Barrier Reef",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-severe-great-barrier-reef.html",
+      "publishedAt": "2026-12-11T16:20:01.000Z",
+      "evidence": {
+        "observation": "Summer has begun.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-the-ai-avalanche-continues-to-sweep-over-math",
+      "kind": "report",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "publishedAt": "2026-12-11T16:15:03.000Z",
+      "evidence": {
+        "observation": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Maga…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-light-based-test-can-detect-pesticides-in-food-and-water-in-15-minutes",
+      "kind": "report",
+      "title": "Light-based test can detect pesticides in food and water in 15 minutes",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
+      "publishedAt": "2026-12-11T16:00:11.000Z",
+      "evidence": {
+        "observation": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to creat…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "water",
+            "food"
+          ]
+        },
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-new-self-cleaning-materials-could-make-solar-panels-more-efficient",
+      "kind": "report",
+      "title": "New self‑cleaning materials could make solar panels more efficient",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
+      "publishedAt": "2026-12-11T16:00:03.000Z",
+      "evidence": {
+        "observation": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "solar"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-this-gene-makes-roller-pigeons-do-backflips",
+      "kind": "report",
+      "title": "This gene makes roller pigeons do backflips",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "evidence": {
+        "observation": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-japan-s-alps-treated-water-discharge-continues-to-comply-with-international-safe",
+      "kind": "report",
+      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+      "publishedAt": "2026-12-11T15:50:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "water"
+          ]
+        },
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -2610,6 +3570,40 @@
         }
       ],
       "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-iaea-sees-commitment-to-operational-safety-at-russian-federation-s-novovoronezh-",
+      "kind": "report",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -2782,27 +3776,6 @@
       ]
     },
     {
-      "id": "report:general-fishing-pressure-linked-to-shifts-in-reef-species-interactions",
-      "kind": "report",
-      "title": "Fishing pressure linked to shifts in reef species interactions",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-      "publishedAt": "2026-12-11T15:20:02.000Z",
-      "evidence": {
-        "observation": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant consequences for reef ecosystems. Lead …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-mass-flow-choking",
       "kind": "report",
       "title": "Mass Flow Choking",
@@ -2866,110 +3839,6 @@
       ]
     },
     {
-      "id": "report:energy-two-faced-janus-gel-helps-zinc-batteries-last-longer-by-keeping-water-where-it-h",
-      "kind": "report",
-      "title": "Two-faced 'Janus' gel helps zinc batteries last longer by keeping water where it helps",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-janus-gel-zinc-batteries-longer.html",
-      "publishedAt": "2026-12-11T15:00:09.000Z",
-      "evidence": {
-        "observation": "Water has two faces inside a battery. At the cathode (+), it acts as a \"tonic\" that boosts performance, but at the anode (−), it becomes a \"poison\" that eats away at the metal. Researchers in South Korea have addressed t…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "battery",
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-forget-the-light-bulb-moment-study-shows-why-great-ideas-are-built-through-trial",
-      "kind": "report",
-      "title": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
-      "publishedAt": "2026-12-11T15:00:04.000Z",
-      "evidence": {
-        "observation": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead t…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research",
-            "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-particle-accelerator-test-points-to-simpler-cooling-for-future-machines",
-      "kind": "report",
-      "title": "Particle accelerator test points to simpler cooling for future machines",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-      "publishedAt": "2026-12-11T14:57:36.000Z",
-      "evidence": {
-        "observation": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and power…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "material"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:general-stat-up-and-down-the-ladder-the-latest-comings-and-goings",
       "kind": "report",
       "title": "STAT+: Up and down the ladder: The latest comings and goings",
@@ -2978,89 +3847,6 @@
       "publishedAt": "2026-12-11T14:53:36.000Z",
       "evidence": {
         "observation": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
-      "kind": "report",
-      "title": "Juking the stats: A new model examines police misreporting of crimes",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-juking-stats-police-misreporting-crimes.html",
-      "publishedAt": "2026-12-11T14:40:01.000Z",
-      "evidence": {
-        "observation": "Anyone familiar with HBO's crime show \"The Wire\" likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime.…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:space-whirling-arms-the-first-wind-tunnels",
-      "kind": "report",
-      "title": "Whirling Arms & the First Wind Tunnels",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
-      "publishedAt": "2026-12-11T14:22:38.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-rock-patterns-on-moon-reveal-hidden-history-scientists-find",
-      "kind": "report",
-      "title": "Rock patterns on moon reveal hidden history, scientists find",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-      "publishedAt": "2026-12-11T14:20:06.000Z",
-      "evidence": {
-        "observation": "NASA scientists studied how rocks are distributed across the moon's nearside lava plains to figure out what that pattern could reveal about a region's geologic history. Using estimates of how rocky the surface is, based …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-a-star-crossing-a-black-hole-s-gas-disk-may-trigger-recurring-x-ray-bursts",
-      "kind": "report",
-      "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-      "publishedAt": "2026-12-11T14:20:04.000Z",
-      "evidence": {
-        "observation": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -3106,195 +3892,6 @@
       ]
     },
     {
-      "id": "report:ai-wind-tunnels",
-      "kind": "report",
-      "title": "Wind Tunnels",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
-      "publishedAt": "2026-12-11T14:19:32.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-control-rooms",
-      "kind": "report",
-      "title": "Control Rooms",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
-      "publishedAt": "2026-12-11T14:19:08.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-wind-tunnel-design",
-      "kind": "report",
-      "title": "Wind Tunnel Design",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
-      "publishedAt": "2026-12-11T14:18:49.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-wind-tunnel-theory",
-      "kind": "report",
-      "title": "Wind Tunnel Theory",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
-      "publishedAt": "2026-12-11T14:18:25.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-wind-tunnel-parts",
-      "kind": "report",
-      "title": "Wind Tunnel Parts",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
-      "publishedAt": "2026-12-11T14:18:03.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-low-speed-tunnel-operation",
-      "kind": "report",
-      "title": "Low Speed Tunnel Operation",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
-      "publishedAt": "2026-12-11T14:17:45.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-types-of-wind-tunnel",
-      "kind": "report",
-      "title": "Types of Wind Tunnel",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
-      "publishedAt": "2026-12-11T14:17:28.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-open-return-wind-tunnel-interactive",
-      "kind": "report",
-      "title": "Open Return Wind Tunnel Interactive",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
-      "publishedAt": "2026-12-11T14:17:03.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-closed-return-wind-tunnel",
-      "kind": "report",
-      "title": "Closed Return Wind Tunnel",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
-      "publishedAt": "2026-12-11T14:16:46.000Z",
-      "evidence": {
-        "observation": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:space-hera-s-asteroids-glimpsed-in-alignment",
       "kind": "report",
       "title": "Hera’s asteroids glimpsed in alignment",
@@ -3311,81 +3908,6 @@
       "researchQuestions": [],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-lizards-prefer-to-poop-seeds-in-sunny-spots-helping-light-seeking-plants-get-out",
-      "kind": "report",
-      "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-      "publishedAt": "2026-12-11T14:00:08.000Z",
-      "evidence": {
-        "observation": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like to bask in sunny, open habitats, which …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-japanese-pickle-waste-has-probiotic-effects-on-broiler-chicks",
-      "kind": "report",
-      "title": "Japanese pickle waste has probiotic effects on broiler chicks",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-      "publishedAt": "2026-12-11T14:00:02.000Z",
-      "evidence": {
-        "observation": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a research team at Hiroshima University ha…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
-      "kind": "report",
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "evidence": {
-        "observation": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -3411,14 +3933,14 @@
       ]
     },
     {
-      "id": "report:ai-baby-monkey-punch-global-internet-sensation-dies-in-japan",
+      "id": "report:ai-a-conversation-with-novartis-ceo-vas-narasimhan-on-ai-and-the-pharma-giant-s-fut",
       "kind": "report",
-      "title": "Baby monkey Punch, global internet sensation, dies in Japan",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html",
-      "publishedAt": "2026-12-11T13:40:01.000Z",
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
       "evidence": {
-        "observation": "Punch, a Japanese baby monkey who became a global online sensation for clutching a soft toy, has died, officials said Friday.",
+        "observation": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
@@ -3426,61 +3948,6 @@
       "systems": [],
       "researchQuestions": [],
       "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-sodium-and-chlorine-in-ryugu-exist-as-adsorbed-species-rather-than-salt",
-      "kind": "report",
-      "title": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
-      "publishedAt": "2026-12-11T13:20:06.000Z",
-      "evidence": {
-        "observation": "A research group including Professor Keisuke Fukushi of the Institute of Nature and Environmental Technology, Kanazawa University; Takahiro Kawai (a graduate student at the time of the research); and Professor Yoshio Tak…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-ancient-burials-on-alor-island-show-tooth-removal-tradition-reached-farther-into",
-      "kind": "report",
-      "title": "Ancient burials on Alor Island show tooth removal tradition reached farther into eastern Indonesia than thought",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ancient-burials-alor-island-tooth.html",
-      "publishedAt": "2026-12-11T13:20:01.000Z",
-      "evidence": {
-        "observation": "While digging in an ancient cemetery in Indonesia, archaeologists uncovered the remains of four people, each with the same striking smile. Four upper teeth had been removed, but was it an accident, or had it been done on…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -3508,27 +3975,6 @@
       ]
     },
     {
-      "id": "report:ai-better-way-to-capture-rainwater-for-your-garden",
-      "kind": "report",
-      "title": "Better way to capture rainwater for your garden",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-capture-rainwater-garden.html",
-      "publishedAt": "2026-12-11T13:00:12.000Z",
-      "evidence": {
-        "observation": "As South Australia scraps mandatory rainwater tanks for new homes, Flinders University researchers have developed an innovative system that could transform how households capture and use rainwater and stormwater. Rather …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-cms-delays-consequential-rule-on-trans-youth-care",
       "kind": "report",
       "title": "CMS delays consequential rule on trans youth care",
@@ -3545,98 +3991,6 @@
       "researchQuestions": [],
       "warnings": [
         "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-volunteer-community-network-in-kenya-aims-to-keep-schoolchildren-and-elephants-s",
-      "kind": "report",
-      "title": "Volunteer community network in Kenya aims to keep schoolchildren and elephants safe on shared landscape",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html",
-      "publishedAt": "2026-12-11T12:40:06.000Z",
-      "evidence": {
-        "observation": "A pilot program intended to help schoolchildren and elephants safely share landscapes in northern Kenya is proving beneficial. The program, a collaboration between Naibunga Lower Conservancy, Loisaba Conservancy and San …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "network"
-          ]
-        },
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "collaboration"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        },
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-diversity-and-dominance-jointly-explain-how-efficiently-danube-river-zooplankton",
-      "kind": "report",
-      "title": "Diversity and dominance jointly explain how efficiently Danube River zooplankton use resources",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-diversity-dominance-jointly-efficiently-danube.html",
-      "publishedAt": "2026-12-11T12:20:03.000Z",
-      "evidence": {
-        "observation": "A four-year study of zooplankton communities in the middle section of the Danube River suggests that diversity and dominance are jointly associated with resource use efficiency in large rivers. Beneath the river's surfac…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "resource"
-          ]
-        },
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "study"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        },
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -3675,26 +4029,6 @@
       ]
     },
     {
-      "id": "report:general-where-the-heat-is-visualizing-osaka-s-urban-heat-island",
-      "kind": "report",
-      "title": "Where the heat is: Visualizing Osaka's urban heat island",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-visualizing-osaka-urban-island.html",
-      "publishedAt": "2026-12-11T12:00:04.000Z",
-      "evidence": {
-        "observation": "Megacities may be modern marvels of human ingenuity and conquest of nature, but as global warming worsens, their effects on the local climate are beginning to overshadow these achievements.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-ukraine-who-delivers-trauma-kits-amid-spike-in-casualties",
       "kind": "report",
       "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
@@ -3711,26 +4045,6 @@
       "researchQuestions": [],
       "warnings": [
         "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-toad-versus-road-ecuador-court-case-tests-rights-of-nature",
-      "kind": "report",
-      "title": "Toad versus road: Ecuador court case tests rights of nature",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-toad-road-ecuador-court-case.html",
-      "publishedAt": "2026-12-11T11:40:03.000Z",
-      "evidence": {
-        "observation": "A small, black toad is at the center of a dispute over an Ecuador highway that landed at the country's Constitutional Court on Thursday.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
         "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
@@ -4882,82 +5196,6 @@
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "evidence": {
         "observation": "arXiv:2612.16195v1 Announce Type: cross Abstract: Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-a-lightweight-decoder-guided-coupled-attention-u-net-for-curvilinear-structure-s",
-      "kind": "report",
-      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16246",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.16246v1 Announce Type: cross Abstract: Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in sca…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:bio-adapt-aggregate-defer-and-align-for-reliable-phenotype-screening-under-treatment",
-      "kind": "report",
-      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16337",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.16337v1 Announce Type: cross Abstract: Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how…",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "experiment"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-training-mask-design-influences-generalization-more-than-training-accuracy-in-ne",
-      "kind": "report",
-      "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-      "source": "arXiv q-bio",
-      "url": "https://arxiv.org/abs/2612.16931",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.16931v1 Announce Type: cross Abstract: Expert annotations are commonly treated as the optimal ground truth for training deep learning (DL) models. How they influence model robustness and cross-domain generaliz…",
         "maturity": "undetermined",
         "maturityBasis": "Insufficient information in the title and feed summary.",
         "status": "needs-source-review"
