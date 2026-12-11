@@ -1,56 +1,52 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-05T02:56:12.405Z",
+  "generatedAt": "2026-12-05T14:56:58.526Z",
   "methodology": "deterministic-title-summary-triage",
   "disclaimer": "Classification, research questions and maturity labels are provisional automated triage, not independent scientific verification or measured engineering readiness.",
   "systems": [
     {
       "id": "resources",
       "evidenceIds": [
+        "signal:adaptive-capacity-microbial-community-successfully-engineered-to-convert-biomass-into-platform-che",
         "signal:synchronization-systems-portable-test-strip-can-detect-phosphate-pollution-in-water",
+        "signal:adaptive-capacity-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola",
         "signal:adaptive-capacity-key-protein-helps-plant-cells-seal-off-salt-damaged-parts-for-recycling",
         "signal:civilization-engineering-traffic-is-heating-up-your-city-new-maps-show",
         "signal:capability-expansion-microcraters-created-by-extreme-ultraviolet-laser-pulses-offer-a-fast-and-precis",
-        "signal:infrastructure-formation-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
         "signal:reality-discovery-can-a-planet-x2-explain-the-oddities-of-the-outer-solar-system",
+        "signal:civilization-engineering-we-re-short-of-scale-un-food-agency-seeks-nearly-3-billion-to-help-80-million-pe",
         "signal:civilization-engineering-bootstrapping-the-froissart-bound-at-finite-energy",
         "signal:civilization-engineering-stat-why-food-policy-experts-are-side-eying-kennedy-s-big-ultra-processed-foods-",
-        "signal:adaptive-capacity-dynamics-of-bubble-coalescence-under-asymmetric-boundary-constraints-by-wall-and",
-        "signal:capability-expansion-numerical-benchmarking-of-the-sloshing-regimes-found-in-a-horizontal-cylindrical",
         "signal:civilization-engineering-can-predation-sustain-life-in-the-deep-biosphere",
+        "report:energy-microbial-community-successfully-engineered-to-convert-biomass-into-platform-che",
         "report:general-portable-test-strip-can-detect-phosphate-pollution-in-water",
+        "report:bio-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola",
         "report:bio-key-protein-helps-plant-cells-seal-off-salt-damaged-parts-for-recycling",
         "report:general-traffic-is-heating-up-your-city-new-maps-show",
         "report:general-microcraters-created-by-extreme-ultraviolet-laser-pulses-offer-a-fast-and-precis",
-        "report:energy-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
         "report:ai-can-a-planet-x2-explain-the-oddities-of-the-outer-solar-system",
+        "report:ai-we-re-short-of-scale-un-food-agency-seeks-nearly-3-billion-to-help-80-million-pe",
         "report:ai-bootstrapping-the-froissart-bound-at-finite-energy",
         "report:general-stat-why-food-policy-experts-are-side-eying-kennedy-s-big-ultra-processed-foods-",
-        "report:ai-dynamics-of-bubble-coalescence-under-asymmetric-boundary-constraints-by-wall-and",
-        "report:energy-numerical-benchmarking-of-the-sloshing-regimes-found-in-a-horizontal-cylindrical",
         "report:ai-can-predation-sustain-life-in-the-deep-biosphere"
       ]
     },
     {
       "id": "infrastructure",
-      "evidenceIds": [
-        "signal:infrastructure-formation-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
-        "signal:reality-discovery-a-multidecadal-resolution-enhanced-arctic-sea-ice-record-from-generative-ai",
-        "signal:infrastructure-formation-lossy-compression-of-network-flows-retains-essential-community-structure",
-        "report:energy-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
-        "report:ai-a-multidecadal-resolution-enhanced-arctic-sea-ice-record-from-generative-ai",
-        "report:ai-lossy-compression-of-network-flows-retains-essential-community-structure"
-      ]
+      "evidenceIds": []
     },
     {
       "id": "knowledge",
       "evidenceIds": [
+        "signal:adaptive-capacity-icebreaker-sails-for-antarctica-where-climate-mysteries-abound",
+        "signal:reality-discovery-apod-2026-december-5-messenger-s-first-day",
+        "signal:civilization-engineering-online-sexual-activities-positive-effects-are-often-overlooked-survey-suggests",
+        "signal:civilization-engineering-cyborg-insects-selected-for-earthquake-rescue-field-trials",
         "signal:civilization-engineering-why-dairy-farmers-choose-to-replace-cows-early-and-what-can-be-done-about-it",
         "signal:civilization-engineering-wild-chimpanzee-study-suggests-adolescence-may-have-evolved-to-help-primates-lea",
         "signal:adaptive-capacity-high-speed-atomic-force-microscopy-reveals-how-proteins-reshape-dna-for-healthy-",
         "signal:capability-expansion-microcraters-created-by-extreme-ultraviolet-laser-pulses-offer-a-fast-and-precis",
         "signal:civilization-engineering-what-ocean-fishing-communities-can-teach-us-about-cultural-differences",
-        "signal:civilization-engineering-nanocrystal-vibrations-help-turn-near-infrared-light-into-visible-light-at-recor",
         "signal:civilization-engineering-new-nih-proposal-would-get-research-in-public-much-earlier",
         "signal:reality-discovery-quantum-energetic-advantage-before-computational-advantage-in-boson-sampling",
         "signal:civilization-engineering-optical-conductivity-signatures-of-strong-correlations-and-multiband-electronic-",
@@ -60,18 +56,18 @@
         "signal:adaptive-capacity-deaths-of-two-young-marathoners-raise-new-research-questions-about-rhabdomyolysi",
         "signal:reality-discovery-apod-2026-december-4-northern-mercury-from-bepicolombo",
         "signal:reality-discovery-patterns-of-dependence",
-        "signal:reality-discovery-nonadditive-entropy-regularization-of-the-generalized-gr-uneisen-response-at-qua",
-        "signal:reality-discovery-inas-quantum-dot-scintillation-detector-for-ultrafast-tracking-applications",
-        "signal:reality-discovery-whispering-gallery-like-magnons-enhance-optomagnonic-coupling-in-yig-microdisk-r",
-        "signal:civilization-engineering-diagnostics-in-light-sources-i-front-end-x-ray-beam-position-monitors",
         "signal:civilization-engineering-can-predation-sustain-life-in-the-deep-biosphere",
         "signal:adaptive-capacity-a-biological-reinterpretation-of-next-generation-elasticity-the-most-frequent-li",
+        "signal:capability-expansion-a-conservative-scheme-for-the-nernst-planck-poisson-equations-with-discontinuous",
+        "report:ai-icebreaker-sails-for-antarctica-where-climate-mysteries-abound",
+        "report:general-apod-2026-december-5-messenger-s-first-day",
+        "report:general-online-sexual-activities-positive-effects-are-often-overlooked-survey-suggests",
+        "report:general-cyborg-insects-selected-for-earthquake-rescue-field-trials",
         "report:ai-why-dairy-farmers-choose-to-replace-cows-early-and-what-can-be-done-about-it",
         "report:general-wild-chimpanzee-study-suggests-adolescence-may-have-evolved-to-help-primates-lea",
         "report:energy-high-speed-atomic-force-microscopy-reveals-how-proteins-reshape-dna-for-healthy-",
         "report:general-microcraters-created-by-extreme-ultraviolet-laser-pulses-offer-a-fast-and-precis",
         "report:general-what-ocean-fishing-communities-can-teach-us-about-cultural-differences",
-        "report:ai-nanocrystal-vibrations-help-turn-near-infrared-light-into-visible-light-at-recor",
         "report:general-new-nih-proposal-would-get-research-in-public-much-earlier",
         "report:quantum-quantum-energetic-advantage-before-computational-advantage-in-boson-sampling",
         "report:quantum-optical-conductivity-signatures-of-strong-correlations-and-multiband-electronic-",
@@ -81,12 +77,9 @@
         "report:ai-deaths-of-two-young-marathoners-raise-new-research-questions-about-rhabdomyolysi",
         "report:general-apod-2026-december-4-northern-mercury-from-bepicolombo",
         "report:bio-patterns-of-dependence",
-        "report:ai-nonadditive-entropy-regularization-of-the-generalized-gr-uneisen-response-at-qua",
-        "report:quantum-inas-quantum-dot-scintillation-detector-for-ultrafast-tracking-applications",
-        "report:quantum-whispering-gallery-like-magnons-enhance-optomagnonic-coupling-in-yig-microdisk-r",
-        "report:general-diagnostics-in-light-sources-i-front-end-x-ray-beam-position-monitors",
         "report:ai-can-predation-sustain-life-in-the-deep-biosphere",
-        "report:bio-a-biological-reinterpretation-of-next-generation-elasticity-the-most-frequent-li"
+        "report:bio-a-biological-reinterpretation-of-next-generation-elasticity-the-most-frequent-li",
+        "report:energy-a-conservative-scheme-for-the-nernst-planck-poisson-equations-with-discontinuous"
       ]
     },
     {
@@ -101,10 +94,12 @@
     {
       "id": "governance",
       "evidenceIds": [
+        "signal:adaptive-capacity-update-378-iaea-director-general-statement-on-situation-in-ukraine",
         "signal:civilization-engineering-new-nih-proposal-would-get-research-in-public-much-earlier",
         "signal:civilization-engineering-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
         "signal:civilization-engineering-stat-why-food-policy-experts-are-side-eying-kennedy-s-big-ultra-processed-foods-",
         "signal:civilization-engineering-iaea-course-advances-lung-and-prostate-cancer-care",
+        "report:ai-update-378-iaea-director-general-statement-on-situation-in-ukraine",
         "report:general-new-nih-proposal-would-get-research-in-public-much-earlier",
         "report:ai-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
         "report:general-stat-why-food-policy-experts-are-side-eying-kennedy-s-big-ultra-processed-foods-",
@@ -114,21 +109,28 @@
     {
       "id": "coordination",
       "evidenceIds": [
+        "signal:reality-discovery-nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station",
+        "signal:civilization-engineering-cyborg-insects-selected-for-earthquake-rescue-field-trials",
         "signal:civilization-engineering-colosseum-laser-scans-suggest-lost-inscription-may-have-honored-an-emperor-the-s",
         "signal:reality-discovery-nasa-italy-to-provide-update-on-moon-base-plans",
         "signal:infrastructure-formation-the-download-air-breathing-satellites-and-ai-s-drug-industry-takeover",
-        "signal:reality-discovery-air-breathing-engines-are-in-a-race-for-the-lowest-earth-orbits",
         "signal:civilization-engineering-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
+        "signal:reality-discovery-air-breathing-engines-are-in-a-race-for-the-lowest-earth-orbits",
+        "report:space-nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station",
+        "report:general-cyborg-insects-selected-for-earthquake-rescue-field-trials",
         "report:general-colosseum-laser-scans-suggest-lost-inscription-may-have-honored-an-emperor-the-s",
         "report:ai-nasa-italy-to-provide-update-on-moon-base-plans",
         "report:ai-the-download-air-breathing-satellites-and-ai-s-drug-industry-takeover",
-        "report:ai-air-breathing-engines-are-in-a-race-for-the-lowest-earth-orbits",
-        "report:ai-iaea-completes-international-physical-protection-advisory-service-mission-in-tha"
+        "report:ai-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
+        "report:ai-air-breathing-engines-are-in-a-race-for-the-lowest-earth-orbits"
       ]
     },
     {
       "id": "continuity",
-      "evidenceIds": []
+      "evidenceIds": [
+        "signal:adaptive-capacity-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola",
+        "report:bio-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola"
+      ]
     }
   ],
   "counts": {
@@ -138,6 +140,295 @@
     "needsReview": 200
   },
   "records": [
+    {
+      "id": "signal:adaptive-capacity-how-to-save-the-congo-basin-s-tropical-forests-from-the-wildfire-fate-of-the-ama",
+      "kind": "signal",
+      "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+      "publishedAt": "2026-12-05T13:00:06.000Z",
+      "evidence": {
+        "observation": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-microbial-community-successfully-engineered-to-convert-biomass-into-platform-che",
+      "kind": "signal",
+      "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "publishedAt": "2026-12-05T13:00:01.000Z",
+      "evidence": {
+        "observation": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbi…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "energy"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-hidden-glaciers-inside-martian-craters-end-in-towering-walls-of-ice-and-rock",
+      "kind": "signal",
+      "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+      "publishedAt": "2026-12-05T11:00:01.000Z",
+      "evidence": {
+        "observation": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-icebreaker-sails-for-antarctica-where-climate-mysteries-abound",
+      "kind": "signal",
+      "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
+      "publishedAt": "2026-12-05T10:41:00.000Z",
+      "evidence": {
+        "observation": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station",
+      "kind": "signal",
+      "title": "NASA astronaut gears up to run a marathon on the space station",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+      "publishedAt": "2026-12-05T10:27:21.000Z",
+      "evidence": {
+        "observation": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "kind": "signal",
+      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "publishedAt": "2026-12-05T06:57:21.000Z",
+      "evidence": {
+        "observation": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:reality-discovery-apod-2026-december-5-messenger-s-first-day",
+      "kind": "signal",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "publishedAt": "2026-12-05T05:05:00.000Z",
+      "evidence": {
+        "observation": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-online-sexual-activities-positive-effects-are-often-overlooked-survey-suggests",
+      "kind": "signal",
+      "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+      "publishedAt": "2026-12-05T04:40:01.000Z",
+      "evidence": {
+        "observation": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Cha…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-cyborg-insects-selected-for-earthquake-rescue-field-trials",
+      "kind": "signal",
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "publishedAt": "2026-12-05T03:20:02.000Z",
+      "evidence": {
+        "observation": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "agreement"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
     {
       "id": "signal:adaptive-capacity-bird-flu-infects-five-dairy-workers-in-oregon-and-washington",
       "kind": "signal",
@@ -278,6 +569,191 @@
       ],
       "warnings": [
         "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-metasurface-empowered-polarization-lidar-for-multi-dimensional-perception",
+      "kind": "signal",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79950-3",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-raw-lacquer-derived-sustainable-interface-enables-stable-zn-negative-electrode-f",
+      "kind": "signal",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80486-9",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-heterogeneous-oxygen-intermediate-coupling-mechanism-enables-long-term-seawater-",
+      "kind": "signal",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80175-7",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:infrastructure-formation-nanostructured-indium-tin-oxide-interfacial-contact-layers-for-enhanced-light-ha",
+      "kind": "signal",
+      "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79842-6",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola",
+      "kind": "signal",
+      "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79531-4",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "solar"
+          ]
+        },
+        {
+          "system": "continuity",
+          "matchedTerms": [
+            "recovery"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "continuity",
+          "question": "Can the capability recover or be substituted after disruption?",
+          "test": "Measure time to recovery, functional loss and substitutability under defined faults.",
+          "falsification": "Recovery or substitution fails declared service thresholds."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-aromatic-grafting-reprograms-rituximab-for-enhanced-cd20-recognition-and-potent-",
+      "kind": "signal",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80378-y",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:adaptive-capacity-reversible-control-of-t-cell-exhaustion-by-nr4a-transcription-factors-revealed-t",
+      "kind": "signal",
+      "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79678-0",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-breaking-ties-with-land-drives-axial-functional-convergence-and-repatterning-in-",
+      "kind": "signal",
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79180-7",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -557,189 +1033,6 @@
           "system": "knowledge",
           "matchedTerms": [
             "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-novel-covalent-organic-framework-membranes-separate-three-ions-in-one-step",
-      "kind": "signal",
-      "title": "Novel covalent organic framework membranes separate three ions in one step",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html",
-      "publishedAt": "2026-12-04T21:40:06.000Z",
-      "evidence": {
-        "observation": "Researchers led by Professor Liu Fu from the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences and Professor Chuyang Y. Tang of the National University of Singapore have …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-bra",
-      "kind": "signal",
-      "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
-      "publishedAt": "2026-12-04T21:40:02.000Z",
-      "evidence": {
-        "observation": "If any of the clothes in your wardrobe are from a big brand, it's likely some were sewn by one of Cambodia's 900,000 garment workers.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-bl",
-      "kind": "signal",
-      "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
-      "publishedAt": "2026-12-04T21:20:03.000Z",
-      "evidence": {
-        "observation": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:infrastructure-formation-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
-      "kind": "signal",
-      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
-      "publishedAt": "2026-12-04T21:20:01.000Z",
-      "evidence": {
-        "observation": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the so…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "solar"
-          ]
-        },
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "infrastructure"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        },
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-record-length-nanopores-hold-molecules-longer-for-improved-detection",
-      "kind": "signal",
-      "title": "Record-length nanopores hold molecules longer for improved detection",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
-      "publishedAt": "2026-12-04T21:00:04.000Z",
-      "evidence": {
-        "observation": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-review-finds-ai-models-for-crop-breeding-are-promising-but-not-yet-validated-in-",
-      "kind": "signal",
-      "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
-      "publishedAt": "2026-12-04T21:00:02.000Z",
-      "evidence": {
-        "observation": "Developing a new crop variety typically takes 10 to 15 years of crossing, selection and field testing. As heat waves and droughts intensify, breeders are under pressure to move faster, and artificial intelligence (AI) is…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-nanocrystal-vibrations-help-turn-near-infrared-light-into-visible-light-at-recor",
-      "kind": "signal",
-      "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
-      "publishedAt": "2026-12-04T20:40:04.000Z",
-      "evidence": {
-        "observation": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research",
-            "science"
           ]
         }
       ],
@@ -1188,6 +1481,39 @@
       ]
     },
     {
+      "id": "signal:civilization-engineering-we-re-short-of-scale-un-food-agency-seeks-nearly-3-billion-to-help-80-million-pe",
+      "kind": "signal",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "evidence": {
+        "observation": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "food"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "signal:adaptive-capacity-gaza-suspected-meningitis-cases-quadruple",
       "kind": "signal",
       "title": "Gaza: Suspected meningitis cases quadruple",
@@ -1266,6 +1592,51 @@
       "researchQuestions": [],
       "warnings": [
         "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
+      "kind": "signal",
+      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "evidence": {
+        "observation": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -1811,51 +2182,6 @@
       ]
     },
     {
-      "id": "signal:civilization-engineering-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
-      "kind": "signal",
-      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-      "source": "IAEA News",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "evidence": {
-        "observation": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "governance",
-          "matchedTerms": [
-            "iaea"
-          ]
-        },
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "international"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "governance",
-          "question": "What accountable authority and correction rights are required?",
-          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
-          "falsification": "No enforceable accountability or correction pathway exists."
-        },
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-stat-science-advocates-step-up-efforts-to-halt-rule-giving-white-house-more-say-",
       "kind": "signal",
       "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
@@ -2184,425 +2510,6 @@
       ]
     },
     {
-      "id": "signal:adaptive-capacity-dynamics-of-bubble-coalescence-under-asymmetric-boundary-constraints-by-wall-and",
-      "kind": "signal",
-      "title": "Dynamics of Bubble Coalescence under Asymmetric Boundary Constraints by Wall and Capillary",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04391",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04391v1 Announce Type: new Abstract: Bubble coalescence near a wall is common in boiling, water electrolysis, and gas--liquid reaction processes, where wall confinement, wettability, and three-phase contact-li…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-nonadditive-entropy-regularization-of-the-generalized-gr-uneisen-response-at-qua",
-      "kind": "signal",
-      "title": "Nonadditive-entropy regularization of the generalized Gr\\\"uneisen response at quantum criticality in XY spin chains",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04392",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04392v1 Announce Type: new Abstract: Within Boltzmann--Gibbs statistical mechanics, thermodynamic response functions such as the susceptibility and the Gr\\\"uneisen parameter diverge at continuous phase transit…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-a-complex-geometric-algebra-theory-of-quarks",
-      "kind": "signal",
-      "title": "A Complex Geometric Algebra Theory of Quarks",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04396",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04396v1 Announce Type: new Abstract: This article employs a complex geometric algebra to construct a mathematical model for composing quarks that describe basic hadrons. We begin with the 24-dimensional Hilber…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-birefringent-gravitons-in-lorentzian-regge-calculus-on-the-kuhn-lattice",
-      "kind": "signal",
-      "title": "Birefringent gravitons in Lorentzian Regge calculus on the Kuhn lattice",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04408",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04408v1 Announce Type: new Abstract: We derive the gravitational-wave dispersion of Lorentzian Regge calculus on the Kuhn triangulation of the hypercubic lattice. We consider the flat backgrounds $g_\\kappa$ wi…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-second-order-flatness-selects-the-regge-weight-on-the-kuhn-lattice",
-      "kind": "signal",
-      "title": "Second-order flatness selects the Regge weight on the Kuhn lattice",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04409",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04409v1 Announce Type: new Abstract: In Regge calculus the curvature is concentrated on triangles, and Regge's action multiplies the deficit angle of each triangle by its area. Other functions of the area, cal…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-inas-quantum-dot-scintillation-detector-for-ultrafast-tracking-applications",
-      "kind": "signal",
-      "title": "InAs Quantum Dot Scintillation Detector for Ultrafast Tracking Applications",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04566",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04566v1 Announce Type: new Abstract: Advances in InAs/GaAs semiconductor quantum dot (QD) heterostructures have enabled an ultrafast, high light yield scintillator monolithically integrated with a photodetecto…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-a-multidecadal-resolution-enhanced-arctic-sea-ice-record-from-generative-ai",
-      "kind": "signal",
-      "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04572",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04572v1 Announce Type: new Abstract: Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninter…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "satellite"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-whispering-gallery-like-magnons-enhance-optomagnonic-coupling-in-yig-microdisk-r",
-      "kind": "signal",
-      "title": "Whispering-gallery-like magnons enhance optomagnonic coupling in YIG microdisk resonators",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04574",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04574v1 Announce Type: new Abstract: The conversion between microwave and optical photons is essential for quantum information transfer. Magnetic dielectric resonators provide a promising platform for such con…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-trial-by-hund-s-rule-appraisal-of-the-skala-neural-exchange-correlation-function",
-      "kind": "signal",
-      "title": "Trial by Hund's Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04618",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04618v1 Announce Type: new Abstract: Inverted singlet--triplet (INVEST) gaps provide a stringent test of exchange--correlation (XC) functionals owing to the competition between exchange and differential electr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:infrastructure-formation-lossy-compression-of-network-flows-retains-essential-community-structure",
-      "kind": "signal",
-      "title": "Lossy compression of network flows retains essential community structure",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04634",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04634v1 Announce Type: new Abstract: Networks built from imperfect data record both how a system is organized and how the data were collected. Standard community detection methods nevertheless assign every nod…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "network"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:reality-discovery-space-time-reciprocity-in-dispersive-time-varying-electromagnetic-media",
-      "kind": "signal",
-      "title": "Space-Time Reciprocity in Dispersive Time-Varying Electromagnetic Media",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04643",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04643v1 Announce Type: new Abstract: Lorentz reciprocity is a cornerstone of electromagnetic theory, but its conventional formulation implies time-invariant materials and as such does not generally apply to ti…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-implicit-time-stepping-for-higher-order-flux-reconstruction-schemes",
-      "kind": "signal",
-      "title": "Implicit Time Stepping for Higher Order Flux-Reconstruction Schemes",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04665",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04665v1 Announce Type: new Abstract: We present a GPU-efficient implicit time-stepping framework for high-order compressible flow simulations based on Jacobian-Free Newton-Krylov (JFNK) methods, focusing on re…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:capability-expansion-numerical-benchmarking-of-the-sloshing-regimes-found-in-a-horizontal-cylindrical",
-      "kind": "signal",
-      "title": "Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04673",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04673v1 Announce Type: new Abstract: The increased interest in the transport of clean fuels, such as liquid hydrogen, is bringing into focus tank storage and slosh in cylindrical tanks. In this article we benc…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "hydrogen"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:civilization-engineering-diagnostics-in-light-sources-i-front-end-x-ray-beam-position-monitors",
-      "kind": "signal",
-      "title": "Diagnostics in Light Sources I: Front-end X-ray Beam Position Monitors",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04675",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04675v1 Announce Type: new Abstract: Front-end X-ray Beam Position Monitors (FE-XBPMs) provide non-invasive measurement of photon beam position in synchrotron light sources. This paper presents an overview of …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "measurement"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "signal:adaptive-capacity-relative-atlantic-warming-and-a-la-ni-na-like-pacific-trend-in-the-post-1980-inc",
-      "kind": "signal",
-      "title": "Relative Atlantic Warming and a La Ni\\~na-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04695",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04695v1 Announce Type: new Abstract: Atlantic tropical cyclone activity has risen since 1980. We decompose this trend statistically into contributions from two relative sea surface temperature (SST) indices: M…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "signal:civilization-engineering-can-predation-sustain-life-in-the-deep-biosphere",
       "kind": "signal",
       "title": "Can predation sustain life in the deep biosphere?",
@@ -2809,6 +2716,392 @@
       ]
     },
     {
+      "id": "signal:capability-expansion-diffusion-based-restoration-and-learning-of-motor-cortical-representations-for-c",
+      "kind": "signal",
+      "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05765",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05765v1 Announce Type: new Abstract: For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamica…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-nocturnal-rest-to-activity-transition-dynamics-and-depressive-symptoms-in-nhanes",
+      "kind": "signal",
+      "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05808",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05808v1 Announce Type: new Abstract: Wrist actigraphy can describe nocturnal rest-activity organization beyond average activity, but within-night state transitions remain under-studied in population samples. U…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:civilization-engineering-a-new-definition-of-biological-fitness",
+      "kind": "signal",
+      "title": "A new definition of biological fitness",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05847",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05847v1 Announce Type: new Abstract: Many biologically intuitive ideas are given mathematical articulation with a new very abstract definition that matches the level at which biologists commonly use the term `…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "signal:capability-expansion-a-conservative-scheme-for-the-nernst-planck-poisson-equations-with-discontinuous",
+      "kind": "signal",
+      "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.06250",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.06250v1 Announce Type: new Abstract: In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in t…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-how-to-save-the-congo-basin-s-tropical-forests-from-the-wildfire-fate-of-the-ama",
+      "kind": "report",
+      "title": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+      "publishedAt": "2026-12-05T13:00:06.000Z",
+      "evidence": {
+        "observation": "The moment you step off the plane in Yaoundé, Cameroon, you smell smoke. Fire is used for almost everything here, from cooking and burning trash in cities to clearing farm fields in villages at the end of the dry seasons…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-microbial-community-successfully-engineered-to-convert-biomass-into-platform-che",
+      "kind": "report",
+      "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "publishedAt": "2026-12-05T13:00:01.000Z",
+      "evidence": {
+        "observation": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbi…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "energy"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-hidden-glaciers-inside-martian-craters-end-in-towering-walls-of-ice-and-rock",
+      "kind": "report",
+      "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+      "publishedAt": "2026-12-05T11:00:01.000Z",
+      "evidence": {
+        "observation": "Mars is a geologist's dream, with its giant volcanoes, vast canyons and landscape pockmarked with impact craters. Inside some of these, scientists have identified an unusual group of glaciers that could reveal more about…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-icebreaker-sails-for-antarctica-where-climate-mysteries-abound",
+      "kind": "report",
+      "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html",
+      "publishedAt": "2026-12-05T10:41:00.000Z",
+      "evidence": {
+        "observation": "People often get sick on the way to Antarctica, as the formidable swells of the Southern Ocean make for a grueling weeklong crossing to the remote Dumont d'Urville scientific research station.",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:space-nasa-astronaut-gears-up-to-run-a-marathon-on-the-space-station",
+      "kind": "report",
+      "title": "NASA astronaut gears up to run a marathon on the space station",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+      "publishedAt": "2026-12-05T10:27:21.000Z",
+      "evidence": {
+        "observation": "NASA astronaut Anil Menon may be speeding around Earth, but he'll have to grind it out like any other runner when he competes in the St. Jude Memphis Marathon this weekend from the International Space Station.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "kind": "report",
+      "title": "Update 378 – IAEA Director General Statement on Situation in Ukraine",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+      "publishedAt": "2026-12-05T06:57:21.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-apod-2026-december-5-messenger-s-first-day",
+      "kind": "report",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "publishedAt": "2026-12-05T05:05:00.000Z",
+      "evidence": {
+        "observation": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "science"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-online-sexual-activities-positive-effects-are-often-overlooked-survey-suggests",
+      "kind": "report",
+      "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+      "publishedAt": "2026-12-05T04:40:01.000Z",
+      "evidence": {
+        "observation": "While societal attitudes—and much of the research—about online sexual activities focus on harmful effects and negative stereotypes about those who participate in them, researchers at the University of Illinois Urbana-Cha…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-cyborg-insects-selected-for-earthquake-rescue-field-trials",
+      "kind": "report",
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "publishedAt": "2026-12-05T03:20:02.000Z",
+      "evidence": {
+        "observation": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "research"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "agreement"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "report:ai-bird-flu-infects-five-dairy-workers-in-oregon-and-washington",
       "kind": "report",
       "title": "Bird flu infects five dairy workers in Oregon and Washington",
@@ -2948,6 +3241,199 @@
       ],
       "warnings": [
         "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-metasurface-empowered-polarization-lidar-for-multi-dimensional-perception",
+      "kind": "report",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79950-3",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-raw-lacquer-derived-sustainable-interface-enables-stable-zn-negative-electrode-f",
+      "kind": "report",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80486-9",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-heterogeneous-oxygen-intermediate-coupling-mechanism-enables-long-term-seawater-",
+      "kind": "report",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80175-7",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-nanostructured-indium-tin-oxide-interfacial-contact-layers-for-enhanced-light-ha",
+      "kind": "report",
+      "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79842-6",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-recovery-dynamics-and-operational-stability-of-proton-irradiated-perovskite-sola",
+      "kind": "report",
+      "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79531-4",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "solar"
+          ]
+        },
+        {
+          "system": "continuity",
+          "matchedTerms": [
+            "recovery"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        },
+        {
+          "system": "continuity",
+          "question": "Can the capability recover or be substituted after disruption?",
+          "test": "Measure time to recovery, functional loss and substitutability under defined faults.",
+          "falsification": "Recovery or substitution fails declared service thresholds."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-aromatic-grafting-reprograms-rituximab-for-enhanced-cd20-recognition-and-potent-",
+      "kind": "report",
+      "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80378-y",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-reversible-control-of-t-cell-exhaustion-by-nr4a-transcription-factors-revealed-t",
+      "kind": "report",
+      "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79678-0",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:general-breaking-ties-with-land-drives-axial-functional-convergence-and-repatterning-in-",
+      "kind": "report",
+      "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-79180-7",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Short summary; primary-source review required.",
+        "No seven-system match from source title and summary.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -3227,189 +3713,6 @@
           "system": "knowledge",
           "matchedTerms": [
             "research"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-novel-covalent-organic-framework-membranes-separate-three-ions-in-one-step",
-      "kind": "report",
-      "title": "Novel covalent organic framework membranes separate three ions in one step",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html",
-      "publishedAt": "2026-12-04T21:40:06.000Z",
-      "evidence": {
-        "observation": "Researchers led by Professor Liu Fu from the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences and Professor Chuyang Y. Tang of the National University of Singapore have …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-bra",
-      "kind": "report",
-      "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
-      "publishedAt": "2026-12-04T21:40:02.000Z",
-      "evidence": {
-        "observation": "If any of the clothes in your wardrobe are from a big brand, it's likely some were sewn by one of Cambodia's 900,000 garment workers.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-bl",
-      "kind": "report",
-      "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
-      "publishedAt": "2026-12-04T21:20:03.000Z",
-      "evidence": {
-        "observation": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-solar-gusts-can-disrupt-gps-and-power-grids-a-new-model-estimates-their-likely-s",
-      "kind": "report",
-      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
-      "publishedAt": "2026-12-04T21:20:01.000Z",
-      "evidence": {
-        "observation": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the so…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "solar"
-          ]
-        },
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "infrastructure"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        },
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-record-length-nanopores-hold-molecules-longer-for-improved-detection",
-      "kind": "report",
-      "title": "Record-length nanopores hold molecules longer for improved detection",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
-      "publishedAt": "2026-12-04T21:00:04.000Z",
-      "evidence": {
-        "observation": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-review-finds-ai-models-for-crop-breeding-are-promising-but-not-yet-validated-in-",
-      "kind": "report",
-      "title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
-      "publishedAt": "2026-12-04T21:00:02.000Z",
-      "evidence": {
-        "observation": "Developing a new crop variety typically takes 10 to 15 years of crossing, selection and field testing. As heat waves and droughts intensify, breeders are under pressure to move faster, and artificial intelligence (AI) is…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-nanocrystal-vibrations-help-turn-near-infrared-light-into-visible-light-at-recor",
-      "kind": "report",
-      "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
-      "publishedAt": "2026-12-04T20:40:04.000Z",
-      "evidence": {
-        "observation": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within …",
-        "maturity": "research",
-        "maturityBasis": "Research is described; independent reproduction is not established.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "research",
-            "science"
           ]
         }
       ],
@@ -3858,6 +4161,39 @@
       ]
     },
     {
+      "id": "report:ai-we-re-short-of-scale-un-food-agency-seeks-nearly-3-billion-to-help-80-million-pe",
+      "kind": "report",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "source": "United Nations News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "evidence": {
+        "observation": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "resources",
+          "matchedTerms": [
+            "food"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "resources",
+          "question": "Which resource constraints change?",
+          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
+          "falsification": "No improvement survives matched-condition comparison."
+        }
+      ],
+      "warnings": [
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
       "id": "report:ai-gaza-suspected-meningitis-cases-quadruple",
       "kind": "report",
       "title": "Gaza: Suspected meningitis cases quadruple",
@@ -3936,6 +4272,52 @@
       "researchQuestions": [],
       "warnings": [
         "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
+      "kind": "report",
+      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+      "source": "IAEA News",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "evidence": {
+        "observation": "",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "governance",
+          "matchedTerms": [
+            "iaea"
+          ]
+        },
+        {
+          "system": "coordination",
+          "matchedTerms": [
+            "international"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "governance",
+          "question": "What accountable authority and correction rights are required?",
+          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
+          "falsification": "No enforceable accountability or correction pathway exists."
+        },
+        {
+          "system": "coordination",
+          "question": "Which commitments are needed across institutions?",
+          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
+          "falsification": "Necessary coordination or commitments cannot be demonstrated."
+        }
+      ],
+      "warnings": [
+        "Short summary; primary-source review required.",
         "Legacy numerical scores are not evidence-strength measurements."
       ]
     },
@@ -4481,52 +4863,6 @@
       ]
     },
     {
-      "id": "report:ai-iaea-completes-international-physical-protection-advisory-service-mission-in-tha",
-      "kind": "report",
-      "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-      "source": "IAEA News",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-completes-international-physical-protection-advisory-service-mission-in-thailand",
-      "publishedAt": "2026-12-04T10:00:00.000Z",
-      "evidence": {
-        "observation": "",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "governance",
-          "matchedTerms": [
-            "iaea"
-          ]
-        },
-        {
-          "system": "coordination",
-          "matchedTerms": [
-            "international"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "governance",
-          "question": "What accountable authority and correction rights are required?",
-          "test": "Identify decision rights, oversight, appeal and rollback procedures.",
-          "falsification": "No enforceable accountability or correction pathway exists."
-        },
-        {
-          "system": "coordination",
-          "question": "Which commitments are needed across institutions?",
-          "test": "Document dependencies, responsible parties and independently verifiable commitments.",
-          "falsification": "Necessary coordination or commitments cannot be demonstrated."
-        }
-      ],
-      "warnings": [
-        "Short summary; primary-source review required.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:general-stat-science-advocates-step-up-efforts-to-halt-rule-giving-white-house-more-say-",
       "kind": "report",
       "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
@@ -4855,425 +5191,6 @@
       ]
     },
     {
-      "id": "report:ai-dynamics-of-bubble-coalescence-under-asymmetric-boundary-constraints-by-wall-and",
-      "kind": "report",
-      "title": "Dynamics of Bubble Coalescence under Asymmetric Boundary Constraints by Wall and Capillary",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04391",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04391v1 Announce Type: new Abstract: Bubble coalescence near a wall is common in boiling, water electrolysis, and gas--liquid reaction processes, where wall confinement, wettability, and three-phase contact-li…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "water"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-nonadditive-entropy-regularization-of-the-generalized-gr-uneisen-response-at-qua",
-      "kind": "report",
-      "title": "Nonadditive-entropy regularization of the generalized Gr\\\"uneisen response at quantum criticality in XY spin chains",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04392",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04392v1 Announce Type: new Abstract: Within Boltzmann--Gibbs statistical mechanics, thermodynamic response functions such as the susceptibility and the Gr\\\"uneisen parameter diverge at continuous phase transit…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-a-complex-geometric-algebra-theory-of-quarks",
-      "kind": "report",
-      "title": "A Complex Geometric Algebra Theory of Quarks",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04396",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04396v1 Announce Type: new Abstract: This article employs a complex geometric algebra to construct a mathematical model for composing quarks that describe basic hadrons. We begin with the 24-dimensional Hilber…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-birefringent-gravitons-in-lorentzian-regge-calculus-on-the-kuhn-lattice",
-      "kind": "report",
-      "title": "Birefringent gravitons in Lorentzian Regge calculus on the Kuhn lattice",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04408",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04408v1 Announce Type: new Abstract: We derive the gravitational-wave dispersion of Lorentzian Regge calculus on the Kuhn triangulation of the hypercubic lattice. We consider the flat backgrounds $g_\\kappa$ wi…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-second-order-flatness-selects-the-regge-weight-on-the-kuhn-lattice",
-      "kind": "report",
-      "title": "Second-order flatness selects the Regge weight on the Kuhn lattice",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04409",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04409v1 Announce Type: new Abstract: In Regge calculus the curvature is concentrated on triangles, and Regge's action multiplies the deficit angle of each triangle by its area. Other functions of the area, cal…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:quantum-inas-quantum-dot-scintillation-detector-for-ultrafast-tracking-applications",
-      "kind": "report",
-      "title": "InAs Quantum Dot Scintillation Detector for Ultrafast Tracking Applications",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04566",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04566v1 Announce Type: new Abstract: Advances in InAs/GaAs semiconductor quantum dot (QD) heterostructures have enabled an ultrafast, high light yield scintillator monolithically integrated with a photodetecto…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-a-multidecadal-resolution-enhanced-arctic-sea-ice-record-from-generative-ai",
-      "kind": "report",
-      "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04572",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04572v1 Announce Type: new Abstract: Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninter…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "satellite"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:quantum-whispering-gallery-like-magnons-enhance-optomagnonic-coupling-in-yig-microdisk-r",
-      "kind": "report",
-      "title": "Whispering-gallery-like magnons enhance optomagnonic coupling in YIG microdisk resonators",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04574",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04574v1 Announce Type: new Abstract: The conversion between microwave and optical photons is essential for quantum information transfer. Magnetic dielectric resonators provide a promising platform for such con…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "quantum"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-trial-by-hund-s-rule-appraisal-of-the-skala-neural-exchange-correlation-function",
-      "kind": "report",
-      "title": "Trial by Hund's Rule: Appraisal of the Skala Neural Exchange--Correlation Functional in Inverted Singlet--Triplet Systems",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04618",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04618v1 Announce Type: new Abstract: Inverted singlet--triplet (INVEST) gaps provide a stringent test of exchange--correlation (XC) functionals owing to the competition between exchange and differential electr…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:ai-lossy-compression-of-network-flows-retains-essential-community-structure",
-      "kind": "report",
-      "title": "Lossy compression of network flows retains essential community structure",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04634",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04634v1 Announce Type: new Abstract: Networks built from imperfect data record both how a system is organized and how the data were collected. Standard community detection methods nevertheless assign every nod…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "infrastructure",
-          "matchedTerms": [
-            "network"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "infrastructure",
-          "question": "Which infrastructure dependencies and failure pathways change?",
-          "test": "Construct a dependency graph and simulate loss-of-service and recovery scenarios.",
-          "falsification": "No measurable improvement in service availability or recovery."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:space-space-time-reciprocity-in-dispersive-time-varying-electromagnetic-media",
-      "kind": "report",
-      "title": "Space-Time Reciprocity in Dispersive Time-Varying Electromagnetic Media",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04643",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04643v1 Announce Type: new Abstract: Lorentz reciprocity is a cornerstone of electromagnetic theory, but its conventional formulation implies time-invariant materials and as such does not generally apply to ti…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-implicit-time-stepping-for-higher-order-flux-reconstruction-schemes",
-      "kind": "report",
-      "title": "Implicit Time Stepping for Higher Order Flux-Reconstruction Schemes",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04665",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04665v1 Announce Type: new Abstract: We present a GPU-efficient implicit time-stepping framework for high-order compressible flow simulations based on Jacobian-Free Newton-Krylov (JFNK) methods, focusing on re…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:energy-numerical-benchmarking-of-the-sloshing-regimes-found-in-a-horizontal-cylindrical",
-      "kind": "report",
-      "title": "Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04673",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04673v1 Announce Type: new Abstract: The increased interest in the transport of clean fuels, such as liquid hydrogen, is bringing into focus tank storage and slosh in cylindrical tanks. In this article we benc…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "resources",
-          "matchedTerms": [
-            "hydrogen"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "resources",
-          "question": "Which resource constraints change?",
-          "test": "Compare resource throughput, lifecycle cost and physical limits against a matched baseline.",
-          "falsification": "No improvement survives matched-condition comparison."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-diagnostics-in-light-sources-i-front-end-x-ray-beam-position-monitors",
-      "kind": "report",
-      "title": "Diagnostics in Light Sources I: Front-end X-ray Beam Position Monitors",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04675",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04675v1 Announce Type: new Abstract: Front-end X-ray Beam Position Monitors (FE-XBPMs) provide non-invasive measurement of photon beam position in synchrotron light sources. This paper presents an overview of …",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [
-        {
-          "system": "knowledge",
-          "matchedTerms": [
-            "measurement"
-          ]
-        }
-      ],
-      "researchQuestions": [
-        {
-          "system": "knowledge",
-          "question": "Which scientific claim can be independently reproduced?",
-          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
-          "falsification": "Independent replication fails or the original claim is unsupported."
-        }
-      ],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
-      "id": "report:general-relative-atlantic-warming-and-a-la-ni-na-like-pacific-trend-in-the-post-1980-inc",
-      "kind": "report",
-      "title": "Relative Atlantic Warming and a La Ni\\~na-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition",
-      "source": "arXiv Physics",
-      "url": "https://arxiv.org/abs/2612.04695",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "evidence": {
-        "observation": "arXiv:2612.04695v1 Announce Type: new Abstract: Atlantic tropical cyclone activity has risen since 1980. We decompose this trend statistically into contributions from two relative sea surface temperature (SST) indices: M…",
-        "maturity": "undetermined",
-        "maturityBasis": "Insufficient information in the title and feed summary.",
-        "status": "needs-source-review"
-      },
-      "systems": [],
-      "researchQuestions": [],
-      "warnings": [
-        "Truncated summary; full source not inspected.",
-        "No seven-system match from source title and summary.",
-        "Legacy numerical scores are not evidence-strength measurements."
-      ]
-    },
-    {
       "id": "report:ai-can-predation-sustain-life-in-the-deep-biosphere",
       "kind": "report",
       "title": "Can predation sustain life in the deep biosphere?",
@@ -5454,6 +5371,103 @@
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "evidence": {
         "observation": "arXiv:2612.05471v1 Announce Type: new Abstract: Understanding how individual life histories collectively shape the long-term structure of populations is a fundamental problem in population biology. In this study, we esta…",
+        "maturity": "research",
+        "maturityBasis": "Research is described; independent reproduction is not established.",
+        "status": "needs-source-review"
+      },
+      "systems": [
+        {
+          "system": "knowledge",
+          "matchedTerms": [
+            "study"
+          ]
+        }
+      ],
+      "researchQuestions": [
+        {
+          "system": "knowledge",
+          "question": "Which scientific claim can be independently reproduced?",
+          "test": "Retrieve the original methods, dataset and uncertainty; define a replication protocol.",
+          "falsification": "Independent replication fails or the original claim is unsupported."
+        }
+      ],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-diffusion-based-restoration-and-learning-of-motor-cortical-representations-for-c",
+      "kind": "report",
+      "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05765",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05765v1 Announce Type: new Abstract: For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamica…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:ai-nocturnal-rest-to-activity-transition-dynamics-and-depressive-symptoms-in-nhanes",
+      "kind": "report",
+      "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05808",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05808v1 Announce Type: new Abstract: Wrist actigraphy can describe nocturnal rest-activity organization beyond average activity, but within-night state transitions remain under-studied in population samples. U…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:bio-a-new-definition-of-biological-fitness",
+      "kind": "report",
+      "title": "A new definition of biological fitness",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.05847",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.05847v1 Announce Type: new Abstract: Many biologically intuitive ideas are given mathematical articulation with a new very abstract definition that matches the level at which biologists commonly use the term `…",
+        "maturity": "undetermined",
+        "maturityBasis": "Insufficient information in the title and feed summary.",
+        "status": "needs-source-review"
+      },
+      "systems": [],
+      "researchQuestions": [],
+      "warnings": [
+        "Truncated summary; full source not inspected.",
+        "No seven-system match from source title and summary.",
+        "Legacy numerical scores are not evidence-strength measurements."
+      ]
+    },
+    {
+      "id": "report:energy-a-conservative-scheme-for-the-nernst-planck-poisson-equations-with-discontinuous",
+      "kind": "report",
+      "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+      "source": "arXiv q-bio",
+      "url": "https://arxiv.org/abs/2612.06250",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "evidence": {
+        "observation": "arXiv:2612.06250v1 Announce Type: new Abstract: In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in t…",
         "maturity": "research",
         "maturityBasis": "Research is described; independent reproduction is not established.",
         "status": "needs-source-review"
