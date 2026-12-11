@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-05T01:13:41.222Z",
+  "generatedAt": "2026-12-11T13:49:35.386Z",
   "current": {
-    "date": "2026-12-05",
-    "id": "nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+    "date": "2026-12-11",
+    "id": "computed-flows-at-angle-5",
     "experienceVersion": "4D-1",
-    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-    "experienceTitle": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "title": "Computed Flows at Angle = 5",
+    "experienceTitle": "Computed Flows at Angle = 5",
     "question": "What does this observation reveal about reality, what would make its explanation fail, and how could validated knowledge eventually alter civilization?",
     "source": {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "title": "Computed Flows at Angle = 5",
       "organization": "NASA",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "publishedAt": "2026-12-04T15:01:22.000Z",
-      "updatedAt": "2026-12-05T01:13:41.215Z"
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-5/",
+      "publishedAt": "2026-12-11T13:21:43.000Z",
+      "updatedAt": "2026-12-11T13:49:35.375Z"
     },
     "classification": {
       "category": "ENGINEERING",
-      "signalCategory": "Reality Discovery",
+      "signalCategory": "Civilization Engineering",
       "currentStage": "Scientific Discovery",
-      "expectedHorizon": "5–20 Years"
+      "expectedHorizon": "0–5 Years"
     },
     "reality": {
-      "statement": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected…"
+      "statement": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …"
     },
     "theory": {
-      "statement": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways.",
+      "statement": "This matters because computation strengthens prediction, automation, discovery, coordination, simulation, and decision-making across civilization.",
       "mechanism": [
-        "Reality Discovery",
-        "Space Systems",
+        "Civilization Engineering",
+        "Advanced Computing",
         "observation",
         "understanding",
-        "design"
+        "reasoning"
       ]
     },
     "hypothesisSpace": [
@@ -38,7 +38,7 @@
         "id": "primary",
         "label": "PRIMARY EXPLANATION",
         "title": "Current Causal Interpretation",
-        "statement": "This matters because space systems expand civilization’s ability to observe Earth, coordinate infrastructure, extend communications, and build long-term expansion pathways."
+        "statement": "This matters because computation strengthens prediction, automation, discovery, coordination, simulation, and decision-making across civilization."
       },
       {
         "id": "alternative",
@@ -57,7 +57,7 @@
       {
         "id": "expected",
         "label": "EXPECTED EFFECT",
-        "statement": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration."
+        "statement": "Watch whether this moves from model, chip, or platform progress into reliable deployment, cost efficiency, infrastructure adoption, and institutional use."
       },
       {
         "id": "null",
@@ -71,42 +71,42 @@
       }
     ],
     "prediction": {
-      "statement": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration."
+      "statement": "Watch whether this moves from model, chip, or platform progress into reliable deployment, cost efficiency, infrastructure adoption, and institutional use."
     },
     "evidence": {
-      "statement": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected…",
-      "strength": "Strong",
+      "statement": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …",
+      "strength": "Moderate",
       "confidence": 81
     },
     "falsification": {
       "statement": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-      "failureCondition": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration."
+      "failureCondition": "Watch whether this moves from model, chip, or platform progress into reliable deployment, cost efficiency, infrastructure adoption, and institutional use."
     },
     "engineeringReach": {
       "validated": [
-        "May strengthen orbital sensing, communications, navigation, logistics, or off-Earth operations."
+        "May expand computational capacity, automation, simulation, prediction, or institutional intelligence."
       ],
       "plausible": [
-        "Could affect space governance, launch infrastructure, strategic coordination, and planetary observation.",
-        "May contribute to civilization becoming less dependent on a single planetary operating environment."
+        "Could affect semiconductor infrastructure, data centers, energy demand, security, and industrial concentration.",
+        "May alter how civilization coordinates decisions, discovery, production, and governance."
       ],
       "speculative": []
     },
-    "civilizationMeaning": "Strategically relevant for satellites, launch systems, sensing, communications, navigation, orbital infrastructure, and expansion capability.",
+    "civilizationMeaning": "Strategically relevant for AI infrastructure, semiconductors, cloud platforms, data centers, simulation systems, automation, and institutional decision intelligence.",
     "uncertainty": "This is an emerging signal rather than a settled conclusion. Independent evidence, reproducibility, engineering feasibility, causal significance, and long-term consequences require continued observation.",
-    "watchpoint": "Watch whether this moves from mission announcement or demonstration into operational deployment, repeatability, cost reduction, and infrastructure integration.",
-    "memoryStatement": "This experience is preserved as ArcheNova's selected civilization signal for 2026-12-05.",
+    "watchpoint": "Watch whether this moves from model, chip, or platform progress into reliable deployment, cost efficiency, infrastructure adoption, and institutional use.",
+    "memoryStatement": "This experience is preserved as ArcheNova's selected civilization signal for 2026-12-11.",
     "selection": {
-      "finalScore": 50.4,
+      "finalScore": 50.8,
       "repetitionPenalty": 25,
       "criteria": {
-        "scientificSignificance": 72.5,
-        "empiricalStrength": 82,
+        "scientificSignificance": 63,
+        "empiricalStrength": 71.5,
         "falsifiability": 77,
-        "engineeringReach": 55,
-        "civilizationImpact": 66,
+        "engineeringReach": 62,
+        "civilizationImpact": 73,
         "explanatoryValue": 80,
-        "theoryEvidenceCoupling": 80,
+        "theoryEvidenceCoupling": 95,
         "fundamentalPrincipleValue": 80,
         "crossDomainReach": 77,
         "experienceSuitability": 95
@@ -114,27 +114,15 @@
     },
     "topicFingerprint": [
       "engineering",
-      "reality discovery",
-      "space systems",
-      "space",
-      "science",
+      "civilization engineering",
+      "advanced computing",
       "technology",
-      "law & governance"
+      "capital",
+      "law & governance",
+      "education & knowledge"
     ]
   },
   "history": [
-    {
-      "date": "2026-09-19",
-      "id": "physicists-extend-the-search-for-quantum-black-holes-at-the-lhc",
-      "title": "Physicists extend the search for quantum black holes at the LHC",
-      "topicFingerprint": [
-        "science",
-        "reality discovery",
-        "quantum systems",
-        "technology",
-        "education & knowledge"
-      ]
-    },
     {
       "date": "2026-09-21",
       "id": "widely-attended-gatherings-wags-determinations",
@@ -307,6 +295,20 @@
         "science",
         "technology",
         "education & knowledge"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "id": "nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "topicFingerprint": [
+        "engineering",
+        "reality discovery",
+        "space systems",
+        "space",
+        "science",
+        "technology",
+        "law & governance"
       ]
     }
   ]

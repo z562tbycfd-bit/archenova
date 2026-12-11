@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-11T14:06:35.907Z",
+  "updated": "2026-12-11T14:08:26.562Z",
   "items": [
     {
       "source": "Phys.org",
@@ -145,46 +145,6 @@
       "summary": "University of Warwick astronomers have found the first strong evidence of a white dwarf and a brown dwarf that formed as a pair, confirming a decades-old prediction.",
       "ts": 1796983201000,
       "publishedAt": "2026-12-11T10:00:01.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems",
-      "url": "http://link.aps.org/doi/10.1103/xrfl-drcm",
-      "summary": "Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, and Zala Lenarčič Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. H…",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "From Integrability to Chaos in Tensionless ${\\mathrm{AdS}}_{3}$ String Theory",
-      "url": "http://link.aps.org/doi/10.1103/8dsh-5n9z",
-      "summary": "Author(s): Matthias R. Gaberdiel, Beat Nairz, and Cheng Peng We study quantum-gravitational corrections to the planar integrable structure of the symmetric product orbifold ${\\mathrm{Sym}}^{N}({\\mathbb{T}}^{4})$ that is …",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Third-Order Mixed Electroweak-QCD Corrections to the $W$-Boson Mass Prediction from the Muon Lifetime",
-      "url": "http://link.aps.org/doi/10.1103/crzt-ss4w",
-      "summary": "Author(s): Ievgen Dubovyk, Ayres Freitas, Janusz Gluza, and Johann Usovitsch We present the calculation of the so far missing $\\mathcal{O}({α}^{2}{α}_{\\mathrm{s}})$ corrections to the quantity $\\mathrm{Δ}r$, which relate…",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Multiparameter Estimation for the Superresolution of Two Incoherent Sources",
-      "url": "http://link.aps.org/doi/10.1103/l15w-pswh",
-      "summary": "Author(s): Antonin Grateau, Alexander Boeschoten, Tanguy Favin-Lévêque, Isael Herrera, and Nicolas Treps We experimentally demonstrate the simultaneous estimation of the three parameters characterizing a pair of incohere…",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "X-Ray View of Ultrafast Néel Vector Dynamics: Direct Observation of Light-Induced Spin Reorientation in ${\\mathrm{TmFeO}}_{3}$",
-      "url": "http://link.aps.org/doi/10.1103/1cbm-wc5p",
-      "summary": "Author(s): Somnath Jana, Ronny Knut, Dmytro Afanasiev, Niko Pontius, Christian Schüßler-Langeheine, Christian Tzschaschel, Daniel Schick, Alexey V. Kimel, Olof Karis, Clemens von Korff Schmising, and Stefan Eisebitt Usin…",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -799,6 +759,46 @@
       "title": "Vorticity of Magnetohydrodynamic Waves in a Straight Magnetic Flux Tube with a Field-Aligned Equilibrium Flow",
       "url": "https://arxiv.org/abs/2612.16871",
       "summary": "arXiv:2612.16871v1 Announce Type: new Abstract: We derive analytic expressions for the vorticity, defined as the curl of the velocity perturbation, and for the curl of the displacement, with arbitrary field and flow prof…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "source": "arXiv Physics",
+      "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+      "url": "https://arxiv.org/abs/2612.16885",
+      "summary": "arXiv:2612.16885v1 Announce Type: new Abstract: Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers' careers. While artificial intelligence (AI) …",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "source": "arXiv Physics",
+      "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
+      "url": "https://arxiv.org/abs/2612.16900",
+      "summary": "arXiv:2612.16900v1 Announce Type: new Abstract: Foundation models built on discrete tokens require collider data in the form of token sequences, yet existing tokenization studies have focused mostly on the constituents o…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "source": "arXiv Physics",
+      "title": "Development of an S-band parallel-coupled polarizable transverse deflecting cavity",
+      "url": "https://arxiv.org/abs/2612.16906",
+      "summary": "arXiv:2612.16906v1 Announce Type: new Abstract: Transverse deflecting cavities (TDCs) are important tools for beam manipulation and diagnostics, as they imprint a time-dependent transverse kick on a charged bunch via rad…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "source": "arXiv Physics",
+      "title": "Conformational Free Energies from Within-State Fluctuations",
+      "url": "https://arxiv.org/abs/2612.16911",
+      "summary": "arXiv:2612.16911v1 Announce Type: new Abstract: Free energy differences between conformational states of a molecular system determine their equilibrium populations and play a central role in governing the system's functi…",
+      "ts": 1796965200000,
+      "publishedAt": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "source": "arXiv Physics",
+      "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
+      "url": "https://arxiv.org/abs/2612.16965",
+      "summary": "arXiv:2612.16965v1 Announce Type: new Abstract: Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that …",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z"
     }

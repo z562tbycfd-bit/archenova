@@ -1,97 +1,7 @@
 {
   "ok": true,
-  "updated": "2026-12-11T14:06:38.040Z",
+  "updated": "2026-12-11T14:08:34.024Z",
   "items": [
-    {
-      "source": "NASA",
-      "title": "Strain Gage",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/strain-gage/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Strain Gage Modern wind tunnels typically use electrical strain gages to determine forces on the model. Multiple gages can be used to determine all the three forces and three moments. On t…",
-      "ts": 1796997946000,
-      "publishedAt": "2026-12-11T14:05:46.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Hot-Wire Velocity Probe",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hot-Wire Velocity Probe In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation includes s…",
-      "ts": 1796997932000,
-      "publishedAt": "2026-12-11T14:05:32.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Smoke Flow and Tufts",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Smoke Flow and Tufts In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. In some wind tunnel tests, flow visualiz…",
-      "ts": 1796997913000,
-      "publishedAt": "2026-12-11T14:05:13.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Surface Oil Flow",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/surface-oil-flow/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS The figure at the top of the page shows two flow visualization techniques, tufts and surface oil flows. The low-speed inlet shown in the photo uses tufts, which are described on a separate…",
-      "ts": 1796997897000,
-      "publishedAt": "2026-12-11T14:04:57.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Schlieren Systems",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/schlieren-systems/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Schlieren Systems This page describes an older flow visualization technique called schlieren photography. Schlieren photography is similar to the shadowgraph technique and relies on the fa…",
-      "ts": 1796997877000,
-      "publishedAt": "2026-12-11T14:04:37.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Laser Sheet",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/laser-sheet/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Laser Sheet The figure shows an F-16XL wind tunnel model in the NASA Langley Basic Aerodynamic Research Tunnel (BART). The flow over the top of the aircraft has been illuminated by three l…",
-      "ts": 1796997861000,
-      "publishedAt": "2026-12-11T14:04:21.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Laser Doppler Velocimetry – LDV",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/laser-doppler/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Laser Doppler Velocimetry – LDV In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Diagnostic instrumentation in…",
-      "ts": 1796997844000,
-      "publishedAt": "2026-12-11T14:04:04.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Five Hole Probe – Flow Direction",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/five-hole-probe/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Five Hole Probe – Flow Direction This page shows two photographs of a five-hole probe. The probe is used for diagnostic wind tunnel testing and in-flight testing to determine the flow dire…",
-      "ts": 1796997827000,
-      "publishedAt": "2026-12-11T14:03:47.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Inlet Instrumentation – 40-Probe Rake",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlet-instrumentation-40-probe-rake/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Inlet Instrumentation – 40-Probe Rake In some wind tunnel tests, the model is instrumented to provide diagnostic information about the flow of air around the model. Model instrumentation c…",
-      "ts": 1796997810000,
-      "publishedAt": "2026-12-11T14:03:30.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Application of Newton’s Third Law – Action and Reaction",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/application-of-newtons-third-law/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Application of Newton’s Third Law—Action and Reaction Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His third law…",
-      "ts": 1796997728000,
-      "publishedAt": "2026-12-11T14:02:08.000Z",
-      "categoryId": "space"
-    },
     {
       "source": "STAT",
       "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
@@ -102,6 +12,150 @@
       "categoryId": "bio"
     },
     {
+      "source": "NASA",
+      "title": "Rudders Interactive – Biplane",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rudders-interactive-biplane/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rudders Interactive-Biplane At the rear of the 1903 Wright Flyer one finds a pair of rudders. The rudders are movable surfaces which are controlled by the pilot. This slide shows what happ…",
+      "ts": 1796997132000,
+      "publishedAt": "2026-12-11T13:52:12.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Wing Warping",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wing Warping One of the major breakthroughs of the Wright brothers was the ability to control and maneuver their aircraft. Roll control was provided by a unique idea called wing warping. T…",
+      "ts": 1796997112000,
+      "publishedAt": "2026-12-11T13:51:52.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Engine Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Engine Interactive Combustion This is an animated computer drawing of the Wright brothers’ 1903 aircraft engine. This machine powered the first, heavier than air, self-propelled, maneuvera…",
+      "ts": 1796997093000,
+      "publishedAt": "2026-12-11T13:51:33.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Propellers",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propellers/",
+      "summary": "Motion At the rear of the 1903 Wright Flyer one finds a pair of pusher propellers. The propellers are long, thin, twisted pieces of wood which are spun at high speed. The propeller blade is shaped like an airfoil and the…",
+      "ts": 1796997072000,
+      "publishedAt": "2026-12-11T13:51:12.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Aircraft Flown as a Kite",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-a-kite/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as a Kite Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
+      "ts": 1796997054000,
+      "publishedAt": "2026-12-11T13:50:54.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Aircraft Flown as Glider",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-glider/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as Glider Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
+      "ts": 1796997035000,
+      "publishedAt": "2026-12-11T13:50:35.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Glide Angle",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/glide-angle/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Glide Angle A glider is a special kind of aircraft that has no engine. Paper airplanes are the most obvious example, but gliders come in a wide range of shapes and sizes. Toy gliders, made…",
+      "ts": 1796997019000,
+      "publishedAt": "2026-12-11T13:50:19.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Drag to Lift Ratio",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-to-lift-ratio/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drag to Lift Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The flight…",
+      "ts": 1796997002000,
+      "publishedAt": "2026-12-11T13:50:02.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Lift to Drag (L/D) Ratio",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio-2/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag (L/D) Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The …",
+      "ts": 1796996985000,
+      "publishedAt": "2026-12-11T13:49:45.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "1901 Wind Tunnel Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS This simulation works exactly the same way that the Wright Brother’s 1901 wind tunnel worked. The layout of the simulator shows an overhead view into the tunnel test section at the upper l…",
+      "ts": 1796996937000,
+      "publishedAt": "2026-12-11T13:48:57.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Computed Flows at Angle = 5",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-5/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …",
+      "ts": 1796995303000,
+      "publishedAt": "2026-12-11T13:21:43.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Computed Flows at Angle = 10",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-10/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 10 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on…",
+      "ts": 1796995278000,
+      "publishedAt": "2026-12-11T13:21:18.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Half Scale Replica of Wright 1902 Aircraft",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/half-scale-replica-of-wright-1902-aircraft/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Half Scale Replica of Wright 1902 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A half scale replica of the Wright’s 1902 aircr…",
+      "ts": 1796995262000,
+      "publishedAt": "2026-12-11T13:21:02.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Modeling the Wright 1902 Glider",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/modeling-the-wright-1902-glider/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Modeling the Wright 1902 Glider Over a period of 12 years, the Orono Middle School has involved the sixth grade in an aerospace program that was designed by teachers Richard Glueck and Chr…",
+      "ts": 1796995244000,
+      "publishedAt": "2026-12-11T13:20:44.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Replica of Wright 1903 Aircraft",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1903-aircraft/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1903 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A scale replica of the Wright’s 1903 aircraft has been bui…",
+      "ts": 1796995226000,
+      "publishedAt": "2026-12-11T13:20:26.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Replica of Wright 1905 Aircraft",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1905-aircraft/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1905 Aircraft The sites and sounds of Huffman Prairie in 1904-1905 are being recreated in Dover, Ohio, in the fall of 2004. Mark Dusenberry has built and flies a historic…",
+      "ts": 1796995209000,
+      "publishedAt": "2026-12-11T13:20:09.000Z",
+      "categoryId": "space"
+    },
+    {
       "source": "MIT Technology Review",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -109,6 +163,42 @@
       "ts": 1796994600000,
       "publishedAt": "2026-12-11T13:10:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "Forces on a Baseball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion. From Newton’s first law, we know that the moving ball will…",
+      "ts": 1796993994000,
+      "publishedAt": "2026-12-11T12:59:54.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Drag on a Baseball",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object. This resistance is called aerodynamic drag. Drag is present on all objects moving through t…",
+      "ts": 1796993936000,
+      "publishedAt": "2026-12-11T12:58:56.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Fly Ball Results",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp. Press. Wind Drag Dist. 100 45 — — — — 0 669 100 45 CLE 60 29 0 .3 378 100 45 CLE 90 29 0 .3 387 100 45 CLE 35 29 0 .3 370 100 45 CLE 60 28 0 .3 384 100 45 CLE […]",
+      "ts": 1796993917000,
+      "publishedAt": "2026-12-11T12:58:37.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Curveball Trajectory",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is gen…",
+      "ts": 1796993900000,
+      "publishedAt": "2026-12-11T12:58:20.000Z",
+      "categoryId": "space"
     },
     {
       "source": "STAT",
@@ -720,96 +810,6 @@
       "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
       "ts": 1796916650000,
       "publishedAt": "2026-12-10T15:30:50.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "A new test for Space Force acquisition",
-      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A ne…",
-      "ts": 1796914983000,
-      "publishedAt": "2026-12-10T15:03:03.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
-      "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
-      "summary": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development.",
-      "ts": 1796914892000,
-      "publishedAt": "2026-12-10T15:01:32.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "ts": 1796914800000,
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-      "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
-      "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-      "ts": 1796913220000,
-      "publishedAt": "2026-12-10T14:33:40.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
-      "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
-      "ts": 1796912992000,
-      "publishedAt": "2026-12-10T14:29:52.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "ts": 1796911200000,
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-      "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
-      "summary": "",
-      "ts": 1796911193000,
-      "publishedAt": "2026-12-10T13:59:53.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2…",
-      "ts": 1796908200000,
-      "publishedAt": "2026-12-10T13:10:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
-      "summary": "",
-      "ts": 1796908125000,
-      "publishedAt": "2026-12-10T13:08:45.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "How AI could reshape IVF treatments",
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-      "summary": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF.",
-      "ts": 1796906799000,
-      "publishedAt": "2026-12-10T12:46:39.000Z",
       "categoryId": "bio"
     }
   ],

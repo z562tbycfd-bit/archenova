@@ -1,431 +1,62 @@
 "use client";
 
 import Link from "next/link";
-import { useId } from "react";
+import GenesisSymbol from "./GenesisSymbol";
 
 /* ==========================================================
    ARCHENOVA / GENESIS
 
-   AUTONOMOUS FOUNDER ACTIVITY
+   Open Creation Environment
 
-   Optical architecture:
+   Spatial architecture:
+   - Quiet openness
+   - Generous spacing
    - Translucent black
-   - Fine structural lines
-   - Subtle illumination
+   - Minimal interaction
 
-   CSS ownership:
+   Symbol ownership:
+   GenesisSymbol.tsx
+
+   Global design:
    styles/globals.css
 ========================================================== */
 
-
-/* ==========================================================
-   GENESIS / STELLAR ENVIRONMENT
-========================================================== */
-
-const STARS = Array.from(
-  { length: 96 },
-  (_, index) => ({
-    x: (index * 137.508) % 360,
-    y: (index * 79.731) % 320,
-    radius: index % 8 === 0 ? 0.7 : 0.35,
-    opacity: 0.08 + (index % 6) * 0.035,
-  }),
-);
+export { GenesisSymbol };
 
 
 /* ==========================================================
-   GENESIS / LIVING SYMBOL
-
-   Translucent black.
-   Fine geometry.
-   Quiet structural depth.
-
-   Shared by:
-   - GenesisEntrance
-   - /genesis/
-========================================================== */
-
-export function GenesisSymbol() {
-  const id = useId();
-
-  const ambientId = `${id}-ambient`;
-  const surfaceId = `${id}-surface`;
-  const coreId = `${id}-core`;
-
-  return (
-    <div
-      className="an-genesis-symbol"
-      aria-hidden="true"
-    >
-      <svg
-        viewBox="0 0 360 320"
-        className="an-genesis-symbol__svg"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-
-        {/* ==============================================
-            TRANSLUCENT MATERIALS
-        ============================================== */}
-
-        <defs>
-
-          <radialGradient id={ambientId}>
-
-            <stop
-              offset="0%"
-              stopColor="#555555"
-              stopOpacity="0.10"
-            />
-
-            <stop
-              offset="45%"
-              stopColor="#222222"
-              stopOpacity="0.055"
-            />
-
-            <stop
-              offset="100%"
-              stopColor="#000000"
-              stopOpacity="0"
-            />
-
-          </radialGradient>
-
-
-          <radialGradient
-            id={surfaceId}
-            cx="32%"
-            cy="25%"
-          >
-
-            <stop
-              offset="0%"
-              stopColor="#383838"
-              stopOpacity="0.24"
-            />
-
-            <stop
-              offset="45%"
-              stopColor="#141414"
-              stopOpacity="0.18"
-            />
-
-            <stop
-              offset="100%"
-              stopColor="#000000"
-              stopOpacity="0.10"
-            />
-
-          </radialGradient>
-
-
-          <radialGradient id={coreId}>
-
-            <stop
-              offset="0%"
-              stopColor="#888888"
-              stopOpacity="0.36"
-            />
-
-            <stop
-              offset="35%"
-              stopColor="#333333"
-              stopOpacity="0.22"
-            />
-
-            <stop
-              offset="100%"
-              stopColor="#000000"
-              stopOpacity="0.10"
-            />
-
-          </radialGradient>
-
-        </defs>
-
-
-        {/* ==============================================
-            QUIET STELLAR ENVIRONMENT
-        ============================================== */}
-
-        <circle
-          cx="180"
-          cy="160"
-          r="155"
-          fill={`url(#${ambientId})`}
-        />
-
-        <g className="an-genesis-symbol__stars">
-
-          {STARS.map((star, index) => (
-            <circle
-              key={index}
-              cx={star.x}
-              cy={star.y}
-              r={star.radius}
-              opacity={star.opacity}
-              fill="#aaaaaa"
-            />
-          ))}
-
-        </g>
-
-
-        {/* ==============================================
-            FUNDAMENTAL COORDINATE STRUCTURE
-        ============================================== */}
-
-        <g
-          fill="none"
-          stroke="#999999"
-          strokeWidth="0.3"
-          opacity="0.18"
-        >
-
-          {[66, 88, 112, 140].map((radius) => (
-            <circle
-              key={radius}
-              cx="180"
-              cy="160"
-              r={radius}
-            />
-          ))}
-
-        </g>
-
-
-        {/* ==============================================
-            PRIMARY ORBITS
-        ============================================== */}
-
-        <g className="
-          an-genesis-symbol__orbit
-          an-genesis-symbol__orbit--primary
-        ">
-
-          <ellipse
-            cx="180"
-            cy="160"
-            rx="142"
-            ry="38"
-            transform="rotate(-35 180 160)"
-            fill="none"
-            stroke="#b0b0b0"
-            strokeWidth="0.4"
-            opacity="0.48"
-          />
-
-          <ellipse
-            cx="180"
-            cy="160"
-            rx="126"
-            ry="46"
-            transform="rotate(35 180 160)"
-            fill="none"
-            stroke="#999999"
-            strokeWidth="0.35"
-            opacity="0.35"
-          />
-
-          <circle
-            cx="296"
-            cy="78"
-            r="1.3"
-            fill="#b0b0b0"
-            opacity="0.65"
-          />
-
-        </g>
-
-
-        {/* ==============================================
-            SECONDARY ORBITS
-        ============================================== */}
-
-        <g className="
-          an-genesis-symbol__orbit
-          an-genesis-symbol__orbit--secondary
-        ">
-
-          <ellipse
-            cx="180"
-            cy="160"
-            rx="138"
-            ry="30"
-            transform="rotate(85 180 160)"
-            fill="none"
-            stroke="#a0a0a0"
-            strokeWidth="0.35"
-            opacity="0.40"
-          />
-
-          <ellipse
-            cx="180"
-            cy="160"
-            rx="112"
-            ry="55"
-            transform="rotate(-12 180 160)"
-            fill="none"
-            stroke="#888888"
-            strokeWidth="0.3"
-            opacity="0.28"
-          />
-
-        </g>
-
-
-        {/* ==============================================
-            TRANSLUCENT ORIGINAL STRUCTURE
-        ============================================== */}
-
-        <g className="an-genesis-symbol__structure">
-
-          <circle
-            cx="180"
-            cy="160"
-            r="51"
-            fill={`url(#${surfaceId})`}
-            stroke="#999999"
-            strokeWidth="0.4"
-            strokeOpacity="0.36"
-          />
-
-
-          {/* STRUCTURAL CONNECTIONS */}
-
-          {Array.from(
-            { length: 12 },
-            (_, index) => {
-
-              const angle =
-                (index * Math.PI) / 6;
-
-              const x =
-                180 + Math.cos(angle) * 88;
-
-              const y =
-                160 + Math.sin(angle) * 88;
-
-              return (
-                <g key={index}>
-
-                  <line
-                    x1="180"
-                    y1="160"
-                    x2={x}
-                    y2={y}
-                    stroke="#999999"
-                    strokeWidth="0.3"
-                    opacity="0.20"
-                  />
-
-                  <circle
-                    cx={x}
-                    cy={y}
-                    r="1.1"
-                    fill="#b0b0b0"
-                    opacity="0.52"
-                  />
-
-                </g>
-              );
-            },
-          )}
-
-
-          {/* FUNDAMENTAL GEOMETRY */}
-
-          <path
-            d="
-              M180 131
-              L205 145
-              L205 175
-              L180 189
-              L155 175
-              L155 145
-              Z
-
-              M180 131
-              L180 160
-              L205 175
-
-              M180 160
-              L155 175
-            "
-            fill="#080808"
-            fillOpacity="0.18"
-            stroke="#b0b0b0"
-            strokeWidth="0.5"
-            strokeOpacity="0.72"
-            strokeLinejoin="round"
-            strokeLinecap="round"
-          />
-
-
-          {/* ============================================
-              QUIET CREATION CORE
-          ============================================ */}
-
-          <circle
-            className="an-genesis-symbol__core"
-            cx="180"
-            cy="160"
-            r="10"
-            fill={`url(#${coreId})`}
-            stroke="#999999"
-            strokeWidth="0.3"
-            strokeOpacity="0.42"
-          />
-
-          <circle
-            cx="180"
-            cy="160"
-            r="1.6"
-            fill="#c0c0c0"
-            opacity="0.75"
-          />
-
-        </g>
-
-      </svg>
-    </div>
-  );
-}
-
-
-/* ==========================================================
-   GENESIS / FOUNDER OPERATIONS
+   FOUNDER OPERATIONS
 ========================================================== */
 
 const GENESIS_OPERATIONS = [
   {
+    number: "01",
     id: "discover",
-    symbol: "◎",
     title: "Discover",
   },
   {
+    number: "02",
     id: "invent",
-    symbol: "✧",
     title: "Invent",
   },
   {
+    number: "03",
     id: "construct",
-    symbol: "◇",
     title: "Construct",
   },
   {
+    number: "04",
     id: "simulate",
-    symbol: "∿",
     title: "Simulate",
   },
   {
+    number: "05",
     id: "synthesize",
-    symbol: "⊕",
     title: "Synthesize",
   },
   {
+    number: "06",
     id: "archive",
-    symbol: "▤",
     title: "Archive",
   },
 ] as const;
@@ -433,96 +64,546 @@ const GENESIS_OPERATIONS = [
 
 /* ==========================================================
    GENESIS / SPACE ENTRANCE
-
-   Minimal founder operation environment.
-
-   Existing global CSS architecture preserved.
 ========================================================== */
 
 export default function GenesisEntrance() {
   return (
     <div className="an-genesis__entrance">
 
-      {/* IDENTITY */}
+      <div className="an-genesis-open">
 
-      <header className="an-genesis__intro">
+        {/* IDENTITY */}
 
-        <p className="an-genesis__eyebrow">
-          AUTONOMOUS FOUNDER ACTIVITY
-        </p>
+        <header className="an-genesis__intro">
 
-      </header>
+          <p className="an-genesis__eyebrow">
+            CREATION
+          </p>
 
-
-      {/* LIVING SYMBOL */}
-
-      <GenesisSymbol />
+        </header>
 
 
-      {/* GENESIS */}
+        {/* LIVING GALAXY CLUSTER */}
 
-      <header className="an-genesis__intro">
+        <div className="an-genesis-open__symbol">
 
-        <h2 id="an-genesis-home-title">
-          Genesis.
-        </h2>
+          <GenesisSymbol />
 
-        <div
-          className="an-genesis__rule"
-          aria-hidden="true"
-        />
-
-      </header>
+        </div>
 
 
-      {/* FOUNDER OPERATIONS */}
+        {/* GENESIS */}
 
-      <div
-        className="an-genesis__capabilities"
-        aria-label="Founder operations"
-      >
+        <header className="an-genesis__intro">
 
-        {GENESIS_OPERATIONS.map((operation) => (
+          <h2 id="an-genesis-home-title">
+            Genesis.
+          </h2>
+
+        </header>
+
+
+        {/* OPEN CREATION FIELD */}
+
+        <nav
+          className="an-genesis-open__operations"
+          aria-label="Genesis founder operations"
+        >
+
+          {GENESIS_OPERATIONS.map((operation) => (
+            <Link
+              key={operation.id}
+              href={`/genesis/?mode=${operation.id}#genesis-field`}
+              className="an-genesis-open__operation"
+              prefetch={false}
+            >
+
+              <span
+                className="an-genesis-open__number"
+                aria-hidden="true"
+              >
+                {operation.number}
+              </span>
+
+              <span className="an-genesis-open__title">
+                {operation.title}
+              </span>
+
+              <span
+                className="an-genesis-open__line"
+                aria-hidden="true"
+              />
+
+            </Link>
+          ))}
+
+        </nav>
+
+
+        {/* CREATION ENVIRONMENT */}
+
+        <div className="an-genesis-open__destination">
+
           <Link
-            key={operation.id}
-            href={`/genesis/?mode=${operation.id}#genesis-field`}
-            className="an-genesis__capability"
+            href="/genesis/"
+            className="an-genesis__enter an-genesis-open__enter"
             prefetch={false}
-            style={{
-              textDecoration: "none",
-              color: "inherit",
-              textAlign: "center",
-            }}
           >
 
+            <span>Enter Genesis</span>
+
             <span
-              className="an-genesis__number"
+              className="an-genesis-open__arrow"
               aria-hidden="true"
             >
-              {operation.symbol}
+              ↗
             </span>
 
-            <h3>{operation.title}</h3>
-
           </Link>
-        ))}
+
+        </div>
 
       </div>
 
 
-      {/* CREATION ENVIRONMENT */}
+      {/* ================================================
+          LOCAL SPATIAL PRESENTATION
 
-      <Link
-        href="/genesis/"
-        className="an-genesis__enter"
-        prefetch={false}
-      >
+          Global glass and container architecture
+          remain unchanged.
+      ================================================ */}
 
-        <span>Enter Genesis</span>
+      <style jsx>{`
 
-        <span aria-hidden="true">↗</span>
+        /* ==============================================
+           OPEN CREATION ENVIRONMENT
+        ============================================== */
 
-      </Link>
+        .an-genesis-open {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+
+          width: 100%;
+          min-width: 0;
+
+          padding:
+            clamp(24px, 4vw, 56px)
+            0
+            clamp(32px, 5vw, 72px);
+
+          gap: clamp(20px, 3vw, 40px);
+
+          box-sizing: border-box;
+        }
+
+
+        /* ==============================================
+           LIVING GALAXY CLUSTER
+        ============================================== */
+
+        .an-genesis-open__symbol {
+          position: relative;
+
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          width: min(100%, 460px);
+          min-width: 0;
+
+          margin: 0 auto;
+
+          background: transparent;
+
+          pointer-events: none;
+        }
+
+
+        /* ==============================================
+           OPEN FOUNDER OPERATIONS
+
+           No individual cards.
+           No enclosing panel.
+           Space itself becomes the interface.
+        ============================================== */
+
+        .an-genesis-open__operations {
+          display: grid;
+
+          grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+          column-gap:
+            clamp(24px, 5vw, 88px);
+
+          row-gap:
+            clamp(24px, 4vw, 52px);
+
+          width: min(100%, 960px);
+          min-width: 0;
+
+          margin:
+            clamp(12px, 2.5vw, 36px)
+            auto
+            0;
+
+          padding:
+            clamp(8px, 1.5vw, 20px)
+            clamp(8px, 2vw, 24px);
+
+          box-sizing: border-box;
+
+          background: transparent;
+
+          border: none;
+        }
+
+
+        /* ==============================================
+           INDIVIDUAL OPERATION
+        ============================================== */
+
+        .an-genesis-open__operations
+        :global(.an-genesis-open__operation) {
+          position: relative;
+
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+
+          gap:
+            clamp(12px, 1.5vw, 20px);
+
+          min-width: 0;
+
+          min-height:
+            clamp(110px, 12vw, 160px);
+
+          padding:
+            clamp(20px, 3vw, 36px)
+            8px;
+
+          box-sizing: border-box;
+
+          background: transparent;
+
+          border: 1px solid transparent;
+          border-radius: 20px;
+
+          color:
+            rgba(235, 235, 235, 0.78);
+
+          text-decoration: none;
+          text-align: center;
+
+          transition:
+            color 280ms ease,
+            background 280ms ease,
+            border-color 280ms ease;
+        }
+
+
+        /* ==============================================
+           OPERATION NUMBER
+        ============================================== */
+
+        .an-genesis-open__number {
+          display: block;
+
+          color:
+            rgba(220, 220, 220, 0.38);
+
+          font-size: 10px;
+          font-weight: 400;
+
+          letter-spacing: 0.20em;
+
+          font-variant-numeric:
+            tabular-nums;
+
+          line-height: 1;
+        }
+
+
+        /* ==============================================
+           OPERATION TITLE
+        ============================================== */
+
+        .an-genesis-open__title {
+          display: block;
+
+          max-width: 100%;
+
+          font-size:
+            clamp(15px, 1.6vw, 19px);
+
+          font-weight: 400;
+
+          letter-spacing: 0.035em;
+
+          line-height: 1.4;
+
+          overflow-wrap: anywhere;
+        }
+
+
+        /* ==============================================
+           FINE STRUCTURAL LINE
+        ============================================== */
+
+        .an-genesis-open__line {
+          display: block;
+
+          width: 24px;
+          height: 1px;
+
+          background:
+            rgba(220, 220, 220, 0.16);
+
+          transition:
+            width 280ms ease,
+            background 280ms ease;
+        }
+
+
+        /* ==============================================
+           QUIET INTERACTION
+        ============================================== */
+
+        @media (hover: hover) {
+
+          .an-genesis-open__operations
+          :global(.an-genesis-open__operation:hover) {
+            color:
+              rgba(255, 255, 255, 0.96);
+
+            background:
+              rgba(255, 255, 255, 0.018);
+
+            border-color:
+              rgba(255, 255, 255, 0.045);
+          }
+
+          .an-genesis-open__operations
+          :global(.an-genesis-open__operation:hover)
+          .an-genesis-open__line {
+            width: 42px;
+
+            background:
+              rgba(235, 235, 235, 0.40);
+          }
+
+        }
+
+        .an-genesis-open__operations
+        :global(.an-genesis-open__operation:active) {
+          background:
+            rgba(255, 255, 255, 0.035);
+        }
+
+
+        /* ==============================================
+           CREATION ENVIRONMENT DESTINATION
+        ============================================== */
+
+        .an-genesis-open__destination {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          width: 100%;
+
+          margin-top:
+            clamp(16px, 3vw, 42px);
+        }
+
+        .an-genesis-open__destination
+        :global(.an-genesis-open__enter) {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+
+          gap: 24px;
+
+          width: fit-content;
+          max-width: 100%;
+
+          min-height: 52px;
+
+          padding: 14px 34px;
+
+          box-sizing: border-box;
+
+          border:
+            1px solid
+            rgba(255, 255, 255, 0.12);
+
+          border-radius: 999px;
+
+          background:
+            rgba(0, 0, 0, 0.12);
+
+          color:
+            rgba(245, 245, 245, 0.84);
+
+          font-size: 13px;
+          font-weight: 400;
+
+          letter-spacing: 0.065em;
+
+          text-decoration: none;
+
+          transition:
+            background 280ms ease,
+            color 280ms ease,
+            border-color 280ms ease;
+        }
+
+        .an-genesis-open__arrow {
+          color:
+            rgba(230, 230, 230, 0.42);
+
+          font-size: 15px;
+
+          transition:
+            transform 280ms ease,
+            color 280ms ease;
+        }
+
+        @media (hover: hover) {
+
+          .an-genesis-open__destination
+          :global(.an-genesis-open__enter:hover) {
+            background:
+              rgba(255, 255, 255, 0.025);
+
+            border-color:
+              rgba(255, 255, 255, 0.24);
+
+            color: #ffffff;
+          }
+
+          .an-genesis-open__destination
+          :global(.an-genesis-open__enter:hover)
+          .an-genesis-open__arrow {
+            transform:
+              translate(2px, -2px);
+
+            color:
+              rgba(255, 255, 255, 0.80);
+          }
+
+        }
+
+
+        /* ==============================================
+           KEYBOARD ACCESSIBILITY
+        ============================================== */
+
+        .an-genesis-open__operations
+        :global(.an-genesis-open__operation:focus-visible),
+
+        .an-genesis-open__destination
+        :global(.an-genesis-open__enter:focus-visible) {
+          outline:
+            1px solid
+            rgba(255, 255, 255, 0.55);
+
+          outline-offset: 4px;
+        }
+
+
+        /* ==============================================
+           TABLET
+        ============================================== */
+
+        @media (max-width: 900px) {
+
+          .an-genesis-open__operations {
+            column-gap: 20px;
+            row-gap: 24px;
+          }
+
+        }
+
+
+        /* ==============================================
+           MOBILE
+
+           Preserve openness through two columns
+           rather than compressing six operations.
+        ============================================== */
+
+        @media (max-width: 640px) {
+
+          .an-genesis-open {
+            gap: 24px;
+
+            padding:
+              24px
+              0
+              40px;
+          }
+
+          .an-genesis-open__symbol {
+            width: min(100%, 360px);
+          }
+
+          .an-genesis-open__operations {
+            grid-template-columns:
+              repeat(2, minmax(0, 1fr));
+
+            column-gap: 16px;
+            row-gap: 20px;
+
+            margin-top: 12px;
+
+            padding: 0 4px;
+          }
+
+          .an-genesis-open__operations
+          :global(.an-genesis-open__operation) {
+            min-height: 116px;
+
+            gap: 14px;
+
+            padding: 20px 6px;
+          }
+
+          .an-genesis-open__title {
+            font-size: 15px;
+          }
+
+          .an-genesis-open__destination {
+            margin-top: 20px;
+          }
+
+        }
+
+
+        /* ==============================================
+           REDUCED MOTION
+        ============================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+          .an-genesis-open__operations
+          :global(.an-genesis-open__operation),
+
+          .an-genesis-open__destination
+          :global(.an-genesis-open__enter),
+
+          .an-genesis-open__line,
+
+          .an-genesis-open__arrow {
+            transition: none;
+          }
+
+        }
+
+      `}</style>
 
     </div>
   );
