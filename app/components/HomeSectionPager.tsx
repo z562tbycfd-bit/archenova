@@ -94,7 +94,7 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
   },
    {
     id: "archenova-genesis",
-    mark: "✪",
+    mark: "✺",
     title: "ARCHENOVA GENESIS",
     subtitle:
       "The Origin of New Possibilities.",
@@ -108,7 +108,7 @@ const CHAPTER_TARGETS: readonly ChapterTarget[] = [
   },
   {
     id: "archenova-civilization-os",
-    mark: "✺",
+    mark: "❂",
     title: "ORYVANTH CIVILIZATION",
     subtitle:
       "Architecting Oryvanth Civilization.",
