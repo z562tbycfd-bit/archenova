@@ -1,7 +1,79 @@
 {
   "ok": true,
-  "updated": "2026-12-11T19:46:51.913Z",
+  "updated": "2026-12-12T23:46:49.748Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+      "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+      "ts": 1797115782000,
+      "publishedAt": "2026-12-12T22:49:42.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+      "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School o…",
+      "ts": 1797087605000,
+      "publishedAt": "2026-12-12T15:00:05.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+      "ts": 1797087600000,
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+      "ts": 1797076800000,
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+      "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+      "ts": 1797067800000,
+      "publishedAt": "2026-12-12T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
+      "ts": 1797051900000,
+      "publishedAt": "2026-12-12T05:05:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
+      "ts": 1797041057000,
+      "publishedAt": "2026-12-12T02:04:17.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "SpaceNews",
+      "title": "What comes next for the Space Development Agency",
+      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space D…",
+      "ts": 1797037818000,
+      "publishedAt": "2026-12-12T01:10:18.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "CDC measles death tally now matches what’s been reported by states",
@@ -19,6 +91,15 @@
       "ts": 1797016948000,
       "publishedAt": "2026-12-11T19:22:28.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "ts": 1797015600000,
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "categoryId": "ai-compute"
     },
     {
       "source": "STAT",
@@ -589,6 +670,51 @@
     },
     {
       "source": "United Nations News",
+      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions U…",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN …",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest…",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+      "ts": 1796990400000,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
       "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
       "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during…",
@@ -682,132 +808,6 @@
       "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
       "url": "https://arxiv.org/abs/2612.15587",
       "summary": "arXiv:2612.15587v1 Announce Type: new Abstract: The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortica…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
-      "url": "https://arxiv.org/abs/2612.15732",
-      "summary": "arXiv:2612.15732v1 Announce Type: new Abstract: Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNA…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis",
-      "url": "https://arxiv.org/abs/2612.15808",
-      "summary": "arXiv:2612.15808v1 Announce Type: new Abstract: Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenes…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Phylogenetic diversity underestimates the loss of feature diversity, even when extinctions are correlated",
-      "url": "https://arxiv.org/abs/2612.15930",
-      "summary": "arXiv:2612.15930v1 Announce Type: new Abstract: In conservation biology, the potential loss of biodiversity due to rapid extinction events in the near future is a topical issue. Biodiversity can be measured in various wa…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Multi-step activation in network-level signalling models:node reduction, orientability and travelling fronts",
-      "url": "https://arxiv.org/abs/2612.16014",
-      "summary": "arXiv:2612.16014v1 Announce Type: new Abstract: Network-level models of signalling pathways represent each protein by one activity variable and each interaction by an activating or inhibiting edge. Results at this level,…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
-      "url": "https://arxiv.org/abs/2612.16089",
-      "summary": "arXiv:2612.16089v1 Announce Type: new Abstract: Protein Language Models (pLMs) such as Evolutionary Scale Modeling-2 (ESM-2) have become widely used tools to predict how mutations affect protein stability ($\\Delta\\Delta …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Generalized Mass-Action Rescue of Infinitesimal Homeostasis",
-      "url": "https://arxiv.org/abs/2612.16113",
-      "summary": "arXiv:2612.16113v1 Announce Type: new Abstract: We study whether generalized mass-action kinetics can produce infinitesimal homeostasis in reaction networks that fail under classical mass-action kinetics. We focus on two…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "From stochastic patch dynamics to Levins' time-dependent metapopulation model",
-      "url": "https://arxiv.org/abs/2612.16245",
-      "summary": "arXiv:2612.16245v1 Announce Type: new Abstract: We derive Levins' time-dependent metapopulation model from a birth--death process with time-dependent colonisation and local extinction rates. If $Y_n(t)$ denotes the numbe…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
-      "url": "https://arxiv.org/abs/2612.16348",
-      "summary": "arXiv:2612.16348v1 Announce Type: new Abstract: Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-cond…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Beyond homogeneous mixing: saturation and shielding in epidemic models",
-      "url": "https://arxiv.org/abs/2612.16652",
-      "summary": "arXiv:2612.16652v1 Announce Type: new Abstract: We investigate how departures from the homogeneous-mixing assumption can be incorporated into low-dimensional epidemic models without introducing explicit spatial or networ…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
-      "url": "https://arxiv.org/abs/2612.16764",
-      "summary": "arXiv:2612.16764v1 Announce Type: new Abstract: We investigate adaptive mechanical networks composed of nonlinear mechanical neurons coupled through memristive synapses with internal memory variables. Learning emerges fr…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Mixed updating unlocks cooperation on star graphs",
-      "url": "https://arxiv.org/abs/2612.17061",
-      "summary": "arXiv:2612.17061v1 Announce Type: new Abstract: Population structure and the governing updating rules decide whether selection favors cooperation. The updating rules most studied in evolutionary graph theory are Birth-de…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "An amodal code for occluded objects emerges in primate visual cortex",
-      "url": "https://arxiv.org/abs/2612.17160",
-      "summary": "arXiv:2612.17160v1 Announce Type: new Abstract: Objects in natural scenes are often partially occluded by other objects, yet primates recognize them readily and perceive them as complete. How the neural population codes …",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Massively Parallel Simulation of Peptide Interactions",
-      "url": "https://arxiv.org/abs/2612.17267",
-      "summary": "arXiv:2612.17267v1 Announce Type: new Abstract: Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
-      "url": "https://arxiv.org/abs/2612.17289",
-      "summary": "arXiv:2612.17289v1 Announce Type: new Abstract: Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, wher…",
       "ts": 1796965200000,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "categoryId": "bio"
