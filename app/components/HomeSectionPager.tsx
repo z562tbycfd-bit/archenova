@@ -79,46 +79,19 @@ type ChapterTarget = {
 const CHAPTER_TARGETS: readonly ChapterTarget[] = [
   {
     id: "oryvanth-civilization",
-    mark: "❂",
+    mark: "✦",
     title: "ORYVANTH",
     subtitle:
       "An Independent Scientific Civilization.",
   },
   {
-    id: "archenova-inquiry",
-    mark: "⟐",
-    title: "ARCHENOVA INQUIRY",
+    id: "archenova-space-emblem",
+    mark: "❂",
+    title: "ARCHENOVA SPACE",
     subtitle:
-      "Today's Inquiry · Permanent Inquiry",
-  },
-  {
-    id: "archenova-observatory",
-    mark: "✦",
-    title: "ARCHENOVA OBSERVATORY",
-    subtitle:
-      "Today's Inquiry · Permanent Inquiry",
-  },
-   {
-    id: "archenova-genesis",
-    mark: "✪",
-    title: "ARCHENOVA GENESIS",
-    subtitle:
-      "The Origin of New Possibilities.",
-  },
-  {
-    id: "archenova-architecture-of-civilization",
-    mark: "⧉",
-    title: "ARCHITECTURE",
-    subtitle:
-      "The Architecture of Civilization.",
-  },
-  {
-    id: "archenova-civilization-os",
-    mark: "✺",
-    title: "ORYVANTH CIVILIZATION",
-    subtitle:
-      "Architecting Oryvanth Civilization.",
-  },
+     "Explore the Civilizational Environments.",
+    },
+
 ] as const;
 
 /* ==========================================================
