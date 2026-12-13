@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-12T23:46:49.748Z",
+  "updated": "2026-12-13T12:15:23.910Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+      "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+      "ts": 1797163200000,
+      "publishedAt": "2026-12-13T12:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
+      "ts": 1797138300000,
+      "publishedAt": "2026-12-13T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
@@ -792,24 +810,6 @@
       "summary": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system.",
       "ts": 1796981400000,
       "publishedAt": "2026-12-11T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "PerturbScope: A Teacher-Audited Multi-Agent System for Single-Cell Perturbation Prediction",
-      "url": "https://arxiv.org/abs/2612.15571",
-      "summary": "arXiv:2612.15571v1 Announce Type: new Abstract: Single-cell perturbation screens measure how compounds reshape transcription, yet profiling every drug across doses and contexts is impractical. Models must therefore predi…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
-      "url": "https://arxiv.org/abs/2612.15587",
-      "summary": "arXiv:2612.15587v1 Announce Type: new Abstract: The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortica…",
-      "ts": 1796965200000,
-      "publishedAt": "2026-12-11T05:00:00.000Z",
       "categoryId": "bio"
     }
   ],

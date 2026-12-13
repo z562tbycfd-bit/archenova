@@ -1,7 +1,87 @@
 {
   "ok": true,
-  "updated": "2026-12-12T23:46:46.948Z",
+  "updated": "2026-12-13T12:15:21.905Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Disinformation is delaying climate action. How can universities help fight back?",
+      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+      "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
+      "ts": 1797125403000,
+      "publishedAt": "2026-12-13T01:30:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Doppelgänger frogs reveal separate evolutionary origins",
+      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+      "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized b…",
+      "ts": 1797121801000,
+      "publishedAt": "2026-12-13T00:30:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis",
+      "url": "https://www.nature.com/articles/s41467-026-80236-x",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors",
+      "url": "https://www.nature.com/articles/s41467-026-79870-2",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin",
+      "url": "https://www.nature.com/articles/s41467-026-80187-3",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+      "url": "https://www.nature.com/articles/s41467-026-80222-3",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Gapless telomere-to-telomere genome of allopolyploid <i>Abelmoschus esculentus</i> provides insights into its origin, evolution, and divergence",
+      "url": "https://www.nature.com/articles/s41467-026-80771-7",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Kerr soliton generation in ultra-compact photonic devices",
+      "url": "https://www.nature.com/articles/s41467-026-78956-1",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery",
+      "url": "https://www.nature.com/articles/s41467-026-79715-y",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "DJ-1 and ATP synthase are required for local protein synthesis in midbrain dopaminergic neurons",
+      "url": "https://www.nature.com/articles/s41467-026-79894-8",
+      "summary": "",
+      "ts": 1797120000000,
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
@@ -719,86 +799,6 @@
       "title": "IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)",
       "url": "https://arxiv.org/abs/2612.17154",
       "summary": "arXiv:2612.17154v1 Announce Type: new Abstract: Test-time adaptation (TTA) can recover accuracy under distribution shift, but entropy minimization can alter the confidence-correctness relationship, making fixed post-hoc …",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
-      "url": "https://arxiv.org/abs/2612.17169",
-      "summary": "arXiv:2612.17169v1 Announce Type: new Abstract: Auditing a multivariate forecaster requires distinguishing target-specific forecast influence, latent localization, and latent coupling. We present a post-hoc framework tha…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
-      "url": "https://arxiv.org/abs/2612.17197",
-      "summary": "arXiv:2612.17197v1 Announce Type: new Abstract: Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in r…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
-      "url": "https://arxiv.org/abs/2612.17207",
-      "summary": "arXiv:2612.17207v1 Announce Type: new Abstract: We introduce \\emph{Algebraic Velocity Fields} (AVF), structured neural predictors that replace direct velocity prediction with explicit additive and multiplicative interact…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)",
-      "url": "https://arxiv.org/abs/2612.17213",
-      "summary": "arXiv:2612.17213v1 Announce Type: new Abstract: Recent works tackled the problem of learning domain-specific heuristics for automated temporal planning using reinforcement learning. The core idea is to learn a value func…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Weight Space Misfolding",
-      "url": "https://arxiv.org/abs/2612.17230",
-      "summary": "arXiv:2612.17230v1 Announce Type: new Abstract: Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, als…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-      "url": "https://arxiv.org/abs/2612.17231",
-      "summary": "arXiv:2612.17231v1 Announce Type: new Abstract: Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by addi…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Finite Characterizability of $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ Ontologies",
-      "url": "https://arxiv.org/abs/2612.17234",
-      "summary": "arXiv:2612.17234v1 Announce Type: new Abstract: We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negat…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
-      "url": "https://arxiv.org/abs/2612.17241",
-      "summary": "arXiv:2612.17241v1 Announce Type: new Abstract: We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
-      "url": "https://arxiv.org/abs/2612.17253",
-      "summary": "arXiv:2612.17253v1 Announce Type: new Abstract: This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification ta…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Intervened partial replay for multi-turn agent trajectory repair",
-      "url": "https://arxiv.org/abs/2612.17271",
-      "summary": "arXiv:2612.17271v1 Announce Type: new Abstract: The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrins…",
       "ts": 1797051600000,
       "publishedAt": "2026-12-12T05:00:00.000Z"
     }
