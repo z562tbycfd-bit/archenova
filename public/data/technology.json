@@ -1,7 +1,754 @@
 {
   "ok": true,
-  "updated": "2026-12-14T04:10:56.238Z",
+  "updated": "2026-12-14T22:02:17.481Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+      "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+      "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia.",
+      "ts": 1797283200000,
+      "publishedAt": "2026-12-14T21:20:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
+      "url": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
+      "summary": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial.",
+      "ts": 1797282000000,
+      "publishedAt": "2026-12-14T21:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "ts": 1797278400000,
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6",
+      "url": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss",
+      "summary": "We reveal the highest-paid CEOs in health care, in this week's Health Care Inc. newsletter.",
+      "ts": 1797277026000,
+      "publishedAt": "2026-12-14T19:37:06.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaan…",
+      "ts": 1797275328000,
+      "publishedAt": "2026-12-14T19:08:48.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret…",
+      "ts": 1797271669000,
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "ts": 1797271200000,
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "ts": 1797271200000,
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
+      "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+      "summary": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
+      "ts": 1797270833000,
+      "publishedAt": "2026-12-14T17:53:53.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodegeneration in Preclinical Study",
+      "url": "https://www.genengnews.com/topics/translational-medicine/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-preclinical-study/",
+      "summary": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain aging and in common ne…",
+      "ts": 1797270338000,
+      "publishedAt": "2026-12-14T17:45:38.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Ohio reports first measles death in decades, in Wayne County",
+      "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
+      "summary": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland.",
+      "ts": 1797269719000,
+      "publishedAt": "2026-12-14T17:35:19.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NVIDIA",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platf…",
+      "ts": 1797267657000,
+      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Partnership with First Lady Melania Trump Initiative   to Advance Nuclear Technology Education for Peaceful Purposes",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+      "summary": "",
+      "ts": 1797267651000,
+      "publishedAt": "2026-12-14T17:00:51.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Bristol Myers Squibb is facing a big year. For its new R&D chief, it’s personal",
+      "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-facing-big-year-cristian-massacesi/?utm_campaign=rss",
+      "summary": "Bristol Myers Squibb's incoming head of R&D entered drug development after watching cancer patients die and seeing his father suffer dementia. For him, the work is personal.",
+      "ts": 1797263748000,
+      "publishedAt": "2026-12-14T15:55:48.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
+      "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
+      "summary": "The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.",
+      "ts": 1797260506000,
+      "publishedAt": "2026-12-14T15:01:46.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+      "summary": "",
+      "ts": 1797259589000,
+      "publishedAt": "2026-12-14T14:46:29.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Data to Discovery Challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and fu…",
+      "ts": 1797259488000,
+      "publishedAt": "2026-12-14T14:44:48.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+      "summary": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+      "ts": 1797258512000,
+      "publishedAt": "2026-12-14T14:28:32.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "ESA",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+      "summary": "Its wide spacecraft-impacted crater clearly visible, the Dimorphos moonlet casts shade onto its Didymos parent asteroid as it orbits around it in this animated sequence of images from the European Space Agency’s Hera mis…",
+      "ts": 1797257633000,
+      "publishedAt": "2026-12-14T14:13:53.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
+      "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
+      "summary": "A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.",
+      "ts": 1797255471000,
+      "publishedAt": "2026-12-14T13:37:51.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug compa…",
+      "ts": 1797253800000,
+      "publishedAt": "2026-12-14T13:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial ",
+      "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss",
+      "summary": "Bristol Myers Squibb said its closely watched experimental blood thinner failed in a large Phase 3 trial.",
+      "ts": 1797253484000,
+      "publishedAt": "2026-12-14T13:04:44.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
+      "url": "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial/?utm_campaign=rss",
+      "summary": "A once-yearly psoriasis drug developed by Oruka Therapeutics was effective in a mid-stage study, setting the experimental treatment up as a serious challenger to AbbVie’s Skyrizi.",
+      "ts": 1797252748000,
+      "publishedAt": "2026-12-14T12:52:28.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "What does it mean to be ‘cured’ of a cancer? ",
+      "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
+      "summary": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…",
+      "ts": 1797252565000,
+      "publishedAt": "2026-12-14T12:49:25.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: From two investors, a look at the future of medical data",
+      "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/?utm_campaign=rss",
+      "summary": "Amy Abernethy and Brad Hirsch of Highlander Health are pursuing multiple ways of speeding clinical trials to keep drug development competitive with China.",
+      "ts": 1797249600000,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: Ukraine under fire",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+      "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the gro…",
+      "ts": 1797249600000,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+      "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
+      "ts": 1797249600000,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "El Niño threatens more than 2 million children in Burundi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+      "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
+      "ts": 1797249600000,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Serbia: UN official calls for investigation after deadly blast",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and call…",
+      "ts": 1797249600000,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/",
+      "summary": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development. The …",
+      "ts": 1797247684000,
+      "publishedAt": "2026-12-14T11:28:04.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: …",
+      "ts": 1797242400000,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "ESA",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
+      "ts": 1797241500000,
+      "publishedAt": "2026-12-14T09:45:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+      "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+      "summary": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia.",
+      "ts": 1797240600000,
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+      "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+      "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
+      "ts": 1797240600000,
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely? ",
+      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+      "ts": 1797240600000,
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+      "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+      "summary": "",
+      "ts": 1797239054000,
+      "publishedAt": "2026-12-14T09:04:14.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Lebanon Makes Steady Progress in Cancer Control, Review Finds",
+      "url": "http://www.iaea.org/newscenter/news/lebanon-makes-steady-progress-in-cancer-control-review-finds",
+      "summary": "",
+      "ts": 1797237060000,
+      "publishedAt": "2026-12-14T08:31:00.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Serbia Seeks to Strengthen Radiation Safety for Workers",
+      "url": "http://www.iaea.org/newscenter/news/serbia-seeks-to-strengthen-radiation-safety-for-workers",
+      "summary": "",
+      "ts": 1797235200000,
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
+      "ts": 1797224700000,
+      "publishedAt": "2026-12-14T05:05:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Record Heat in California’s Coastal Waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "ts": 1797224460000,
+      "publishedAt": "2026-12-14T05:01:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Estimating Multi-Omics Gene-microRNA Modules in Metastatic Colorectal Cancer through Complex Networks, Machine Learning Approaches and Higher-Order Interactions",
+      "url": "https://arxiv.org/abs/2612.17366",
+      "summary": "arXiv:2612.17366v1 Announce Type: new Abstract: The integration of heterogeneous molecular data represents a major challenge in the study of complex diseases such as colorectal cancer. In this work, we propose two comple…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks",
+      "url": "https://arxiv.org/abs/2612.17382",
+      "summary": "arXiv:2612.17382v1 Announce Type: new Abstract: Protein representation learning has advanced rapidly, driven by large-scale language models and structure encoders. However, most existing benchmarks evaluate models under …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "The Structure of Natural Action Predicts Physical Perception",
+      "url": "https://arxiv.org/abs/2612.17641",
+      "summary": "arXiv:2612.17641v1 Announce Type: new Abstract: Human perception extends far beyond the particular experiences from which it develops. How the statistical structure of experience supports generalization across distinct p…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Circadian immune rhythms shape daily oscillations in human biological age",
+      "url": "https://arxiv.org/abs/2612.17687",
+      "summary": "arXiv:2612.17687v1 Announce Type: new Abstract: Blood-based aging clocks are increasingly used to evaluate longevity interventions. Epigenetic age has been reported to vary across the day, but why it oscillates, whether …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Canine extrahepatic portosystemic shunt attenua-tion modeled with one-dimensional computational fluid dynamics",
+      "url": "https://arxiv.org/abs/2612.17899",
+      "summary": "arXiv:2612.17899v1 Announce Type: new Abstract: Congenital extrahepatic portosystemic shunts (EHPSS) are vascular anomalies characterized by an abnormal vessel that connects the portal and systemic venous circulations. E…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Persistence rankings under two-season variation in a logistic metapopulation model",
+      "url": "https://arxiv.org/abs/2612.17948",
+      "summary": "arXiv:2612.17948v1 Announce Type: new Abstract: We study how small seasonal variation in the local extinction coefficient affects two measures of persistence in a logistic metapopulation model with $n$ patches: the expec…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony",
+      "url": "https://arxiv.org/abs/2612.18002",
+      "summary": "arXiv:2612.18002v1 Announce Type: new Abstract: The axon initial segment (AIS) is a specialized axonal compartment where action potentials are initiated. Experimental studies have revealed that activity-dependent plastic…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly",
+      "url": "https://arxiv.org/abs/2612.18114",
+      "summary": "arXiv:2612.18114v1 Announce Type: new Abstract: Symptomatic Alzheimer's disease (AD) is associated with cortical hyperexcitability, likely reflecting neuronal dysfunction. It is not known how early these alterations emer…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
+      "url": "https://arxiv.org/abs/2612.18157",
+      "summary": "arXiv:2612.18157v1 Announce Type: new Abstract: Intercellular signal transduction, where ligands bind to receptors to trigger cellular responses, is a crucial regulatory mechanism for a wide range of physiological proces…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "About a third of the disagreement in odor descriptions is stable and personal",
+      "url": "https://arxiv.org/abs/2612.18190",
+      "summary": "arXiv:2612.18190v1 Announce Type: new Abstract: Odor perception is often studied through the use of descriptors, yet people describe the same odor differently. Whether this disagreement is noise around a shared percept o…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Goodbye to all that: measurability, non-identifiability, and the end of the Price equation",
+      "url": "https://arxiv.org/abs/2612.18246",
+      "summary": "arXiv:2612.18246v1 Announce Type: new Abstract: The classic Price equation is a mathematical expression that has been used as a fundamental tool in evolutionary biology for over half a century - a tool that was purported…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Estimation of Internodal Connectivity from Seizure Progression",
+      "url": "https://arxiv.org/abs/2612.18426",
+      "summary": "arXiv:2612.18426v1 Announce Type: new Abstract: Stereo-EEG (sEEG) is used to map the epileptic network before epilepsy surgery, but clinical analysis usually stops at the seizure onset zone (SOZ), and the network through…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings",
+      "url": "https://arxiv.org/abs/2612.18528",
+      "summary": "arXiv:2612.18528v1 Announce Type: new Abstract: We address the binary classification problem of predicting drought-responsive gene regulation direction (up- vs. down-regulated) in rice from 1,000 bp promoter sequences an…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification",
+      "url": "https://arxiv.org/abs/2612.18600",
+      "summary": "arXiv:2612.18600v1 Announce Type: new Abstract: Spatial domain identification is a fundamental task in spatial transcriptomics, requiring effective integration of spatial and transcriptomic information. However, the reli…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Unraveling the fractional SIS epidemic process",
+      "url": "https://arxiv.org/abs/2612.18652",
+      "summary": "arXiv:2612.18652v1 Announce Type: new Abstract: Fractional calculus allows us to extend any continuous-time Markov process to a broader class in the fractional order $\\alpha$, with a highly attractive exact solution, whe…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Molly.jl: flexible, fast and differentiable molecular simulation",
+      "url": "https://arxiv.org/abs/2612.18790",
+      "summary": "arXiv:2612.18790v1 Announce Type: new Abstract: Molecular dynamics (MD) is a computational technique to explore the movement and interaction of atoms, from noble gases to biological macromolecules. Molly.jl is a pure Jul…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Effects of infinite parameter limits on the structural identifiability of linear compartment models",
+      "url": "https://arxiv.org/abs/2612.17408",
+      "summary": "arXiv:2612.17408v1 Announce Type: cross Abstract: Structural identifiability answers the theoretical question of which parameter combinations of a mathematical model can be uniquely recovered from ideal, noise-free input…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+      "url": "https://arxiv.org/abs/2612.17576",
+      "summary": "arXiv:2612.17576v1 Announce Type: cross Abstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecula…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "url": "https://arxiv.org/abs/2612.17958",
+      "summary": "arXiv:2612.17958v1 Announce Type: cross Abstract: Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Statistical mechanics of the Krebs cycle reversal",
+      "url": "https://arxiv.org/abs/2612.18089",
+      "summary": "arXiv:2612.18089v1 Announce Type: cross Abstract: A driven chemical cycle can reverse its direction of circulation. We ask whether this reversal is a nonequilibrium phase transition, with the cycle current as the order p…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+      "url": "https://arxiv.org/abs/2612.18360",
+      "summary": "arXiv:2612.18360v1 Announce Type: cross Abstract: Amyloid (A$\\beta$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. R…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A shared law of ageing for birth and death",
+      "url": "https://arxiv.org/abs/2612.18549",
+      "summary": "arXiv:2612.18549v1 Announce Type: cross Abstract: Every organism is born once and dies once. In mammals, adult mortality rises approximately exponentially with age, following the Gompertz law, whereas fertility follows a…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Conformity and Independence in Collective Search",
+      "url": "https://arxiv.org/abs/2612.18675",
+      "summary": "arXiv:2612.18675v1 Announce Type: cross Abstract: Many biological processes are triggered by the first of many searchers to find a target. Such redundancy is thought to make search fast and precise, but these benefits as…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+      "url": "https://arxiv.org/abs/2612.18692",
+      "summary": "arXiv:2612.18692v1 Announce Type: cross Abstract: Most benchmarks for trial outcome prediction label whole trials, which needs a curator to decide whether a program succeeded. This one labels something narrower that the …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Network epidemiology of Ebola epidemics",
+      "url": "https://arxiv.org/abs/2111.08686",
+      "summary": "arXiv:2111.08686v2 Announce Type: replace Abstract: Connecting the different scales of epidemic dynamics, from individuals to communities to nations, remains one of the main challenges of disease modeling. This challenge…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Representation learning in cerebellum-like structures",
+      "url": "https://arxiv.org/abs/2511.10261",
+      "summary": "arXiv:2511.10261v3 Announce Type: replace Abstract: To adapt behavior based on past experiences, vertebrates and invertebrates have evolved analogous neural structures such as the cerebellum and insect mushroom body. A h…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Towards coevolution-aware ancestral sequence reconstruction",
+      "url": "https://arxiv.org/abs/2606.27942",
+      "summary": "arXiv:2606.27942v2 Announce Type: replace Abstract: Ancestral sequence reconstruction (ASR) is a powerful approach for studying molecular evolution and the emergence of protein function. Yet most ASR methods assume that …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "The Connectome and the Quest for the Functional Logic of the Drosophila Early Olfactory System",
+      "url": "https://arxiv.org/abs/2608.19290",
+      "summary": "arXiv:2608.19290v2 Announce Type: replace Abstract: In recent decades, the early olfactory system (EOS) of the fruit fly brain has become a leading model for studying olfactory processing and associative memory, owing in…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Scaling subjects in cross-modal alignment: video decoding with EEG foundation model",
+      "url": "https://arxiv.org/abs/2610.09287",
+      "summary": "arXiv:2610.09287v2 Announce Type: replace Abstract: Naturalistic visual decoding from EEG has long been constrained by cohort size: existing scaling literature caps out at a few dozen subjects, leading prior work to conc…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "When to retire: the cultural evolution of post-reproductive oblique teaching",
+      "url": "https://arxiv.org/abs/2610.30135",
+      "summary": "arXiv:2610.30135v2 Announce Type: replace Abstract: Teaching is ubiquitous across human societies. Instruction from parents to offspring is the most fundamental form of teaching, explained primarily through kin selection…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Diagnosing Before the Answer: A Gated Environment for Evaluating LLM Agents on Real Emergency Chest-Pain Encounters",
+      "url": "https://arxiv.org/abs/2611.34994",
+      "summary": "arXiv:2611.34994v2 Announce Type: replace Abstract: Large language models (LLMs) are increasingly evaluated on clinical diagnosis, but mostly on curated cases written after the answer was known, with closed label sets an…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Multi-state nodes and the node reduction approximation",
+      "url": "https://arxiv.org/abs/2612.16014",
+      "summary": "arXiv:2612.16014v2 Announce Type: replace Abstract: Network-level models of signalling pathways represent each protein by one activity variable and each interaction by an activating or inhibiting edge. Results at this le…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Geometric origin of adversarial vulnerability in deep learning",
+      "url": "https://arxiv.org/abs/2509.01235",
+      "summary": "arXiv:2509.01235v3 Announce Type: replace-cross Abstract: Balancing training accuracy and adversarial robustness has beeen a challenge since the birth of deep learning. Here, we introduce a geometry-aware deep learning f…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "The Sim-to-Real Gap in MRS Quantification: Phantom Validation of Simulation-Trained Networks for GABA",
+      "url": "https://arxiv.org/abs/2602.20289",
+      "summary": "arXiv:2602.20289v2 Announce Type: replace-cross Abstract: Deep-learning quantifiers for GABA-edited MEGA-PRESS spectroscopy are often trained and validated on simulated spectra. Whether their simulated accuracy holds on …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A Deep Reinforcement Learning Framework for Closed-loop Guidance of Fish Schools via Virtual Agents",
+      "url": "https://arxiv.org/abs/2603.28200",
+      "summary": "arXiv:2603.28200v3 Announce Type: replace-cross Abstract: Guiding collective motion in biological groups is a fundamental challenge in understanding social interaction rules. In this study, we propose a deep reinforcemen…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Structural identifiability of partially-observed stochastic processes: from single-particle trajectories to total particle density data",
+      "url": "https://arxiv.org/abs/2605.13504",
+      "summary": "arXiv:2605.13504v4 Announce Type: replace-cross Abstract: The increasing availability of experimental data has intensified interest in calibrating stochastic models, raising fundamental questions about parameter identifi…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps",
+      "url": "https://arxiv.org/abs/2606.00955",
+      "summary": "arXiv:2606.00955v3 Announce Type: replace-cross Abstract: Despite the growing availability of cryo-electron microscopy (cryo-EM) density maps, effectively leveraging them for protein representation remains challenging. F…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Coevolution of epidemic dynamics and network topology driven by disease fatality and waning immunity",
+      "url": "https://arxiv.org/abs/2607.25475",
+      "summary": "arXiv:2607.25475v2 Announce Type: replace-cross Abstract: Epidemics on complex networks have been shown to exhibit dynamics that are strongly influenced by the topology of the network. However, it remains unclear how the…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis",
+      "url": "https://arxiv.org/abs/2608.28990",
+      "summary": "arXiv:2608.28990v3 Announce Type: replace-cross Abstract: Protein co-abundance clusters preserved across tissues can nominate shared disease mechanisms and therapeutic targets, particularly where proteins implicated in o…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Higher-order rich-club and configuration models on general directed hypergraphs",
+      "url": "https://arxiv.org/abs/2609.01624",
+      "summary": "arXiv:2609.01624v3 Announce Type: replace-cross Abstract: Detecting structure in complex networks, especially those arising from physical systems, is a central problem across the sciences. One way to address this is via …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Fluctuating resource availability stabilizes coexistence beyond the oscillatory tragedy of the commons",
+      "url": "https://arxiv.org/abs/2611.06156",
+      "summary": "arXiv:2611.06156v4 Announce Type: replace-cross Abstract: Fluctuations in ambient conditions such as temperature and humidity can alter the effective availability of a shared resource at a given abundance. Standard evolu…",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "MyoFMBench: Benchmarking Surface Electromyography Foundation Models",
+      "url": "https://arxiv.org/abs/2611.08199",
+      "summary": "arXiv:2611.08199v3 Announce Type: replace-cross Abstract: sEMG foundation models have recently emerged as a promising framework for training neuromotor decoding models that transfer across users and tasks. However, they …",
+      "ts": 1797224400000,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "ts": 1797206400000,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
     {
       "source": "STAT",
       "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
@@ -64,753 +811,6 @@
       "ts": 1797115782000,
       "publishedAt": "2026-12-12T22:49:42.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
-      "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
-      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School o…",
-      "ts": 1797087605000,
-      "publishedAt": "2026-12-12T15:00:05.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
-      "ts": 1797087600000,
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "United Nations News",
-      "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-      "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the futu…",
-      "ts": 1797076800000,
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-      "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-      "ts": 1797076800000,
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
-      "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
-      "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
-      "ts": 1797067800000,
-      "publishedAt": "2026-12-12T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
-      "ts": 1797051900000,
-      "publishedAt": "2026-12-12T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
-      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
-      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
-      "ts": 1797041057000,
-      "publishedAt": "2026-12-12T02:04:17.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "What comes next for the Space Development Agency",
-      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space D…",
-      "ts": 1797037818000,
-      "publishedAt": "2026-12-12T01:10:18.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "CDC measles death tally now matches what’s been reported by states",
-      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-      "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
-      "ts": 1797017803000,
-      "publishedAt": "2026-12-11T19:36:43.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Historical Wind Tunnel Gallery",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently use…",
-      "ts": 1797016948000,
-      "publishedAt": "2026-12-11T19:22:28.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "ts": 1797015600000,
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
-      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
-      "summary": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
-      "ts": 1797014168000,
-      "publishedAt": "2026-12-11T18:36:08.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a …",
-      "ts": 1797013387000,
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "Basic Object Motion",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or cha…",
-      "ts": 1797008734000,
-      "publishedAt": "2026-12-11T17:05:34.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Motion of Free Falling Object",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An…",
-      "ts": 1797008697000,
-      "publishedAt": "2026-12-11T17:04:57.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Free Fall without Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the obje…",
-      "ts": 1797008680000,
-      "publishedAt": "2026-12-11T17:04:40.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Falling Object with Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the …",
-      "ts": 1797008664000,
-      "publishedAt": "2026-12-11T17:04:24.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Aircraft Motion – Newton’s first law",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His fi…",
-      "ts": 1797008610000,
-      "publishedAt": "2026-12-11T17:03:30.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Aircraft Translations",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, …",
-      "ts": 1797008591000,
-      "publishedAt": "2026-12-11T17:03:11.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Airplane Parts and Function",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to…",
-      "ts": 1797008523000,
-      "publishedAt": "2026-12-11T17:02:03.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Fuselage",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on…",
-      "ts": 1797008506000,
-      "publishedAt": "2026-12-11T17:01:46.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Winglets",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the …",
-      "ts": 1797008471000,
-      "publishedAt": "2026-12-11T17:01:11.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Ailerons",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as th…",
-      "ts": 1797008431000,
-      "publishedAt": "2026-12-11T17:00:31.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
-      "url": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
-      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links wit…",
-      "ts": 1797007875000,
-      "publishedAt": "2026-12-11T16:51:15.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-      "url": "http://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
-      "summary": "",
-      "ts": 1797004200000,
-      "publishedAt": "2026-12-11T15:50:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-      "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
-      "ts": 1797003550000,
-      "publishedAt": "2026-12-11T15:39:10.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-      "summary": "",
-      "ts": 1797003000000,
-      "publishedAt": "2026-12-11T15:30:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "NASA",
-      "title": "Low Subsonic",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft depends upo…",
-      "ts": 1797002542000,
-      "publishedAt": "2026-12-11T15:22:22.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Transonic",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Transonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air re-acts to the aircraft d…",
-      "ts": 1797002526000,
-      "publishedAt": "2026-12-11T15:22:06.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Low Supersonic",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-supersonic/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircra…",
-      "ts": 1797002511000,
-      "publishedAt": "2026-12-11T15:21:51.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "High Supersonic",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircr…",
-      "ts": 1797002492000,
-      "publishedAt": "2026-12-11T15:21:32.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Hypersonic Cruise",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the air…",
-      "ts": 1797002475000,
-      "publishedAt": "2026-12-11T15:21:15.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Spacecraft Re-Entry",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the a…",
-      "ts": 1797002458000,
-      "publishedAt": "2026-12-11T15:20:58.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Mach Number Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low…",
-      "ts": 1797002439000,
-      "publishedAt": "2026-12-11T15:20:39.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Mass Flow Choking",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither creat…",
-      "ts": 1797002392000,
-      "publishedAt": "2026-12-11T15:19:52.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Compressible Area Ratio Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain…",
-      "ts": 1797002362000,
-      "publishedAt": "2026-12-11T15:19:22.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Supersonic Wedge Flow Simulation",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-wedge-flow-simulation/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Supersonic Wedge Flow Interactive Gas Molecules As an object moves through a gas, the gas molecules are deflected around the object. If the speed of the object is much less than the speed …",
-      "ts": 1797002318000,
-      "publishedAt": "2026-12-11T15:18:38.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Up and down the ladder: The latest comings and goings",
-      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
-      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-      "ts": 1797000816000,
-      "publishedAt": "2026-12-11T14:53:36.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Whirling Arms & the First Wind Tunnels",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/whirling-arms-the-first-wind-tunnels/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Generating Lift and Overcoming Drag From the book “Wind Tunnels of NASA” by Donald D. Baals and William R. Corliss The would-be aeronauts of the nineteenth century closely studied the flig…",
-      "ts": 1796998958000,
-      "publishedAt": "2026-12-11T14:22:38.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
-      "summary": "The U.K. is considering cutting drugmaker rebates to the National Health Service in return for greater investment",
-      "ts": 1796998798000,
-      "publishedAt": "2026-12-11T14:19:58.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Wind Tunnels",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnels/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Overview Aerodynamicists use wind tunnels to test models of proposed aircraft. In the tunnel, the engineer can carefully control the flow conditions which affect forces on the aircraft. By…",
-      "ts": 1796998772000,
-      "publishedAt": "2026-12-11T14:19:32.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Control Rooms",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/control-rooms/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Main Functions of a Control Room There are three main functions that are performed by teams of engineers and technicians in the control room. One team controls the operation of the wind tu…",
-      "ts": 1796998748000,
-      "publishedAt": "2026-12-11T14:19:08.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Wind Tunnel Design",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-design/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air density remains nearly constant and decreasing the cross-sectional area causes the flow to increase velocity and decrease pressure. Similarly, in…",
-      "ts": 1796998729000,
-      "publishedAt": "2026-12-11T14:18:49.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Wind Tunnel Theory",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-theory/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a su…",
-      "ts": 1796998705000,
-      "publishedAt": "2026-12-11T14:18:25.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Wind Tunnel Parts",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-parts/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Parts Description The air inside the tunnel is made to move by the fan on the far side of the tunnel. In this figure, air moves counterclockwise around the circuit. The fan is …",
-      "ts": 1796998683000,
-      "publishedAt": "2026-12-11T14:18:03.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Low Speed Tunnel Operation",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-speed-tunnel/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Low Speed Tunnel Operation Equation The amount of air in the tunnel is a constant, and we can use the conservation of mass to relate local speed in the tunnel to the cross-sectional area. …",
-      "ts": 1796998665000,
-      "publishedAt": "2026-12-11T14:17:45.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Types of Wind Tunnel",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-wind-tunnel/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS There are many different types of wind tunnels and several different ways to classify wind tunnels. In this section of the website, we shall present various types of wind tunnels and discu…",
-      "ts": 1796998648000,
-      "publishedAt": "2026-12-11T14:17:28.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Open Return Wind Tunnel Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/open-return-wind-tunnel-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Open Return Wind Tunnel Interactive With this simulator you can investigate the design and operation of an open return wind tunnel by changing the geometry and flow conditions in the tunne…",
-      "ts": 1796998623000,
-      "publishedAt": "2026-12-11T14:17:03.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Closed Return Wind Tunnel",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/closed-return/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS What is a Closed Return Wind Tunnel? On the figure, we show a schematic drawing of a closed return wind tunnel. This type of tunnel is also called a Prandtl tunnel, after the German engine…",
-      "ts": 1796998606000,
-      "publishedAt": "2026-12-11T14:16:46.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "ESA",
-      "title": "Hera’s asteroids glimpsed in alignment",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
-      "summary": "Two asteroids seem to become one in these latest images from the European Space Agency’s Hera mission for planetary defence. The 151-m-diameter Dimorphos moonlet appears like a mound on the surface of the 730-m diameter …",
-      "ts": 1796997637000,
-      "publishedAt": "2026-12-11T14:00:37.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-      "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-      "ts": 1796997600000,
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Rudders Interactive – Biplane",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rudders-interactive-biplane/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rudders Interactive-Biplane At the rear of the 1903 Wright Flyer one finds a pair of rudders. The rudders are movable surfaces which are controlled by the pilot. This slide shows what happ…",
-      "ts": 1796997132000,
-      "publishedAt": "2026-12-11T13:52:12.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Wing Warping",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wing-warping/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wing Warping One of the major breakthroughs of the Wright brothers was the ability to control and maneuver their aircraft. Roll control was provided by a unique idea called wing warping. T…",
-      "ts": 1796997112000,
-      "publishedAt": "2026-12-11T13:51:52.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Engine Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Engine Interactive Combustion This is an animated computer drawing of the Wright brothers’ 1903 aircraft engine. This machine powered the first, heavier than air, self-propelled, maneuvera…",
-      "ts": 1796997093000,
-      "publishedAt": "2026-12-11T13:51:33.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Propellers",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propellers/",
-      "summary": "Motion At the rear of the 1903 Wright Flyer one finds a pair of pusher propellers. The propellers are long, thin, twisted pieces of wood which are spun at high speed. The propeller blade is shaped like an airfoil and the…",
-      "ts": 1796997072000,
-      "publishedAt": "2026-12-11T13:51:12.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Aircraft Flown as a Kite",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-a-kite/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as a Kite Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-      "ts": 1796997054000,
-      "publishedAt": "2026-12-11T13:50:54.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Aircraft Flown as Glider",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-flown-as-glider/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Flown as Glider Between 1900 and 1902, the Wright brothers built and tested a series of unpowered aircraft. The brothers used these aircraft to flight test some of their ideas con…",
-      "ts": 1796997035000,
-      "publishedAt": "2026-12-11T13:50:35.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Glide Angle",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/glide-angle/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Glide Angle A glider is a special kind of aircraft that has no engine. Paper airplanes are the most obvious example, but gliders come in a wide range of shapes and sizes. Toy gliders, made…",
-      "ts": 1796997019000,
-      "publishedAt": "2026-12-11T13:50:19.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Drag to Lift Ratio",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-to-lift-ratio/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drag to Lift Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The flight…",
-      "ts": 1796997002000,
-      "publishedAt": "2026-12-11T13:50:02.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Lift to Drag (L/D) Ratio",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio-2/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag (L/D) Ratio This page shows the balance of forces on a descending Wright 1902 glider. The flight path of the glider is along the thin black line, which falls to the left. The …",
-      "ts": 1796996985000,
-      "publishedAt": "2026-12-11T13:49:45.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "1901 Wind Tunnel Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS This simulation works exactly the same way that the Wright Brother’s 1901 wind tunnel worked. The layout of the simulator shows an overhead view into the tunnel test section at the upper l…",
-      "ts": 1796996937000,
-      "publishedAt": "2026-12-11T13:48:57.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Computed Flows at Angle = 5",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-5/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 5 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on …",
-      "ts": 1796995303000,
-      "publishedAt": "2026-12-11T13:21:43.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Computed Flows at Angle = 10",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/computed-flows-at-angle-10/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Computed Flows at Angle = 10 Computed Conditions – Geometry Velocity Distribution on Canard Velocity Distribution on Lower Wing Velocity Distribution on Upper Wing Pressure Distribution on…",
-      "ts": 1796995278000,
-      "publishedAt": "2026-12-11T13:21:18.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Half Scale Replica of Wright 1902 Aircraft",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/half-scale-replica-of-wright-1902-aircraft/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Half Scale Replica of Wright 1902 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A half scale replica of the Wright’s 1902 aircr…",
-      "ts": 1796995262000,
-      "publishedAt": "2026-12-11T13:21:02.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Modeling the Wright 1902 Glider",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/modeling-the-wright-1902-glider/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Modeling the Wright 1902 Glider Over a period of 12 years, the Orono Middle School has involved the sixth grade in an aerospace program that was designed by teachers Richard Glueck and Chr…",
-      "ts": 1796995244000,
-      "publishedAt": "2026-12-11T13:20:44.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Replica of Wright 1903 Aircraft",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1903-aircraft/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1903 Aircraft The scientists and engineers of tomorrow are working to retrace the steps of the Wright Brothers. A scale replica of the Wright’s 1903 aircraft has been bui…",
-      "ts": 1796995226000,
-      "publishedAt": "2026-12-11T13:20:26.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Replica of Wright 1905 Aircraft",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/replica-of-wright-1905-aircraft/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Replica of Wright 1905 Aircraft The sites and sounds of Huffman Prairie in 1904-1905 are being recreated in Dover, Ohio, in the fall of 2004. Mark Dusenberry has built and flies a historic…",
-      "ts": 1796995209000,
-      "publishedAt": "2026-12-11T13:20:09.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli…",
-      "ts": 1796994600000,
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "Forces on a Baseball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion. From Newton’s first law, we know that the moving ball will…",
-      "ts": 1796993994000,
-      "publishedAt": "2026-12-11T12:59:54.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Drag on a Baseball",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object. This resistance is called aerodynamic drag. Drag is present on all objects moving through t…",
-      "ts": 1796993936000,
-      "publishedAt": "2026-12-11T12:58:56.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Fly Ball Results",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp. Press. Wind Drag Dist. 100 45 — — — — 0 669 100 45 CLE 60 29 0 .3 378 100 45 CLE 90 29 0 .3 387 100 45 CLE 35 29 0 .3 370 100 45 CLE 60 28 0 .3 384 100 45 CLE […]",
-      "ts": 1796993917000,
-      "publishedAt": "2026-12-11T12:58:37.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Curveball Trajectory",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is gen…",
-      "ts": 1796993900000,
-      "publishedAt": "2026-12-11T12:58:20.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "CMS delays consequential rule on trans youth care",
-      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-      "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
-      "ts": 1796993257000,
-      "publishedAt": "2026-12-11T12:47:37.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
-      "summary": "",
-      "ts": 1796991583000,
-      "publishedAt": "2026-12-11T12:19:43.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "United Nations News",
-      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions U…",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN …",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: Syria’s fragile progress",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-      "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest…",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-      "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-      "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-      "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during…",
-      "ts": 1796990400000,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-      "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
-      "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
-      "ts": 1796988600000,
-      "publishedAt": "2026-12-11T11:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a…",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the …",
-      "ts": 1796983200000,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [
