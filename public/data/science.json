@@ -1,7 +1,103 @@
 {
   "ok": true,
-  "updated": "2026-12-13T12:15:21.905Z",
+  "updated": "2026-12-14T04:10:53.441Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Study connects dog and human longevity patterns",
+      "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+      "summary": "Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary Medicine and Biomedical Sciences (VMBS) found that dogs whose…",
+      "ts": 1797211804000,
+      "publishedAt": "2026-12-14T01:30:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+      "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the at…",
+      "ts": 1797204601000,
+      "publishedAt": "2026-12-13T23:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Scientists capture the first moments of electron motion in liquids",
+      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+      "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way…",
+      "ts": 1797201602000,
+      "publishedAt": "2026-12-13T22:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+      "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic…",
+      "ts": 1797199204000,
+      "publishedAt": "2026-12-13T22:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "summary": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+      "ts": 1797199201000,
+      "publishedAt": "2026-12-13T22:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How the slave trade turned human skin into paperwork—and how Africans defied it",
+      "url": "https://phys.org/news/2026-12-slave-human-skin-paperwork-africans.html",
+      "summary": "In 1767, Mariana da Glória Moniz Barreto, a wealthy woman in Salvador, Brazil, invested in a slave-trading voyage to the West African coast. She requested young Africans and gave precise instructions on how to mark their…",
+      "ts": 1797193802000,
+      "publishedAt": "2026-12-13T20:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Climate management practices—why financial markets practically never reward them",
+      "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
+      "summary": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) em…",
+      "ts": 1797188401000,
+      "publishedAt": "2026-12-13T19:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
+      "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+      "summary": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral…",
+      "ts": 1797187201000,
+      "publishedAt": "2026-12-13T18:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Why climate impact research systematically underestimates the role of chance",
+      "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+      "summary": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attentio…",
+      "ts": 1797181201000,
+      "publishedAt": "2026-12-13T17:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Data center burdens disproportionately fall on communities of color",
+      "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
+      "summary": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land the…",
+      "ts": 1797175802000,
+      "publishedAt": "2026-12-13T15:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+      "summary": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from …",
+      "ts": 1797172802000,
+      "publishedAt": "2026-12-13T14:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
+      "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+      "summary": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
+      "ts": 1797170401000,
+      "publishedAt": "2026-12-13T14:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Disinformation is delaying climate action. How can universities help fight back?",
@@ -703,102 +799,6 @@
       "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
       "url": "https://arxiv.org/abs/2612.16954",
       "summary": "arXiv:2612.16954v1 Announce Type: new Abstract: Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models …",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
-      "url": "https://arxiv.org/abs/2612.16993",
-      "summary": "arXiv:2612.16993v1 Announce Type: new Abstract: AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheap…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)",
-      "url": "https://arxiv.org/abs/2612.17000",
-      "summary": "arXiv:2612.17000v1 Announce Type: new Abstract: Combining automated planning with Description Logic (DL) ontologies facilitates the modelling of real-world domains, but raises the problem of updating an ontology during a…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts, and Reproducibility Boundaries",
-      "url": "https://arxiv.org/abs/2612.17004",
-      "summary": "arXiv:2612.17004v1 Announce Type: new Abstract: A language-model agent that plays a real-time game can make two kinds of mistakes. It can choose a bad action, or it can believe that an action happened when the game actua…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
-      "url": "https://arxiv.org/abs/2612.17023",
-      "summary": "arXiv:2612.17023v1 Announce Type: new Abstract: Benchmarks for game-playing agents increasingly ask whether a model can learn from its own play. Answering it requires data in which every number can be traced to an episod…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.17026",
-      "summary": "arXiv:2612.17026v1 Announce Type: new Abstract: We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MN…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
-      "url": "https://arxiv.org/abs/2612.17067",
-      "summary": "arXiv:2612.17067v1 Announce Type: new Abstract: Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a …",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
-      "url": "https://arxiv.org/abs/2612.17076",
-      "summary": "arXiv:2612.17076v1 Announce Type: new Abstract: Lithium-ion batteries are central to the electrification of transportation, making reliable State-of-Health (SOH) monitoring an economic and safety imperative for electric-…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.17124",
-      "summary": "arXiv:2612.17124v1 Announce Type: new Abstract: LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experie…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Validating the Decision Basis of LLM Resume Screeners",
-      "url": "https://arxiv.org/abs/2612.17139",
-      "summary": "arXiv:2612.17139v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decis…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Learning to Prune: Lifted DFAs for Automated Temporal Planning",
-      "url": "https://arxiv.org/abs/2612.17144",
-      "summary": "arXiv:2612.17144v1 Announce Type: new Abstract: Automated planning is a foundational area of AI whose goal is domain-independent problem solving. This generality comes at a cost: scalability is a long-standing issue. A r…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
-      "url": "https://arxiv.org/abs/2612.17152",
-      "summary": "arXiv:2612.17152v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that sh…",
-      "ts": 1797051600000,
-      "publishedAt": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv AI",
-      "title": "IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)",
-      "url": "https://arxiv.org/abs/2612.17154",
-      "summary": "arXiv:2612.17154v1 Announce Type: new Abstract: Test-time adaptation (TTA) can recover accuracy under distribution shift, but entropy minimization can alter the confidence-correctness relationship, making fixed post-hoc …",
       "ts": 1797051600000,
       "publishedAt": "2026-12-12T05:00:00.000Z"
     }
