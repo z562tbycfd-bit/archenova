@@ -1,7 +1,277 @@
 {
   "ok": true,
-  "updated": "2026-12-16T07:53:44.452Z",
+  "updated": "2026-12-16T18:43:01.168Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: Were your 2026 health AI predictions right?",
+      "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+      "ts": 1797445570000,
+      "publishedAt": "2026-12-16T18:26:10.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+      "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+      "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+      "ts": 1797445249000,
+      "publishedAt": "2026-12-16T18:20:49.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+      "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+      "ts": 1797440852000,
+      "publishedAt": "2026-12-16T17:07:32.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Earthworm Drugs Hinge on Better Bioprocessing",
+      "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
+      "summary": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification m…",
+      "ts": 1797440459000,
+      "publishedAt": "2026-12-16T17:00:59.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Using Wearable Tech and AI to Model Biologics Production",
+      "url": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
+      "summary": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consis…",
+      "ts": 1797440453000,
+      "publishedAt": "2026-12-16T17:00:53.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Three Strategies That Improve Downstream Productivity",
+      "url": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
+      "summary": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That I…",
+      "ts": 1797440449000,
+      "publishedAt": "2026-12-16T17:00:49.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
+      "url": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
+      "summary": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. …",
+      "ts": 1797440417000,
+      "publishedAt": "2026-12-16T17:00:17.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "SpaceNews",
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […] The post…",
+      "ts": 1797433200000,
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "SpaceNews",
+      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
+      "ts": 1797433200000,
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+      "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+      "ts": 1797432048000,
+      "publishedAt": "2026-12-16T14:40:48.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
+      "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+      "ts": 1797431756000,
+      "publishedAt": "2026-12-16T14:35:56.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be…",
+      "ts": 1797430200000,
+      "publishedAt": "2026-12-16T14:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu…",
+      "ts": 1797429600000,
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
+      "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
+      "ts": 1797429600000,
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s…",
+      "ts": 1797427800000,
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p…",
+      "ts": 1797426000000,
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Senate hearing puts pressure on whole-leaf kratom",
+      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
+      "ts": 1797425573000,
+      "publishedAt": "2026-12-16T12:52:53.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "IAEA News",
+      "title": "The Scientists Learning to Read a Changing Ocean",
+      "url": "http://www.iaea.org/newscenter/news/the-scientists-learning-to-read-a-changing-ocean",
+      "summary": "",
+      "ts": 1797423167000,
+      "publishedAt": "2026-12-16T12:12:47.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+      "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
+      "ts": 1797422400000,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New Yo…",
+      "ts": 1797422400000,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the h…",
+      "ts": 1797422400000,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Ukraine: War and cold forced nearly 4 million to flee",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+      "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Orga…",
+      "ts": 1797422400000,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+      "ts": 1797422400000,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "IAEA News",
+      "title": "IAEA Toolkit Helps Regulators Cooperate on SMRs",
+      "url": "http://www.iaea.org/newscenter/news/iaea-toolkit-helps-regulators-cooperate-on-smrs",
+      "summary": "The IAEA Regulatory Cooperation Toolkit (RCT) is helping regulatory bodies that review small modular reactors (SMRs) and other advanced reactors to share their work, avoiding duplication of effort while maintaining regul…",
+      "ts": 1797420600000,
+      "publishedAt": "2026-12-16T11:30:00.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology…",
+      "ts": 1797415200000,
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+      "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
+      "ts": 1797413400000,
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
+      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+      "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
+      "ts": 1797413400000,
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
+      "ts": 1797413400000,
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+      "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
+      "ts": 1797413400000,
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+      "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+      "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
+      "ts": 1797413400000,
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
@@ -354,6 +624,24 @@
       "categoryId": "bio"
     },
     {
+      "source": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "ts": 1797379200000,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "ts": 1797379200000,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "Genetic Engineering News",
       "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
       "url": "https://www.genengnews.com/topics/translational-medicine/diabetes-associated-microbiota-blunt-alveolar-macrophage-influenza-defense-in-mice/",
@@ -375,7 +663,7 @@
       "source": "Genetic Engineering News",
       "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
       "url": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
-      "summary": "Researchers found that organized clusters of three immune cells – called triads – formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating …",
+      "summary": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating anti…",
       "ts": 1797363147000,
       "publishedAt": "2026-12-15T19:32:27.000Z",
       "categoryId": "bio"
@@ -400,18 +688,18 @@
     },
     {
       "source": "OpenAI",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "ts": 1797357600000,
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "categoryId": "ai-compute"
     },
     {
       "source": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "ts": 1797357600000,
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "categoryId": "ai-compute"
@@ -459,15 +747,6 @@
       "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a sustai…",
       "ts": 1797350400000,
       "publishedAt": "2026-12-15T16:00:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-      "summary": "There is no excerpt because this is a protected post. The post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
-      "ts": 1797348974000,
-      "publishedAt": "2026-12-15T15:36:14.000Z",
       "categoryId": "space"
     },
     {
@@ -531,285 +810,6 @@
       "summary": "AstraZeneca agreed to acquire Rhythm Pharmaceuticals, which makes a medicine for rare forms of obesity, for $10.1 billion",
       "ts": 1797344421000,
       "publishedAt": "2026-12-15T14:20:21.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Hubble Reveals the Darker Side of Star Formation",
-      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-      "ts": 1797341133000,
-      "publishedAt": "2026-12-15T13:25:33.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct…",
-      "ts": 1797340200000,
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told jour…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry s…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper ho…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of a…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Child homicide rates in Latin America and Caribbean triple global average",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-      "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in a…",
-      "ts": 1797336000000,
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Medical school should split into physician and surgery tracks",
-      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-      "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\"",
-      "ts": 1797327000000,
-      "publishedAt": "2026-12-15T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-      "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
-      "ts": 1797327000000,
-      "publishedAt": "2026-12-15T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-      "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
-      "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\"",
-      "ts": 1797327000000,
-      "publishedAt": "2026-12-15T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-      "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
-      "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-      "ts": 1797327000000,
-      "publishedAt": "2026-12-15T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
-      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
-      "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
-      "ts": 1797325190000,
-      "publishedAt": "2026-12-15T08:59:50.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Reviews Fukushima Soil Management Progress",
-      "url": "http://www.iaea.org/newscenter/news/iaea-reviews-fukushima-soil-management-progress",
-      "summary": "",
-      "ts": 1797324803000,
-      "publishedAt": "2026-12-15T08:53:23.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
-      "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
-      "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio.",
-      "ts": 1797323986000,
-      "publishedAt": "2026-12-15T08:39:46.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa…",
-      "ts": 1797323063000,
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "ts": 1797321600000,
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "What is Radiation?",
-      "url": "http://www.iaea.org/newscenter/news/what-is-radiation",
-      "summary": "Radiation is energy that moves from one place to another in a form that can be described as waves or particles. We are exposed to radiation in our everyday life.",
-      "ts": 1797319800000,
-      "publishedAt": "2026-12-15T07:30:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "OpenAI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "ts": 1797314400000,
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
-      "ts": 1797311100000,
-      "publishedAt": "2026-12-15T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Many Shades of Lake Magadi",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-      "ts": 1797310860000,
-      "publishedAt": "2026-12-15T05:01:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Unity requires physically enforced agreement",
-      "url": "https://arxiv.org/abs/2612.19061",
-      "summary": "arXiv:2612.19061v1 Announce Type: new Abstract: A conscious scene is experienced as one scene, although many brain regions contribute to it. We propose that this unity requires physically enforced agreement: the regions …",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata",
-      "url": "https://arxiv.org/abs/2612.19062",
-      "summary": "arXiv:2612.19062v1 Announce Type: new Abstract: A core problem in modern artificial intelligence research is building systems that are robust to the unexpected injuries and assaults that inevitably come from being embedd…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Scalable Functional Design of 3D Engineered Tissues Using Minimal Supply Networks",
-      "url": "https://arxiv.org/abs/2612.19064",
-      "summary": "arXiv:2612.19064v1 Announce Type: new Abstract: Fabricated vascular-like supply networks are essential for developing scalable engineered tissue models for biomedical and pharmaceutical applications. While, replicating m…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Predicting Brain Functional Connectivity beyond Population Mean from SNP Profile",
-      "url": "https://arxiv.org/abs/2612.19108",
-      "summary": "arXiv:2612.19108v1 Announce Type: new Abstract: Predicting individual functional connectivity (FC) matrices from single-nucleotide polymorphisms (SNPs) is a challenging problem of structured matrix prediction under sever…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Skip-RoPE: understanding long-range genomic interactions using skip-wise training",
-      "url": "https://arxiv.org/abs/2612.19110",
-      "summary": "arXiv:2612.19110v1 Announce Type: new Abstract: Short-read sequencing generates genomic data at scale through parallel processing of millions of DNA fragments, typically spanning hundreds of base pairs, whereas underlyin…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "GACHA: Adaptive Randomized Neighborhood Search for Clustering Noisy DNA Storage Reads",
-      "url": "https://arxiv.org/abs/2612.19111",
-      "summary": "arXiv:2612.19111v1 Announce Type: new Abstract: Recovering information stored in DNA requires clustering noisy sequencing reads by their originating strands before consensus reconstruction. At archive scale, hundreds of …",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design",
-      "url": "https://arxiv.org/abs/2612.19115",
-      "summary": "arXiv:2612.19115v1 Announce Type: new Abstract: Antimicrobial peptide design requires balancing goals such as activity, potency, toxicity-related properties and sequence diversity. Earlier computational work looked at me…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Ewing sarcoma transcriptional states are continuous, near-independent axes rather than fixed subclones",
-      "url": "https://arxiv.org/abs/2612.19117",
-      "summary": "arXiv:2612.19117v1 Announce Type: new Abstract: Ewing sarcoma transcriptional heterogeneity is often interpreted as distinct cellular states, but whether these represent fixed subclones or continuous, co-existing transcr…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI",
-      "url": "https://arxiv.org/abs/2612.19118",
-      "summary": "arXiv:2612.19118v1 Announce Type: new Abstract: Objective. P300-based brain-computer interfaces (BCIs) may provide access to augmentative and alternative communication (AAC), but classification methods have been evaluate…",
-      "ts": 1797310800000,
-      "publishedAt": "2026-12-15T05:00:00.000Z",
       "categoryId": "bio"
     }
   ],
