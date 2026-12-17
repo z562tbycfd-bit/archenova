@@ -1,7 +1,135 @@
 {
   "ok": true,
-  "updated": "2026-12-17T06:56:24.995Z",
+  "updated": "2026-12-17T14:04:02.020Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Ready to move, but to where? Flood-weary coastal residents face few options",
+      "url": "https://phys.org/news/2026-12-ready-weary-coastal-residents-options.html",
+      "summary": "As sea levels rise and coastal flooding worsens, residents in flood-prone areas on the East Coast say they would consider moving. But a study in Risk Analysis, \"Understanding Coastal Relocation: Linking Survey-Based Pref…",
+      "ts": 1797516001000,
+      "publishedAt": "2026-12-17T14:00:01.000Z"
+    },
+    {
+      "source": "Science News",
+      "title": "For a galactic getaway, build a stellar engine",
+      "url": "https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space",
+      "summary": "Stellar engines could take super-advanced aliens on cross-galaxy road trips.",
+      "ts": 1797516000000,
+      "publishedAt": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New stellar model makes sense of an 'impossible' galaxy",
+      "url": "https://phys.org/news/2026-12-stellar-impossible-galaxy.html",
+      "summary": "Astronomers have uncovered a promising solution to a confounding mystery surrounding observations taken by the James Webb Space Telescope (JWST), which appeared to show the hallmarks of a highly evolved galaxy remarkably…",
+      "ts": 1797514804000,
+      "publishedAt": "2026-12-17T13:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Weaker environmental rules shift pollution costs to families",
+      "url": "https://phys.org/news/2026-12-weaker-environmental-shift-pollution-families.html",
+      "summary": "When environmental protections are relaxed, the cost of pollution doesn't go away. It ends up in household budgets, in the form of medical bills, water treatment costs and higher utility rates, according to 34 past, curr…",
+      "ts": 1797514801000,
+      "publishedAt": "2026-12-17T13:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Australian fur seal whiskers record changes in deep-water conditions over time",
+      "url": "https://phys.org/news/2026-12-australian-fur-whiskers-deep-conditions.html",
+      "summary": "Researchers from Monash University are using a variety of seal whisker samples to investigate environmental conditions in very deep water. The samples come from live seals in zoos, dead seals found in the wild, and museu…",
+      "ts": 1797513604000,
+      "publishedAt": "2026-12-17T13:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Australia's migrant and refugee communities left behind in the AI boom",
+      "url": "https://phys.org/news/2026-12-australia-migrant-refugee-communities-left.html",
+      "summary": "Many adults from migrant and refugee backgrounds in Australia have either never heard of or never used generative artificial intelligence (AI), exposing a critical AI divide that threatens to lock them out of employment,…",
+      "ts": 1797512402000,
+      "publishedAt": "2026-12-17T13:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Online tipping and gig workers: New research reveals surprising patterns in consumer tipping",
+      "url": "https://phys.org/news/2026-12-online-gig-workers-reveals-patterns.html",
+      "summary": "Digital platforms that connect gig workers with customers must constantly balance freelancer pay with buyer satisfaction. One way they do this is that during the transaction with the online customer, a short prompt appea…",
+      "ts": 1797511206000,
+      "publishedAt": "2026-12-17T12:40:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
+      "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
+      "summary": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, n…",
+      "ts": 1797511204000,
+      "publishedAt": "2026-12-17T12:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Could coral mucus be the secret to protecting reefs?",
+      "url": "https://phys.org/news/2026-12-coral-mucus-secret-reefs.html",
+      "summary": "Hawaiʻi's coral reefs face growing threats from warming oceans, pollution and disease. Understanding how corals naturally protect themselves could help scientists better understand their health and resilience.",
+      "ts": 1797510001000,
+      "publishedAt": "2026-12-17T12:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "The NIMO series makes AI more accessible in materials development",
+      "url": "https://phys.org/news/2026-12-nimo-series-ai-accessible-materials.html",
+      "summary": "A research team from NIMS has expanded the NIMO software series, which was developed in Japan and supports materials development from experimental planning to execution. In addition to conventional numerical data–based e…",
+      "ts": 1797509401000,
+      "publishedAt": "2026-12-17T12:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Scientists warn coral reefs on brink of new bleaching event",
+      "url": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+      "summary": "The world's fragile coral reefs are expected to suffer another damaging bleaching event as climate change and El Niño collide to drive ocean temperatures skyward, scientists warned Thursday. The global bleaching episode …",
+      "ts": 1797502871000,
+      "publishedAt": "2026-12-17T10:21:11.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Looking for food or picking a fight? Stickleback experiments challenge a textbook example of aggression",
+      "url": "https://phys.org/news/2026-12-food-stickleback-textbook-aggression.html",
+      "summary": "Animal sentience is a growing topic in ethological science that has brought old assumptions regarding animal behavior into a modern spotlight. Innate releasing mechanisms (IRMs) are a classic ethological concept proposin…",
+      "ts": 1797501610000,
+      "publishedAt": "2026-12-17T10:00:10.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Mammals share some molecular instructions with axolotls that regrow limbs",
+      "url": "https://phys.org/news/2026-12-mammals-molecular-axolotls-regrow-limbs.html",
+      "summary": "Losing a limb looks different for an axolotl than it does for most other animals. Within weeks, the salamander begins rebuilding the missing tissue, eventually growing a new limb with the right structures in the right pl…",
+      "ts": 1797501608000,
+      "publishedAt": "2026-12-17T10:00:08.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Observation of Pair Production of Longitudinally Polarized $Z$ Bosons in Four-Lepton Final State with the ATLAS Detector",
+      "url": "http://link.aps.org/doi/10.1103/sbzy-wrhr",
+      "summary": "Author(s): G. Aad et al. (ATLAS Collaboration) New results from the ATLAS experiment test the theory of electroweak symmetry breaking. [Phys. Rev. Lett. 137, 251802] Published Thu Dec 17, 2026",
+      "ts": 1797501600000,
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Simultaneous $αβ$ Decay: A New Mode of Nuclear Instability",
+      "url": "http://link.aps.org/doi/10.1103/76pc-tspc",
+      "summary": "Author(s): W. Q. Zhang and C. Qi We propose simultaneous $αβ$ decay as a novel mode of nuclear instability that involves the strong and weak interactions in a single quantum transition. We develop a theoretical framework…",
+      "ts": 1797501600000,
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Microscopic Design Rule for Spin Supersolids in Triangular-Lattice Magnets",
+      "url": "http://link.aps.org/doi/10.1103/bf13-2gwv",
+      "summary": "Author(s): Ryota Ono, Jun’ichi Ieda, Michiyasu Mori, and Sadamichi Maekawa Spin supersolids emerge as a central topic in frustrated magnetism, motivating the search for realization in quantum materials. To this end, we s…",
+      "ts": 1797501600000,
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "Hinow--Redfield Quantum Dynamics of Microtubules",
@@ -671,134 +799,6 @@
       "title": "FlowAtlas: Few-shot partitioning of the cardiac blood pool into chambers and vessels from blood-flow signatures and anatomy in 4D flow MRI",
       "url": "https://arxiv.org/abs/2612.26584",
       "summary": "arXiv:2612.26584v1 Announce Type: new Abstract: Quantities derived from four-dimensional (4D) flow magnetic resonance imaging (MRI) are defined per chamber or vessel, but automatic segmentation often delivers one unlabel…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A transient thermal-hydraulics module for pebble-bed HTGR cores",
-      "url": "https://arxiv.org/abs/2612.26588",
-      "summary": "arXiv:2612.26588v1 Announce Type: new Abstract: Digital twins of advanced nuclear reactors require computationally efficient physics-based models that predict transient behaviour, and appropriate datasets for training su…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Mean-field quantum algorithm for the nonlinear lattice Boltzmann method",
-      "url": "https://arxiv.org/abs/2612.26592",
-      "summary": "arXiv:2612.26592v1 Announce Type: new Abstract: Quantum computers can encode a flow field on $N$ lattice nodes using only $\\mathcal{O}(\\log N)$ qubits. A promising candidate for quantum computational fluid dynamics is th…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Modeling polarization in spun, arbitrarily routed optical fiber with Bifrost.jl",
-      "url": "https://arxiv.org/abs/2612.26598",
-      "summary": "arXiv:2612.26598v1 Announce Type: new Abstract: The polarization of light leaving an optical fiber depends on how the fiber was drawn, how it is routed, and its environment. Many established models of fiber polarization …",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "The role of classical radiation reaction in a covariant guiding center model",
-      "url": "https://arxiv.org/abs/2612.26672",
-      "summary": "arXiv:2612.26672v1 Announce Type: new Abstract: Under extreme electrodynamic conditions, such as those found in the magnetospheres of compact objects or laser-plasma experiments, the recoil accelerating charges experienc…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Exceptional points reshape nonlinear dynamics in multimode semiconductor lasers",
-      "url": "https://arxiv.org/abs/2612.26685",
-      "summary": "arXiv:2612.26685v1 Announce Type: new Abstract: Exceptional points (EPs) are well established for tailoring the linear properties of lasers, yet their effect on the nonlinear, multimode states above threshold remains lar…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "An Auxiliary-Function-Based Method for High-Accuracy Geometric Reconstruction of Diffuse Interfaces in Compressible Three-Phase Flow",
-      "url": "https://arxiv.org/abs/2612.26697",
-      "summary": "arXiv:2612.26697v1 Announce Type: new Abstract: Accurate surface-tension modeling in compressible three-phase diffuse-interface flows requires reliable geometric reconstruction from cell-averaged volume fractions. Howeve…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Structure-function exponents compatible with the four-fifths law and the onset of intermittency in Burgers flow",
-      "url": "https://arxiv.org/abs/2612.26698",
-      "summary": "arXiv:2612.26698v1 Announce Type: new Abstract: Kolmogorov's four-fifths law relates the signed third moment of longitudinal velocity increments to the mean energy flux. We characterise the one-scale exponents of uniform…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Self-organized soliton crystals in exceptional-point semiconductor lasers",
-      "url": "https://arxiv.org/abs/2612.26723",
-      "summary": "arXiv:2612.26723v1 Announce Type: new Abstract: Bright optical solitons generally require anomalous dispersion, while soliton crystals additionally require a mechanism that selects their pulse spacing. A semiconductor la…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic)",
-      "url": "https://arxiv.org/abs/2612.26768",
-      "summary": "arXiv:2612.26768v1 Announce Type: new Abstract: Machine learning weather prediction (MLWP) models can rival physics-based forecasts at a fraction of the computational cost, but they tend to smooth out small-scale structu…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A wave-optics model of bent Laue crystals for beamline simulations",
-      "url": "https://arxiv.org/abs/2612.26778",
-      "summary": "arXiv:2612.26778v1 Announce Type: new Abstract: A common choice for monochromatizing and focusing high-energy synchrotron beams is to use bent perfect crystals in Laue (transmission) geometry. They focus a monochromatic …",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spectral and Diffraction Properties of Optical Fourier Quasicrystals",
-      "url": "https://arxiv.org/abs/2612.26820",
-      "summary": "arXiv:2612.26820v1 Announce Type: new Abstract: We investigate the structural and wave transport properties of optical Fourier quasicrystals consisting of planar arrays of resonant electric dipoles and study their spectr…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "The celerity of footprints as a probe of wall turbulence. Reattachment across scales",
-      "url": "https://arxiv.org/abs/2612.26850",
-      "summary": "arXiv:2612.26850v1 Announce Type: new Abstract: Because of the no-slip condition, a wall footprint, such as that recorded by time-resolved temperature-sensitive paint, cannot move by local advection: its pattern celerity…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Full temporal response encoding for multistate microwave frequency sensing in a Brillouin photonic link",
-      "url": "https://arxiv.org/abs/2612.26871",
-      "summary": "arXiv:2612.26871v1 Announce Type: new Abstract: A swept-probe stimulated Brillouin scattering (SBS) link maps a microwave tone into a temporal waveform. We investigated how the choice of time reference affects frequency-…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Resonant Excitation of Structured Plasma Waves",
-      "url": "https://arxiv.org/abs/2612.26872",
-      "summary": "arXiv:2612.26872v1 Announce Type: new Abstract: In resonance absorption, an electromagnetic pulse obliquely incident on a plasma with a density gradient excites an electron plasma wave through linear mode conversion. Her…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Light-assisted collisions between two dysprosium atoms in optical tweezers",
-      "url": "https://arxiv.org/abs/2612.26882",
-      "summary": "arXiv:2612.26882v1 Announce Type: new Abstract: We study light-assisted collisions between dysprosium atoms driven by red-detuned light on the narrow 626 nm intercombination transition. By merging exactly two atoms into …",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Injection Locking and Synchronization of Silicon Optomechanical Crystal Microwave Oscillators",
-      "url": "https://arxiv.org/abs/2612.26887",
-      "summary": "arXiv:2612.26887v1 Announce Type: new Abstract: Optomechanical cavities driven into the phonon-lasing regime can serve as photonic microwave oscillators and generate optomechanical frequency combs whose line spacing is s…",
       "ts": 1797483600000,
       "publishedAt": "2026-12-17T05:00:00.000Z"
     }

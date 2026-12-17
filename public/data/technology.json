@@ -1,7 +1,142 @@
 {
   "ok": true,
-  "updated": "2026-12-17T06:56:27.060Z",
+  "updated": "2026-12-17T14:04:07.420Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: Epic’s lobbying over AI laws in it’s home state",
+      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+      "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
+      "ts": 1797515997000,
+      "publishedAt": "2026-12-17T13:59:57.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
+      "ts": 1797513756000,
+      "publishedAt": "2026-12-17T13:22:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "ESA",
+      "title": "Key outcomes of the 353rd ESA Council meeting ",
+      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+      "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a …",
+      "ts": 1797513300000,
+      "publishedAt": "2026-12-17T13:15:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The…",
+      "ts": 1797513000000,
+      "publishedAt": "2026-12-17T13:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+      "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+      "ts": 1797507900000,
+      "publishedAt": "2026-12-17T11:45:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right…",
+      "ts": 1797505200000,
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "ESA",
+      "title": "Hera closes in on worldlet in motion",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
+      "ts": 1797504427000,
+      "publishedAt": "2026-12-17T10:47:07.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti…",
+      "ts": 1797500409000,
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+      "summary": "When it comes to family medicine, “medical schools have a messaging problem.”",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+      "summary": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland.",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+      "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "How health insurers built a system that ensures they come out ahead",
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+      "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+      "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+      "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
+      "ts": 1797499800000,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
+      "summary": "The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others.",
+      "ts": 1797498000000,
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
@@ -390,6 +525,15 @@
       "categoryId": "bio"
     },
     {
+      "source": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "ts": 1797465600000,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "NASA",
       "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
       "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
@@ -667,150 +811,6 @@
       "ts": 1797422400000,
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights c…",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New Yo…",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: How do we make peace last?",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the h…",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Ukraine: War and cold forced nearly 4 million to flee",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-      "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Orga…",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-      "ts": 1797422400000,
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Toolkit Helps Regulators Cooperate on SMRs",
-      "url": "http://www.iaea.org/newscenter/news/iaea-toolkit-helps-regulators-cooperate-on-smrs",
-      "summary": "The IAEA Regulatory Cooperation Toolkit (RCT) is helping regulatory bodies that review small modular reactors (SMRs) and other advanced reactors to share their work, avoiding duplication of effort while maintaining regul…",
-      "ts": 1797420600000,
-      "publishedAt": "2026-12-16T11:30:00.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology…",
-      "ts": 1797415200000,
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-      "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
-      "ts": 1797413400000,
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-      "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
-      "ts": 1797413400000,
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-      "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
-      "ts": 1797413400000,
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-      "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
-      "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
-      "ts": 1797413400000,
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
-      "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-      "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
-      "ts": 1797413400000,
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or phot…",
-      "ts": 1797397500000,
-      "publishedAt": "2026-12-16T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-      "ts": 1797397260000,
-      "publishedAt": "2026-12-16T05:01:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Epidemiological effectiveness and economic impact of reorganization of farm-visiting vehicle movements using a rerouting strategy and enforcing cleaning events",
-      "url": "https://arxiv.org/abs/2612.23054",
-      "summary": "arXiv:2612.23054v1 Announce Type: new Abstract: Vehicle movements, including cabs and trailers, play an important role in spreading swine diseases, including porcine reproductive and respiratory syndrome (PRRS) and porci…",
-      "ts": 1797397200000,
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
