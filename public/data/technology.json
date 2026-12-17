@@ -1,7 +1,52 @@
 {
   "ok": true,
-  "updated": "2026-12-17T19:34:38.535Z",
+  "updated": "2026-12-17T23:25:04.961Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to …",
+      "ts": 1797549111000,
+      "publishedAt": "2026-12-17T23:11:51.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "Genetic Engineering News",
+      "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
+      "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
+      "summary": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as agin…",
+      "ts": 1797546202000,
+      "publishedAt": "2026-12-17T22:23:22.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+      "ts": 1797546162000,
+      "publishedAt": "2026-12-17T22:22:42.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyss…",
+      "ts": 1797545152000,
+      "publishedAt": "2026-12-17T22:05:52.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+      "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+      "ts": 1797544422000,
+      "publishedAt": "2026-12-17T21:53:42.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "SpaceNews",
       "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -190,6 +235,42 @@
       "ts": 1797509672000,
       "publishedAt": "2026-12-17T12:14:32.000Z",
       "categoryId": "energy-climate"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill str…",
+      "ts": 1797508800000,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp …",
+      "ts": 1797508800000,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patr…",
+      "ts": 1797508800000,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+      "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+      "ts": 1797508800000,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "STAT",
@@ -729,87 +810,6 @@
       "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
       "ts": 1797451254000,
       "publishedAt": "2026-12-16T20:00:54.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific ob…",
-      "ts": 1797447759000,
-      "publishedAt": "2026-12-16T19:02:39.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa fo…",
-      "ts": 1797447181000,
-      "publishedAt": "2026-12-16T18:53:01.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Were your 2026 health AI predictions right?",
-      "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
-      "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
-      "ts": 1797445570000,
-      "publishedAt": "2026-12-16T18:26:10.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
-      "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
-      "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
-      "ts": 1797445249000,
-      "publishedAt": "2026-12-16T18:20:49.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
-      "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
-      "ts": 1797440852000,
-      "publishedAt": "2026-12-16T17:07:32.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Earthworm Drugs Hinge on Better Bioprocessing",
-      "url": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
-      "summary": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification m…",
-      "ts": 1797440459000,
-      "publishedAt": "2026-12-16T17:00:59.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Using Wearable Tech and AI to Model Biologics Production",
-      "url": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
-      "summary": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consis…",
-      "ts": 1797440453000,
-      "publishedAt": "2026-12-16T17:00:53.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Three Strategies That Improve Downstream Productivity",
-      "url": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
-      "summary": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That I…",
-      "ts": 1797440449000,
-      "publishedAt": "2026-12-16T17:00:49.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
-      "url": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
-      "summary": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. …",
-      "ts": 1797440417000,
-      "publishedAt": "2026-12-16T17:00:17.000Z",
       "categoryId": "bio"
     }
   ],
