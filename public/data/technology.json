@@ -1,7 +1,160 @@
 {
   "ok": true,
-  "updated": "2026-12-18T10:58:31.533Z",
+  "updated": "2026-12-18T16:41:30.342Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+      "ts": 1797609485000,
+      "publishedAt": "2026-12-18T15:58:05.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts …",
+      "ts": 1797608544000,
+      "publishedAt": "2026-12-18T15:42:24.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are domi…",
+      "ts": 1797607674000,
+      "publishedAt": "2026-12-18T15:27:54.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+      "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+      "ts": 1797607623000,
+      "publishedAt": "2026-12-18T15:27:03.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress…",
+      "ts": 1797607595000,
+      "publishedAt": "2026-12-18T15:26:35.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in…",
+      "ts": 1797607395000,
+      "publishedAt": "2026-12-18T15:23:15.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this …",
+      "ts": 1797607371000,
+      "publishedAt": "2026-12-18T15:22:51.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organis…",
+      "ts": 1797607353000,
+      "publishedAt": "2026-12-18T15:22:33.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivit…",
+      "ts": 1797607332000,
+      "publishedAt": "2026-12-18T15:22:12.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deplo…",
+      "ts": 1797607277000,
+      "publishedAt": "2026-12-18T15:21:17.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+      "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Ph…",
+      "ts": 1797607237000,
+      "publishedAt": "2026-12-18T15:20:37.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+      "summary": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposur…",
+      "ts": 1797607195000,
+      "publishedAt": "2026-12-18T15:19:55.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "url": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss",
+      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
+      "ts": 1797606855000,
+      "publishedAt": "2026-12-18T15:14:15.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "What to expect in biotech in 2027",
+      "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "summary": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
+      "ts": 1797605773000,
+      "publishedAt": "2026-12-18T14:56:13.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
+      "summary": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market",
+      "ts": 1797605261000,
+      "publishedAt": "2026-12-18T14:47:41.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P…",
+      "ts": 1797599400000,
+      "publishedAt": "2026-12-18T13:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+      "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+      "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
+      "ts": 1797598855000,
+      "publishedAt": "2026-12-18T13:00:55.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "IAEA News",
       "title": "IAEA's Integrated Regulatory Review Service Turns 20",
@@ -22,12 +175,21 @@
     },
     {
       "source": "MIT Technology Review",
-      "title": "The shocking methane math of the data center development boom",
+      "title": "The shocking methane math of the data center boom",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data cente…",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c…",
       "ts": 1797588000000,
       "publishedAt": "2026-12-18T10:00:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "ts": 1797587835000,
+      "publishedAt": "2026-12-18T09:57:15.000Z",
+      "categoryId": "energy-climate"
     },
     {
       "source": "STAT",
@@ -60,7 +222,7 @@
       "source": "STAT",
       "title": "‘We have to fly off island for radiation and chemotherapy’",
       "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-      "summary": "HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical…",
+      "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories.",
       "ts": 1797586200000,
       "publishedAt": "2026-12-18T09:30:00.000Z",
       "categoryId": "bio"
@@ -82,6 +244,15 @@
       "ts": 1797586200000,
       "publishedAt": "2026-12-18T09:30:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "ts": 1797580800000,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "categoryId": "ai-compute"
     },
     {
       "source": "NASA",
@@ -640,177 +811,6 @@
       "ts": 1797508800000,
       "publishedAt": "2026-12-17T12:00:00.000Z",
       "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-      "ts": 1797508800000,
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-      "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
-      "ts": 1797507900000,
-      "publishedAt": "2026-12-17T11:45:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right…",
-      "ts": 1797505200000,
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "ESA",
-      "title": "Hera closes in on worldlet in motion",
-      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-      "summary": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos.",
-      "ts": 1797504427000,
-      "publishedAt": "2026-12-17T10:47:07.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti…",
-      "ts": 1797500409000,
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "summary": "When it comes to family medicine, “medical schools have a messaging problem.”",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "summary": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland.",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
-      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
-      "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "How health insurers built a system that ensures they come out ahead",
-      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-      "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-      "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-      "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
-      "ts": 1797499800000,
-      "publishedAt": "2026-12-17T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
-      "url": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
-      "summary": "The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others.",
-      "ts": 1797498000000,
-      "publishedAt": "2026-12-17T09:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogra…",
-      "ts": 1797483900000,
-      "publishedAt": "2026-12-17T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Terra’s Parting Shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Attention-based Routing for Interpretable Multimodal Brain Encoding",
-      "url": "https://arxiv.org/abs/2612.25194",
-      "summary": "arXiv:2612.25194v1 Announce Type: new Abstract: Understanding how the brain processes information across sensory modalities in naturalistic settings remains a central challenge in cognitive computational neuroscience. De…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis",
-      "url": "https://arxiv.org/abs/2612.25205",
-      "summary": "arXiv:2612.25205v1 Announce Type: new Abstract: Methods for treating neuropsychiatric disorders, including Transcranial Magnetic Stimulation (TMS), involve introducing electromagnetic energy to leverage brain plasticity …",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "fMRI Emotion Recognition",
-      "url": "https://arxiv.org/abs/2612.25214",
-      "summary": "arXiv:2612.25214v1 Announce Type: new Abstract: Previous studies have shown that observing facial expressions can trigger automatic mimicry and corresponding emotional neural responses. However, it remains unclear whethe…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
-      "url": "https://arxiv.org/abs/2612.25230",
-      "summary": "arXiv:2612.25230v1 Announce Type: new Abstract: Partially observed electroencephalography (EEG) trials contain measurements that can improve comparisons of brain responses across experimental conditions. Recovering this …",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Latency, reinfection and reactivation: silent periods between outbreaks in a tuberculosis-inspired contagion model",
-      "url": "https://arxiv.org/abs/2612.25394",
-      "summary": "arXiv:2612.25394v1 Announce Type: new Abstract: We present a mathematical study of a minimal contagion model inspired by the natural history of tuberculosis, with primary progression, latent infection, exogenous reinfect…",
-      "ts": 1797483600000,
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
