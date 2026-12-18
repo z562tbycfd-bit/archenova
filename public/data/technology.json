@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-17T23:25:04.961Z",
+  "updated": "2026-12-18T04:29:21.285Z",
   "items": [
+    {
+      "source": "Genetic Engineering News",
+      "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+      "url": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+      "summary": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. Th…",
+      "ts": 1797559736000,
+      "publishedAt": "2026-12-18T02:08:56.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
@@ -801,15 +810,6 @@
       "summary": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing neuroscience,…",
       "ts": 1797453541000,
       "publishedAt": "2026-12-16T20:39:01.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
-      "ts": 1797451254000,
-      "publishedAt": "2026-12-16T20:00:54.000Z",
       "categoryId": "bio"
     }
   ],
