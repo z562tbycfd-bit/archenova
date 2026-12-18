@@ -1,7 +1,61 @@
 {
   "ok": true,
-  "updated": "2026-12-18T16:41:30.342Z",
+  "updated": "2026-12-18T20:57:53.450Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies ",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the pay…",
+      "ts": 1797625309000,
+      "publishedAt": "2026-12-18T20:21:49.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research…",
+      "ts": 1797621730000,
+      "publishedAt": "2026-12-18T19:22:10.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
+      "ts": 1797614499000,
+      "publishedAt": "2026-12-18T17:21:39.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity modu…",
+      "ts": 1797613813000,
+      "publishedAt": "2026-12-18T17:10:13.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest ins…",
+      "ts": 1797612988000,
+      "publishedAt": "2026-12-18T16:56:28.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicit…",
+      "ts": 1797609600000,
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "STAT+: Claude ‘conjectures’ some very weird biology",
@@ -156,6 +210,33 @@
       "categoryId": "bio"
     },
     {
+      "source": "United Nations News",
+      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+      "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+      "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "ts": 1797593400000,
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "IAEA News",
       "title": "IAEA's Integrated Regulatory Review Service Turns 20",
       "url": "http://www.iaea.org/newscenter/news/iaeas-integrated-regulatory-review-service-turns-20",
@@ -193,7 +274,7 @@
     },
     {
       "source": "STAT",
-      "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
       "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
       "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
       "ts": 1797586200000,
@@ -244,6 +325,15 @@
       "ts": 1797586200000,
       "publishedAt": "2026-12-18T09:30:00.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "ts": 1797580800000,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "categoryId": "ai-compute"
     },
     {
       "source": "OpenAI",
@@ -552,6 +642,15 @@
       "categoryId": "bio"
     },
     {
+      "source": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "ts": 1797552000000,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "NASA",
       "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
       "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
@@ -712,105 +811,6 @@
       "ts": 1797520610000,
       "publishedAt": "2026-12-17T15:16:50.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
-      "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
-      "summary": "GSK announced yesterday afternoon it was buying Clement Therapeutics. The buyout is worth up to $1.4 billion, and will give GSK global rights to a respiratory drug called CMT-133.",
-      "ts": 1797518401000,
-      "publishedAt": "2026-12-17T14:40:01.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
-      "summary": "Merck and Moderna said their mRNA cancer vaccine has shown preliminary efficacy against a form of bladder cancer",
-      "ts": 1797518113000,
-      "publishedAt": "2026-12-17T14:35:13.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
-      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
-      "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS.",
-      "ts": 1797515997000,
-      "publishedAt": "2026-12-17T13:59:57.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "When is Tamiflu actually effective? New research puts antiviral to test",
-      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds.",
-      "ts": 1797513756000,
-      "publishedAt": "2026-12-17T13:22:36.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "Key outcomes of the 353rd ESA Council meeting ",
-      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
-      "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a …",
-      "ts": 1797513300000,
-      "publishedAt": "2026-12-17T13:15:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The…",
-      "ts": 1797513000000,
-      "publishedAt": "2026-12-17T13:10:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "IAEA News",
-      "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
-      "url": "http://www.iaea.org/newscenter/news/iaea-supports-introduction-of-improved-wheat-varieties-in-egypt",
-      "summary": "",
-      "ts": 1797511942000,
-      "publishedAt": "2026-12-17T12:52:22.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "IAEA News",
-      "title": "Lithuania Explores Small Modular Reactor Options with IAEA Support",
-      "url": "http://www.iaea.org/newscenter/news/lithuania-explores-small-modular-reactor-options-with-iaea-support",
-      "summary": "",
-      "ts": 1797509672000,
-      "publishedAt": "2026-12-17T12:14:32.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill str…",
-      "ts": 1797508800000,
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp …",
-      "ts": 1797508800000,
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patr…",
-      "ts": 1797508800000,
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "categoryId": "global-governance"
     }
   ],
   "categories": [
