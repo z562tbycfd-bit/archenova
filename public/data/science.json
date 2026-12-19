@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-19T00:15:17.998Z",
+  "updated": "2026-12-19T05:58:04.925Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Most small near-Earth asteroids are spinning wildly fast",
+      "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+      "summary": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They're often depicted that way in videos, and for the bigger examples in the solar system, that image is largely correct. But…",
+      "ts": 1797649201000,
+      "publishedAt": "2026-12-19T03:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
+      "url": "https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html",
+      "summary": "In 2024, the U.S. Internal Revenue Service rolled out Direct File, a free online tax preparation and reporting service meant to increase the number of tax filers.",
+      "ts": 1797645602000,
+      "publishedAt": "2026-12-19T02:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How a bacterial motor captures proteins during membrane translocation",
+      "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+      "summary": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane chann…",
+      "ts": 1797643201000,
+      "publishedAt": "2026-12-19T01:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "East Asia sees more heat waves followed by heavy rainfall",
+      "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html",
+      "summary": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become …",
+      "ts": 1797639601000,
+      "publishedAt": "2026-12-19T00:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Bat wings do double duty in flight, generating lift and regulating heat loss",
@@ -611,6 +643,46 @@
       "publishedAt": "2026-12-18T10:00:02.000Z"
     },
     {
+      "source": "APS PR Applied",
+      "title": "Divide-and-conquer neural-network surrogates for quantum sampling: Accelerating Markov-chain Monte Carlo in large-scale constrained optimization problems",
+      "url": "http://link.aps.org/doi/10.1103/qprn-rs96",
+      "summary": "Author(s): Yuya Kawamata, Yuichiro Nakano, and Keisuke Fujii Quantum-enhanced Markov-chain Monte Carlo (MCMC) [D. Layden et al., Quantum-enhanced Markov chain Monte Carlo, Nature 619, 282–287 (2023)] is a promising way t…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Sensitivity threshold defines the optimal spin subset for ensemble quantum sensing",
+      "url": "http://link.aps.org/doi/10.1103/xrpd-4xdg",
+      "summary": "Author(s): Suwan I. Kang, Minhyeok Kim, Sanghyo Park, Heonsik Lee, Keunyoung Lee, and Donggyu Kim Inhomogeneous broadening and spatial gradients in control fields inevitably produce large variations in characteristic sen…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Quantum noise suppression at scale with crosstalk-robust gate sets",
+      "url": "http://link.aps.org/doi/10.1103/psqn-dt4d",
+      "summary": "Author(s): Andy J. Goldschmidt, Emilio Peláez Cisneros, Ryan Sitler, Kevin Olsson, Kaitlin N. Smith, and Gregory Quiroz We introduce crosstalk-robust gate sets (CRGSs), which are obtained using a scalable optimal control…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors",
+      "url": "http://link.aps.org/doi/10.1103/jp17-mvpr",
+      "summary": "Author(s): Jeongwoo Jae, Changwon Lee, Juzar Thingna, Yeong-Dae Kwon, and Daniel K. Park Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We i…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits",
+      "url": "http://link.aps.org/doi/10.1103/dmnb-x3km",
+      "summary": "Author(s): Zhenhai Sun, David Feldstein-Bofill, Ksenia Shagalov, Amalie T. J. Paulsen, Casper Wied, Shikhar Singh, Brian D. Isakov, Jacob Hastrup, Christopher W. Warren, Svend Krøjer, Anders Kringhøj, András Gyenis, and …",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
       "source": "APS Physical Review Letters",
       "title": "Locality of Quantum Theory Does Not Require Complex Numbers",
       "url": "http://link.aps.org/doi/10.1103/s5z8-5v7x",
@@ -727,78 +799,6 @@
       "title": "Post-fabrication aging of fused-silica optical waveguides written with 1030-nm femtosecond pulses",
       "url": "https://arxiv.org/abs/2612.27452",
       "summary": "arXiv:2612.27452v1 Announce Type: new Abstract: The light scattered from a laser-written optical waveguide depends on both the guided power and the scattering properties of the laser-modified material. Here, we investiga…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Impact Echo Field for Percolation Threshold Estimation",
-      "url": "https://arxiv.org/abs/2612.27488",
-      "summary": "arXiv:2612.27488v1 Announce Type: new Abstract: Estimating the percolation threshold of complex networks is a fundamental problem in network science, with applications ranging from assessing network robustness to modelli…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Topologically induced paraxial spin Hall effect of light for information loading and retrieval",
-      "url": "https://arxiv.org/abs/2612.27498",
-      "summary": "arXiv:2612.27498v1 Announce Type: new Abstract: Topologically driven optical spin and orbital Hall effects, recently reported in the paraxial regime, enable the spatial separation of light according to its spin and orbit…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
-      "url": "https://arxiv.org/abs/2612.27502",
-      "summary": "arXiv:2612.27502v1 Announce Type: new Abstract: Multi-agent systems increasingly exchange continuous latent vectors (Neuralese) rather than discrete text, achieving orders-of-magnitude speedups at the expense of human le…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Roundoff in a lattice Boltzmann method in 16-bit arithmetic",
-      "url": "https://arxiv.org/abs/2612.27508",
-      "summary": "arXiv:2612.27508v1 Announce Type: new Abstract: Lattice Boltzmann codes can save memory by storing their populations in 16 bits while they compute in 32 bits. Here I ask what goes wrong when the arithmetic is 16 bits too…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
-      "url": "https://arxiv.org/abs/2612.27511",
-      "summary": "arXiv:2612.27511v1 Announce Type: new Abstract: Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy requ…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A proton spectrometer for high-repetition-rate inertial fusion energy experiments",
-      "url": "https://arxiv.org/abs/2612.27550",
-      "summary": "arXiv:2612.27550v1 Announce Type: new Abstract: A conceptual design of an active proton spectrometer intended for high-repetition-rate inertial fusion energy experiments is presented. The design builds on the Wedge Range…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "An EPR/ENDOR/DNP spectrometer with arbitrary waveform generators for shaped microwave and radiofrequency pulses",
-      "url": "https://arxiv.org/abs/2612.27551",
-      "summary": "arXiv:2612.27551v1 Announce Type: new Abstract: We present the open design and implementation of an X-/Q-band pulse EPR/ENDOR/DNP spectrometer based on arbitrary waveform generators (AWGs) for both microwave (MW) and rad…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Energy-dependent vibrational frame transformation for a Jahn-Teller triatomic system: electron-$\\mathrm{H}_3^+$ collisions",
-      "url": "https://arxiv.org/abs/2612.27566",
-      "summary": "arXiv:2612.27566v1 Announce Type: new Abstract: Vibrational frame transformation theory provides a way to take fixed-nuclei scattering information for an electron collision with a positively charged molecular ion and tra…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spectral Broadening and Compression of Tunable Few-nJ Pulses Beyond the Multi-Photon Cutoff in Bulk KGW",
-      "url": "https://arxiv.org/abs/2612.27581",
-      "summary": "arXiv:2612.27581v1 Announce Type: new Abstract: Few-nJ pulses are typically considered too weak to drive substantial nonlinear spectral broadening in bulk media. Here, we demonstrate spectral broadening in bulk KGW at wa…",
       "ts": 1797570000000,
       "publishedAt": "2026-12-18T05:00:00.000Z"
     }

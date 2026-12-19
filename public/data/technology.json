@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-19T00:15:21.260Z",
+  "updated": "2026-12-19T05:58:06.692Z",
   "items": [
     {
       "source": "NASA",
@@ -235,6 +235,24 @@
       "ts": 1797598800000,
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-c…",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive…",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -679,9 +697,18 @@
     },
     {
       "source": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "ts": 1797552000000,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "ts": 1797552000000,
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "categoryId": "ai-compute"
@@ -697,9 +724,9 @@
     },
     {
       "source": "OpenAI",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "ts": 1797552000000,
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "categoryId": "ai-compute"
@@ -784,33 +811,6 @@
       "ts": 1797530620000,
       "publishedAt": "2026-12-17T18:03:40.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
-      "url": "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/",
-      "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment res…",
-      "ts": 1797529689000,
-      "publishedAt": "2026-12-17T17:48:09.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cy…",
-      "ts": 1797527638000,
-      "publishedAt": "2026-12-17T17:13:58.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NVIDIA",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omn…",
-      "ts": 1797526835000,
-      "publishedAt": "2026-12-17T17:00:35.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [
