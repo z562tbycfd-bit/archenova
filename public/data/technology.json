@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-19T11:50:51.368Z",
+  "updated": "2026-12-19T16:41:06.026Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "Opinion: What do students gain from the first two years of medical school?",
+      "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+      "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
+      "ts": 1797681600000,
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfake…",
+      "ts": 1797681600000,
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -253,6 +271,24 @@
       "ts": 1797598800000,
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a m…",
+      "ts": 1797595200000,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -775,42 +811,6 @@
       "ts": 1797546162000,
       "publishedAt": "2026-12-17T22:22:42.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyss…",
-      "ts": 1797545152000,
-      "publishedAt": "2026-12-17T22:05:52.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
-      "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
-      "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
-      "ts": 1797544422000,
-      "publishedAt": "2026-12-17T21:53:42.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Using space to fix the weather forecast with Rei Goffer",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-      "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weathe…",
-      "ts": 1797532272000,
-      "publishedAt": "2026-12-17T18:31:12.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally …",
-      "ts": 1797532217000,
-      "publishedAt": "2026-12-17T18:30:17.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [

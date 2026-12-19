@@ -1,7 +1,71 @@
 {
   "ok": true,
-  "updated": "2026-12-19T11:50:38.475Z",
+  "updated": "2026-12-19T16:41:03.966Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Should you save the best for last? Not always, according to psychology",
+      "url": "https://phys.org/news/2026-12-psychology.html",
+      "summary": "Anyone who has ever tried to organize a group trip will recognize the challenge: How do you keep everyone happy and engaged from start to finish? Let's say you're going to Barcelona. Do you kick things off with a blockbu…",
+      "ts": 1797696003000,
+      "publishedAt": "2026-12-19T16:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Removing short polymer chains helps organic semiconductors perform more consistently",
+      "url": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html",
+      "summary": "Semiconductors are essential to modern electronics and are used in everything from mobile phones to solar cells. Most conventional semiconductors are made from silicon, and their production requires large amounts of ener…",
+      "ts": 1797696001000,
+      "publishedAt": "2026-12-19T16:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
+      "url": "https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html",
+      "summary": "Shoes are an integral part of life; they protect your feet, improve stability and generally make it easier to travel across varied terrain. A new study of post-medieval Dutch populations has found that ill-fitting footwe…",
+      "ts": 1797693601000,
+      "publishedAt": "2026-12-19T15:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
+      "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+      "summary": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a mont…",
+      "ts": 1797690601000,
+      "publishedAt": "2026-12-19T14:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+      "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+      "summary": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unne…",
+      "ts": 1797688801000,
+      "publishedAt": "2026-12-19T14:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain",
+      "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
+      "summary": "Canada implemented regulations in 2022 banning six categories of single-use plastics, including grocery store bags, straws, stir sticks and cutlery.",
+      "ts": 1797687001000,
+      "publishedAt": "2026-12-19T13:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+      "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+      "summary": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carrie…",
+      "ts": 1797685206000,
+      "publishedAt": "2026-12-19T13:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
+      "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+      "summary": "At the peak of the last glacial maximum—25,000–20,000 years ago—ice sheets covered much of northern Europe, bordered by frozen tundra and arid steppe grasslands.",
+      "ts": 1797685204000,
+      "publishedAt": "2026-12-19T13:00:04.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Most small near-Earth asteroids are spinning wildly fast",
@@ -36,8 +100,64 @@
     },
     {
       "source": "Nature Communications",
+      "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+      "url": "https://www.nature.com/articles/s41467-026-80566-w",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1",
+      "url": "https://www.nature.com/articles/s41467-026-80752-w",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+      "url": "https://www.nature.com/articles/s41467-026-81005-6",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+      "url": "https://www.nature.com/articles/s41467-026-80536-2",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
       "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
       "url": "https://www.nature.com/articles/s41467-026-80998-4",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Rapid Clearance of Carbapenem-Resistant <i>Acinetobacter baumannii</i> Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+      "url": "https://www.nature.com/articles/s41467-026-79419-3",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Selective methanol amination to monomethylamine over cage-based small-pore zeolites",
+      "url": "https://www.nature.com/articles/s41467-026-80989-5",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+      "url": "https://www.nature.com/articles/s41467-026-80223-2",
       "summary": "",
       "ts": 1797638400000,
       "publishedAt": "2026-12-19T00:00:00.000Z"
@@ -681,126 +801,6 @@
       "summary": "Author(s): Sisi Zhou Multiparameter quantum metrology is ubiquitous in physics, yet it remains fundamentally challenging. As reflected by the uncertainty principle, distinct unknown parameters generally cannot be estimat…",
       "ts": 1797588000000,
       "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Nuclear Charge Radius of $^{9}\\mathrm{Be}$ from Muonic Atom Spectroscopy Using a Microcalorimeter",
-      "url": "http://link.aps.org/doi/10.1103/l26q-678g",
-      "summary": "Author(s): Ofir Eizenberg et al. Researchers have made the most precise measurement to date of the size of a nucleus in a difficult-to-measure region of the periodic table. [Phys. Rev. Lett. 137, 253001] Published Fri De…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Quantized Pumping in Disordered Nonlinear Thouless Pumps",
-      "url": "http://link.aps.org/doi/10.1103/dnh8-s7zk",
-      "summary": "Author(s): Abhijit P. Chaudhari, Marius Jürgensen, and Mikael C. Rechtsman We investigate the dynamics of nonlinear optical Thouless pumps in the presence of disorder, using optical waveguide arrays. It was previously kn…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Proximity-Induced Orbital Antiferromagnetism in Ising Superconductors",
-      "url": "http://link.aps.org/doi/10.1103/l53w-z6sy",
-      "summary": "Author(s): G. A. Bobkov, V. A. Bobkov, T. Karabassov, I. V. Bobkova, and A. A. Golubov We predict a fundamentally new superconducting state in superconductor-antiferromagnet heterostructures with Ising spin-orbit couplin…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Spontaneous Spin-Selective Structural Phase Transition in Chiral Crystals",
-      "url": "http://link.aps.org/doi/10.1103/slkx-mc65",
-      "summary": "Author(s): Shun Asano and Youichi Yanase In this Letter, we predict a structural phase transition unique to chiral crystals with screw symmetry. In chiral crystals, the phonon frequency renormalized by the electron-phono…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Anyonic Acoustics in Phononic Crystals",
-      "url": "http://link.aps.org/doi/10.1103/ykqm-66xg",
-      "summary": "Author(s): Junpeng Wu, Gangqiao Shao, Han Liu, Jiuyang Lu, Weiyin Deng, Ziyu Wang, Manzhu Ke, and Zhengyou Liu Anyons are particles characterized by exchange statistics distinct from those of bosons and fermions, typical…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS Physical Review Letters",
-      "title": "Entropy of Non-Abelian Anyons from Slow Quasiparticle Dynamics in Quantum Hall Interferometers",
-      "url": "http://link.aps.org/doi/10.1103/lktb-zqm1",
-      "summary": "Author(s): Eran Sela and Mitali Banerjee Non-Abelian anyons emerging in fractional quantum Hall states carry a characteristic entropy, $\\mathrm{Δ}S={k}_{B}\\mathrm{log}d$, where $d$ is the anyon’s quantum dimension (e.g.,…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Divide-and-conquer neural-network surrogates for quantum sampling: Accelerating Markov-chain Monte Carlo in large-scale constrained optimization problems",
-      "url": "http://link.aps.org/doi/10.1103/qprn-rs96",
-      "summary": "Author(s): Yuya Kawamata, Yuichiro Nakano, and Keisuke Fujii Quantum-enhanced Markov-chain Monte Carlo (MCMC) [D. Layden et al., Quantum-enhanced Markov chain Monte Carlo, Nature 619, 282–287 (2023)] is a promising way t…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Sensitivity threshold defines the optimal spin subset for ensemble quantum sensing",
-      "url": "http://link.aps.org/doi/10.1103/xrpd-4xdg",
-      "summary": "Author(s): Suwan I. Kang, Minhyeok Kim, Sanghyo Park, Heonsik Lee, Keunyoung Lee, and Donggyu Kim Inhomogeneous broadening and spatial gradients in control fields inevitably produce large variations in characteristic sen…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Quantum noise suppression at scale with crosstalk-robust gate sets",
-      "url": "http://link.aps.org/doi/10.1103/psqn-dt4d",
-      "summary": "Author(s): Andy J. Goldschmidt, Emilio Peláez Cisneros, Ryan Sitler, Kevin Olsson, Kaitlin N. Smith, and Gregory Quiroz We introduce crosstalk-robust gate sets (CRGSs), which are obtained using a scalable optimal control…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors",
-      "url": "http://link.aps.org/doi/10.1103/jp17-mvpr",
-      "summary": "Author(s): Jeongwoo Jae, Changwon Lee, Juzar Thingna, Yeong-Dae Kwon, and Daniel K. Park Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We i…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits",
-      "url": "http://link.aps.org/doi/10.1103/dmnb-x3km",
-      "summary": "Author(s): Zhenhai Sun, David Feldstein-Bofill, Ksenia Shagalov, Amalie T. J. Paulsen, Casper Wied, Shikhar Singh, Brian D. Isakov, Jacob Hastrup, Christopher W. Warren, Svend Krøjer, Anders Kringhøj, András Gyenis, and …",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "On the near-wake structure and instability of flow past a wall-mounted hemisphere",
-      "url": "https://arxiv.org/abs/2612.27235",
-      "summary": "arXiv:2612.27235v1 Announce Type: new Abstract: Flow past a hemisphere mounted in a Blasius boundary layer is studied at $\\ReR=650$ and $1370$ by direct numerical simulation. As $\\ReR$ increases, the mean recirculation r…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Interfacial detachment of adherent cancer cell layers by elongated bubbles in confined channels",
-      "url": "https://arxiv.org/abs/2612.27244",
-      "summary": "arXiv:2612.27244v1 Announce Type: new Abstract: Hypothesis: Repeated passage of elongated bubbles over a mechanically coupled cell layer may produce a nonlinear detachment response as the spatial distribution of attached…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Reflection-Aware Cram\\'er-Rao Bound for Phase-Shifted Sinusoidal Structured Light",
-      "url": "https://arxiv.org/abs/2612.27246",
-      "summary": "arXiv:2612.27246v1 Announce Type: new Abstract: Phase-shifted sinusoidal structured light is widely used for three-dimensional shape measurement, but phase estimation accuracy is limited by camera noise, digital quantiza…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-Resolution Mapping of Connectivity Coldspots Reveals Barriers to Global Early Warning Systems",
-      "url": "https://arxiv.org/abs/2612.27254",
-      "summary": "arXiv:2612.27254v1 Announce Type: new Abstract: Early warning systems can save lives and reduce disaster damage, but their reach is often restricted by a lack of network coverage, particularly for the most vulnerable. Ex…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
     }
   ],
   "sources": [
