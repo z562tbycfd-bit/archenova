@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-19T05:58:04.925Z",
+  "updated": "2026-12-19T11:50:38.475Z",
   "items": [
     {
       "source": "Phys.org",
@@ -33,6 +33,30 @@
       "summary": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become …",
       "ts": 1797639601000,
       "publishedAt": "2026-12-19T00:20:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+      "url": "https://www.nature.com/articles/s41467-026-80998-4",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline",
+      "url": "https://www.nature.com/articles/s41467-026-81131-1",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
+      "url": "https://www.nature.com/articles/s41467-026-81238-5",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -643,46 +667,6 @@
       "publishedAt": "2026-12-18T10:00:02.000Z"
     },
     {
-      "source": "APS PR Applied",
-      "title": "Divide-and-conquer neural-network surrogates for quantum sampling: Accelerating Markov-chain Monte Carlo in large-scale constrained optimization problems",
-      "url": "http://link.aps.org/doi/10.1103/qprn-rs96",
-      "summary": "Author(s): Yuya Kawamata, Yuichiro Nakano, and Keisuke Fujii Quantum-enhanced Markov-chain Monte Carlo (MCMC) [D. Layden et al., Quantum-enhanced Markov chain Monte Carlo, Nature 619, 282–287 (2023)] is a promising way t…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Sensitivity threshold defines the optimal spin subset for ensemble quantum sensing",
-      "url": "http://link.aps.org/doi/10.1103/xrpd-4xdg",
-      "summary": "Author(s): Suwan I. Kang, Minhyeok Kim, Sanghyo Park, Heonsik Lee, Keunyoung Lee, and Donggyu Kim Inhomogeneous broadening and spatial gradients in control fields inevitably produce large variations in characteristic sen…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Quantum noise suppression at scale with crosstalk-robust gate sets",
-      "url": "http://link.aps.org/doi/10.1103/psqn-dt4d",
-      "summary": "Author(s): Andy J. Goldschmidt, Emilio Peláez Cisneros, Ryan Sitler, Kevin Olsson, Kaitlin N. Smith, and Gregory Quiroz We introduce crosstalk-robust gate sets (CRGSs), which are obtained using a scalable optimal control…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors",
-      "url": "http://link.aps.org/doi/10.1103/jp17-mvpr",
-      "summary": "Author(s): Jeongwoo Jae, Changwon Lee, Juzar Thingna, Yeong-Dae Kwon, and Daniel K. Park Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We i…",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "APS PR Applied",
-      "title": "Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits",
-      "url": "http://link.aps.org/doi/10.1103/dmnb-x3km",
-      "summary": "Author(s): Zhenhai Sun, David Feldstein-Bofill, Ksenia Shagalov, Amalie T. J. Paulsen, Casper Wied, Shikhar Singh, Brian D. Isakov, Jacob Hastrup, Christopher W. Warren, Svend Krøjer, Anders Kringhøj, András Gyenis, and …",
-      "ts": 1797588000000,
-      "publishedAt": "2026-12-18T10:00:00.000Z"
-    },
-    {
       "source": "APS Physical Review Letters",
       "title": "Locality of Quantum Theory Does Not Require Complex Numbers",
       "url": "http://link.aps.org/doi/10.1103/s5z8-5v7x",
@@ -747,6 +731,46 @@
       "publishedAt": "2026-12-18T10:00:00.000Z"
     },
     {
+      "source": "APS PR Applied",
+      "title": "Divide-and-conquer neural-network surrogates for quantum sampling: Accelerating Markov-chain Monte Carlo in large-scale constrained optimization problems",
+      "url": "http://link.aps.org/doi/10.1103/qprn-rs96",
+      "summary": "Author(s): Yuya Kawamata, Yuichiro Nakano, and Keisuke Fujii Quantum-enhanced Markov-chain Monte Carlo (MCMC) [D. Layden et al., Quantum-enhanced Markov chain Monte Carlo, Nature 619, 282–287 (2023)] is a promising way t…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Sensitivity threshold defines the optimal spin subset for ensemble quantum sensing",
+      "url": "http://link.aps.org/doi/10.1103/xrpd-4xdg",
+      "summary": "Author(s): Suwan I. Kang, Minhyeok Kim, Sanghyo Park, Heonsik Lee, Keunyoung Lee, and Donggyu Kim Inhomogeneous broadening and spatial gradients in control fields inevitably produce large variations in characteristic sen…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Quantum noise suppression at scale with crosstalk-robust gate sets",
+      "url": "http://link.aps.org/doi/10.1103/psqn-dt4d",
+      "summary": "Author(s): Andy J. Goldschmidt, Emilio Peláez Cisneros, Ryan Sitler, Kevin Olsson, Kaitlin N. Smith, and Gregory Quiroz We introduce crosstalk-robust gate sets (CRGSs), which are obtained using a scalable optimal control…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Measurement-informed dynamical decoupling for fidelity preservation on large-scale quantum processors",
+      "url": "http://link.aps.org/doi/10.1103/jp17-mvpr",
+      "summary": "Author(s): Jeongwoo Jae, Changwon Lee, Juzar Thingna, Yeong-Dae Kwon, and Daniel K. Park Dynamical decoupling (DD) is a key technique for suppressing decoherence and preserving the performance of quantum algorithms. We i…",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Junction-intrinsic dissipation in hybrid superconductor-semiconductor gatemon qubits",
+      "url": "http://link.aps.org/doi/10.1103/dmnb-x3km",
+      "summary": "Author(s): Zhenhai Sun, David Feldstein-Bofill, Ksenia Shagalov, Amalie T. J. Paulsen, Casper Wied, Shikhar Singh, Brian D. Isakov, Jacob Hastrup, Christopher W. Warren, Svend Krøjer, Anders Kringhøj, András Gyenis, and …",
+      "ts": 1797588000000,
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
       "source": "arXiv Physics",
       "title": "On the near-wake structure and instability of flow past a wall-mounted hemisphere",
       "url": "https://arxiv.org/abs/2612.27235",
@@ -775,30 +799,6 @@
       "title": "High-Resolution Mapping of Connectivity Coldspots Reveals Barriers to Global Early Warning Systems",
       "url": "https://arxiv.org/abs/2612.27254",
       "summary": "arXiv:2612.27254v1 Announce Type: new Abstract: Early warning systems can save lives and reduce disaster damage, but their reach is often restricted by a lack of network coverage, particularly for the most vulnerable. Ex…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Solution Schemes for Coupled Reactive Transport and Phase-Field Fracture in Geomaterials",
-      "url": "https://arxiv.org/abs/2612.27263",
-      "summary": "arXiv:2612.27263v1 Announce Type: new Abstract: Injected fluids can dissolve, weaken, and fracture reactive rock, potentially compromising the integrity of CO$_2$ storage, geothermal reservoirs, and waste repositories. M…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A normal-vector formulation of the invariant-imbedding T-matrix method",
-      "url": "https://arxiv.org/abs/2612.27435",
-      "summary": "arXiv:2612.27435v1 Announce Type: new Abstract: Strongly refracting, highly elongated or structurally complex particles large compared with the wavelength set the hardest cases for the invariant-imbedding T-matrix method…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Post-fabrication aging of fused-silica optical waveguides written with 1030-nm femtosecond pulses",
-      "url": "https://arxiv.org/abs/2612.27452",
-      "summary": "arXiv:2612.27452v1 Announce Type: new Abstract: The light scattered from a laser-written optical waveguide depends on both the guided power and the scattering properties of the laser-modified material. Here, we investiga…",
       "ts": 1797570000000,
       "publishedAt": "2026-12-18T05:00:00.000Z"
     }
