@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-19T20:04:24.517Z",
+  "updated": "2026-12-19T23:45:43.249Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+      "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+      "summary": "Oxygen is essential to most complex life on Earth today. Yet our planet's atmosphere was not always rich in oxygen. Billions of years ago, microorganisms capable of producing oxygen through photosynthesis emerged in Eart…",
+      "ts": 1797722402000,
+      "publishedAt": "2026-12-19T23:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Protein self-assembly offers clues to how neurons build their synapses",
+      "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+      "summary": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical me…",
+      "ts": 1797717608000,
+      "publishedAt": "2026-12-19T22:00:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "summary": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
+      "ts": 1797717601000,
+      "publishedAt": "2026-12-19T22:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New shrew found hiding out in the Rockies",
+      "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+      "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly n…",
+      "ts": 1797712201000,
+      "publishedAt": "2026-12-19T20:30:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "First images from Roman telescope foretell bright future",
@@ -182,6 +214,14 @@
       "source": "Nature Communications",
       "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
       "url": "https://www.nature.com/articles/s41467-026-80998-4",
+      "summary": "",
+      "ts": 1797638400000,
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+      "url": "https://www.nature.com/articles/s41467-026-80814-z",
       "summary": "",
       "ts": 1797638400000,
       "publishedAt": "2026-12-19T00:00:00.000Z"
@@ -761,46 +801,6 @@
       "summary": "A study by researchers at the University of Toronto reveals that people live in smaller homes in neighborhoods with more shared amenities. The finding suggests that improved access to these spaces could help cities accom…",
       "ts": 1797598803000,
       "publishedAt": "2026-12-18T13:00:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "A hidden food shortage may limit young lobster survival",
-      "url": "https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html",
-      "summary": "With more than 90% of U.S. lobster landings coming from the Gulf of Maine, the species is a vital cultural and economic resource for Maine and Atlantic Canada. The long-term health of American lobster populations is a gr…",
-      "ts": 1797597602000,
-      "publishedAt": "2026-12-18T12:40:02.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Beyond investment: How a community approach can improve education for children under 3",
-      "url": "https://phys.org/news/2026-12-investment-community-approach-children.html",
-      "summary": "Education plays a vital role in learning and knowledge acquisition, as it helps shape the individuals who will comprise tomorrow's society, particularly in the early years of childhood. It is also a key tool for promotin…",
-      "ts": 1797596404000,
-      "publishedAt": "2026-12-18T12:20:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "A lens that cuts electron energy 50-fold could sharpen X-ray spectroscopy",
-      "url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
-      "summary": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key compon…",
-      "ts": 1797595206000,
-      "publishedAt": "2026-12-18T12:00:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Japan's population decline is not affecting all neighborhoods equally",
-      "url": "https://phys.org/news/2026-12-japan-population-decline-affecting-neighborhoods.html",
-      "summary": "Japan's population decline is not affecting all neighborhoods equally. This is the finding of a new study by Osaka Metropolitan University (OMU) that estimated net migration across Osaka Prefecture and used machine learn…",
-      "ts": 1797592806000,
-      "publishedAt": "2026-12-18T11:20:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
-      "url": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
-      "summary": "Using a fleet of telescopes, including the European Southern Observatory's Very Large Telescope (ESO's VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains le…",
-      "ts": 1797591601000,
-      "publishedAt": "2026-12-18T11:00:01.000Z"
     }
   ],
   "sources": [
