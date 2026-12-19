@@ -1,7 +1,127 @@
 {
   "ok": true,
-  "updated": "2026-12-18T20:57:51.012Z",
+  "updated": "2026-12-19T00:15:17.998Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Bat wings do double duty in flight, generating lift and regulating heat loss",
+      "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html",
+      "summary": "Any athlete who has performed in cold weather knows that decreasing temperatures can result in a drop in dexterity and overall performance. While humans can use layers of clothing to trap body heat, animal athletes are r…",
+      "ts": 1797636002000,
+      "publishedAt": "2026-12-18T23:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "El Niño flooding submerges Paraguayan village, displaces thousands nationwide",
+      "url": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
+      "summary": "Flooding powered by the El Niño weather phenomenon displaced tens of thousands of people around Paraguay and submerged almost an entire village, AFP journalists at the scene said Friday.",
+      "ts": 1797634806000,
+      "publishedAt": "2026-12-18T23:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary a…",
+      "ts": 1797634801000,
+      "publishedAt": "2026-12-18T23:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water",
+      "url": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
+      "summary": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, …",
+      "ts": 1797633604000,
+      "publishedAt": "2026-12-18T22:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "From auroras to ice: A possible pathway toward life's chemical beginnings",
+      "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+      "summary": "How did a lifeless planet become a place where complex molecules could eventually organize into living systems? Scientists have long investigated the chemical ingredients and energy sources that might have contributed to…",
+      "ts": 1797633601000,
+      "publishedAt": "2026-12-18T22:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
+      "url": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
+      "summary": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
+      "ts": 1797632404000,
+      "publishedAt": "2026-12-18T22:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "UV laser pulses open a cobalt cage and let water in",
+      "url": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html",
+      "summary": "To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be used, for example, to remove heavy metals from water. But are the…",
+      "ts": 1797632402000,
+      "publishedAt": "2026-12-18T22:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook'",
+      "url": "https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html",
+      "summary": "Extracts from Much Ado About Nothing have been discovered in a late 16th-century manuscript giving fascinating new evidence of the early reception of Shakespeare's plays. The discovery gives insight into how the play, fi…",
+      "ts": 1797631204000,
+      "publishedAt": "2026-12-18T22:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
+      "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
+      "summary": "The precolonial trepang (sea cucumber) industry in the Gulf of Carpentaria, in Australia's far north, was of a huge scale. By the 19th century, 40 or 50 ships from Indonesia carrying around 1,000 men undertook the two-we…",
+      "ts": 1797631201000,
+      "publishedAt": "2026-12-18T22:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Climate change may reshape where harmful algal blooms threaten coastlines",
+      "url": "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html",
+      "summary": "Scientists are warning that algal blooms are moving significant distances as a result of climate change. Professor Iestyn Woolway, an NERC independent research fellow at Bangor University, is a contributor to the paper, …",
+      "ts": 1797630003000,
+      "publishedAt": "2026-12-18T21:40:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
+      "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
+      "summary": "Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for cli…",
+      "ts": 1797630001000,
+      "publishedAt": "2026-12-18T21:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "One of the largest ocean fish is returning to British waters after decades—an expert explains why",
+      "url": "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html",
+      "summary": "Once a familiar sight in parts of British waters, bluefin tuna largely disappeared from the U.K. and wider northeast Atlantic during the 1960s.",
+      "ts": 1797628806000,
+      "publishedAt": "2026-12-18T21:20:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Physicists uncover a fundamental rule for magnetic memory switching",
+      "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+      "summary": "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong Universit…",
+      "ts": 1797628804000,
+      "publishedAt": "2026-12-18T21:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Greenphilia: Human attraction to greenery may be distorting global conservation efforts",
+      "url": "https://phys.org/news/2026-12-greenphilia-human-greenery-distorting-global.html",
+      "summary": "While global efforts to protect biodiversity have been consistently increasing in recent decades, not all ecosystems receive the same degree of attention and funding. Forests hold an undeniably prominent place in conserv…",
+      "ts": 1797627603000,
+      "publishedAt": "2026-12-18T21:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Ultrashort proton pulses reveal how electrons behave in water",
+      "url": "https://phys.org/news/2026-12-ultrashort-proton-pulses-reveal-electrons.html",
+      "summary": "LMU researchers have directly observed the earliest electron dynamics in water exposed to ultrashort, laser-driven proton pulses.",
+      "ts": 1797627601000,
+      "publishedAt": "2026-12-18T21:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
@@ -679,126 +799,6 @@
       "title": "Spectral Broadening and Compression of Tunable Few-nJ Pulses Beyond the Multi-Photon Cutoff in Bulk KGW",
       "url": "https://arxiv.org/abs/2612.27581",
       "summary": "arXiv:2612.27581v1 Announce Type: new Abstract: Few-nJ pulses are typically considered too weak to drive substantial nonlinear spectral broadening in bulk media. Here, we demonstrate spectral broadening in bulk KGW at wa…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A polaronic four-level route to thresholdless gain in colloidal quantum dots",
-      "url": "https://arxiv.org/abs/2612.27593",
-      "summary": "arXiv:2612.27593v1 Announce Type: new Abstract: A dilute population of excitons can amplify light if the unexcited quantum dots are transparent at the emission energy. Here we compare the onset and strength of optical ga…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Nonlinear structure tensor closure modeling for RANS in rapidly distorted turbulence",
-      "url": "https://arxiv.org/abs/2612.27604",
-      "summary": "arXiv:2612.27604v1 Announce Type: new Abstract: Reynolds-averaged Navier-Stokes (RANS) models are ubiquitous in CFD simulations, yet their performance in complex turbulent flows remains unreliable. A key bottleneck is th…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Fast, All-Electron Exact Exchange with Asymptotically Linear Scaling for Large Molecules on Uniform Grids",
-      "url": "https://arxiv.org/abs/2612.27634",
-      "summary": "arXiv:2612.27634v1 Announce Type: new Abstract: We introduce SPLICE, a combined GAPW and ISDF approach which achieves near-linear J and, through screening of the real-space density matrix, asymptotically linear K builds …",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Automated characterization of diffraction peaks in multi-detector energy dispersive micro-beam X-ray fluorescence spectra",
-      "url": "https://arxiv.org/abs/2612.27639",
-      "summary": "arXiv:2612.27639v1 Announce Type: new Abstract: Mirco X-ray fluorescence (XRF) mapping instruments provide elemental maps of the sample. In addition to fluorescence, diffraction from crystalline regions of the sample is …",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Efficient Fluctuation-Rescaled Acceptance Criterion for Replica-Exchange Path-Integral Molecular Dynamics",
-      "url": "https://arxiv.org/abs/2612.27670",
-      "summary": "arXiv:2612.27670v1 Announce Type: new Abstract: Replica-exchange path-integral molecular dynamics (REPIMD) combines enhanced sampling with nuclear quantum effects, but its exchange efficiency decreases at the low tempera…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
-      "url": "https://arxiv.org/abs/2612.27671",
-      "summary": "arXiv:2612.27671v1 Announce Type: new Abstract: By 2050, most of the world's population will live downstream of a dam built in the 20th century, yet many dams lack a flood map for failure planning, risk assessment, and p…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Inertial slender-body theory for a particle translating and rotating in a linear velocity field",
-      "url": "https://arxiv.org/abs/2612.27686",
-      "summary": "arXiv:2612.27686v1 Announce Type: new Abstract: We develop a finite-inertia slender-body theory for freely suspended slender fibers translating and rotating in general linear flows. The theory extends a previous formulat…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "First imaging characterization of a 160-crystal dual-panel cross-strip CZT PET system",
-      "url": "https://arxiv.org/abs/2612.27725",
-      "summary": "arXiv:2612.27725v1 Announce Type: new Abstract: Background: Cross-strip cadmium zinc telluride (CZT) detectors offer three-dimensional positioning and high energy resolution for positron emission tomography (PET). We eva…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Exact Analytic Time-Domain Solution of the Generalized Lumped Kinetic Model of Linear Chromatography",
-      "url": "https://arxiv.org/abs/2612.27746",
-      "summary": "arXiv:2612.27746v1 Announce Type: new Abstract: For more than seven decades, the lumped kinetic model has been central to the theory of linear chromatography, yet an exact analytic expression for its time-domain elution …",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A conditional flow matching model for heterogeneous catalyst design",
-      "url": "https://arxiv.org/abs/2612.27756",
-      "summary": "arXiv:2612.27756v1 Announce Type: new Abstract: Designing heterogeneous catalysts requires identifying stable materials with targeted adsorbate-surface interactions. Yet, the vast chemical design space is difficult to na…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Semiconductor Lattice Quantum Electrodynamics with Topological Emitter-Photon Bound States",
-      "url": "https://arxiv.org/abs/2612.27790",
-      "summary": "arXiv:2612.27790v1 Announce Type: new Abstract: In semiconductor cavity quantum electrodynamics, single quantum dots are coupled to monolithic microcavities, enabling essential developments in modern quantum technologies…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-Resolution Ambiguity-Free Ranging with Electro-Optically Modulated Chaotic Kerr Microcombs",
-      "url": "https://arxiv.org/abs/2612.27805",
-      "summary": "arXiv:2612.27805v1 Announce Type: new Abstract: Light detection and ranging systems require fine range resolution and a large unambiguous range. In random-modulated continuous-wave ranging, periodic replay of a finite mo…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Phase-Boundary Kinetics in Architected Metamaterials: From Regularized Continuum to Macroscopic Response",
-      "url": "https://arxiv.org/abs/2612.27846",
-      "summary": "arXiv:2612.27846v1 Announce Type: new Abstract: Architected metamaterials and cellular solids often collapse by the propagation of localized fronts, which can be described as phase boundaries between a rarefied and a den…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Internal thermal stratification of Leidenfrost droplets",
-      "url": "https://arxiv.org/abs/2612.27865",
-      "summary": "arXiv:2612.27865v1 Announce Type: new Abstract: The Leidenfrost effect, the levitation of a liquid droplet on its own vapor, is a quintessential phenomenon in phase-change physics. The associated heat transfer minimum (t…",
-      "ts": 1797570000000,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Laser-threshold magnetic readout with metastable spin pairs",
-      "url": "https://arxiv.org/abs/2612.27982",
-      "summary": "arXiv:2612.27982v1 Announce Type: new Abstract: Optically detected magnetic resonance allows solid-state spins to measure magnetic fields at room temperature. Standard fluorescence readout relies on spontaneous emission …",
       "ts": 1797570000000,
       "publishedAt": "2026-12-18T05:00:00.000Z"
     }

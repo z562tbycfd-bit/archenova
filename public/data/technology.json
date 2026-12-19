@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-18T20:57:53.450Z",
+  "updated": "2026-12-19T00:15:21.260Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mi…",
+      "ts": 1797636141000,
+      "publishedAt": "2026-12-18T23:22:21.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+      "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+      "ts": 1797632208000,
+      "publishedAt": "2026-12-18T22:16:48.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies ",
@@ -210,6 +228,15 @@
       "categoryId": "bio"
     },
     {
+      "source": "ESA",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collaps…",
+      "ts": 1797598800000,
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
       "source": "United Nations News",
       "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
@@ -247,7 +274,7 @@
     },
     {
       "source": "MIT Technology Review",
-      "title": "Why people aren’t always onboard with longevity research",
+      "title": "Why people aren’t always on board with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you…",
       "ts": 1797588000000,
@@ -642,10 +669,37 @@
       "categoryId": "bio"
     },
     {
+      "source": "ESA",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
+      "ts": 1797555600000,
+      "publishedAt": "2026-12-18T01:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "ts": 1797552000000,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
       "source": "OpenAI",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "ts": 1797552000000,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "ts": 1797552000000,
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "categoryId": "ai-compute"
@@ -757,60 +811,6 @@
       "ts": 1797526835000,
       "publishedAt": "2026-12-17T17:00:35.000Z",
       "categoryId": "ai-compute"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "ts": 1797526800000,
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
-      "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
-      "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
-      "ts": 1797526469000,
-      "publishedAt": "2026-12-17T16:54:29.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, tech…",
-      "ts": 1797526366000,
-      "publishedAt": "2026-12-17T16:52:46.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-      "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its d…",
-      "ts": 1797523200000,
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
-      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-      "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise …",
-      "ts": 1797522776000,
-      "publishedAt": "2026-12-17T15:52:56.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: CDC backs vaccines in measles fight",
-      "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
-      "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles.",
-      "ts": 1797520610000,
-      "publishedAt": "2026-12-17T15:16:50.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [
