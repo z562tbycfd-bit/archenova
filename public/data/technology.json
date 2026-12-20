@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-20T10:38:00.739Z",
+  "updated": "2026-12-20T15:58:44.337Z",
   "items": [
+    {
+      "source": "IAEA News",
+      "title": "Sudan Restores Cancer Treatment with IAEA Support",
+      "url": "http://www.iaea.org/newscenter/pressreleases/sudan-restores-cancer-treatment-with-iaea-support",
+      "summary": "",
+      "ts": 1797753606000,
+      "publishedAt": "2026-12-20T08:00:06.000Z",
+      "categoryId": "energy-climate"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -802,15 +811,6 @@
       "ts": 1797549111000,
       "publishedAt": "2026-12-17T23:11:51.000Z",
       "categoryId": "space"
-    },
-    {
-      "source": "Genetic Engineering News",
-      "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
-      "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
-      "summary": "2026 has shaped up into a comeback year for merger and acquisition (M&A) activity within biopharma, as biotech and pharma giants have scrambled to replenish their pipelines to recoup sales lost or soon to be lost as agin…",
-      "ts": 1797546202000,
-      "publishedAt": "2026-12-17T22:23:22.000Z",
-      "categoryId": "bio"
     }
   ],
   "categories": [

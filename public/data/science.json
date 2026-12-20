@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-20T10:37:56.734Z",
+  "updated": "2026-12-20T15:58:41.843Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+      "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
+      "summary": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Au…",
+      "ts": 1797780601000,
+      "publishedAt": "2026-12-20T15:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+      "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+      "summary": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont…",
+      "ts": 1797778801000,
+      "publishedAt": "2026-12-20T15:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "People in cities know less about nature than those in the countryside",
+      "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+      "summary": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture o…",
+      "ts": 1797775202000,
+      "publishedAt": "2026-12-20T14:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+      "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+      "summary": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reaction…",
+      "ts": 1797771601000,
+      "publishedAt": "2026-12-20T13:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Digital transformation together with eco-innovation improves company productivity",
@@ -17,6 +49,70 @@
       "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coro…",
       "ts": 1797726601000,
       "publishedAt": "2026-12-20T00:30:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+      "url": "https://www.nature.com/articles/s41467-026-80460-5",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Cryo-EM structure of native heterotetrameric vitellogenin from <i>Bombyx mori</i> reveals a glycosylated, cargo-loaded nanocage",
+      "url": "https://www.nature.com/articles/s41467-026-79585-4",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Catalytic <i>Z</i>-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+      "url": "https://www.nature.com/articles/s41467-026-80847-4",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "url": "https://www.nature.com/articles/s41467-026-80604-7",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+      "url": "https://www.nature.com/articles/s41467-026-80807-y",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+      "url": "https://www.nature.com/articles/s41467-026-80546-0",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+      "url": "https://www.nature.com/articles/s41467-026-80697-0",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons",
+      "url": "https://www.nature.com/articles/s41467-026-80275-4",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "source": "Nature Communications",
@@ -705,102 +801,6 @@
       "summary": "\"Use it or lose it\" is a phrase often used in the context of exercising or building strong muscles. While the brain isn't a muscle, the same idea can be applied to it, as working the neurons is a great way to keep them f…",
       "ts": 1797607206000,
       "publishedAt": "2026-12-18T15:20:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Mitigating Great Lakes flooding: New tool assesses all 3 flood types",
-      "url": "https://phys.org/news/2026-12-mitigating-great-lakes-tool.html",
-      "summary": "Research led by University of Michigan Engineering has produced a compound flood modeling tool that allows coastal Great Lakes communities to accurately assess how effective mitigation approaches will be.",
-      "ts": 1797607201000,
-      "publishedAt": "2026-12-18T15:20:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Beyond muscles: Study finds a second ideal male appearance",
-      "url": "https://phys.org/news/2026-12-muscles-ideal-male.html",
-      "summary": "Tall stature, a muscular build, wide shoulders and neat white teeth are just four of the 45 features respondents considered part of the \"ideal male appearance\" in a new study published online in the journal Body Image in…",
-      "ts": 1797606008000,
-      "publishedAt": "2026-12-18T15:00:08.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "AI proposes a proof of Valiant's 47-year-old conjecture",
-      "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html",
-      "summary": "Just before the 2026 Thanksgiving holiday, Anthropic published a 70-page paper authored by its internal large language model, Claude, containing the solution to a nearly 50-year-old unsolved mathematics problem. Hours la…",
-      "ts": 1797606001000,
-      "publishedAt": "2026-12-18T15:00:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Good schools can help the boys who struggle most",
-      "url": "https://phys.org/news/2026-12-good-schools-boys-struggle.html",
-      "summary": "Good schools can reduce the impact of upbringing, background and genetic vulnerabilities, says Sverre Berg Ofstad. He is affiliated with the Promenta research center at the Department of Psychology at the University of O…",
-      "ts": 1797604809000,
-      "publishedAt": "2026-12-18T14:40:09.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Physicists discover a new way to control nuclear spins in silicon",
-      "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-      "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets insid…",
-      "ts": 1797604806000,
-      "publishedAt": "2026-12-18T14:40:06.000Z"
-    },
-    {
-      "source": "Quanta Magazine",
-      "title": "Why Does Nature Rhyme?",
-      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "ts": 1797604647000,
-      "publishedAt": "2026-12-18T14:37:27.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "A 7,000-year-old skull reveals evidence of violence and possible human trophies in Mesolithic Europe",
-      "url": "https://phys.org/news/2026-12-year-skull-reveals-evidence-violence.html",
-      "summary": "An international research team led by the Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) has identified evidence of an episode of interpersonal violence followed by deliberate manipulation of…",
-      "ts": 1797603603000,
-      "publishedAt": "2026-12-18T14:20:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "The invisible carbon under the bamboo grove",
-      "url": "https://phys.org/news/2026-12-invisible-carbon-bamboo-grove.html",
-      "summary": "A research team led by scientists from Kyushu University and collaborators from Gyeongsang National University has found that the root systems of unmanaged moso bamboo groves produce about five times as much carbon dioxi…",
-      "ts": 1797603601000,
-      "publishedAt": "2026-12-18T14:20:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "MBARI technology tracks how ocean predators respond to El Niño",
-      "url": "https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html",
-      "summary": "The ocean is a dynamic environment, constantly reshaped by factors like temperature, currents and nutrients. Understanding our changing ocean requires persistent observations for weeks at a time. Piscivore is a novel sys…",
-      "ts": 1797603001000,
-      "publishedAt": "2026-12-18T14:10:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Army ants give first aid to wounded nestmates while raids are still underway",
-      "url": "https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html",
-      "summary": "When army ants of the species Eciton burchellii set out on their raids, hundreds of thousands of individuals swarm through the forests of Central and South America. Their prey includes other ants, whose nests they attack…",
-      "ts": 1797602404000,
-      "publishedAt": "2026-12-18T14:00:04.000Z"
-    },
-    {
-      "source": "Science News",
-      "title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
-      "url": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
-      "summary": "A liter at England’s proposed cutoff could put most 10- to 14-year-olds over Europe’s weight-based caffeine benchmark, a review finds.",
-      "ts": 1797602400000,
-      "publishedAt": "2026-12-18T14:00:00.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
-      "url": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
-      "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Re…",
-      "ts": 1797601203000,
-      "publishedAt": "2026-12-18T13:40:03.000Z"
     }
   ],
   "sources": [
