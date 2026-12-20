@@ -1,7 +1,55 @@
 {
   "ok": true,
-  "updated": "2026-12-20T15:58:41.843Z",
+  "updated": "2026-12-20T19:55:43.009Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+      "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
+      "summary": "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on …",
+      "ts": 1797793201000,
+      "publishedAt": "2026-12-20T19:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+      "summary": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint…",
+      "ts": 1797789603000,
+      "publishedAt": "2026-12-20T18:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+      "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
+      "summary": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifyi…",
+      "ts": 1797789601000,
+      "publishedAt": "2026-12-20T18:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
+      "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
+      "summary": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of t…",
+      "ts": 1797786601000,
+      "publishedAt": "2026-12-20T17:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Second delay for global climate framework for shipping",
+      "url": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+      "summary": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the rec…",
+      "ts": 1797786004000,
+      "publishedAt": "2026-12-20T17:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "The cursed cow and the unlucky charm: The conviction of England's last 'witch'",
+      "url": "https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html",
+      "summary": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
+      "ts": 1797782402000,
+      "publishedAt": "2026-12-20T16:00:02.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
@@ -70,6 +118,14 @@
       "source": "Nature Communications",
       "title": "Catalytic <i>Z</i>-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
       "url": "https://www.nature.com/articles/s41467-026-80847-4",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+      "url": "https://www.nature.com/articles/s41467-026-80748-6",
       "summary": "",
       "ts": 1797724800000,
       "publishedAt": "2026-12-20T00:00:00.000Z"
@@ -745,62 +801,6 @@
       "summary": "An international research team led by Senckenberg scientists Professor Dr. Axel Janke and Dr. Menno de Jong has investigated why European and Siberian roe deer remain genetically distinct species, even though they can in…",
       "ts": 1797610810000,
       "publishedAt": "2026-12-18T16:20:10.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Ancient galaxy offers clues to how the universe's first stars formed",
-      "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
-      "summary": "An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars in the universe—\"pristine\" stars without elements heavier than …",
-      "ts": 1797610804000,
-      "publishedAt": "2026-12-18T16:20:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Submarine canyons threatened worldwide",
-      "url": "https://phys.org/news/2026-12-submarine-canyons-threatened-worldwide.html",
-      "summary": "Climate change and human activities are increasingly threatening submarine canyons and continental slopes, sites critical for the conservation of marine biodiversity. Fishing, waste dumping, pollution from litter and pla…",
-      "ts": 1797609608000,
-      "publishedAt": "2026-12-18T16:00:08.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Lab-grown foxfire gives wood a glow that can last for years",
-      "url": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html",
-      "summary": "A team of scientists has designed a \"biohybrid\" wood that glows with an eerie, blue-green light thanks to a bioluminescent fungus. Described in a paper to be published Dec. 18 in the journal Matter & Light, the glowing w…",
-      "ts": 1797609605000,
-      "publishedAt": "2026-12-18T16:00:05.000Z"
-    },
-    {
-      "source": "Science News",
-      "title": "We could really use Carl Sagan today",
-      "url": "https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science",
-      "summary": "The astronomer, gone 30 years, championed science as a way of thinking.",
-      "ts": 1797609600000,
-      "publishedAt": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Physics explains how breast tumors develop over years",
-      "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
-      "summary": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological …",
-      "ts": 1797608406000,
-      "publishedAt": "2026-12-18T15:40:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "The influence of Arctic waves on winter weather",
-      "url": "https://phys.org/news/2026-12-arctic-winter-weather.html",
-      "summary": "The polar vortex is a vast wind system that forms every winter in the stratosphere above the Arctic. Its strong winds influence how gravity waves propagate through the atmosphere. Conversely, the waves can alter the stre…",
-      "ts": 1797608404000,
-      "publishedAt": "2026-12-18T15:40:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Educational chatbots linked to lower cognitive scores in teens",
-      "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html",
-      "summary": "\"Use it or lose it\" is a phrase often used in the context of exercising or building strong muscles. While the brain isn't a muscle, the same idea can be applied to it, as working the neurons is a great way to keep them f…",
-      "ts": 1797607206000,
-      "publishedAt": "2026-12-18T15:20:06.000Z"
     }
   ],
   "sources": [
