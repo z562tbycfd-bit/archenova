@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-19T23:45:43.249Z",
+  "updated": "2026-12-20T04:04:20.754Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Digital transformation together with eco-innovation improves company productivity",
+      "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
+      "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But w…",
+      "ts": 1797730201000,
+      "publishedAt": "2026-12-20T01:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Researchers develop new ways to understand binding in complex proteins",
+      "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
+      "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coro…",
+      "ts": 1797726601000,
+      "publishedAt": "2026-12-20T00:30:01.000Z"
+    },
+    {
+      "source": "Nature Communications",
+      "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
+      "url": "https://www.nature.com/articles/s41467-026-81268-z",
+      "summary": "",
+      "ts": 1797724800000,
+      "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
@@ -777,30 +801,6 @@
       "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Re…",
       "ts": 1797601203000,
       "publishedAt": "2026-12-18T13:40:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "The complexity of the immigration legal system shapes the effective exercise of migrants' rights",
-      "url": "https://phys.org/news/2026-12-complexity-immigration-legal-effective-migrants.html",
-      "summary": "The Spanish legal system places greater weight on control and security than on protecting the human rights of migrants. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) O…",
-      "ts": 1797600004000,
-      "publishedAt": "2026-12-18T13:20:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "How a Pacific Ocean oscillation drives mangrove forest diebacks",
-      "url": "https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html",
-      "summary": "Mangrove forests along the Pacific Ocean rim are an important mitigating factor for, among other things, coastal erosion. Living in the immediate waters offshore in or near the tropics, mangroves break up ocean waves, es…",
-      "ts": 1797598806000,
-      "publishedAt": "2026-12-18T13:00:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "The public and the private: New research suggests shared spaces could support smaller home living",
-      "url": "https://phys.org/news/2026-12-private-spaces-smaller-home.html",
-      "summary": "A study by researchers at the University of Toronto reveals that people live in smaller homes in neighborhoods with more shared amenities. The finding suggests that improved access to these spaces could help cities accom…",
-      "ts": 1797598803000,
-      "publishedAt": "2026-12-18T13:00:03.000Z"
     }
   ],
   "sources": [

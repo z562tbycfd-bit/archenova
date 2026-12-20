@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-19T23:45:45.720Z",
+  "updated": "2026-12-20T04:04:22.758Z",
   "items": [
+    {
+      "source": "ESA",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Due to unfavourable weather conditions, today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
+      "ts": 1797722100000,
+      "publishedAt": "2026-12-19T23:15:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "Opinion: What do students gain from the first two years of medical school?",
@@ -739,15 +748,6 @@
       "ts": 1797559736000,
       "publishedAt": "2026-12-18T02:08:56.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "ESA",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
-      "ts": 1797555600000,
-      "publishedAt": "2026-12-18T01:00:00.000Z",
-      "categoryId": "space"
     },
     {
       "source": "OpenAI",
