@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-20T19:55:47.103Z",
+  "updated": "2026-12-20T23:10:35.261Z",
   "items": [
+    {
+      "source": "Genetic Engineering News",
+      "title": "10x Genomics Doubles Down on Clinical Collaborations",
+      "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+      "summary": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United Sta…",
+      "ts": 1797801906000,
+      "publishedAt": "2026-12-20T21:25:06.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+      "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+      "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+      "ts": 1797796600000,
+      "publishedAt": "2026-12-20T19:56:40.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "United Nations News",
       "title": "The courage to speak out and defend human rights",
@@ -790,24 +808,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "ts": 1797552000000,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "ts": 1797552000000,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "ts": 1797552000000,
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "categoryId": "ai-compute"

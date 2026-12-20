@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-20T19:55:43.009Z",
+  "updated": "2026-12-20T23:10:32.359Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+      "url": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
+      "summary": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candi…",
+      "ts": 1797804006000,
+      "publishedAt": "2026-12-20T22:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+      "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+      "summary": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the…",
+      "ts": 1797804002000,
+      "publishedAt": "2026-12-20T22:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "summary": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+      "ts": 1797798601000,
+      "publishedAt": "2026-12-20T20:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Marine invertebrates offer clues to fertility and aging",
+      "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
+      "summary": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the…",
+      "ts": 1797796801000,
+      "publishedAt": "2026-12-20T20:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
@@ -769,38 +801,6 @@
       "summary": "New research from the Durrell Institute of Conservation and Ecology at Kent, published in Journal of Applied Ecology, has revealed links between diet and breeding success in the once critically endangered (now vulnerable…",
       "ts": 1797613207000,
       "publishedAt": "2026-12-18T17:00:07.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Infection with common parasite may affect bees' survival as climate warms",
-      "url": "https://phys.org/news/2026-12-infection-common-parasite-affect-bees.html",
-      "summary": "For bees on a hot day, carrying a gut parasite may be like running a race with a heavy backpack—the extra load may drain energy and affect their ability to cope with the heat, according to an international study led by r…",
-      "ts": 1797613204000,
-      "publishedAt": "2026-12-18T17:00:04.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Peripheral expansion coexists with central rotation in Carina molecular cloud",
-      "url": "https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html",
-      "summary": "The Carina molecular cloud exhibits distinct motion patterns in different regions, with large-scale expansion in its peripheral regions and ordered rotation in its central region, according to a new study. The findings p…",
-      "ts": 1797612006000,
-      "publishedAt": "2026-12-18T16:40:06.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Your cells coordinate using 'handshakes,' model suggests",
-      "url": "https://phys.org/news/2026-12-cells-handshakes.html",
-      "summary": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.…",
-      "ts": 1797612001000,
-      "publishedAt": "2026-12-18T16:40:01.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "European and Siberian roe deer: Genetically different despite interbreeding",
-      "url": "https://phys.org/news/2026-12-european-siberian-roe-deer-genetically.html",
-      "summary": "An international research team led by Senckenberg scientists Professor Dr. Axel Janke and Dr. Menno de Jong has investigated why European and Siberian roe deer remain genetically distinct species, even though they can in…",
-      "ts": 1797610810000,
-      "publishedAt": "2026-12-18T16:20:10.000Z"
     }
   ],
   "sources": [
