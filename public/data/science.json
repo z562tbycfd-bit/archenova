@@ -1,7 +1,271 @@
 {
   "ok": true,
-  "updated": "2026-12-21T12:43:15.748Z",
+  "updated": "2026-12-21T21:30:28.921Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+      "url": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
+      "summary": "Producing fuels and chemicals with renewable electricity could help reduce our dependence on fossil fuels. One way to do this is through electrolysis, a process that uses electricity to drive chemical reactions.",
+      "ts": 1797888602000,
+      "publishedAt": "2026-12-21T21:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Researchers to the rescue: 3 ways to help kids manage big feelings and avoid holiday meltdowns",
+      "url": "https://phys.org/news/2026-12-ways-kids-big-holiday-meltdowns.html",
+      "summary": "The holiday season is filled with excitement and anticipation, but for many families, it also comes with tears, tantrums and emotional meltdowns. Changes in routine, later bedtimes, busy family gatherings and high expect…",
+      "ts": 1797888005000,
+      "publishedAt": "2026-12-21T21:20:05.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "url": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "summary": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more …",
+      "ts": 1797888003000,
+      "publishedAt": "2026-12-21T21:20:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
+      "url": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
+      "summary": "In summer 2025, Cornell researchers set out to test whether adding amendments to wetland soils could reduce methane emissions. They tested individual compounds that made sense for the microbial makeup of the soil—nitrate…",
+      "ts": 1797887402000,
+      "publishedAt": "2026-12-21T21:10:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Making space for child‑led play is a gift both parents and children can enjoy",
+      "url": "https://phys.org/news/2026-12-space-childled-play-gift-parents.html",
+      "summary": "For many families, the holiday season brings excitement, favorite foods, traditions and special time together. Yet alongside the joy and celebration, the festive period can add significant stress and pressure for parents…",
+      "ts": 1797886803000,
+      "publishedAt": "2026-12-21T21:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
+      "url": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
+      "summary": "Unlike mammalian egg cells, a zebrafish egg is made up of a large yolk mass topped by a small cap of cytoplasm—the source of the future organism. How this cell cap carries out its first division was not previously unders…",
+      "ts": 1797886801000,
+      "publishedAt": "2026-12-21T21:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
+      "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
+      "summary": "In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and …",
+      "ts": 1797886202000,
+      "publishedAt": "2026-12-21T20:50:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Seeing inside cells in 3D with nanometer precision",
+      "url": "https://phys.org/news/2026-12-cells-3d-nanometer-precision.html",
+      "summary": "Understanding how cells function requires knowing precisely where their molecular components are located and how exactly they are arranged in three dimensions. However, imaging multiple structures with nanometer precisio…",
+      "ts": 1797885603000,
+      "publishedAt": "2026-12-21T20:40:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Hera asteroid mission versus boulders: What next?",
+      "url": "https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html",
+      "summary": "As the European Space Agency's Hera mission for planetary defense drew near to its target binary asteroid system this fall, its instruments were detecting more than just a pair of asteroids. Numerous bright points became…",
+      "ts": 1797885601000,
+      "publishedAt": "2026-12-21T20:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Reprogrammable signal generators will let Galileo satellites create new navigation signals in orbit",
+      "url": "https://phys.org/news/2026-12-reprogrammable-generators-galileo-satellites-orbit.html",
+      "summary": "Sixteen Galileo Second Generation satellites will join the current fleet in the coming years. They will deliver unprecedented positioning, navigation and timing capabilities thanks to an array of new features, including …",
+      "ts": 1797885001000,
+      "publishedAt": "2026-12-21T20:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
+      "url": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
+      "summary": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct hum…",
+      "ts": 1797884406000,
+      "publishedAt": "2026-12-21T20:20:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks",
+      "url": "https://phys.org/news/2026-12-streaming-platforms-tidal-ai-music.html",
+      "summary": "The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million…",
+      "ts": 1797884401000,
+      "publishedAt": "2026-12-21T20:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Mysterious group of dinosaur-era birds more widespread than thought",
+      "url": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
+      "summary": "A group of prehistoric birds that lived alongside the dinosaurs was far more diverse and widespread than previously thought, according to new research published on Dec. 21 in the journal Proceedings of the National Acade…",
+      "ts": 1797883216000,
+      "publishedAt": "2026-12-21T20:00:16.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
+      "url": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
+      "summary": "Muscular dystrophy, a disease that affects about 250,000 people in the United States, is caused by genetic mutations that impair cells' ability to make proteins needed for normal muscle function. In these patients, skele…",
+      "ts": 1797883213000,
+      "publishedAt": "2026-12-21T20:00:13.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "AI-based multispectral imaging method improves apple defect classification",
+      "url": "https://phys.org/news/2026-12-ai-based-multispectral-imaging-method.html",
+      "summary": "In the fruit industry, detecting defects early can make the difference between preserving a high-quality product and losing it during storage, transportation or commercialization. In many cases, fruit damage is not visib…",
+      "ts": 1797883211000,
+      "publishedAt": "2026-12-21T20:00:11.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Children keep exploring, even when their curiosity costs them",
+      "url": "https://phys.org/news/2026-12-children-exploring-curiosity.html",
+      "summary": "Kids love stickers. They're something to be traded, collected and fought over. They adorn notebooks, lunch boxes and—to the dismay of parents everywhere—windowpanes and bedroom walls.",
+      "ts": 1797883209000,
+      "publishedAt": "2026-12-21T20:00:09.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
+      "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
+      "summary": "A team from the Instituto de Astrofísica de Canarias (IAC) has developed a machine learning technique capable of rapidly estimating how the different mirrors of a distributed-aperture telescope are misaligned. The work, …",
+      "ts": 1797882601000,
+      "publishedAt": "2026-12-21T19:50:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Exploring the way methane sinks in Kyoto forests",
+      "url": "https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html",
+      "summary": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control.",
+      "ts": 1797882006000,
+      "publishedAt": "2026-12-21T19:40:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Beyond space: Equation-solving metamaterials enter the time domain",
+      "url": "https://phys.org/news/2026-12-space-equation-metamaterials-domain.html",
+      "summary": "A pulse of electromagnetic waves, trapped between a mirror and a material that changes in space and time, can solve a mathematical equation simply by bouncing back and forth. This is the idea behind a study that research…",
+      "ts": 1797882001000,
+      "publishedAt": "2026-12-21T19:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+      "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+      "summary": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system tha…",
+      "ts": 1797881404000,
+      "publishedAt": "2026-12-21T19:30:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Benin's 12 native palms have 246 uses. First‑ever inventory shows some face threat of extinction",
+      "url": "https://phys.org/news/2026-12-benin-native-palms-firstever-threat.html",
+      "summary": "Palm trees are an important part of West Africa's landscapes and people's lives. They're consumed as food and beverages by people and animals. They're also used in health care and medicine and in construction. Palm trees…",
+      "ts": 1797881401000,
+      "publishedAt": "2026-12-21T19:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New radio survey reveals distant parts of the universe never seen before",
+      "url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "summary": "Astronomers have revealed previously unseen details of the distant universe, thanks to pioneering technology producing radio images 20 times sharper than before. An international team of scientists, led by Durham Univers…",
+      "ts": 1797880801000,
+      "publishedAt": "2026-12-21T19:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "When an RNA-building enzyme works in reverse, it can skew experiments",
+      "url": "https://phys.org/news/2026-12-rna-enzyme-reverse-skew.html",
+      "summary": "RNA plays diverse roles in living organisms, from carrying genetic information to regulating gene expression and catalyzing chemical reactions. The ability to synthesize and modify RNA has become increasingly important i…",
+      "ts": 1797880201000,
+      "publishedAt": "2026-12-21T19:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Air pollution linked to faster biological aging in women",
+      "url": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+      "summary": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience greater exposure to air pollution, both outdo…",
+      "ts": 1797879609000,
+      "publishedAt": "2026-12-21T19:00:09.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development",
+      "url": "https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html",
+      "summary": "American horseshoe crabs normally have either male or female traits, with differences most notably in their claspers but also in the external genital openings, called gonopores. Female horseshoe crabs also usually have s…",
+      "ts": 1797879604000,
+      "publishedAt": "2026-12-21T19:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Light offers a new way to control how semiconductors deform",
+      "url": "https://phys.org/news/2026-12-semiconductors-deform.html",
+      "summary": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can c…",
+      "ts": 1797879001000,
+      "publishedAt": "2026-12-21T18:50:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "One AI dreams up next-generation quantum materials, while another screens them",
+      "url": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+      "summary": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)…",
+      "ts": 1797878408000,
+      "publishedAt": "2026-12-21T18:40:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How rainforest reassembles itself, species by species",
+      "url": "https://phys.org/news/2026-12-rainforest-reassembles-species.html",
+      "summary": "How ecosystems such as forests recover, and whether they recover at all, is a question that has long occupied ecologists. It is central to the protection and restoration of natural habitats and, in the current UN Decade …",
+      "ts": 1797878401000,
+      "publishedAt": "2026-12-21T18:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Amazon deforestation can mean more rain locally but less across larger areas",
+      "url": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+      "summary": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, eithe…",
+      "ts": 1797877210000,
+      "publishedAt": "2026-12-21T18:20:10.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Ever wondered, 'Am I a good parent?' Here are 3 questions to ask instead",
+      "url": "https://phys.org/news/2026-12-good-parent.html",
+      "summary": "You're trying to get your kids out the door for a swim at the local pool. One child calls out that they can't find their towel. The other is still playing a computer game. You've already asked them three times to turn it…",
+      "ts": 1797877204000,
+      "publishedAt": "2026-12-21T18:20:04.000Z"
+    },
+    {
+      "source": "Quanta Magazine",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leave…",
+      "ts": 1797870356000,
+      "publishedAt": "2026-12-21T16:25:56.000Z"
+    },
+    {
+      "source": "Science News",
+      "title": "Following health tips can take up to 22 hours daily. Who has that?",
+      "url": "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
+      "summary": "Many chronic diseases could disappear with lifestyle changes. But policy makers are ignoring people's lack of available time.",
+      "ts": 1797868800000,
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "source": "Science News",
+      "title": "“Galileo” briefly brought science to Broadway",
+      "url": "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
+      "summary": "The rock musical fails to hit all the right notes but succeeds where it counts.",
+      "ts": 1797862849000,
+      "publishedAt": "2026-12-21T14:20:49.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Devolution report underlines how councils are key to 'good growth'",
@@ -57,6 +321,70 @@
       "summary": "Researchers have discovered that fish fins possess a hidden ability to form synovial joint–like structures, even at skeletal interfaces that normally lack joint cavities.",
       "ts": 1797847202000,
       "publishedAt": "2026-12-21T10:00:02.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data",
+      "url": "http://link.aps.org/doi/10.1103/smcg-h16w",
+      "summary": "Author(s): Peiyuan Chen et al. (PandaX Collaboration) A 2.2σ indication of solar neutrino–electron scattering below Borexino’s 165 keV threshold comes from combined PandaX-4T liquid-xenon data, consistent with standard s…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Relativistic Lindblad Description of the Electron’s Radiative Dynamics",
+      "url": "http://link.aps.org/doi/10.1103/zw6b-bmm1",
+      "summary": "Author(s): Andre G. Campos, Karen Z. Hatsagortsyan, and Christoph H. Keitel An effective model for describing the relativistic quantum dynamics of a radiating electron is developed via a relativistic generalization of th…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Modeling Ultrarelativistic Streaming Plasma Instabilities under the Quasistatic Approximation",
+      "url": "http://link.aps.org/doi/10.1103/6v3g-18gz",
+      "summary": "Author(s): P. San Miguel Claveria, Q. Labro, X. Davoine, A. Matheron, M. Tamburini, S. Corde, L. Gremillet, and F. Fiuza Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role i…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Intermittent Bursts of Ions in Atom Probe Tomography",
+      "url": "http://link.aps.org/doi/10.1103/yfm7-h4nw",
+      "summary": "Author(s): Tero Mäkinen, Aslam Shaikh, Marouane Mejres, Allisson Saiter-Fourcin, Nicolas Delpouve, François Vurpillot, Mikko J. Alava, and Ivan V. Lomakin Atom probe tomography (APT) provides three-dimensional compositio…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Magnetic-Free Quantum Interference and Universal Josephson Diode Effect Driven by Superfluid Momentum",
+      "url": "http://link.aps.org/doi/10.1103/s8yg-g2jd",
+      "summary": "Author(s): Haowei Ye, Wenxue He, Kaixuan Fan, Yingpeng Zhang, Shijin Li, Yu Pan, Dechao Geng, Fan Yang, Kenji Watanabe, Takashi Taniguchi, and Hechen Ren In carefully designed devices, geometry can control quantum interf…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Chiral Polar-Nematic Charge Density Wave and Superconductivity in Kagome Metals",
+      "url": "http://link.aps.org/doi/10.1103/krz9-cjx5",
+      "summary": "Author(s): Xingwei Shi, Geng Li, Zhan Wang, Chuqi Zhang, Ke Zhu, Keyu Zeng, Zikun Tang, Li Huang, Zhen Zhao, Jianping Sun, Xiao Liu, Jin-Guang Cheng, Chengmin Shen, Shu Ping Lau, Kian Ping Loh, Haitao Yang, Xiao Lin, Ziq…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Quantum Oscillation Signatures of ${\\mathcal{Z}}_{2}$ Monopole Charge in Nodal-Ring Semimetals",
+      "url": "http://link.aps.org/doi/10.1103/km2z-v3cw",
+      "summary": "Author(s): Aravind Karthigeyan, Yoonseok Hwang, Bohm-Jung Yang, and Junyeong Ahn Topological semimetals host band nodes characterized by quantized invariants that can appear in bulk responses, yet some invariants remain …",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Unified Light-Matter Metric of Molecular and Nanophotonic Chirality",
+      "url": "http://link.aps.org/doi/10.1103/ttlv-f17t",
+      "summary": "Author(s): Kevin N. Moser, Marc R. Bourgeois, and David J. Masiello Signatures of a material object’s broken inversion symmetry within its intrinsic excitations and associated optical fields have largely evaded character…",
+      "ts": 1797847200000,
+      "publishedAt": "2026-12-21T10:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -471,334 +799,6 @@
       "title": "Ensemble-based optimisation of wall actuation promoting transition in a flat-plate boundary layer",
       "url": "https://arxiv.org/abs/2612.30453",
       "summary": "arXiv:2612.30453v1 Announce Type: new Abstract: Among the classical transition scenarios in a forced flat-plate boundary layer, fundamental (K-type), subharmonic (H-type) or oblique, the chosen path usually depends on th…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding",
-      "url": "https://arxiv.org/abs/2612.30459",
-      "summary": "arXiv:2612.30459v1 Announce Type: new Abstract: Understanding the relationship between metal-oxygen bonding and the electrochemical behavior of redox-active organic materials is essential for the development of new organ…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Fully Differentiable Lattice Boltzmann Method for Data-Driven Kinetic Modelling of Collisionless Plasmas",
-      "url": "https://arxiv.org/abs/2612.30471",
-      "summary": "arXiv:2612.30471v1 Announce Type: new Abstract: Collisionless plasmas exhibit kinetic phenomena that are challenging to capture with reduced numerical models. Particle-in-cell (PIC) methods provide a direct kinetic descr…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology",
-      "url": "https://arxiv.org/abs/2612.30472",
-      "summary": "arXiv:2612.30472v1 Announce Type: new Abstract: Structured-light projection for endoscopic 3D metrology requires compact optics that can generate distinct illumination patterns within the limited space of a probe head. W…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
-      "url": "https://arxiv.org/abs/2612.30490",
-      "summary": "arXiv:2612.30490v1 Announce Type: new Abstract: Do models trained on life histories and language learn similar relationships between events? We test the Platonic Representation Hypothesis by comparing (a) models trained …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations",
-      "url": "https://arxiv.org/abs/2612.30498",
-      "summary": "arXiv:2612.30498v1 Announce Type: new Abstract: We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC) theory and illustrate how CBO extensions of truncated methods like Moller-Plesset (MP) pert…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
-      "url": "https://arxiv.org/abs/2612.30509",
-      "summary": "arXiv:2612.30509v1 Announce Type: new Abstract: Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often requi…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Contactless Magnetic Field and Temperature Sensing by Magneto-Optical Diffraction from Labyrinth Domains",
-      "url": "https://arxiv.org/abs/2612.30541",
-      "summary": "arXiv:2612.30541v1 Announce Type: new Abstract: Most magnetic field and temperature sensors require electrical contacts to a patterned sensing element and deliver a single observable parameter. A contactless alternative …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption",
-      "url": "https://arxiv.org/abs/2612.30562",
-      "summary": "arXiv:2612.30562v1 Announce Type: new Abstract: This work demonstrates broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces through the topology-optimized spatial distribution of commercial…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dispersive optical stress forces in low-loss dielectric fluids",
-      "url": "https://arxiv.org/abs/2612.30595",
-      "summary": "arXiv:2612.30595v1 Announce Type: new Abstract: We investigate optical stress forces in temporally dispersive, low-loss dielectric fluids by using a microscopic model of driven electric dipoles. Employing an on-shell Lag…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Representational Similarity Across AI Weather Models",
-      "url": "https://arxiv.org/abs/2612.30599",
-      "summary": "arXiv:2612.30599v1 Announce Type: new Abstract: AI weather models produce skilful forecasts competitive with traditional Numerical Weather Prediction, but it remains unclear whether these independently developed models l…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
-      "url": "https://arxiv.org/abs/2612.30621",
-      "summary": "arXiv:2612.30621v1 Announce Type: new Abstract: We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible fl…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
-      "url": "https://arxiv.org/abs/2612.30632",
-      "summary": "arXiv:2612.30632v1 Announce Type: new Abstract: Neural networks for chemical equilibrium can accelerate reactive flow simulations, but data-driven (DD) approaches require labelled equilibrium solutions and do not guarant…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Crowd accumulation turns bottleneck egress into a social dilemma",
-      "url": "https://arxiv.org/abs/2612.30641",
-      "summary": "arXiv:2612.30641v1 Announce Type: new Abstract: We study a simple model of a crowd that leaves a room through a narrow door, based on the social force model with body compression and sliding friction, in which each pedes…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Polynomial search paths and one-dimensional polynomial minimization in a nonlinear fit",
-      "url": "https://arxiv.org/abs/2612.30642",
-      "summary": "arXiv:2612.30642v1 Announce Type: new Abstract: A nonlinear fit can be difficult when the objective contains broad valleys and shallow secondary minima. This manuscript compares three search paths in parameter space, a s…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials",
-      "url": "https://arxiv.org/abs/2612.30671",
-      "summary": "arXiv:2612.30671v1 Announce Type: new Abstract: High-resolution mirror surface maps are routinely incorporated into optical simulations of interferometers to predict scattering, optical loss, and higher-order mode genera…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
-      "url": "https://arxiv.org/abs/2612.30687",
-      "summary": "arXiv:2612.30687v1 Announce Type: new Abstract: Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Single-digit nanometer resolution soft X-ray ptychography at a bending magnet beamline",
-      "url": "https://arxiv.org/abs/2612.30688",
-      "summary": "arXiv:2612.30688v1 Announce Type: new Abstract: Soft X-ray ptychography is a powerful microscopy technique combining strong contrast mechanisms with high spatial resolution. As ptychography relies on coherent illuminatio…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quantifying the role of tissue compliance in intrathecal drug transport using fluid-structure interaction simulations",
-      "url": "https://arxiv.org/abs/2612.30713",
-      "summary": "arXiv:2612.30713v1 Announce Type: new Abstract: Intrathecal drug delivery is widely used to treat central nervous system disorders by administering therapeutics directly into the cerebrospinal fluid (CSF). However, direc…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities",
-      "url": "https://arxiv.org/abs/2612.30739",
-      "summary": "arXiv:2612.30739v1 Announce Type: new Abstract: A general boundary-engineering framework for synthesizing resonant open cavities with tailored spectral and modal properties is introduced. Starting from generalized sheet …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Simulating the perfect mismatch: How looking away while driving causes front-to-rear crashes",
-      "url": "https://arxiv.org/abs/2612.30750",
-      "summary": "arXiv:2612.30750v1 Announce Type: new Abstract: Taking the eyes off the forward roadway while driving is known as one of the key causal factors behind road crashes, in particular front-to-rear (F2R) crashes where a follo…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Rebound Suppression Mechanisms of Particle-Filled Flexible Shells for Small Body Landings",
-      "url": "https://arxiv.org/abs/2612.30752",
-      "summary": "arXiv:2612.30752v1 Announce Type: new Abstract: Ballistic landing on small bodies can experience rebound uncontrollably under microgravity, risking deviation, instrument damage, and compromised sampling. Inspired by the …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Non-line-of-sight imaging via transient Gaussian field",
-      "url": "https://arxiv.org/abs/2612.30769",
-      "summary": "arXiv:2612.30769v1 Announce Type: new Abstract: The ability to imaging hidden objects or non-line-of-sight (NLOS) imaging represents a frontier in imaging science and computer vision. Despite remarkable advances, these a…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Multi-Scale Persistent Homology for Competitive Collective Systems",
-      "url": "https://arxiv.org/abs/2612.30773",
-      "summary": "arXiv:2612.30773v1 Announce Type: new Abstract: Competitive collective systems, including sports teams contesting a pitch, organise at several named levels at once: individuals, small groups, and a system-wide envelope. …",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Getting out of the water: waves, vortices and the take-off of a parawing foil board",
-      "url": "https://arxiv.org/abs/2612.30781",
-      "summary": "arXiv:2612.30781v1 Announce Type: new Abstract: A parawing foil board is a surfboard carried above the water by a small underwater wing, the foil, and pulled by a hand-held soft kite, the parawing. The most interesting m…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Simultaneous magic trapping for two atomic transitions via polarization engineering",
-      "url": "https://arxiv.org/abs/2612.30783",
-      "summary": "arXiv:2612.30783v1 Announce Type: new Abstract: Magic trapping conditions, in which optical transitions become insensitive to the trapping-light intensity, are essential for the coherent manipulation of neutral atoms. Ex…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Depth-progressive diffusion-prior-regularized full-waveform inversion",
-      "url": "https://arxiv.org/abs/2612.30789",
-      "summary": "arXiv:2612.30789v1 Announce Type: new Abstract: Full-waveform inversion is severely ill-posed, and its accuracy degrades with depth because deep structures are often weakly illuminated, and thus constrained by surface-re…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Gravimetry from a moving platform using a strapdown cold-atom interferometer",
-      "url": "https://arxiv.org/abs/2612.30802",
-      "summary": "arXiv:2612.30802v1 Announce Type: new Abstract: Atom interferometry is a promising technology for marine and airborne gravimetry, as it requires no calibration and is inherently drift-free. However, its implementation ty…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates",
-      "url": "https://arxiv.org/abs/2612.30860",
-      "summary": "arXiv:2612.30860v1 Announce Type: new Abstract: Volumetric imaging typically assembles a volume from sequential measurements, and the specimen has to hold still throughout the scan. Here we present cine Fourier ptycho-to…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A laboratory study of the depth-resolved wave-induced mean flow in a rotating frame",
-      "url": "https://arxiv.org/abs/2612.30877",
-      "summary": "arXiv:2612.30877v1 Announce Type: new Abstract: On a rotating Earth, wave-induced transport results from the Stokes drift in the direction of wave propagation together with an Eulerian-mean current arising due to the Ear…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Superradiant and subradiant coupling for efficient microresonator nonlinear optics",
-      "url": "https://arxiv.org/abs/2612.30889",
-      "summary": "arXiv:2612.30889v1 Announce Type: new Abstract: Optical microresonators strongly enhance light-matter interactions and underpin diverse nonlinear photonic applications, yet maintaining optimal pump loading as nonlinear d…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Covariance of photon-counting CT under paralyzable pulse pileup: Count-count and count-integral correlations and their implications for spectral imaging",
-      "url": "https://arxiv.org/abs/2612.30908",
-      "summary": "arXiv:2612.30908v1 Announce Type: new Abstract: Purpose. Pulse pileup alters the means and covariances of detector signals in photon-counting computed tomography (CT). We develop a unified analytical covariance model for…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Impact of profile effects on yield ratios from shock driven DT$^{3}$He-gas-filled inertial confinement fusion implosions",
-      "url": "https://arxiv.org/abs/2612.30965",
-      "summary": "arXiv:2612.30965v1 Announce Type: new Abstract: Hydrodynamic profile effects represent the impact of spatially and temporally varying implosion ion temperature (T$_{ion}$) and density on nuclear reaction yields from an i…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Mitigating Laser-Plasma Instabilities in Two-Color Light via Shared Langmuir Wave Decay and Cascaded Two-Ion Decay",
-      "url": "https://arxiv.org/abs/2612.31004",
-      "summary": "arXiv:2612.31004v1 Announce Type: new Abstract: Effective control of laser-plasma instabilities is essential for high-gain laser fusion. Using Vlasov-Maxwell simulations of a low-density plasma, we identify two novel non…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Inhomogeneous Doppler Shift Facilitates the Collapse of Turbulent Transport in H-mode Pedestals",
-      "url": "https://arxiv.org/abs/2612.31019",
-      "summary": "arXiv:2612.31019v1 Announce Type: new Abstract: Full-f gyrokinetic simulations of the ASDEX Upgrade H-mode show that the edge ion heat flux collapses through the cross phase, not the amplitude, while eddy decorrelation s…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "The Cost of Equivalent Exchange Law: Complex, Hypercomplex and Dirac-Hestenes Spinors on Adaptive Multiwavelet Grids",
-      "url": "https://arxiv.org/abs/2612.31033",
-      "summary": "arXiv:2612.31033v1 Announce Type: new Abstract: A Dirac spinor has eight real degrees of freedom at each point in space, but how many adaptive grids do we need to represent it? We extend the multiwavelet library MRCPP to…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations",
-      "url": "https://arxiv.org/abs/2612.31047",
-      "summary": "arXiv:2612.31047v1 Announce Type: new Abstract: Convection-permitting ensembles are expected to provide better thunderstorm guidance than convection-parameterizing ensembles, but their computational cost limits domain an…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Probing phonon polariton nonlocality with X rays",
-      "url": "https://arxiv.org/abs/2612.31078",
-      "summary": "arXiv:2612.31078v1 Announce Type: new Abstract: Phonon polaritons can confine infrared light to nanometric volumes, where ionic motion propagates from cell to cell and makes the optical response nonlocal. However, this n…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Pore-scale agent: an agentic framework for autonomous digital-rock simulation",
-      "url": "https://arxiv.org/abs/2612.31102",
-      "summary": "arXiv:2612.31102v1 Announce Type: new Abstract: Agents built on large language models (LLMs) can drive multi-step scientific workflows, but most let a generative model make every coordination decision. On high-performanc…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum",
-      "url": "https://arxiv.org/abs/2612.31104",
-      "summary": "arXiv:2612.31104v1 Announce Type: new Abstract: The photon-number fluctuations of bright squeezed vacuum (BSV) can strongly influence the yield and photon statistics of nonlinear optical processes. Here, we investigate h…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "An Evaluation of Hot and Dry Compound Extremes in AI Climate Models",
-      "url": "https://arxiv.org/abs/2612.31133",
-      "summary": "arXiv:2612.31133v1 Announce Type: new Abstract: Hot and dry extremes that occur at the same time, in the same place, have long garnered attention due to their potential to significantly impact the environment, agricultur…",
-      "ts": 1797829200000,
-      "publishedAt": "2026-12-21T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Emerging new metrics to link Optical Quality and Computer Vision Performance",
-      "url": "https://arxiv.org/abs/2612.31153",
-      "summary": "arXiv:2612.31153v1 Announce Type: new Abstract: The optical quality of camera systems is characterised by the modulation transfer function (MTF), usually reduced to a single-point metric such as MTF50. These metrics were…",
       "ts": 1797829200000,
       "publishedAt": "2026-12-21T05:00:00.000Z"
     }
