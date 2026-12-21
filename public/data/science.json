@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-20T23:10:32.359Z",
+  "updated": "2026-12-21T04:36:56.415Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
+      "url": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html",
+      "summary": "In the classic hero's journey, a film's protagonist overcomes challenges, doubts and setbacks before breaking through even stronger than before. According to new research by faculty at Penn State and the University of Ca…",
+      "ts": 1797816604000,
+      "publishedAt": "2026-12-21T01:30:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Sugar transport in plants is key to crop yields and plant protection",
+      "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+      "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and…",
+      "ts": 1797813001000,
+      "publishedAt": "2026-12-21T00:30:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Using satellites and traditional knowledge to map nature's grocery store",
+      "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+      "summary": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard …",
+      "ts": 1797809401000,
+      "publishedAt": "2026-12-20T23:30:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
@@ -777,30 +801,6 @@
       "summary": "Consumer sentiment lifted for the second consecutive month, rising about 5 index points from November, according to the University of Michigan Surveys of Consumers.",
       "ts": 1797614403000,
       "publishedAt": "2026-12-18T17:20:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
-      "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
-      "summary": "A new study from Costa Rica's Área de Conservación Guanacaste (ACG) has identified 79 species of parasitoid fly previously unknown to science, nearly doubling the number of known species worldwide in the genus Lespesia. …",
-      "ts": 1797614401000,
-      "publishedAt": "2026-12-18T17:20:01.000Z"
-    },
-    {
-      "source": "Science News",
-      "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
-      "url": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
-      "summary": "Like Rudolph’s red nose, the tails and some glands of white-tailed deer glow. But only under ultraviolet light.",
-      "ts": 1797614103000,
-      "publishedAt": "2026-12-18T17:15:03.000Z"
-    },
-    {
-      "source": "Phys.org",
-      "title": "Native plants linked to breeding success in echo parakeet",
-      "url": "https://phys.org/news/2026-12-native-linked-success-echo-parakeet.html",
-      "summary": "New research from the Durrell Institute of Conservation and Ecology at Kent, published in Journal of Applied Ecology, has revealed links between diet and breeding success in the once critically endangered (now vulnerable…",
-      "ts": 1797613207000,
-      "publishedAt": "2026-12-18T17:00:07.000Z"
     }
   ],
   "sources": [
