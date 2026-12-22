@@ -1,7 +1,151 @@
 {
   "ok": true,
-  "updated": "2026-12-22T11:06:55.487Z",
+  "updated": "2026-12-22T18:54:32.065Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+      "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+      "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+      "ts": 1797960996000,
+      "publishedAt": "2026-12-22T17:36:36.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "SpaceNews",
+      "title": "Italian startup Space Industries maps growth plans for new factory",
+      "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+      "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Ital…",
+      "ts": 1797960268000,
+      "publishedAt": "2026-12-22T17:24:28.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+      "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+      "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+      "ts": 1797958912000,
+      "publishedAt": "2026-12-22T17:01:52.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Money, access, power: The MEHA summit",
+      "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+      "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+      "ts": 1797956069000,
+      "publishedAt": "2026-12-22T16:14:29.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that …",
+      "ts": 1797955030000,
+      "publishedAt": "2026-12-22T15:57:10.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+      "ts": 1797954739000,
+      "publishedAt": "2026-12-22T15:52:19.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+      "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+      "ts": 1797954419000,
+      "publishedAt": "2026-12-22T15:46:59.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Deaths caused by infectious diseases are falling, study reports",
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
+      "ts": 1797954102000,
+      "publishedAt": "2026-12-22T15:41:42.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "SpaceNews",
+      "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deploy…",
+      "ts": 1797951600000,
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "IAEA News",
+      "title": "New IAEA Training: Applying AI to Strengthen Nuclear Security",
+      "url": "http://www.iaea.org/newscenter/news/new-iaea-training-applying-ai-to-strengthen-nuclear-security",
+      "summary": "",
+      "ts": 1797951600000,
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: HHS watchdog probes Epic over information blocking",
+      "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+      "summary": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
+      "ts": 1797949931000,
+      "publishedAt": "2026-12-22T14:32:11.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+      "summary": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
+      "ts": 1797948362000,
+      "publishedAt": "2026-12-22T14:06:02.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of t…",
+      "ts": 1797945000000,
+      "publishedAt": "2026-12-22T13:10:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+      "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+      "ts": 1797942056000,
+      "publishedAt": "2026-12-22T12:20:56.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 202…",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "As super El Niño peaks, impact will last through 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "STAT",
       "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
@@ -49,7 +193,7 @@
     },
     {
       "source": "STAT",
-      "title": "STAT+: Dems probe conflicts of interest on influential preventive services panel",
+      "title": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
       "url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
       "summary": "Democrats demand answers from RFK Jr. over blanket conflict-of-interest waivers for preventive care panel members.",
       "ts": 1797931800000,
@@ -667,150 +811,6 @@
       "ts": 1797915600000,
       "publishedAt": "2026-12-22T05:00:00.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Beyond Model Rankings: Auditing EEG Foundation Models on Motor Imagery",
-      "url": "https://arxiv.org/abs/2609.23924",
-      "summary": "arXiv:2609.23924v2 Announce Type: replace-cross Abstract: We audit LaBraM and CBraMod on motor imagery under a validation-locked protocol in which preprocessing, architecture, optimization, freeze depth, checkpoint, temp…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Explainability from Training with Applications to TCR-Epitope Prediction",
-      "url": "https://arxiv.org/abs/2609.36354",
-      "summary": "arXiv:2609.36354v2 Announce Type: replace-cross Abstract: Deep learning models have achieved strong performance in artificial intelligence for science, yet their black-box nature limits our understanding of how they lear…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "State-space symmetry in Boolean network ensembles",
-      "url": "https://arxiv.org/abs/2611.19639",
-      "summary": "arXiv:2611.19639v2 Announce Type: replace-cross Abstract: Studies of evolving Boolean network systems have found that Boolean functions cluster into equivalence classes with a characteristic frequency distribution - a pa…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Structured AI ideation yields physical strategies for epithelial barrier repair",
-      "url": "https://arxiv.org/abs/2611.22988",
-      "summary": "arXiv:2611.22988v2 Announce Type: replace-cross Abstract: AI systems increasingly support literature analysis, candidate evaluation and hypothesis refinement, but enabling researchers to explore research directions beyon…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "CytoCoScientist: Double-Loop RSI by Evolving and Auditing Autonomous Biological Research",
-      "url": "https://arxiv.org/abs/2611.37495",
-      "summary": "arXiv:2611.37495v2 Announce Type: replace-cross Abstract: In long-horizon biological research, data leakage, compositional shifts, and reference changes can inflate apparent gains, while later checks can overturn earlier…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.…",
-      "ts": 1797896628000,
-      "publishedAt": "2026-12-21T23:43:48.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base dev…",
-      "ts": 1797890810000,
-      "publishedAt": "2026-12-21T22:06:50.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompani…",
-      "ts": 1797888440000,
-      "publishedAt": "2026-12-21T21:27:20.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Looks Ahead to Moon Base Mission Control ",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "ts": 1797887116000,
-      "publishedAt": "2026-12-21T21:05:16.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-      "ts": 1797884901000,
-      "publishedAt": "2026-12-21T20:28:21.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back ",
-      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groun…",
-      "ts": 1797884740000,
-      "publishedAt": "2026-12-21T20:25:40.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the…",
-      "ts": 1797882984000,
-      "publishedAt": "2026-12-21T19:56:24.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "ESA",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
-      "ts": 1797882300000,
-      "publishedAt": "2026-12-21T19:45:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy…",
-      "ts": 1797881201000,
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "NIH launches first long Covid drug trial for young people",
-      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-      "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
-      "ts": 1797875588000,
-      "publishedAt": "2026-12-21T17:53:08.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s…",
-      "ts": 1797871017000,
-      "publishedAt": "2026-12-21T16:36:57.000Z",
-      "categoryId": "space"
     }
   ],
   "categories": [
