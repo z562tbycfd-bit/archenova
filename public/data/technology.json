@@ -1,7 +1,43 @@
 {
   "ok": true,
-  "updated": "2026-12-22T18:54:32.065Z",
+  "updated": "2026-12-22T23:43:04.317Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is t…",
+      "ts": 1797978529000,
+      "publishedAt": "2026-12-22T22:28:49.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown…",
+      "ts": 1797976626000,
+      "publishedAt": "2026-12-22T21:57:06.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also annou…",
+      "ts": 1797971395000,
+      "publishedAt": "2026-12-22T20:29:55.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "ts": 1797966000000,
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
     {
       "source": "STAT",
       "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
@@ -127,6 +163,15 @@
       "ts": 1797942056000,
       "publishedAt": "2026-12-22T12:20:56.000Z",
       "categoryId": "bio"
+    },
+    {
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "ai-compute"
     },
     {
       "source": "United Nations News",
@@ -763,51 +808,6 @@
       "title": "Conditional brain charts trace prognostic cortical deviation in mild cognitive impairment to medial temporal atrophy",
       "url": "https://arxiv.org/abs/2610.21660",
       "summary": "arXiv:2610.21660v2 Announce Type: replace Abstract: Brain charts are proposed as clinical references for predicting dementia, but regional cortical norms are modelled without subcortical anatomy and must be refitted at n…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Predicting branch-specific gene expression from single-cell snapshots with hierarchical flow matching",
-      "url": "https://arxiv.org/abs/2612.19119",
-      "summary": "arXiv:2612.19119v2 Announce Type: replace Abstract: Related lineages share transcriptional programmes before they diverge. Single-cell RNA sequencing samples different cells at each stage, making it difficult to predict …",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Dynamic modelling and evaluation of preclinical trials in acute leukaemia",
-      "url": "https://arxiv.org/abs/2601.22971",
-      "summary": "arXiv:2601.22971v3 Announce Type: replace-cross Abstract: Dynamic models are widely used to mathematically describe biological phenomena that evolve over time. One important area of application is leukaemia research, whe…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Noise-Driven Differentiation via Gene Frustration and Epigenetic Fixation",
-      "url": "https://arxiv.org/abs/2604.18185",
-      "summary": "arXiv:2604.18185v3 Announce Type: replace-cross Abstract: Gene expression in cells is stochastic, yet differentiation can display reproducible timing and stable fate commitment. We develop an analytical theory for a prev…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps",
-      "url": "https://arxiv.org/abs/2606.00955",
-      "summary": "arXiv:2606.00955v4 Announce Type: replace-cross Abstract: Despite the growing availability of cryo-electron microscopy (cryo-EM) density maps, effectively leveraging them for protein representation remains challenging. F…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A Matter of Time: Towards a General Theory of Agency",
-      "url": "https://arxiv.org/abs/2606.23122",
-      "summary": "arXiv:2606.23122v3 Announce Type: replace-cross Abstract: Agency is widely invoked in biology, cognitive science, artificial intelligence, and philosophy, yet its organizational basis, its empirical thresholds, and the o…",
       "ts": 1797915600000,
       "publishedAt": "2026-12-22T05:00:00.000Z",
       "categoryId": "bio"
