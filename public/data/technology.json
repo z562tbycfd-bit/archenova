@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-22T23:43:04.317Z",
+  "updated": "2026-12-23T05:13:44.223Z",
   "items": [
     {
       "source": "NASA",
@@ -15,7 +15,7 @@
       "source": "NASA",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown…",
+      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t…",
       "ts": 1797976626000,
       "publishedAt": "2026-12-22T21:57:06.000Z",
       "categoryId": "space"
@@ -27,6 +27,15 @@
       "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also annou…",
       "ts": 1797971395000,
       "publishedAt": "2026-12-22T20:29:55.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "ESA",
+      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
+      "ts": 1797969600000,
+      "publishedAt": "2026-12-22T20:00:00.000Z",
       "categoryId": "space"
     },
     {
@@ -172,6 +181,33 @@
       "ts": 1797940800000,
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "categoryId": "ai-compute"
+    },
+    {
+      "source": "United Nations News",
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds delive…",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first w…",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warne…",
+      "ts": 1797940800000,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -772,42 +808,6 @@
       "title": "Bayesian comparison of Langevin dynamics for cell motility from positional observation",
       "url": "https://arxiv.org/abs/2608.00846",
       "summary": "arXiv:2608.00846v2 Announce Type: replace Abstract: We develop a Bayesian framework for model comparison of second-order Langevin dynamics from position-only trajectories. While approximate increment likelihoods for nonl…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Exhaustive Dynamical Classification of Two-Node Signed Boolean Networks",
-      "url": "https://arxiv.org/abs/2608.19292",
-      "summary": "arXiv:2608.19292v2 Announce Type: replace Abstract: Boolean networks provide a compact framework for modeling regulatory systems, yet their rapidly expanding state spaces make systematic dynamical analysis challenging. H…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Stability of Phase-locked States of Weakly Coupled Izhikevich Neurons",
-      "url": "https://arxiv.org/abs/2610.04025",
-      "summary": "arXiv:2610.04025v2 Announce Type: replace Abstract: The Izhikevich model is a computationally efficient neuron model that can exhibit a wide range of firing patterns observed in the brain. However, it is a discontinuous …",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Rethinking World Models for Biosignals",
-      "url": "https://arxiv.org/abs/2610.17510",
-      "summary": "arXiv:2610.17510v2 Announce Type: replace Abstract: World models promise to learn how systems evolve and respond to actions, enabling simulation, planning and decision-making. Bringing this promise to biosignals requires…",
-      "ts": 1797915600000,
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Conditional brain charts trace prognostic cortical deviation in mild cognitive impairment to medial temporal atrophy",
-      "url": "https://arxiv.org/abs/2610.21660",
-      "summary": "arXiv:2610.21660v2 Announce Type: replace Abstract: Brain charts are proposed as clinical references for predicting dementia, but regional cortical norms are modelled without subcortical anatomy and must be refitted at n…",
       "ts": 1797915600000,
       "publishedAt": "2026-12-22T05:00:00.000Z",
       "categoryId": "bio"
