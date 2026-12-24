@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-24T13:28:00.003Z",
+  "updated": "2026-12-24T19:50:56.721Z",
   "items": [
+    {
+      "source": "STAT",
+      "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+      "ts": 1798138800000,
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "United Nations News",
       "title": "War-torn Sudan launches polio vaccine drive in 12 states",
@@ -498,6 +507,60 @@
       "categoryId": "bio"
     },
     {
+      "source": "Cell",
+      "title": "Architectures of genetic therapy: Innovation in epilepsy",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+      "summary": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temp…",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Cell",
+      "title": "A vitamin checkpoint for antitumor CD8+ T cells",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+      "summary": "In this issue of Cell, Chen and colleagues identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential expression of VB2 transporters between tumor cells and CD8⁺ T cells limits T cell …",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Cell",
+      "title": "Inducing cancer ferroptosis with chemical probes in vivo",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes",
+      "summary": "In this issue of Cell, Naowarojna et al. and Pan et al. report chemical probes for inducing ferroptosis in mouse cancer models. These probes will define cancer contexts for which ferroptosis may be an effective therapeut…",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Cell",
+      "title": "The gut microbiome: A window to the cancer-bearing host",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+      "summary": "In this issue of Cell, Yang et al. establish a large, real-world, pan-cancer microbiome cohort, distinguishing shared and cancer-specific microbial alterations and extending clinical relevance beyond immune checkpoint in…",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Cell",
+      "title": "A scent of safety in numbers",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes",
+      "summary": "In this issue of Cell, Yuan et al. show that communal oviposition in locust depends on egg-associated bacteria producing a volatile that deters predators. Uncovering the molecular mechanisms underlying its production and…",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "Cell",
+      "title": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes",
+      "summary": "This review covers the development and biology of IgA, the antibody most abundant and critical for mucosal immunity. Further, a model is proposed for making long-lived IgA plasma cells that may help with the development …",
+      "ts": 1798070400000,
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
       "source": "NASA",
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -747,69 +810,6 @@
       "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
       "ts": 1798018200000,
       "publishedAt": "2026-12-23T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "3 numbers to watch in the struggle against chronic disease",
-      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
-      "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
-      "ts": 1798018200000,
-      "publishedAt": "2026-12-23T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT’s most memorable photos of 2026",
-      "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
-      "summary": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…",
-      "ts": 1798018200000,
-      "publishedAt": "2026-12-23T09:30:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
-      "ts": 1798002300000,
-      "publishedAt": "2026-12-23T05:05:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Exploring multicellular regulatory networks with a multi-agent AI system",
-      "url": "https://arxiv.org/abs/2612.35868",
-      "summary": "arXiv:2612.35868v1 Announce Type: new Abstract: Identifying ligand--receptor interactions that drive pathogenic cell states can reveal targets for therapeutic intervention. Yet linking intercellular signals to downstream…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Identifiable Feedback-Controlled Latent Flow for Unpaired Single-cell Spatio-Temporal Dynamics",
-      "url": "https://arxiv.org/abs/2612.35877",
-      "summary": "arXiv:2612.35877v1 Announce Type: new Abstract: Reconstructing the gene regulatory dynamics underlying tissue development from unpaired, cross-sectional spatial transcriptomic snapshots poses a significant challenge in s…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks",
-      "url": "https://arxiv.org/abs/2612.35883",
-      "summary": "arXiv:2612.35883v1 Announce Type: new Abstract: Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem. The unknown coefficients interact with both …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "What is stable in a single ECG recording? Channel-level instability of heart-rate variability and of learned representations in three simultaneous ECG channels",
-      "url": "https://arxiv.org/abs/2612.35897",
-      "summary": "arXiv:2612.35897v1 Announce Type: new Abstract: Pretrained electrocardiogram (ECG) encoders are increasingly used, frozen, on the assumption that one recording yields a stable readout of the individual. We tested this wi…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
       "categoryId": "bio"
     }
   ],
