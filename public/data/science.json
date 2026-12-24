@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-24T19:50:55.036Z",
+  "updated": "2026-12-24T23:58:18.260Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+      "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Obse…",
+      "ts": 1798143605000,
+      "publishedAt": "2026-12-24T20:20:05.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Custom protein scaffolds guide crystal growth with atomic precision",
@@ -225,6 +233,46 @@
       "summary": "Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.",
       "ts": 1798106401000,
       "publishedAt": "2026-12-24T10:00:01.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Measuring atom-cloud height with an optical Ramsey interferometer based on retroreflected Doppler-insensitive Raman pulses",
+      "url": "http://link.aps.org/doi/10.1103/rm3d-wrl2",
+      "summary": "Author(s): Ya-Wei Yang, Ju Liu, Xian-Chun Hu, Yao-Yao Xu, Xiao-Chun Duan, and Zhong-Kun Hu Atom-interferometric precision measurements often use an atom cloud as a probe, and its height is an important parameter. Here, w…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Machine-learning-assisted reconstruction of local electronic structure of nonuniformly strained ${\\mathrm{MoS}}_{2}$",
+      "url": "http://link.aps.org/doi/10.1103/wr21-7sz1",
+      "summary": "Author(s): Soumyadip Hazra, Sraboni Dey, Arijit Kayal, Narendra Shah, Renjith Nadarajan, and Joy Mitra Wrinkles and nanobubbles are an integral and often unavoidable part of integrating 2D van der Waals semiconductors in…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Integrated infrared photonics with van der Waals polaritonic waveguides",
+      "url": "http://link.aps.org/doi/10.1103/bygx-49p4",
+      "summary": "Author(s): Xinzhong Chen, Heng Wang, and Mengkun Liu Integrated photonics has expanded rapidly over the past two decades, driven largely by the demand for high-speed optoelectronic systems in telecommunications and data-…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Inverse design of topological interface and corner states in two-dimensional phononic crystals via deep learning",
+      "url": "http://link.aps.org/doi/10.1103/rbyr-f3wj",
+      "summary": "Author(s): Xue-Qian Zhang, Jincheng Tang, Tian-Xue Ma, Yue-Sheng Wang, Vinícius Fonseca Dal Poggetto, and Vicent Romero-García Topological states in phononic crystals (PnCs) exhibit remarkable localization and robustness…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Fabrication of high-quality topological insulator nanodevices from low-carrier-density air-sensitive Sb-substituted ${\\mathbf{Bi}}_{2}{\\mathbf{Se}}_{3}$",
+      "url": "http://link.aps.org/doi/10.1103/h2ws-8dtr",
+      "summary": "Author(s): Linh T. Dang, Ayushi Solanki, Yongjian Wang, Oliver Breunig, and Yoichi Ando High-quality topological insulator (TI) materials are essential for the realization and detection of Majorana bound states in TI–sup…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z"
     },
     {
       "source": "Phys.org",
@@ -751,54 +799,6 @@
       "title": "Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements",
       "url": "https://arxiv.org/abs/2612.39178",
       "summary": "arXiv:2612.39178v1 Announce Type: new Abstract: We introduce Geometry-Generalizable Generative Implicit Neural Representation (G3INR) for reconstructing multiple flow fields on geometries unseen during training. G3INR ta…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Atomic-scale alignment with optical Fisher information routers",
-      "url": "https://arxiv.org/abs/2612.39203",
-      "summary": "arXiv:2612.39203v1 Announce Type: new Abstract: Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multilayer architectures demands an interlayer alignment error substan…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Design and optimization of a Faraday shield for an in-vessel helicon antenna in the APPEL linear device",
-      "url": "https://arxiv.org/abs/2612.39209",
-      "summary": "arXiv:2612.39209v1 Announce Type: new Abstract: The integration of helicon antennas inside vacuum vessels enables close antenna-plasma coupling and compact source configurations, but high RF electric fields can induce pa…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Coupling currents and transient loss in stacked-tape cables: the distributed CATI method",
-      "url": "https://arxiv.org/abs/2612.39234",
-      "summary": "arXiv:2612.39234v1 Announce Type: new Abstract: Stacks of high-temperature superconducting (HTS) tapes, twisted or not, are potential cables for high-field accelerator and fusion magnets. In transient conditions, their l…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Linear Stability of Homogeneous Vehicle Traffic in the Framework of Three-Phase Traffic Theory",
-      "url": "https://arxiv.org/abs/2612.39242",
-      "summary": "arXiv:2612.39242v1 Announce Type: new Abstract: We prove analytically that any steady flow state within the two-dimensional (2D) indifferent zone of car-following---bounded by the synchronization space gap and the safe s…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Generative AI and traditional help in physics homework: Students' use and academic-integrity judgments",
-      "url": "https://arxiv.org/abs/2612.39272",
-      "summary": "arXiv:2612.39272v1 Announce Type: new Abstract: Generative artificial intelligence (AI) has become a readily available source of help for physics homework, but it is unclear how students' use of AI compares with their us…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A hint or the solution: Cross-national patterns of AI use and perceived academic integrity in physics homework",
-      "url": "https://arxiv.org/abs/2612.39289",
-      "summary": "arXiv:2612.39289v1 Announce Type: new Abstract: When physics students use a generative AI assistant for homework, the same tool can provide clarification or a complete solution. We surveyed physics students at Bar-Ilan U…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z"
     }
