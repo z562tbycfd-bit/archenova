@@ -1,7 +1,448 @@
 {
   "ok": true,
-  "updated": "2026-12-24T00:00:07.770Z",
+  "updated": "2026-12-24T05:53:20.058Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photogr…",
+      "ts": 1798088700000,
+      "publishedAt": "2026-12-24T05:05:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Multidimensional Sleep Phenotypes and Incident Depressive and Anxiety Disorders: A Prospective Cohort Study of the China Kadoorie Biobank",
+      "url": "https://arxiv.org/abs/2612.37760",
+      "summary": "arXiv:2612.37760v1 Announce Type: new Abstract: Sleep characteristics often co-occur, yet most studies of depressive and anxiety disorders examine them separately. We identified multidimensional sleep phenotypes in 512,7…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
+      "url": "https://arxiv.org/abs/2612.37767",
+      "summary": "arXiv:2612.37767v1 Announce Type: new Abstract: Predicting unmeasured genes from measured ones is common in spatial transcriptomics, and neighbor-conditioned models are reported to benefit from spatial context. Such repo…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics",
+      "url": "https://arxiv.org/abs/2612.37993",
+      "summary": "arXiv:2612.37993v1 Announce Type: new Abstract: Attribution-based explanation methods are widely used to identify relevant sequence features in genomic deep learning models. However, accurate motif localization does not …",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
+      "url": "https://arxiv.org/abs/2612.37999",
+      "summary": "arXiv:2612.37999v1 Announce Type: new Abstract: Whyte et al. offer a constructive and, in our view, rather appealing proposal on the adaptive nature of perception. Instead of building a theory around a favored experiment…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Proofs and refutations: Notes on the selectional Price equation",
+      "url": "https://arxiv.org/abs/2612.38182",
+      "summary": "arXiv:2612.38182v1 Announce Type: new Abstract: The Price equation has been used for over half a century as an identity to partition and classify evolutionary and ecological changes into broad descriptive categories. At …",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+      "url": "https://arxiv.org/abs/2612.38195",
+      "summary": "arXiv:2612.38195v1 Announce Type: new Abstract: In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- …",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "url": "https://arxiv.org/abs/2612.38435",
+      "summary": "arXiv:2612.38435v1 Announce Type: new Abstract: Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concer…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Higher-order interactions enable emergent coexistence in microbial communities",
+      "url": "https://arxiv.org/abs/2612.38584",
+      "summary": "arXiv:2612.38584v1 Announce Type: new Abstract: Understanding how microbial biodiversity is maintained is a fundamental challenge in ecology. Although species that exclude one another in pairwise competition can neverthe…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Surface geometry and mechanochemical feedback in models of gastrulation",
+      "url": "https://arxiv.org/abs/2612.38740",
+      "summary": "arXiv:2612.38740v1 Announce Type: new Abstract: How can a folding epithelium alter a pattern that in turn drives further folding? In a reaction-diffusion model, equal-area spheroids selected different dipole orientations…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Individual-based control of kinetic SIR-type epidemic models: containing infection heterogeneity",
+      "url": "https://arxiv.org/abs/2612.38794",
+      "summary": "arXiv:2612.38794v1 Announce Type: new Abstract: We introduce a control framework for a recently developed kinetic model of SIR type epidemics. In this model, transitions between compartments follow from elementary stocha…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "url": "https://arxiv.org/abs/2612.38943",
+      "summary": "arXiv:2612.38943v1 Announce Type: new Abstract: When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the n…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "An optimisation principle predicts the evolution of fire resistance in a phenotype-structured model of savanna trees under recurrent fires",
+      "url": "https://arxiv.org/abs/2612.39007",
+      "summary": "arXiv:2612.39007v1 Announce Type: new Abstract: Savannas are among the most frequently burnt ecosystems on Earth, and many savanna trees have adapted to recurrent fires by investing in fire resistance, such as thick bark…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Curvature topological data analysis distinguishes morphological transitions in biology",
+      "url": "https://arxiv.org/abs/2612.39282",
+      "summary": "arXiv:2612.39282v1 Announce Type: new Abstract: We propose curvature combined with topological data analysis to quantify morphological features on the surface of biological structures. Specifically, we deploy multiparame…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Recipient vegetation predicts plant naturalisation and informs invasion screening",
+      "url": "https://arxiv.org/abs/2612.39316",
+      "summary": "arXiv:2612.39316v1 Announce Type: new Abstract: Recipient vegetation records the conditions under which plants assemble, yet global predictions of plant naturalisation rarely use its species composition directly. We lear…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Effects of EEG preprocessing methods on modified diffusion entropy analysis and complexity synchronization",
+      "url": "https://arxiv.org/abs/2612.39562",
+      "summary": "arXiv:2612.39562v1 Announce Type: new Abstract: Electroencephalography (EEG)-derived complexity metrics offer insight into the brain's capacity for adaptive information processing; however, the influence of artifact remo…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "url": "https://arxiv.org/abs/2612.39648",
+      "summary": "arXiv:2612.39648v1 Announce Type: new Abstract: Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the sa…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "url": "https://arxiv.org/abs/2612.39698",
+      "summary": "arXiv:2612.39698v1 Announce Type: new Abstract: Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniPro…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
+      "url": "https://arxiv.org/abs/2612.39731",
+      "summary": "arXiv:2612.39731v1 Announce Type: new Abstract: Background: Sinus venosus atrial septal defects (SVASD) with partial anomalous pulmonary venous return (PAPVR) present complex anatomy that challenges repair strategy plann…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "summary": "arXiv:2612.37772v1 Announce Type: cross Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. W…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+      "url": "https://arxiv.org/abs/2612.37829",
+      "summary": "arXiv:2612.37829v1 Announce Type: cross Abstract: Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting ph…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "GenZ: Universal Compression of FASTA, FASTQ, and FASTR representations",
+      "url": "https://arxiv.org/abs/2612.37945",
+      "summary": "arXiv:2612.37945v1 Announce Type: cross Abstract: Many modern genomic compressors, including recent tools, restrict their alphabet to ACGT or ACGTN, silently discarding the full IUPAC nucleotide code and risking data los…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Higher-order Lie group solvers for protein backbone generative models",
+      "url": "https://arxiv.org/abs/2612.37989",
+      "summary": "arXiv:2612.37989v1 Announce Type: cross Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean dif…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "url": "https://arxiv.org/abs/2612.38052",
+      "summary": "arXiv:2612.38052v1 Announce Type: cross Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencie…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+      "url": "https://arxiv.org/abs/2612.38057",
+      "summary": "arXiv:2612.38057v1 Announce Type: cross Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with the rand…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+      "url": "https://arxiv.org/abs/2612.38216",
+      "summary": "arXiv:2612.38216v1 Announce Type: cross Abstract: An AI system that carries out a full cycle of scientific discovery must configure its laboratory as well as choose its experiments. Successive experiments often need diff…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes",
+      "url": "https://arxiv.org/abs/2612.38469",
+      "summary": "arXiv:2612.38469v1 Announce Type: cross Abstract: Protein function annotations continually expand as new enzyme classes are discovered, requiring models to incorporate new classes without retraining from scratch. Yet cla…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+      "url": "https://arxiv.org/abs/2612.38557",
+      "summary": "arXiv:2612.38557v1 Announce Type: cross Abstract: Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Fo…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
+      "url": "https://arxiv.org/abs/2612.38818",
+      "summary": "arXiv:2612.38818v1 Announce Type: cross Abstract: We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical f…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "url": "https://arxiv.org/abs/2612.38860",
+      "summary": "arXiv:2612.38860v1 Announce Type: cross Abstract: Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libr…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
+      "url": "https://arxiv.org/abs/2612.39118",
+      "summary": "arXiv:2612.39118v1 Announce Type: cross Abstract: Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome org…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Scaling Properties of Fisher Information in COVID-19 Time Series",
+      "url": "https://arxiv.org/abs/2612.39168",
+      "summary": "arXiv:2612.39168v1 Announce Type: cross Abstract: Fisher information measures important insights into the dynamics of various complex systems. Similarities of Fisher information calculated for different systems may indic…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages",
+      "url": "https://arxiv.org/abs/2612.39329",
+      "summary": "arXiv:2612.39329v1 Announce Type: cross Abstract: Randomly splitting bacterial isolates into training and test sets does not account for genetic relationships between isolates. Closely related bacteria often have many ge…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "url": "https://arxiv.org/abs/2612.39413",
+      "summary": "arXiv:2612.39413v1 Announce Type: cross Abstract: Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support com…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "https://arxiv.org/abs/2612.39699",
+      "summary": "arXiv:2612.39699v1 Announce Type: cross Abstract: Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irreg…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Agentic AI for quality assessment and experimental optimization in digital molecular diagnostics",
+      "url": "https://arxiv.org/abs/2501.09218",
+      "summary": "arXiv:2501.09218v2 Announce Type: replace Abstract: Reliable autonomous experimentation requires not only accurate measurement but also determining whether data support a valid scientific conclusion. In digital molecular…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Cellular Adaptation to Signal Fluctuations as Learning",
+      "url": "https://arxiv.org/abs/2607.03545",
+      "summary": "arXiv:2607.03545v2 Announce Type: replace Abstract: Cells represent one of the most fundamental units of life. Underlying their robust performance against environmental variability, such as temporal fluctuations of chemi…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Triple-Phase Multimodal Knowledge Aggregation for Bacterial and Fungal Keratitis Classification: Performance and Geographic Confounding",
+      "url": "https://arxiv.org/abs/2607.03740",
+      "summary": "arXiv:2607.03740v4 Announce Type: replace Abstract: Purpose: To characterize and mitigate geographic performance disparities in bacterial-versus-fungal keratitis classification across populations with opposing organism p…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "HIPNO: Symmetry-Aware Physics-Informed Neural Operators for Noninvasive Hemodynamic Inference",
+      "url": "https://arxiv.org/abs/2608.10011",
+      "summary": "arXiv:2608.10011v2 Announce Type: replace Abstract: Continuous hemodynamic monitoring guides treatment decisions in surgery and intensive care. However, gold-standard signals are only measured in severe cases due to risk…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Inference of Stability Regimes in Natural Ecological Communities",
+      "url": "https://arxiv.org/abs/2609.30154",
+      "summary": "arXiv:2609.30154v2 Announce Type: replace Abstract: Dynamical mean-field theory predicts how species-rich communities behave from interaction statistics that are unknown in nature. We solve the inverse problem: for Lotka…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+      "url": "https://arxiv.org/abs/2612.07960",
+      "summary": "arXiv:2612.07960v2 Announce Type: replace Abstract: Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, docking billio…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Traveling Wave Analysis of a Data-Informed Model of Tumor Invasion with Cell-Cell Interaction Mediated Phenotypic Switching",
+      "url": "https://arxiv.org/abs/2612.23713",
+      "summary": "arXiv:2612.23713v2 Announce Type: replace Abstract: Understanding how phenotypic heterogeneity and cellular plasticity regulate tumor invasion is essential for characterizing the spatiotemporal dynamics of cancer progres…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
+      "url": "https://arxiv.org/abs/2612.31601",
+      "summary": "arXiv:2612.31601v2 Announce Type: replace Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposi…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "The impact of behavioral homophily and conformity on epidemic spreading in networks with large groups",
+      "url": "https://arxiv.org/abs/2605.25875",
+      "summary": "arXiv:2605.25875v2 Announce Type: replace-cross Abstract: Understanding how social behavior influences epidemic dynamics has become a central focus in mathematical epidemiology. In particular, behavioral homophily (the t…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Flexible Flows for Biological Sequence Design",
+      "url": "https://arxiv.org/abs/2606.10543",
+      "summary": "arXiv:2606.10543v3 Announce Type: replace-cross Abstract: Designing functional biological sequences requires navigating vast discrete spaces under strict evolutionary and biophysical constraints. Discrete Flow Matching (…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "Protein aggregation as a free-boundary problem. I. A coarse-grained model and its limits",
+      "url": "https://arxiv.org/abs/2609.27185",
+      "summary": "arXiv:2609.27185v2 Announce Type: replace-cross Abstract: The kinetics of protein aggregation is commonly described by rate equations, in which an aggregate grows at a rate proportional to the mean monomer density and tw…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "url": "https://arxiv.org/abs/2612.17958",
+      "summary": "arXiv:2612.17958v2 Announce Type: replace-cross Abstract: Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limit…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "arXiv q-bio",
+      "title": "A witness of nonclassical information integration in artificial and living systems",
+      "url": "https://arxiv.org/abs/2612.37608",
+      "summary": "arXiv:2612.37608v2 Announce Type: replace-cross Abstract: A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their…",
+      "ts": 1798088400000,
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of ho…",
+      "ts": 1798065728000,
+      "publishedAt": "2026-12-23T22:42:08.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "STAT",
       "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
@@ -369,447 +810,6 @@
       "summary": "arXiv:2612.37204v1 Announce Type: new Abstract: Fasting and social isolation can each induce state-specific cravings. Previous studies have investigated if food cues after fasting and social cues after isolation elicit s…",
       "ts": 1798002000000,
       "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
-      "url": "https://arxiv.org/abs/2612.37254",
-      "summary": "arXiv:2612.37254v1 Announce Type: new Abstract: Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Triangulated molecular surfaces h…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "The other side of plasticity: when change turns inside",
-      "url": "https://arxiv.org/abs/2612.37413",
-      "summary": "arXiv:2612.37413v1 Announce Type: new Abstract: Plasticity is defined as inverse configurational constraint. When all structural coefficients keep their relative proportions, higher plasticity lowers every positive finit…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "isoSeqQC: Improving Accuracy of Long Read Isoform Alignment",
-      "url": "https://arxiv.org/abs/2612.37442",
-      "summary": "arXiv:2612.37442v1 Announce Type: new Abstract: Long read isoform sequencing promises to open doors to find new transcript structures with a complete account of exon usage. However, technical challenges in read alignment…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Plasticity, dynamical stability, and criticality as distinct coordinates of change",
-      "url": "https://arxiv.org/abs/2612.37466",
-      "summary": "arXiv:2612.37466v1 Announce Type: new Abstract: Whether a contextual input changes a system depends not only on its direction and magnitude but also on the system's capacity to respond. I argue that this capacity require…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Structuring contact matrices only by age biases epidemic model outcomes",
-      "url": "https://arxiv.org/abs/2612.37596",
-      "summary": "arXiv:2612.37596v1 Announce Type: new Abstract: Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individ…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "From Semblions to Language in the Motivated Emotional Mind Model",
-      "url": "https://arxiv.org/abs/2612.37634",
-      "summary": "arXiv:2612.37634v1 Announce Type: new Abstract: We extend the Motivated Emotional Mind (MEM) model to describe cognitive and communicative development in embodied agents. Semblions, hierarchical associative memory struct…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Minimal kernel for nonlocal pattern formation in population dynamics",
-      "url": "https://arxiv.org/abs/2612.35821",
-      "summary": "arXiv:2612.35821v1 Announce Type: cross Abstract: We study the nonlocal Fisher--KPP equation with the simplest competition kernel we could conceive, made of three Dirac deltas that represent the competition of an individ…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Inductive Biases in Natural Systems",
-      "url": "https://arxiv.org/abs/2612.36167",
-      "summary": "arXiv:2612.36167v1 Announce Type: cross Abstract: Contemporary AI has achieved remarkable progress through scale and empirical trial and error, yet this paradigm leaves models to learn computational solutions from scratc…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Does deterministic inversion of diffusion models reproduce human brightness illusions?",
-      "url": "https://arxiv.org/abs/2612.36202",
-      "summary": "arXiv:2612.36202v1 Announce Type: cross Abstract: Many brightness illusions have been explained by difference-of-Gaussians (DoG) models, which predict their direction, size dependence and spatial form. Diffusion models h…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Sparse Triangular Solves on the Genotype Representation Graph at Wafer Scale",
-      "url": "https://arxiv.org/abs/2612.36239",
-      "summary": "arXiv:2612.36239v1 Announce Type: cross Abstract: Biobank analyses, such as PCA, repeatedly multiply a genotype matrix by a vector. The genotype representation graph compresses this matrix losslessly, and recent work exp…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
-      "url": "https://arxiv.org/abs/2612.36282",
-      "summary": "arXiv:2612.36282v1 Announce Type: cross Abstract: Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Competition between propulsion and membrane adhesion in deformable active rings",
-      "url": "https://arxiv.org/abs/2612.36735",
-      "summary": "arXiv:2612.36735v1 Announce Type: cross Abstract: The motion of cells in crowded tissue depends on the force generated within each cell and on the mechanical interactions between neighbors. We study this coupling in two-…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A systems-level perspective on C. elegans sensorium through entropy triangles and concept lattices",
-      "url": "https://arxiv.org/abs/2612.36894",
-      "summary": "arXiv:2612.36894v1 Announce Type: cross Abstract: Caenorhabditis elegans encodes diverse chemicals with eleven sensory neuron pairs through graded, distributed responses that vary with stimulus intensity. How this code i…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Critical Period Order Shapes Representational Learning in Connected Sensory Pathways",
-      "url": "https://arxiv.org/abs/2612.36985",
-      "summary": "arXiv:2612.36985v1 Announce Type: cross Abstract: During development, the primary somatosensory, auditory and visual cortices undergo critical periods of heightened plasticity, during which they are strongly shaped by se…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
-      "url": "https://arxiv.org/abs/2612.37146",
-      "summary": "arXiv:2612.37146v1 Announce Type: cross Abstract: Optimal Transport (OT) distances between probability distributions depend critically on the ground metric, which defines the cost of moving mass between observations. In …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Correlation structures in English through the lens of large language models",
-      "url": "https://arxiv.org/abs/2612.37392",
-      "summary": "arXiv:2612.37392v1 Announce Type: cross Abstract: The conditional entropy of a character given the $N$ characters that precede it is a classical probe of the statistical structure of language, and its dependence on $N$ d…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification",
-      "url": "https://arxiv.org/abs/2612.37403",
-      "summary": "arXiv:2612.37403v1 Announce Type: cross Abstract: Pathology foundation models (FMs) provide heterogeneous representations of whole-slide images (WSIs), offering complementary perspectives on diverse tissue morphologies. …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Why a conscious workspace might benefit from quantum memory",
-      "url": "https://arxiv.org/abs/2612.37411",
-      "summary": "arXiv:2612.37411v1 Announce Type: cross Abstract: Quantum entanglement has been proposed as a physical basis for the unity of conscious experience. I suggest that the same entangled state could serve as working memory in…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Non-parametric diffusion models for proteins",
-      "url": "https://arxiv.org/abs/2612.37480",
-      "summary": "arXiv:2612.37480v1 Announce Type: cross Abstract: Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models",
-      "url": "https://arxiv.org/abs/2612.37554",
-      "summary": "arXiv:2612.37554v1 Announce Type: cross Abstract: Sequence-to-function models in genomics are now applied to whole cohorts, one haplotype at a time, although the haplotypes at a locus differ at only a few positions. We d…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A witness of nonclassical information integration in artificial and living systems",
-      "url": "https://arxiv.org/abs/2612.37608",
-      "summary": "arXiv:2612.37608v1 Announce Type: cross Abstract: A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constit…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "The dimensions behind a rosette: Planar cell rearrangements from metric graphs",
-      "url": "https://arxiv.org/abs/2612.37629",
-      "summary": "arXiv:2612.37629v1 Announce Type: cross Abstract: We propose metric graphs, together with the Voronoi tessellations they induce, as a geometric reference model for planar cell rearrangements coupled to an underlying grap…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Geometric landscape of high-dimensional neural gradient dynamics",
-      "url": "https://arxiv.org/abs/2410.19348",
-      "summary": "arXiv:2410.19348v2 Announce Type: replace Abstract: High dimensional dynamics play a vital role in brain function, ecological systems, and neuro- inspired machine learning. Where and how these dynamics are distributed in…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Integrating protein sequence embeddings with structure via graph-based deep learning for single-residue property prediction",
-      "url": "https://arxiv.org/abs/2502.17294",
-      "summary": "arXiv:2502.17294v3 Announce Type: replace Abstract: Understanding the intertwined contributions of amino acid sequence and spatial structure is essential to explain protein behaviour. Here, we introduce INFUSSE (Integrat…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Context-Dependent Autonomic Responses in Social Anxiety During Cognitive-Emotional Stress",
-      "url": "https://arxiv.org/abs/2507.15871",
-      "summary": "arXiv:2507.15871v3 Announce Type: replace Abstract: Social anxiety disorder (SAD) is associated with heightened physiological arousal during socially evaluative situations, yet it remains unclear whether similar autonomi…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model",
-      "url": "https://arxiv.org/abs/2603.29176",
-      "summary": "arXiv:2603.29176v2 Announce Type: replace Abstract: Parkinson's disease (PD) affects over ten million people worldwide. Although temporal interference (TI) and deep brain stimulation (DBS) are promising therapies, marked…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Quo nomine vis vocari? Random-copying, conformity, and anti-conformity in the temporal sequence of papal names",
-      "url": "https://arxiv.org/abs/2605.07028",
-      "summary": "arXiv:2605.07028v3 Announce Type: replace Abstract: The study of cultural evolution seeks to understand the processes by which behavioral variants are chosen in human cultures over time. The selection of new popes, each …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Sharp transitions between optimal therapy regimes reveal robust dosing strategies against drug-induced persistence",
-      "url": "https://arxiv.org/abs/2611.00295",
-      "summary": "arXiv:2611.00295v2 Announce Type: replace Abstract: Anti-cancer drug treatment can induce tumor cells to adopt reversible drug-tolerant persister states, facilitating resistance evolution and eventual treatment failure. …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Allosteric pathways revisited: conduction without a dominant path",
-      "url": "https://arxiv.org/abs/2612.25498",
-      "summary": "arXiv:2612.25498v2 Announce Type: replace Abstract: Allostery allows a perturbation at one site to alter protein function at a distant site, but how propagation relates to function, and whether it follows one dominant pa…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "LAYER: A Quantitative Explainable AI Framework for Decoding Tissue-Layer Drivers of Myofascial Low Back Pain",
-      "url": "https://arxiv.org/abs/2511.21767",
-      "summary": "arXiv:2511.21767v2 Announce Type: replace-cross Abstract: Myofascial pain (MP) is a leading cause of chronic low back pain, yet its tissue-level drivers remain poorly defined and lack reliable image biomarkers. Existing …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "NUMA balancing hampering performance of spiking network simulations",
-      "url": "https://arxiv.org/abs/2607.22275",
-      "summary": "arXiv:2607.22275v3 Announce Type: replace-cross Abstract: Computing centers today mostly operate conventional CPU- and GPU-based systems, where the direct way of decreasing energy consumption is a reduction in the applic…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Conditional reciprocity under reputation-modulated reinforcement learning",
-      "url": "https://arxiv.org/abs/2608.20016",
-      "summary": "arXiv:2608.20016v2 Announce Type: replace-cross Abstract: Behavioral experiments have shown that reputation plays an important role in guiding reciprocal behavior; individuals who have helped others are more likely to re…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "PharmAgents2: Towards Autonomous End-to-End Drug Discovery",
-      "url": "https://arxiv.org/abs/2611.07653",
-      "summary": "arXiv:2611.07653v2 Announce Type: replace-cross Abstract: Drug discovery requires continuous scientific decision-making across a vast research space. We introduce PharmAgents2, an autonomous system for end-to-end drug di…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
-      "url": "https://arxiv.org/abs/2611.36444",
-      "summary": "arXiv:2611.36444v2 Announce Type: replace-cross Abstract: Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
-      "url": "https://arxiv.org/abs/2611.40569",
-      "summary": "arXiv:2611.40569v2 Announce Type: replace-cross Abstract: Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measuremen…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
-      "url": "https://arxiv.org/abs/2612.07882",
-      "summary": "arXiv:2612.07882v2 Announce Type: replace-cross Abstract: Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. Th…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Number of Distinct Trees Displayed by a Tree-Child Network",
-      "url": "https://arxiv.org/abs/2612.25105",
-      "summary": "arXiv:2612.25105v2 Announce Type: replace-cross Abstract: Let $N$ be a tree-child network and let $S$ be a minimal tree-child sequence that reduces $N$. We show that the tree-child networks on the same leaf set displayed…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "ts": 1797984000000,
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is t…",
-      "ts": 1797978529000,
-      "publishedAt": "2026-12-22T22:28:49.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of t…",
-      "ts": 1797976626000,
-      "publishedAt": "2026-12-22T21:57:06.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also annou…",
-      "ts": 1797971395000,
-      "publishedAt": "2026-12-22T20:29:55.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "ESA",
-      "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
-      "ts": 1797969600000,
-      "publishedAt": "2026-12-22T20:00:00.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "OpenAI",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "ts": 1797966000000,
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
-      "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
-      "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
-      "ts": 1797960996000,
-      "publishedAt": "2026-12-22T17:36:36.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "SpaceNews",
-      "title": "Italian startup Space Industries maps growth plans for new factory",
-      "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-      "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Ital…",
-      "ts": 1797960268000,
-      "publishedAt": "2026-12-22T17:24:28.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-      "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
-      "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
-      "ts": 1797958912000,
-      "publishedAt": "2026-12-22T17:01:52.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "STAT",
-      "title": "STAT+: Money, access, power: The MEHA summit",
-      "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
-      "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
-      "ts": 1797956069000,
-      "publishedAt": "2026-12-22T16:14:29.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that …",
-      "ts": 1797955030000,
-      "publishedAt": "2026-12-22T15:57:10.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "STAT",
-      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
-      "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
-      "ts": 1797954739000,
-      "publishedAt": "2026-12-22T15:52:19.000Z",
       "categoryId": "bio"
     }
   ],
