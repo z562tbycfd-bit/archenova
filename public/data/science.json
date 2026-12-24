@@ -1,7 +1,127 @@
 {
   "ok": true,
-  "updated": "2026-12-23T19:49:17.468Z",
+  "updated": "2026-12-24T00:00:04.602Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+      "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+      "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering,…",
+      "ts": 1798068002000,
+      "publishedAt": "2026-12-23T23:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
+      "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+      "summary": "When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than b…",
+      "ts": 1798066801000,
+      "publishedAt": "2026-12-23T23:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "'Bobwhite!' Male quail put an individual twist on their namesake call",
+      "url": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
+      "summary": "The bobwhite quail is known for the piercing \"bob-white\" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discovered that each is unique to the individua…",
+      "ts": 1798065603000,
+      "publishedAt": "2026-12-23T22:40:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+      "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
+      "summary": "When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thaw…",
+      "ts": 1798064401000,
+      "publishedAt": "2026-12-23T22:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Ice Age remains reveal life at La Garma, from butchering animals to keeping house",
+      "url": "https://phys.org/news/2026-12-ice-age-reveal-life-la.html",
+      "summary": "Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains foun…",
+      "ts": 1798063201000,
+      "publishedAt": "2026-12-23T22:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+      "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the …",
+      "ts": 1798062003000,
+      "publishedAt": "2026-12-23T21:40:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Zebra finches use the same brain clock to remember songs and sing them",
+      "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+      "summary": "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-…",
+      "ts": 1798060804000,
+      "publishedAt": "2026-12-23T21:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "'Bat-friendly' amber lighting may not be so bat-friendly after all",
+      "url": "https://phys.org/news/2026-12-friendly-amber.html",
+      "summary": "Switching to \"wildlife-friendly\" LED lights may not be enough to protect a rare species of bat, say scientists at the University of Bath, who have published new research highlighting that reducing artificial light at nig…",
+      "ts": 1798059608000,
+      "publishedAt": "2026-12-23T21:00:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "The hidden language barrier of math word problems",
+      "url": "https://phys.org/news/2026-12-hidden-language-barrier-math-word.html",
+      "summary": "A teacher buys three packs of pencils, each containing 24 pencils of red, blue and green. She distributes the pencils equally among six students. How many pencils does each student receive? If you're stumped, it might no…",
+      "ts": 1798059606000,
+      "publishedAt": "2026-12-23T21:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How ancient Mesopotamians built the world's first trade networks",
+      "url": "https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html",
+      "summary": "How and why do states, markets and other large-scale institutions emerge? This is a question that historians, anthropologists and social scientists have long debated.",
+      "ts": 1798058408000,
+      "publishedAt": "2026-12-23T20:40:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Younger and older bilingual adults detect word boundaries equally well, Basque study suggests",
+      "url": "https://phys.org/news/2026-12-younger-older-bilingual-adults-word.html",
+      "summary": "You need only listen to an unfamiliar language to know how difficult it is to determine where a word begins and where it ends—what we hear is a continuous stream of sounds. \"However, if we are familiar with the language,…",
+      "ts": 1798058401000,
+      "publishedAt": "2026-12-23T20:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+      "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+      "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet …",
+      "ts": 1798057208000,
+      "publishedAt": "2026-12-23T20:20:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+      "summary": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are s…",
+      "ts": 1798057205000,
+      "publishedAt": "2026-12-23T20:20:05.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Cooling locks CO₂ already captured by amines into ice-like crystals",
+      "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
+      "summary": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solut…",
+      "ts": 1798056010000,
+      "publishedAt": "2026-12-23T20:00:10.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How citizen science keeps the memory of Fukushima alive",
+      "url": "https://phys.org/news/2026-12-citizen-science-memory-fukushima-alive.html",
+      "summary": "How do societies remember disasters whose consequences continue long after the events themselves have faded from public attention? A new book chapter by Yasuhito Abe, an associate professor at Doshisha University, explor…",
+      "ts": 1798056005000,
+      "publishedAt": "2026-12-23T20:00:05.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
@@ -679,126 +799,6 @@
       "title": "Anatomical--Functional Perforator Correspondence Measurement by Multimodal DIRT--CTA Fusion in DIEP Flap Planning",
       "url": "https://arxiv.org/abs/2612.36212",
       "summary": "arXiv:2612.36212v1 Announce Type: new Abstract: Preoperative perforator assessment for deep inferior epigastric artery perforator (DIEP) flap reconstruction requires anatomical information on candidate vessels and functi…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Rapid Detector Characterization Using a Sparsely Connected Neural Network Based on Full-Energy Peak Efficiency Responses",
-      "url": "https://arxiv.org/abs/2612.36248",
-      "summary": "arXiv:2612.36248v1 Announce Type: new Abstract: Full-energy peak efficiency (FEPE) is a key quantity in gamma-ray spectrometry. Simulation offers a convenient way to determine FEPE in different measurement scenarios, and…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Radiative Forcing and Adjustments in the Observed Increase in Earth's Energy Imbalance",
-      "url": "https://arxiv.org/abs/2612.36256",
-      "summary": "arXiv:2612.36256v1 Announce Type: new Abstract: During 2001-2025, instantaneous radiative forcing increased mainly in the longwave, yet Earth's energy imbalance grew because the planet absorbed more sunlight. We use a ne…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Altermagnetic Canalization of Light",
-      "url": "https://arxiv.org/abs/2612.36268",
-      "summary": "arXiv:2612.36268v1 Announce Type: new Abstract: A waveguide confines light to its own real-space structure. Canalization lifts this spatial constraint by guiding light using momentum-space structure, where band geometry …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Emergent Bifurcation Dynamics in Coupled Auditory Oscillators",
-      "url": "https://arxiv.org/abs/2612.36298",
-      "summary": "arXiv:2612.36298v1 Announce Type: new Abstract: Active nonlinear processes underlie the remarkable sensitivity of hearing. We develop a noninvasive framework to probe their dynamics through the entrainment of spontaneous…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Nonreciprocal molecular phonon laser via coherent--dissipative interference",
-      "url": "https://arxiv.org/abs/2612.36312",
-      "summary": "arXiv:2612.36312v1 Announce Type: new Abstract: Unequal pump injection can favor one excitation port of a phonon laser even when optical transmission is reciprocal. We propose a nonreciprocal molecular phonon laser in wh…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Ultrahigh Gain ($\\beta\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
-      "url": "https://arxiv.org/abs/2612.36320",
-      "summary": "arXiv:2612.36320v1 Announce Type: new Abstract: We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg fi…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Switching probability of perpendicular magnetization driven by spin-orbit torque at zero applied magnetic field",
-      "url": "https://arxiv.org/abs/2612.36335",
-      "summary": "arXiv:2612.36335v1 Announce Type: new Abstract: Probabilistic switching of perpendicular magnetization driven by spin-orbit torque (SOT) has shown considerable potential for true/physical random number generation, probab…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spatial filtering and stability in broad-area semiconductor lasers: from paraxial to nonparaxial coupling",
-      "url": "https://arxiv.org/abs/2612.36360",
-      "summary": "arXiv:2612.36360v1 Announce Type: new Abstract: Filamentation limits the brightness of broad-area edge-emitting semiconductor lasers. An active two-dimensional grating couples axial light to oblique waves and provides an…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Frequency response of pulsatile thixotropic flows",
-      "url": "https://arxiv.org/abs/2612.36430",
-      "summary": "arXiv:2612.36430v1 Announce Type: new Abstract: Structural relaxation adds a material time scale to pulsatile conduit flow. We derive the small-amplitude pressure-flow response of inelastic fluids with one scalar structu…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Expanding the Expressive Power of Optical Computing For Universal Function Approximation Through Phase-keyed Temporal Processing",
-      "url": "https://arxiv.org/abs/2612.36455",
-      "summary": "arXiv:2612.36455v1 Announce Type: new Abstract: Diffractive optical processors can approximate nonlinear functions without nonlinear optical materials, but their expressive power is constrained by available computational…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Semi-Empirical Model of DBD Plasma Thrust at Sub-Atmospheric Pressures",
-      "url": "https://arxiv.org/abs/2612.36470",
-      "summary": "arXiv:2612.36470v1 Announce Type: new Abstract: Ambient pressure strongly influences dielectric barrier discharge (DBD) plasma actuators, yet its effects remain incompletely characterized in practical thrust and body-for…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Understanding Mechanisms of Target Search in the Presence of Autocatalytic Replication",
-      "url": "https://arxiv.org/abs/2612.36509",
-      "summary": "arXiv:2612.36509v1 Announce Type: new Abstract: Many biological systems simultaneously use autocatalysis and target search to support their functioning. Although the role of each of them separately is relatively well und…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Investigation on the radiobiological effects of BNCT for the construction of an accelerator-based BNCT facility",
-      "url": "https://arxiv.org/abs/2612.36520",
-      "summary": "arXiv:2612.36520v1 Announce Type: new Abstract: Boron Neutron Capture Therapy (BNCT) is distinguished from other radiotherapy modalities by its selectivity, which is based on biochemical targeting rather than geometric b…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Influences of the Hall effect on small-scale dynamos: from the shell-to-shell method to the coarse-graining method",
-      "url": "https://arxiv.org/abs/2612.36525",
-      "summary": "arXiv:2612.36525v1 Announce Type: new Abstract: The small-scale dynamo offers a robust explanation for strong magnetic fields in astrophysical plasmas. The classical theory assumes single-fluid magnetohydrodynamics (MHD)…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dynamic Mechanics of Single-Polymer Chains Under Forced Sinusoidal Oscillation",
-      "url": "https://arxiv.org/abs/2612.36536",
-      "summary": "arXiv:2612.36536v1 Announce Type: new Abstract: Dynamic mechanical analysis, which measures how a material responds to oscillatory loading, is central to understanding how polymeric materials store and dissipate energy, …",
       "ts": 1798002000000,
       "publishedAt": "2026-12-23T05:00:00.000Z"
     }
