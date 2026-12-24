@@ -1,7 +1,55 @@
 {
   "ok": true,
-  "updated": "2026-12-24T05:53:19.381Z",
+  "updated": "2026-12-24T13:27:57.151Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Gallium oxide detector achieves improved energy resolution",
+      "url": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+      "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+      "ts": 1798116001000,
+      "publishedAt": "2026-12-24T12:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New annealing method enables low-loss scaling of perovskite solar modules",
+      "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
+      "summary": "Perovskite solar modules are an emerging photovoltaic technology that uses light-absorbing materials. The modules consist of multiple interconnected perovskite solar cells assembled into a larger device. Perovskite solar…",
+      "ts": 1798114802000,
+      "publishedAt": "2026-12-24T12:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A new way to read risk signals when energy markets are in turmoil",
+      "url": "https://phys.org/news/2026-12-energy-turmoil.html",
+      "summary": "When energy markets are in turmoil, how reliable are the risk signals they send? Price shocks in crude oil, natural gas and other energy markets can spread across interconnected markets, affecting electricity prices, tra…",
+      "ts": 1798113604000,
+      "publishedAt": "2026-12-24T12:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+      "url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+      "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+      "ts": 1798110001000,
+      "publishedAt": "2026-12-24T11:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "An unlikely transformation: Turning plastic waste into food ingredients",
+      "url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "summary": "Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.",
+      "ts": 1798106401000,
+      "publishedAt": "2026-12-24T10:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
+      "url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+      "summary": "The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap …",
+      "ts": 1798097078000,
+      "publishedAt": "2026-12-24T07:24:38.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "When Old Is New: Can Aging Transportation Infrastructure Provide the Perfect Implementation Spots for Regional Air Mobility?",
@@ -751,54 +799,6 @@
       "title": "Diffusion-entropy scaling across dimensions",
       "url": "https://arxiv.org/abs/2505.11036",
       "summary": "arXiv:2505.11036v2 Announce Type: cross Abstract: A quantitative relationship between the diffusion coefficient $D$ of a tagged particle in a liquid and the entropy $S$ of that liquid has long been sought, as it would al…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Phase behaviour and defect structure of soft rods on a sphere",
-      "url": "https://arxiv.org/abs/2510.27201",
-      "summary": "arXiv:2510.27201v1 Announce Type: cross Abstract: Using particle-resolved molecular-dynamics simulations, we compute the phase diagram for soft repulsive spherocylinders confined on the surface of a sphere. While crystal…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
-      "url": "https://arxiv.org/abs/2612.37793",
-      "summary": "arXiv:2612.37793v1 Announce Type: cross Abstract: Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected a…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Tensor-Network Balanced Truncation for Open Quantum Dynamics",
-      "url": "https://arxiv.org/abs/2612.37806",
-      "summary": "arXiv:2612.37806v1 Announce Type: cross Abstract: Long-time simulation of open quantum systems is key to understanding photosynthetic energy transfer, ultrafast spectroscopy, and collective quantum emission. In realistic…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Tuning Nucleation Site Distribution to Regulate Lithium Dendrite Growth",
-      "url": "https://arxiv.org/abs/2612.37852",
-      "summary": "arXiv:2612.37852v1 Announce Type: cross Abstract: Lithium metal is a promising anode material for high-energy batteries, but dendrite formation limits its practical use. We combine Brownian dynamics simulations of potent…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Continuum Model for Complex Secondary Flows in Dense Granular Media",
-      "url": "https://arxiv.org/abs/2612.37859",
-      "summary": "arXiv:2612.37859v1 Announce Type: cross Abstract: In dense granular flows, interactions with boundaries and free surfaces produce complex flow dynamics, including recirculating currents transverse to the primary flow kno…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Deep learning for continuous lead-time prediction of thermoacoustic instabilities in an annular combustor",
-      "url": "https://arxiv.org/abs/2612.37983",
-      "summary": "arXiv:2612.37983v1 Announce Type: cross Abstract: This paper introduces a deep-learning approach for forecasting thermoacoustic instability (TAI) onset as a continuous lead-time regression problem from raw pressure signa…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z"
     }

@@ -1,7 +1,70 @@
 {
   "ok": true,
-  "updated": "2026-12-24T05:53:20.058Z",
+  "updated": "2026-12-24T13:28:00.003Z",
   "items": [
+    {
+      "source": "United Nations News",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from…",
+      "ts": 1798113600000,
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on …",
+      "ts": 1798113600000,
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau…",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "ts": 1798106400000,
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+      "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+      "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+      "ts": 1798104600000,
+      "publishedAt": "2026-12-24T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: Women’s health needs more than recognition. It needs science",
+      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+      "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+      "ts": 1798104600000,
+      "publishedAt": "2026-12-24T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+      "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+      "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+      "ts": 1798104600000,
+      "publishedAt": "2026-12-24T09:30:00.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
@@ -745,69 +808,6 @@
       "title": "What is stable in a single ECG recording? Channel-level instability of heart-rate variability and of learned representations in three simultaneous ECG channels",
       "url": "https://arxiv.org/abs/2612.35897",
       "summary": "arXiv:2612.35897v1 Announce Type: new Abstract: Pretrained electrocardiogram (ECG) encoders are increasingly used, frozen, on the assumption that one recording yields a stable readout of the individual. We tested this wi…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Are hornet-killing bee balls thermostats? A solvable heat-balance model fitted to field records",
-      "url": "https://arxiv.org/abs/2612.35988",
-      "summary": "arXiv:2612.35988v1 Announce Type: new Abstract: Asian and European honeybees kill predatory hornets by engulfing them in a ball of workers and heating it to about 45 degrees C. Whether this plateau is a set point or the …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Motivated Emotional Mind: Selective Reactivation of Sensory Maps",
-      "url": "https://arxiv.org/abs/2612.36029",
-      "summary": "arXiv:2612.36029v1 Announce Type: new Abstract: Within the Motivated Emotional Mind (MEM) model, we investigate a circuit inspired by the organisation of the visual cortex. It connects a lower-level sensory map, as in pr…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
-      "url": "https://arxiv.org/abs/2612.36122",
-      "summary": "arXiv:2612.36122v1 Announce Type: new Abstract: Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired state…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
-      "url": "https://arxiv.org/abs/2612.36129",
-      "summary": "arXiv:2612.36129v1 Announce Type: new Abstract: Biological neural systems exhibit collective dynamics, including oscillations, temporal coherence, and dynamical transitions across diverse scales. Building on the theory o…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
-      "url": "https://arxiv.org/abs/2612.36156",
-      "summary": "arXiv:2612.36156v1 Announce Type: new Abstract: Although humans and now machines (let alone many animals) can perform interesting and useful visual tasks using single images as the only input, the full breadth of human v…",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Brief Announcement: On the Linearity of the Number of Mediators of Co-dependent Microbial Consortia",
-      "url": "https://arxiv.org/abs/2612.37104",
-      "summary": "arXiv:2612.37104v1 Announce Type: new Abstract: We call a microbial consortium co-dependent if each member strain thrives only if every member strain does. We use a chemical reaction network with mass-action kinetics to …",
-      "ts": 1798002000000,
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Probing the Representational Structure of Food and Social Craving in the Human Brain",
-      "url": "https://arxiv.org/abs/2612.37204",
-      "summary": "arXiv:2612.37204v1 Announce Type: new Abstract: Fasting and social isolation can each induce state-specific cravings. Previous studies have investigated if food cues after fasting and social cues after isolation elicit s…",
       "ts": 1798002000000,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "categoryId": "bio"
