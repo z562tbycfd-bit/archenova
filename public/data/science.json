@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-25T19:37:53.090Z",
+  "updated": "2026-12-25T23:45:49.122Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+      "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally s…",
+      "ts": 1798230001000,
+      "publishedAt": "2026-12-25T20:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
@@ -791,14 +799,6 @@
       "title": "Versatile photonic integration of modulation-free stabilized lasers",
       "url": "https://arxiv.org/abs/2602.23160",
       "summary": "arXiv:2602.23160v2 Announce Type: replace Abstract: Ultra-low-noise stabilized lasers are a fundamental tool for precision quantum technologies, optical clocks, microwave and millimetre-wave generation, gravitational and…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dynamical Mean-Field Reduction for Recurrent Networks with Cauchy Couplings",
-      "url": "https://arxiv.org/abs/2603.18478",
-      "summary": "arXiv:2603.18478v2 Announce Type: replace Abstract: Dynamical mean-field theories with non-Gaussian disorder generally retain a dependence on the full effective single-site path. We show that the large-indegree cavity DM…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
