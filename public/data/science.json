@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-25T13:16:55.303Z",
+  "updated": "2026-12-25T19:37:53.090Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+      "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the fin…",
+      "ts": 1798219201000,
+      "publishedAt": "2026-12-25T17:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+      "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason Un…",
+      "ts": 1798214402000,
+      "publishedAt": "2026-12-25T16:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a bil…",
+      "ts": 1798209001000,
+      "publishedAt": "2026-12-25T14:30:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Which molecular properties allow us to detect smells? It depends on the smell",
@@ -775,30 +799,6 @@
       "title": "Dynamical Mean-Field Reduction for Recurrent Networks with Cauchy Couplings",
       "url": "https://arxiv.org/abs/2603.18478",
       "summary": "arXiv:2603.18478v2 Announce Type: replace Abstract: Dynamical mean-field theories with non-Gaussian disorder generally retain a dependence on the full effective single-site path. We show that the large-indegree cavity DM…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Near-Field Coupling of Polypropylene Dielectric Waveguide Routed Near PCB Board at Terahertz Frequencies",
-      "url": "https://arxiv.org/abs/2603.24966",
-      "summary": "arXiv:2603.24966v4 Announce Type: replace Abstract: Terahertz (THz) dielectric waveguides are promising physical channels for short-reach interconnects, but their air-clad guided fields may interact with nearby printed-c…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quantitative Evaluation of a Hybrid Target for Ultraslow-Muon Production in $\\mu$TRISTAN",
-      "url": "https://arxiv.org/abs/2605.25580",
-      "summary": "arXiv:2605.25580v2 Announce Type: replace Abstract: We present the first quantitative evaluation of the hybrid target concept proposed in $\\mu$TRISTAN. The $\\mu$TRISTAN project is a positive-muon collider concept based o…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Continuous Spin Phase Modulation: A Method for Measuring Neutron Velocity Spread",
-      "url": "https://arxiv.org/abs/2605.28661",
-      "summary": "arXiv:2605.28661v2 Announce Type: replace Abstract: We present continuous spin phase modulation (CSPM), a new method for measuring the velocity spread of a neutron beam with high precision. Based on the precise manipulat…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
