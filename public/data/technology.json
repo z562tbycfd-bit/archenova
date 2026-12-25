@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-25T05:42:13.902Z",
+  "updated": "2026-12-25T13:16:57.298Z",
   "items": [
+    {
+      "source": "MIT Technology Review",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea…",
+      "ts": 1798192800000,
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+      "ts": 1798175100000,
+      "publishedAt": "2026-12-25T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "arXiv q-bio",
       "title": "CellScientist: Grounding Autonomous Scientific Discovery in Biological Knowledge and Data",
@@ -792,24 +810,6 @@
       "summary": "arXiv:2612.17958v2 Announce Type: replace-cross Abstract: Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limit…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "A witness of nonclassical information integration in artificial and living systems",
-      "url": "https://arxiv.org/abs/2612.37608",
-      "summary": "arXiv:2612.37608v2 Announce Type: replace-cross Abstract: A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "Cell",
-      "title": "Architectures of genetic therapy: Innovation in epilepsy",
-      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
-      "summary": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temp…",
-      "ts": 1798070400000,
-      "publishedAt": "2026-12-24T00:00:00.000Z",
       "categoryId": "bio"
     }
   ],

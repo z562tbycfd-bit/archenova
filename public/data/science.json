@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-25T05:42:10.820Z",
+  "updated": "2026-12-25T13:16:55.303Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate i…",
+      "ts": 1798200001000,
+      "publishedAt": "2026-12-25T12:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+      "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+      "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
+      "ts": 1798198802000,
+      "publishedAt": "2026-12-25T11:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Australia's Sydney shivers through coldest Christmas in years",
+      "url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
+      "summary": "Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.",
+      "ts": 1798197635000,
+      "publishedAt": "2026-12-25T11:20:35.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Wretched US weather prompts holiday travel chaos",
+      "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+      "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
+      "ts": 1798197581000,
+      "publishedAt": "2026-12-25T11:19:41.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "Optimizing the design of food packaging containing phase-change material using experimental and numerical approaches",
@@ -767,38 +799,6 @@
       "title": "Continuous Spin Phase Modulation: A Method for Measuring Neutron Velocity Spread",
       "url": "https://arxiv.org/abs/2605.28661",
       "summary": "arXiv:2605.28661v2 Announce Type: replace Abstract: We present continuous spin phase modulation (CSPM), a new method for measuring the velocity spread of a neutron beam with high precision. Based on the precise manipulat…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-order exceptional points and the topology of temporal coherent perfect absorption",
-      "url": "https://arxiv.org/abs/2607.14912",
-      "summary": "arXiv:2607.14912v3 Announce Type: replace Abstract: In non-Hermitian photonics, high-order exceptional points (EPs) enable topological control over multiple optical states. However, the interplay between spectral topolog…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Modeling ultrarelativistic streaming plasma instabilities under the quasistatic approximation",
-      "url": "https://arxiv.org/abs/2607.24214",
-      "summary": "arXiv:2607.24214v2 Announce Type: replace Abstract: Plasma streaming instabilities excited by relativistic charged particle beams play a pivotal role in astrophysical and laboratory environments. Their numerical study, h…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quasistatic modeling of ultrarelativistic beam-plasma instabilities",
-      "url": "https://arxiv.org/abs/2607.24234",
-      "summary": "arXiv:2607.24234v2 Announce Type: replace Abstract: Relativistic particle beams propagating through dense plasmas are susceptible to streaming instabilities governing the system dynamics in astrophysical and laboratory s…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Weather Emulators at the Frontier of Heat Extremes Predictability",
-      "url": "https://arxiv.org/abs/2607.28220",
-      "summary": "arXiv:2607.28220v2 Announce Type: replace Abstract: Atmospheric predictability declines rapidly beyond the next ten days, such that forecasts at longer lead times primarily convey large-scale trends rather than specific …",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
