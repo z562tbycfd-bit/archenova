@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-26T11:35:54.136Z",
+  "updated": "2026-12-26T17:28:32.583Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
+      "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
+      "summary": "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and pe…",
+      "ts": 1798304401000,
+      "publishedAt": "2026-12-26T17:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Computer simulations challenge the idea that the womb is completely dark",
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+      "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would …",
+      "ts": 1798297201000,
+      "publishedAt": "2026-12-26T15:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+      "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony …",
+      "ts": 1798290001000,
+      "publishedAt": "2026-12-26T13:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
@@ -775,30 +799,6 @@
       "title": "Ionization rate vs. laser intensity determined from ion count vs. peak intensity due to neutral gas exposure to an 800 nm ultrashort pulsed laser",
       "url": "https://arxiv.org/abs/2508.07500",
       "summary": "arXiv:2508.07500v5 Announce Type: replace Abstract: The optical cycle-averaged ionization rate of Ar, O$_2$, and N$_2$ vs. local instantaneous laser intensity $I$ for linear polarized 800 nm light is determined up to app…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Ambiguous signals and efficient codes",
-      "url": "https://arxiv.org/abs/2512.23531",
-      "summary": "arXiv:2512.23531v2 Announce Type: replace Abstract: In many biological networks the responses of individual elements are ambiguous. We consider a scenario in which multiple sensors respond to a shared signal, each with l…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "VR-PIC: An entropic variance-reduction method for particle-in-cell solutions of the Vlasov-Poisson equation",
-      "url": "https://arxiv.org/abs/2602.15041",
-      "summary": "arXiv:2602.15041v2 Announce Type: replace Abstract: We extend the recently developed entropic and conservative variance reduction framework [M. Sadr, N. G. Hadjiconstantinou, A variance-reduced direct Monte Carlo simulat…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Versatile photonic integration of modulation-free stabilized lasers",
-      "url": "https://arxiv.org/abs/2602.23160",
-      "summary": "arXiv:2602.23160v2 Announce Type: replace Abstract: Ultra-low-noise stabilized lasers are a fundamental tool for precision quantum technologies, optical clocks, microwave and millimetre-wave generation, gravitational and…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
