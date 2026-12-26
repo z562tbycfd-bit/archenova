@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-26T05:00:37.257Z",
+  "updated": "2026-12-26T11:35:57.338Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+      "ts": 1798261500000,
+      "publishedAt": "2026-12-26T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "United Nations News",
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
@@ -799,15 +808,6 @@
       "title": "The impact of behavioral homophily and conformity on epidemic spreading in networks with large groups",
       "url": "https://arxiv.org/abs/2605.25875",
       "summary": "arXiv:2605.25875v2 Announce Type: replace-cross Abstract: Understanding how social behavior influences epidemic dynamics has become a central focus in mathematical epidemiology. In particular, behavioral homophily (the t…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Flexible Flows for Biological Sequence Design",
-      "url": "https://arxiv.org/abs/2606.10543",
-      "summary": "arXiv:2606.10543v3 Announce Type: replace-cross Abstract: Designing functional biological sequences requires navigating vast discrete spaces under strict evolutionary and biophysical constraints. Discrete Flow Matching (…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
