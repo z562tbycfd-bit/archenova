@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-25T23:45:50.880Z",
+  "updated": "2026-12-26T05:00:37.257Z",
   "items": [
+    {
+      "source": "United Nations News",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be …",
+      "ts": 1798200000000,
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for …",
+      "ts": 1798200000000,
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "MIT Technology Review",
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -790,24 +808,6 @@
       "title": "Flexible Flows for Biological Sequence Design",
       "url": "https://arxiv.org/abs/2606.10543",
       "summary": "arXiv:2606.10543v3 Announce Type: replace-cross Abstract: Designing functional biological sequences requires navigating vast discrete spaces under strict evolutionary and biophysical constraints. Discrete Flow Matching (…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Protein aggregation as a free-boundary problem. I. A coarse-grained model and its limits",
-      "url": "https://arxiv.org/abs/2609.27185",
-      "summary": "arXiv:2609.27185v2 Announce Type: replace-cross Abstract: The kinetics of protein aggregation is commonly described by rate equations, in which an aggregate grows at a rate proportional to the mean monomer density and tw…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
-      "url": "https://arxiv.org/abs/2612.17958",
-      "summary": "arXiv:2612.17958v2 Announce Type: replace-cross Abstract: Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limit…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
