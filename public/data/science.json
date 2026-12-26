@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-26T17:28:32.583Z",
+  "updated": "2026-12-26T21:30:36.974Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Brazil swelters under intense Christmas Day heat wave",
+      "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+      "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+      "ts": 1798319401000,
+      "publishedAt": "2026-12-26T21:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+      "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+      "ts": 1798318363000,
+      "publishedAt": "2026-12-26T20:52:43.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+      "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+      "summary": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+      "ts": 1798318323000,
+      "publishedAt": "2026-12-26T20:52:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+      "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+      "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered th…",
+      "ts": 1798314001000,
+      "publishedAt": "2026-12-26T19:40:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
@@ -767,38 +799,6 @@
       "title": "Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes",
       "url": "https://arxiv.org/abs/2612.41289",
       "summary": "arXiv:2612.41289v1 Announce Type: cross Abstract: The metal-oxide-semiconductor capacitor (MOSCAP) is one of the most extensively studied and well-understood devices in semiconductor physics, especially for silicon (Si).…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
-      "url": "https://arxiv.org/abs/2612.41290",
-      "summary": "arXiv:2612.41290v1 Announce Type: cross Abstract: Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scient…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids",
-      "url": "https://arxiv.org/abs/2612.41319",
-      "summary": "arXiv:2612.41319v1 Announce Type: cross Abstract: Measuring the transient behavior of nanoscopic-mesoscopic structure under large deformations at high rate remains a significant challenge in complex fluids. Here we intro…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Nonlinearity-induced active cooling",
-      "url": "https://arxiv.org/abs/2612.41444",
-      "summary": "arXiv:2612.41444v1 Announce Type: cross Abstract: Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dyn…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Ionization rate vs. laser intensity determined from ion count vs. peak intensity due to neutral gas exposure to an 800 nm ultrashort pulsed laser",
-      "url": "https://arxiv.org/abs/2508.07500",
-      "summary": "arXiv:2508.07500v5 Announce Type: replace Abstract: The optical cycle-averaged ionization rate of Ar, O$_2$, and N$_2$ vs. local instantaneous laser intensity $I$ for linear polarized 800 nm light is determined up to app…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
