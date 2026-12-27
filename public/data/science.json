@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-27T08:24:56.499Z",
+  "updated": "2026-12-27T15:56:03.206Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+      "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finni…",
+      "ts": 1798383601000,
+      "publishedAt": "2026-12-27T15:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Brazil swelters under intense Christmas Day heat wave",
@@ -791,14 +799,6 @@
       "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
       "url": "https://arxiv.org/abs/2612.41232",
       "summary": "arXiv:2612.41232v1 Announce Type: cross Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes",
-      "url": "https://arxiv.org/abs/2612.41289",
-      "summary": "arXiv:2612.41289v1 Announce Type: cross Abstract: The metal-oxide-semiconductor capacitor (MOSCAP) is one of the most extensively studied and well-understood devices in semiconductor physics, especially for silicon (Si).…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
