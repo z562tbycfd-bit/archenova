@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-27T01:16:10.493Z",
+  "updated": "2026-12-27T08:24:59.021Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph…",
+      "ts": 1798347900000,
+      "publishedAt": "2026-12-27T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "United Nations News",
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
@@ -799,15 +808,6 @@
       "title": "Traveling Wave Analysis of a Data-Informed Model of Tumor Invasion with Cell-Cell Interaction Mediated Phenotypic Switching",
       "url": "https://arxiv.org/abs/2612.23713",
       "summary": "arXiv:2612.23713v2 Announce Type: replace Abstract: Understanding how phenotypic heterogeneity and cellular plasticity regulate tumor invasion is essential for characterizing the spatiotemporal dynamics of cancer progres…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
-      "url": "https://arxiv.org/abs/2612.31601",
-      "summary": "arXiv:2612.31601v2 Announce Type: replace Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposi…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
