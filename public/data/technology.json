@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-27T15:56:06.795Z",
+  "updated": "2026-12-27T20:28:30.448Z",
   "items": [
+    {
+      "source": "United Nations News",
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country sa…",
+      "ts": 1798372800000,
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "ts": 1798372800000,
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -790,24 +808,6 @@
       "title": "Inference of Stability Regimes in Natural Ecological Communities",
       "url": "https://arxiv.org/abs/2609.30154",
       "summary": "arXiv:2609.30154v2 Announce Type: replace Abstract: Dynamical mean-field theory predicts how species-rich communities behave from interaction statistics that are unknown in nature. We solve the inverse problem: for Lotka…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
-      "url": "https://arxiv.org/abs/2612.07960",
-      "summary": "arXiv:2612.07960v2 Announce Type: replace Abstract: Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, docking billio…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Traveling Wave Analysis of a Data-Informed Model of Tumor Invasion with Cell-Cell Interaction Mediated Phenotypic Switching",
-      "url": "https://arxiv.org/abs/2612.23713",
-      "summary": "arXiv:2612.23713v2 Announce Type: replace Abstract: Understanding how phenotypic heterogeneity and cellular plasticity regulate tumor invasion is essential for characterizing the spatiotemporal dynamics of cancer progres…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"

@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-27T15:56:03.206Z",
+  "updated": "2026-12-27T20:28:29.024Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+      "ts": 1798402801000,
+      "publishedAt": "2026-12-27T20:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
@@ -791,14 +799,6 @@
       "title": "Classical and quantum feature maps as implicit integrators for non-global logarithms",
       "url": "https://arxiv.org/abs/2612.41224",
       "summary": "arXiv:2612.41224v1 Announce Type: cross Abstract: Energy vetoes in a restricted angular region generate non-global logarithms, whose resummation requires the nonlinear evolution of correlated soft emissions. Physics-info…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
-      "url": "https://arxiv.org/abs/2612.41232",
-      "summary": "arXiv:2612.41232v1 Announce Type: cross Abstract: Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
