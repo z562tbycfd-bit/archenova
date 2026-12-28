@@ -1,7 +1,15 @@
 {
   "ok": true,
-  "updated": "2026-12-27T20:28:29.024Z",
+  "updated": "2026-12-28T00:43:29.694Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by resear…",
+      "ts": 1798408801000,
+      "publishedAt": "2026-12-27T22:00:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
@@ -791,14 +799,6 @@
       "title": "Ultra-stable cavity coupled with a dark matter scalar field with quadratic, quartic and sombrero potentials",
       "url": "https://arxiv.org/abs/2612.41149",
       "summary": "arXiv:2612.41149v1 Announce Type: cross Abstract: Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model. Dark matter research spans…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Classical and quantum feature maps as implicit integrators for non-global logarithms",
-      "url": "https://arxiv.org/abs/2612.41224",
-      "summary": "arXiv:2612.41224v1 Announce Type: cross Abstract: Energy vetoes in a restricted angular region generate non-global logarithms, whose resummation requires the nonlinear evolution of correlated soft emissions. Physics-info…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }
