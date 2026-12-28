@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "updated": "2026-12-28T00:43:32.288Z",
+  "updated": "2026-12-28T07:50:25.555Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograp…",
+      "ts": 1798434300000,
+      "publishedAt": "2026-12-28T05:05:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Counting Down to 2027: Four",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "ts": 1798434060000,
+      "publishedAt": "2026-12-28T05:01:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "United Nations News",
       "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -790,24 +808,6 @@
       "title": "Cellular Adaptation to Signal Fluctuations as Learning",
       "url": "https://arxiv.org/abs/2607.03545",
       "summary": "arXiv:2607.03545v2 Announce Type: replace Abstract: Cells represent one of the most fundamental units of life. Underlying their robust performance against environmental variability, such as temporal fluctuations of chemi…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Triple-Phase Multimodal Knowledge Aggregation for Bacterial and Fungal Keratitis Classification: Performance and Geographic Confounding",
-      "url": "https://arxiv.org/abs/2607.03740",
-      "summary": "arXiv:2607.03740v4 Announce Type: replace Abstract: Purpose: To characterize and mitigate geographic performance disparities in bacterial-versus-fungal keratitis classification across populations with opposing organism p…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "HIPNO: Symmetry-Aware Physics-Informed Neural Operators for Noninvasive Hemodynamic Inference",
-      "url": "https://arxiv.org/abs/2608.10011",
-      "summary": "arXiv:2608.10011v2 Announce Type: replace Abstract: Continuous hemodynamic monitoring guides treatment decisions in surgery and intensive care. However, gold-standard signals are only measured in severe cases due to risk…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
