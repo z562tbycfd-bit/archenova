@@ -1,7 +1,124 @@
 {
   "ok": true,
-  "updated": "2026-12-28T07:50:25.555Z",
+  "updated": "2026-12-28T18:43:23.319Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "ts": 1798471551000,
+      "publishedAt": "2026-12-28T15:25:51.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of…",
+      "ts": 1798470781000,
+      "publishedAt": "2026-12-28T15:13:01.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "ESA",
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+      "ts": 1798461000000,
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+      "ts": 1798459200000,
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s me…",
+      "ts": 1798459200000,
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems,…",
+      "ts": 1798459200000,
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+      "ts": 1798450200000,
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+      "ts": 1798450200000,
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+      "ts": 1798450200000,
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: 3 major trends to watch in telehealth",
+      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+      "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+      "ts": 1798450200000,
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+      "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+      "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+      "ts": 1798450200000,
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "categoryId": "bio"
+    },
     {
       "source": "NASA",
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
@@ -691,123 +808,6 @@
       "title": "Higher-order Lie group solvers for protein backbone generative models",
       "url": "https://arxiv.org/abs/2612.37989",
       "summary": "arXiv:2612.37989v1 Announce Type: cross Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean dif…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
-      "url": "https://arxiv.org/abs/2612.38052",
-      "summary": "arXiv:2612.38052v1 Announce Type: cross Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencie…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
-      "url": "https://arxiv.org/abs/2612.38057",
-      "summary": "arXiv:2612.38057v1 Announce Type: cross Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with the rand…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
-      "url": "https://arxiv.org/abs/2612.38216",
-      "summary": "arXiv:2612.38216v1 Announce Type: cross Abstract: An AI system that carries out a full cycle of scientific discovery must configure its laboratory as well as choose its experiments. Successive experiments often need diff…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes",
-      "url": "https://arxiv.org/abs/2612.38469",
-      "summary": "arXiv:2612.38469v1 Announce Type: cross Abstract: Protein function annotations continually expand as new enzyme classes are discovered, requiring models to incorporate new classes without retraining from scratch. Yet cla…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
-      "url": "https://arxiv.org/abs/2612.38557",
-      "summary": "arXiv:2612.38557v1 Announce Type: cross Abstract: Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts. Fo…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
-      "url": "https://arxiv.org/abs/2612.38818",
-      "summary": "arXiv:2612.38818v1 Announce Type: cross Abstract: We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical f…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
-      "url": "https://arxiv.org/abs/2612.39118",
-      "summary": "arXiv:2612.39118v1 Announce Type: cross Abstract: Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome org…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Scaling Properties of Fisher Information in COVID-19 Time Series",
-      "url": "https://arxiv.org/abs/2612.39168",
-      "summary": "arXiv:2612.39168v1 Announce Type: cross Abstract: Fisher information measures important insights into the dynamics of various complex systems. Similarities of Fisher information calculated for different systems may indic…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages",
-      "url": "https://arxiv.org/abs/2612.39329",
-      "summary": "arXiv:2612.39329v1 Announce Type: cross Abstract: Randomly splitting bacterial isolates into training and test sets does not account for genetic relationships between isolates. Closely related bacteria often have many ge…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
-      "url": "https://arxiv.org/abs/2612.39413",
-      "summary": "arXiv:2612.39413v1 Announce Type: cross Abstract: Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support com…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-      "url": "https://arxiv.org/abs/2612.39699",
-      "summary": "arXiv:2612.39699v1 Announce Type: cross Abstract: Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irreg…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Agentic AI for quality assessment and experimental optimization in digital molecular diagnostics",
-      "url": "https://arxiv.org/abs/2501.09218",
-      "summary": "arXiv:2501.09218v2 Announce Type: replace Abstract: Reliable autonomous experimentation requires not only accurate measurement but also determining whether data support a valid scientific conclusion. In digital molecular…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Cellular Adaptation to Signal Fluctuations as Learning",
-      "url": "https://arxiv.org/abs/2607.03545",
-      "summary": "arXiv:2607.03545v2 Announce Type: replace Abstract: Cells represent one of the most fundamental units of life. Underlying their robust performance against environmental variability, such as temporal fluctuations of chemi…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
