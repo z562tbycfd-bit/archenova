@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-28T18:43:23.319Z",
+  "updated": "2026-12-29T02:14:10.287Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds o…",
+      "ts": 1798491524000,
+      "publishedAt": "2026-12-28T20:58:44.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "NASA",
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
@@ -799,15 +808,6 @@
       "title": "GenZ: Universal Compression of FASTA, FASTQ, and FASTR representations",
       "url": "https://arxiv.org/abs/2612.37945",
       "summary": "arXiv:2612.37945v1 Announce Type: cross Abstract: Many modern genomic compressors, including recent tools, restrict their alphabet to ACGT or ACGTN, silently discarding the full IUPAC nucleotide code and risking data los…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Higher-order Lie group solvers for protein backbone generative models",
-      "url": "https://arxiv.org/abs/2612.37989",
-      "summary": "arXiv:2612.37989v1 Announce Type: cross Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean dif…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
