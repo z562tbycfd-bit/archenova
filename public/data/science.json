@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2026-12-29T02:14:08.365Z",
+  "updated": "2026-12-29T10:33:24.581Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+      "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+      "summary": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial…",
+      "ts": 1798538403000,
+      "publishedAt": "2026-12-29T10:00:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+      "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+      "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a ne…",
+      "ts": 1798538401000,
+      "publishedAt": "2026-12-29T10:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing e…",
+      "ts": 1798510801000,
+      "publishedAt": "2026-12-29T02:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
@@ -403,6 +427,46 @@
       "publishedAt": "2026-12-28T10:00:00.000Z"
     },
     {
+      "source": "APS PR Applied",
+      "title": "Hyperparallel logic-qubit <span class=\"sc\">cnot</span> gates in decoherence-free subspaces assisted by the diamond nitrogen-vacancy centers",
+      "url": "http://link.aps.org/doi/10.1103/5f7j-btpy",
+      "summary": "Author(s): Li Dong, Fei-Yu Su, Zi-Qing Yuan, Zi-Lin Zhao, Si-Ge Chen, Xin-Yi Zhang, Ming Cong, Shi-Yi Li, Yan-Qiang Ji, and Xiao-Ming Xiu Quantum logic gates serve as tools for processing quantum tasks, playing a crucial…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Quantum computing approach to track reconstruction in strip-type particle detectors",
+      "url": "http://link.aps.org/doi/10.1103/r8h6-1kxp",
+      "summary": "Author(s): Seungyeob Jwa, Hyunyong Kim, Jangho Kim, and Minseok Oh Strip-readout gaseous detectors offer cost-efficient tracking for high-occupancy experiments, but ghost hits turn pattern recognition into a combinatoria…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Broadband magnonic spectrometers with local electrical outputs",
+      "url": "http://link.aps.org/doi/10.1103/15sd-ftlf",
+      "summary": "Author(s): Johannes Greil, Maximilian Hofschen, Felix Naunheimer, Ádám Papp, György Csaba, and Markus Becherer Microscopic radio-frequency (rf) devices based on propagating spin waves (SWs) are promising for compact, ene…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Clock-noise cancellation in heterodyne links between optical cavities for spaceborne gravitational-wave telescopes",
+      "url": "http://link.aps.org/doi/10.1103/b5p9-y6lv",
+      "summary": "Author(s): Yutaro Enomoto, Subaru Shibai, and Kiwamu Izumi Spaceborne gravitational-wave telescopes are key to extend the observation band below $10\\text{ }\\mathrm{Hz}$. The use of intersatellite optical cavities linked …",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "APS PR Applied",
+      "title": "Hydrogen-contamination-induced device variability in ${\\mathrm{Al}\\mathbf{/}\\mathrm{AlO}}_{x}\\mathbf{/}\\mathrm{Al}$ Josephson junctions",
+      "url": "http://link.aps.org/doi/10.1103/8rtf-lq4v",
+      "summary": "Author(s): Yu Zhu, Aldilene Saraiva-Souza, Félix Beaudoin, and Hong Guo Hydrogen contamination in Josephson junctions is a potential source of device-to-device variability in superconducting qubits, but the incorporation…",
+      "ts": 1798452000000,
+      "publishedAt": "2026-12-28T10:00:00.000Z"
+    },
+    {
       "source": "APS PRX",
       "title": "Strain-Engineering Giant Pseudoelectric Fields in Multilayer Graphene",
       "url": "http://link.aps.org/doi/10.1103/trh9-rzrc",
@@ -735,70 +799,6 @@
       "title": "A Continuous-Field 2D Geometric Framework for Adiabatic Interlayer Waveguide Couplers",
       "url": "https://arxiv.org/abs/2612.40353",
       "summary": "arXiv:2612.40353v1 Announce Type: new Abstract: Compact adiabatic $\\mathrm{Si}_3\\mathrm{N}_4$/$\\mathrm{Si}$ interlayer waveguide couplers require coordinated shaping of both core widths. Conventional designs fix a 1D wid…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
-      "url": "https://arxiv.org/abs/2612.40375",
-      "summary": "arXiv:2612.40375v1 Announce Type: new Abstract: In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and o…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Particle Accelerator Scattering Calculations Through a Location-of-Loss Surrogate Model",
-      "url": "https://arxiv.org/abs/2612.40378",
-      "summary": "arXiv:2612.40378v1 Announce Type: new Abstract: Calculation of scattering losses, particularly Touschek scattering and Coulomb and Bremsstrahlung residual gas scattering, is important to the design of particle accelerato…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Wave propagation through consolidated and broken sea ice: consequences for wave-induced breakup and apparent attenuation",
-      "url": "https://arxiv.org/abs/2612.40404",
-      "summary": "arXiv:2612.40404v1 Announce Type: new Abstract: Surface waves break up initially consolidated sea ice covers, and, in turn, the broken ice changes how waves propagate. Laboratory experiments and theory indicate that a co…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "PALE: a monolithic phase-field ALE method for capillary breakup, steady flows and global linear stability",
-      "url": "https://arxiv.org/abs/2612.40469",
-      "summary": "arXiv:2612.40469v1 Announce Type: new Abstract: Capillary two-phase flows are computed either with interface-capturing methods, such as volume-of-fluid (VOF), or with interface-fitted arbitrary Lagrangian-Eulerian (ALE) …",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding",
-      "url": "https://arxiv.org/abs/2612.40480",
-      "summary": "arXiv:2612.40480v1 Announce Type: new Abstract: Accurate simulation of non-Markovian open quantum dynamics has long been computationally demanding for classical computers. Although quantum computing offers the potential …",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Room temperature exciton polaritons in monolayer WS2 with suspended SiNx photonic crystal",
-      "url": "https://arxiv.org/abs/2612.40496",
-      "summary": "arXiv:2612.40496v1 Announce Type: new Abstract: Two-dimensional semiconductors microcavity polaritons, generated by the strong exciton-photon coupling, offer huge potential on observing quantum many-body physics phenomen…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Surface elasticity and backflow in foam transport through a constriction",
-      "url": "https://arxiv.org/abs/2612.40598",
-      "summary": "arXiv:2612.40598v1 Announce Type: new Abstract: At the same pressure drop, a foam with higher surface elasticity took longer to deliver a small volume through a constriction but less time to deliver twice that volume. We…",
-      "ts": 1798174800000,
-      "publishedAt": "2026-12-25T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
-      "url": "https://arxiv.org/abs/2612.40624",
-      "summary": "arXiv:2612.40624v1 Announce Type: new Abstract: Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this…",
       "ts": 1798174800000,
       "publishedAt": "2026-12-25T05:00:00.000Z"
     }

@@ -1,7 +1,79 @@
 {
   "ok": true,
-  "updated": "2026-12-29T02:14:10.287Z",
+  "updated": "2026-12-29T10:33:28.274Z",
   "items": [
+    {
+      "source": "MIT Technology Review",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly …",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week …",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+      "ts": 1798536600000,
+      "publishedAt": "2026-12-29T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+      "ts": 1798536600000,
+      "publishedAt": "2026-12-29T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "3 questions about drug and addiction policy to watch",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "ts": 1798536600000,
+      "publishedAt": "2026-12-29T09:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "STAT",
+      "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+      "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+      "ts": 1798522200000,
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "categoryId": "bio"
+    },
+    {
+      "source": "NASA",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photo…",
+      "ts": 1798520700000,
+      "publishedAt": "2026-12-29T05:05:00.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Counting Down to 2027: Three",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "ts": 1798520400000,
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "NASA",
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
@@ -37,6 +109,24 @@
       "ts": 1798461000000,
       "publishedAt": "2026-12-28T12:30:00.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+      "ts": 1798459200000,
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+      "ts": 1798459200000,
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -718,96 +808,6 @@
       "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
       "url": "https://arxiv.org/abs/2612.38943",
       "summary": "arXiv:2612.38943v1 Announce Type: new Abstract: When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the n…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "An optimisation principle predicts the evolution of fire resistance in a phenotype-structured model of savanna trees under recurrent fires",
-      "url": "https://arxiv.org/abs/2612.39007",
-      "summary": "arXiv:2612.39007v1 Announce Type: new Abstract: Savannas are among the most frequently burnt ecosystems on Earth, and many savanna trees have adapted to recurrent fires by investing in fire resistance, such as thick bark…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Curvature topological data analysis distinguishes morphological transitions in biology",
-      "url": "https://arxiv.org/abs/2612.39282",
-      "summary": "arXiv:2612.39282v1 Announce Type: new Abstract: We propose curvature combined with topological data analysis to quantify morphological features on the surface of biological structures. Specifically, we deploy multiparame…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Recipient vegetation predicts plant naturalisation and informs invasion screening",
-      "url": "https://arxiv.org/abs/2612.39316",
-      "summary": "arXiv:2612.39316v1 Announce Type: new Abstract: Recipient vegetation records the conditions under which plants assemble, yet global predictions of plant naturalisation rarely use its species composition directly. We lear…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Effects of EEG preprocessing methods on modified diffusion entropy analysis and complexity synchronization",
-      "url": "https://arxiv.org/abs/2612.39562",
-      "summary": "arXiv:2612.39562v1 Announce Type: new Abstract: Electroencephalography (EEG)-derived complexity metrics offer insight into the brain's capacity for adaptive information processing; however, the influence of artifact remo…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Local sheaf spectral analysis of protein-ligand binding energies",
-      "url": "https://arxiv.org/abs/2612.39648",
-      "summary": "arXiv:2612.39648v1 Announce Type: new Abstract: Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the sa…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-      "url": "https://arxiv.org/abs/2612.39698",
-      "summary": "arXiv:2612.39698v1 Announce Type: new Abstract: Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniPro…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects",
-      "url": "https://arxiv.org/abs/2612.39731",
-      "summary": "arXiv:2612.39731v1 Announce Type: new Abstract: Background: Sinus venosus atrial septal defects (SVASD) with partial anomalous pulmonary venous return (PAPVR) present complex anatomy that challenges repair strategy plann…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-      "url": "https://arxiv.org/abs/2612.37772",
-      "summary": "arXiv:2612.37772v1 Announce Type: cross Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. W…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
-      "url": "https://arxiv.org/abs/2612.37829",
-      "summary": "arXiv:2612.37829v1 Announce Type: cross Abstract: Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting ph…",
-      "ts": 1798088400000,
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "GenZ: Universal Compression of FASTA, FASTQ, and FASTR representations",
-      "url": "https://arxiv.org/abs/2612.37945",
-      "summary": "arXiv:2612.37945v1 Announce Type: cross Abstract: Many modern genomic compressors, including recent tools, restrict their alphabet to ACGT or ACGTN, silently discarding the full IUPAC nucleotide code and risking data los…",
       "ts": 1798088400000,
       "publishedAt": "2026-12-24T05:00:00.000Z",
       "categoryId": "bio"
