@@ -1,7 +1,207 @@
 {
   "ok": true,
-  "updated": "2026-12-30T07:42:00.426Z",
+  "updated": "2026-12-30T15:52:16.296Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
+      "url": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html",
+      "summary": "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties …",
+      "ts": 1798645202000,
+      "publishedAt": "2026-12-30T15:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
+      "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
+      "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant…",
+      "ts": 1798644002000,
+      "publishedAt": "2026-12-30T15:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A new family of exotic particles made entirely of charm quarks",
+      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+      "summary": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into…",
+      "ts": 1798643401000,
+      "publishedAt": "2026-12-30T15:10:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Century-old unfinished manuscript asks how money began",
+      "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
+      "summary": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did writ…",
+      "ts": 1798642801000,
+      "publishedAt": "2026-12-30T15:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How climate change is complicating lending to some of the world's poorest",
+      "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+      "summary": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
+      "ts": 1798641604000,
+      "publishedAt": "2026-12-30T14:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+      "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+      "summary": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues…",
+      "ts": 1798641002000,
+      "publishedAt": "2026-12-30T14:30:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Gravity shapes seafloor volcanoes on ocean worlds",
+      "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+      "summary": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system that…",
+      "ts": 1798640401000,
+      "publishedAt": "2026-12-30T14:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
+      "url": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
+      "summary": "Soil microbes decompose organic matter and acquire nutrients using extracellular enzymes, and their necromass—the dead cells and residues they leave behind—contributes to soil organic carbon (SOC).",
+      "ts": 1798639201000,
+      "publishedAt": "2026-12-30T14:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
+      "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
+      "summary": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe a…",
+      "ts": 1798638004000,
+      "publishedAt": "2026-12-30T13:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+      "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
+      "summary": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies an…",
+      "ts": 1798638002000,
+      "publishedAt": "2026-12-30T13:40:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
+      "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
+      "summary": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the…",
+      "ts": 1798636804000,
+      "publishedAt": "2026-12-30T13:20:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Exhausted after 2026? Here's how to reset for 2027",
+      "url": "https://phys.org/news/2026-12-exhausted-reset.html",
+      "summary": "If you're reaching the end of 2026 feeling exhausted, you're not alone. Beyond Blue's annual Mental Health and Wellbeing Check of more than 5,000 Australians found that about half of those surveyed reported recent sympto…",
+      "ts": 1798636802000,
+      "publishedAt": "2026-12-30T13:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "'Unrelenting' storms set to slam California",
+      "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
+      "summary": "California on Tuesday was buckling up for a week of extreme weather against the backdrop of El Niño, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain sno…",
+      "ts": 1798635606000,
+      "publishedAt": "2026-12-30T13:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "When machines find the proof, who does the understanding?",
+      "url": "https://phys.org/news/2026-12-machines-proof.html",
+      "summary": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G. H. Hardy, soon realized that the author h…",
+      "ts": 1798635601000,
+      "publishedAt": "2026-12-30T13:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "The anatomy of a simple splash of liquid",
+      "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "summary": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+      "ts": 1798634406000,
+      "publishedAt": "2026-12-30T12:40:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Study proposes framework to guide deployment of orchid–fungal symbioses in the field",
+      "url": "https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html",
+      "summary": "Orchids depend on symbiotic fungi for seed germination and early seedling development. However, the fungi that perform well with orchids in laboratories often fail in natural habitats.",
+      "ts": 1798634404000,
+      "publishedAt": "2026-12-30T12:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Arctic plants may fail to keep up with rapid warming",
+      "url": "https://phys.org/news/2026-12-arctic-rapid.html",
+      "summary": "As the Arctic warms, suitable habitats for plants are shifting northward. But many Arctic plants may struggle to keep up, putting them at greater regional risk, according to a new study.",
+      "ts": 1798633207000,
+      "publishedAt": "2026-12-30T12:20:07.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "ArtScape makes Seattle street art searchable",
+      "url": "https://phys.org/news/2026-12-artscape-seattle-street-art-searchable.html",
+      "summary": "Public street art can help give a place its identity. What would Fremont be without the Troll? Yet urban art, which ranges from murals to sidewalk doodles, doesn't get cataloged in the way that a museum collection does, …",
+      "ts": 1798633201000,
+      "publishedAt": "2026-12-30T12:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How life could survive Mars' harsh conditions",
+      "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+      "summary": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus …",
+      "ts": 1798632008000,
+      "publishedAt": "2026-12-30T12:00:08.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How do descendants of refugees fare?",
+      "url": "https://phys.org/news/2026-12-descendants-refugees-fare.html",
+      "summary": "Refugees move to a country under traumatic circumstances, typically with few resources. After arriving, refugees may experience inequality for many years. But how do their children and grandchildren fare?",
+      "ts": 1798632002000,
+      "publishedAt": "2026-12-30T12:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+      "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "summary": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
+      "ts": 1798630804000,
+      "publishedAt": "2026-12-30T11:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "As Paraguay River rises, locals ask themselves: Stay or go?",
+      "url": "https://phys.org/news/2026-12-paraguay-river-locals-stay.html",
+      "summary": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call to evacuate, others are hanging tough.",
+      "ts": 1798630801000,
+      "publishedAt": "2026-12-30T11:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "In Antarctica, an ice pilot takes on the frozen ocean",
+      "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
+      "summary": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
+      "ts": 1798629601000,
+      "publishedAt": "2026-12-30T11:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+      "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+      "ts": 1798628404000,
+      "publishedAt": "2026-12-30T11:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+      "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
+      "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
+      "ts": 1798627081000,
+      "publishedAt": "2026-12-30T10:38:01.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "Rotational Strong Coupling of Gas-Phase Molecules",
@@ -599,206 +799,6 @@
       "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
       "url": "https://arxiv.org/abs/2612.45523",
       "summary": "arXiv:2612.45523v1 Announce Type: cross Abstract: Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
-      "url": "https://arxiv.org/abs/2612.45667",
-      "summary": "arXiv:2612.45667v1 Announce Type: cross Abstract: The multipolar magnetic fields of Uranus and Neptune are thought to be generated within a thin convecting shell of electrically conducting fluid, yet the identity of the …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks",
-      "url": "https://arxiv.org/abs/2612.45725",
-      "summary": "arXiv:2612.45725v1 Announce Type: cross Abstract: Electrolyte additives can strongly alter electrolyte decomposition and solid--electrolyte interphase (SEI) formation, yet their cross-reactions with solvent-derived inter…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Hierarchical Assembly of Chiral Porous Molecular Superlattices through Coordination-Modulated Steric Interactions",
-      "url": "https://arxiv.org/abs/2612.45744",
-      "summary": "arXiv:2612.45744v1 Announce Type: cross Abstract: Constructing porous molecular superlattices with large pores and long periodicities typically requires synthetically elongated backbones or metal adatoms that directly br…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A thermally activated Josephson junction probabilistic bit and its computational applications",
-      "url": "https://arxiv.org/abs/2612.45834",
-      "summary": "arXiv:2612.45834v1 Announce Type: cross Abstract: Probabilistic computing uses programmable probabilistic bits (p-bits) to enable probabilistic sampling and stochastic state evolution. It offers a new computational parad…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Adaptive operator inference via transport of learned dynamics across evolving subspaces",
-      "url": "https://arxiv.org/abs/2612.45835",
-      "summary": "arXiv:2612.45835v1 Announce Type: cross Abstract: Operator inference (OpInf) is a procedure to construct reduced-order models by learning low-dimensional polynomial operators directly from data. An appealing aspect of th…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion",
-      "url": "https://arxiv.org/abs/2612.45873",
-      "summary": "arXiv:2612.45873v1 Announce Type: cross Abstract: The liquid metal blanket is a key component in the design of a fusion reactor. Accurate modeling of the associated MHD behavior is essential for reliable performance asse…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Accurate extended modified-gradient methods for meshless magnetohydrodynamics",
-      "url": "https://arxiv.org/abs/2612.45909",
-      "summary": "arXiv:2612.45909v1 Announce Type: cross Abstract: We study the issue of preserving the divergence-free condition of the magnetic field in meshless magnetohydrodynamics (MHD). We present an extended modified-gradient (EMG…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Accelerating Four-Phonon Scattering Matrix Calculations via Fourier Interpolation",
-      "url": "https://arxiv.org/abs/2612.46063",
-      "summary": "arXiv:2612.46063v1 Announce Type: cross Abstract: First-principles predictions of higher-order anharmonic phonon scatterings, i.e., four-phonon processes, are essential for understanding thermal transport in materials wi…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Mapping the 1926 Generation: A Provenance-Aware Computational Prosopography of Barut, Eryurt, \\.Ikeda, and \\.In\\\"on\\\"u",
-      "url": "https://arxiv.org/abs/2612.46089",
-      "summary": "arXiv:2612.46089v1 Announce Type: cross Abstract: This article examines the scientific lives of As{\\i}m Orhan Barut, Dilhan Eryurt, Masatoshi G\\\"und\\\"uz \\.Ikeda and Erdal \\.In\\\"on\\\"u, all born in 1926, through provenance…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Clustering-declustering dynamics of hard-core particles under the influence of stochastic active centers",
-      "url": "https://arxiv.org/abs/2612.46114",
-      "summary": "arXiv:2612.46114v1 Announce Type: cross Abstract: We study clustering-declustering dynamics of hard-core particles driven by stochastic active centers. The particles and the active centers move on two parallel lanes. The…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Annealed bonds double the cost of free vortices in the triangular Ising antiferromagnet",
-      "url": "https://arxiv.org/abs/2612.46120",
-      "summary": "arXiv:2612.46120v1 Announce Type: cross Abstract: Geometric frustration is usually studied on lattices whose bonds are fixed. We let the triangular Ising antiferromagnet (TAFM) choose its frustrated bonds thermally: each…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Classical simulation of long-time quench dynamics in two dimensions",
-      "url": "https://arxiv.org/abs/2612.46167",
-      "summary": "arXiv:2612.46167v1 Announce Type: cross Abstract: Entanglement growth makes it difficult to classically simulate long-time quantum dynamics after a quench. To improve such simulations, we introduce alternating state-oper…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Mode-resolved vacuum birefringence and dichroism of vortex photons in intense laser fields",
-      "url": "https://arxiv.org/abs/2612.46175",
-      "summary": "arXiv:2612.46175v1 Announce Type: cross Abstract: A circularly polarized high-energy photon beam centered on a radially or azimuthally polarized laser pulse can acquire substantial local linear polarization even when its…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
-      "url": "https://arxiv.org/abs/2612.46233",
-      "summary": "arXiv:2612.46233v1 Announce Type: cross Abstract: Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Memory-efficient while accurate simulation of the Vlasov--Maxwell--BGK system",
-      "url": "https://arxiv.org/abs/2612.46314",
-      "summary": "arXiv:2612.46314v1 Announce Type: cross Abstract: From the design of electric propulsion systems to the study of astrophysical phenomena, many applications require a kinetic description of gas and plasma dynamics beyond …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Building Corner and Facade Effects on Medium-Wave Magnetic Field Responses near a High-Rise Building: Implications for Magnetic-Field-Based RF Energy Harvesting",
-      "url": "https://arxiv.org/abs/2612.46325",
-      "summary": "arXiv:2612.46325v1 Announce Type: cross Abstract: Local magnetic-field responses to medium-wave broadcast signals near a 13-story high-rise building (58.5 m) are investigated using HOOPRA, an RF energy harvester with an …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Explainable and Reproducible Heat Transfer Models for Stacked Memory with Decentralized Topology",
-      "url": "https://arxiv.org/abs/2612.46333",
-      "summary": "arXiv:2612.46333v1 Announce Type: cross Abstract: Structure functions read the heat path of stacked memory from a measured step response. A sink at a junction node maps each cumulative resistance $R$ of the Cauer ladder …",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "From the rest-frame spin of the electron to the intrinsic polarization of the photon",
-      "url": "https://arxiv.org/abs/2612.46353",
-      "summary": "arXiv:2612.46353v1 Announce Type: cross Abstract: We establish a common relativistic principle for specifying electron rest-frame spin and photon intrinsic polarization across momenta. We postulate the independence of in…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Analytical Diagnostics of Scattering Polarization in the Na I D$_2$ and Sr I 4607 \\AA\\ Solar Lines",
-      "url": "https://arxiv.org/abs/2612.46364",
-      "summary": "arXiv:2612.46364v1 Announce Type: cross Abstract: The linear polarization observed in the second solar spectrum provides a sensitive diagnostic of weak and unresolved magnetic fields in the quiet solar atmosphere. We dev…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-fidelity single-qubit gates for optical qubits",
-      "url": "https://arxiv.org/abs/2612.46369",
-      "summary": "arXiv:2612.46369v1 Announce Type: cross Abstract: Qubits encoded in atomic states separated by optical frequencies are an important resource in quantum science. However, the control of such optical qubits has lagged behi…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Sampling and Product-Space Limits in Quantum Diagonalization of Lead-Iodide Clusters",
-      "url": "https://arxiv.org/abs/2612.46399",
-      "summary": "arXiv:2612.46399v1 Announce Type: cross Abstract: In sample-based quantum diagonalization (SQD), how much of the final accuracy depends on which configurations a quantum processor samples? We tested active-sampling SQD i…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Local Well-Posedness of Kohn-Sham Inversion on Closed Manifolds",
-      "url": "https://arxiv.org/abs/2612.46419",
-      "summary": "arXiv:2612.46419v1 Announce Type: cross Abstract: Kohn-Sham inversion seeks an effective potential under which a noninteracting system reproduces a prescribed electron density in its ground state. Despite substantial pro…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
-      "url": "https://arxiv.org/abs/2612.46479",
-      "summary": "arXiv:2612.46479v1 Announce Type: cross Abstract: Learned models of partial differential equations are often reported to be much faster than classical solvers, but against weak baselines. We ask where, at equal accuracy,…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "FrugalEDA-installer: one tag, seven platforms for traceable scientific software suites",
-      "url": "https://arxiv.org/abs/2612.46542",
-      "summary": "arXiv:2612.46542v1 Announce Type: cross Abstract: Electronic circuit design on the desktop often relies on several applications, such as schematic and layout editors, simulators, scientific libraries, and data processing…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design",
-      "url": "https://arxiv.org/abs/2612.46612",
-      "summary": "arXiv:2612.46612v1 Announce Type: cross Abstract: Asking a language model once can help a design optimiser more than raising its budget from 100 to 1,000 simulations. We show this on PhotonBench, a set of 64 silicon-phot…",
       "ts": 1798606800000,
       "publishedAt": "2026-12-30T05:00:00.000Z"
     }
