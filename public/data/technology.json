@@ -1,7 +1,43 @@
 {
   "ok": true,
-  "updated": "2026-12-30T15:52:19.189Z",
+  "updated": "2026-12-30T21:53:05.029Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Dougl…",
+      "ts": 1798662027000,
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained ",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth o…",
+      "ts": 1798658499000,
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevat…",
+      "ts": 1798657679000,
+      "publishedAt": "2026-12-30T19:07:59.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Snowy Chicago",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little K…",
+      "ts": 1798648392000,
+      "publishedAt": "2026-12-30T16:33:12.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "United Nations News",
       "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
@@ -772,42 +808,6 @@
       "title": "Adding inputs and outputs to achieve parameter identifiability in linear compartmental models",
       "url": "https://arxiv.org/abs/2612.44083",
       "summary": "arXiv:2612.44083v1 Announce Type: new Abstract: Linear compartmental models are used heavily in many application areas, including pharmacology, cell biology, and ecology; and they typically involve many parameters. In a …",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-      "url": "https://arxiv.org/abs/2612.44391",
-      "summary": "arXiv:2612.44391v1 Announce Type: new Abstract: Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA languag…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Heritability Under Environmental Heterogeneity: A Correction to Falconer's Formula",
-      "url": "https://arxiv.org/abs/2612.44786",
-      "summary": "arXiv:2612.44786v1 Announce Type: new Abstract: This note provides a mathematical modification to Falconer's formula which purports to extract the share of variance attributable to genetics using twin studies. Owing to g…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
-      "url": "https://arxiv.org/abs/2612.44950",
-      "summary": "arXiv:2612.44950v1 Announce Type: new Abstract: Single-domain antibodies combine compact molecular architectures with remarkable functional diversity, yet the principles governing the development of foundation models for…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "AI-Driven Synthetic Biology and Drug Manufacturing Optimization: A Benchmark for Budgeted Design under Calibrated Uncertainty",
-      "url": "https://arxiv.org/abs/2612.44952",
-      "summary": "arXiv:2612.44952v1 Announce Type: new Abstract: Strain design and fermentation control are usually studied apart, yet both spend the same scarce resource: an informative measurement. We treat each as optimisation against…",
       "ts": 1798520400000,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "categoryId": "bio"

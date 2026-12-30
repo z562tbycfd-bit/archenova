@@ -1,7 +1,47 @@
 {
   "ok": true,
-  "updated": "2026-12-30T15:52:16.296Z",
+  "updated": "2026-12-30T21:53:03.062Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+      "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+      "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it of…",
+      "ts": 1798660802000,
+      "publishedAt": "2026-12-30T20:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A simple model could explain why some plant roots grow in waves",
+      "url": "https://phys.org/news/2026-12-simple-roots.html",
+      "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others ar…",
+      "ts": 1798654801000,
+      "publishedAt": "2026-12-30T18:20:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+      "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+      "ts": 1798650001000,
+      "publishedAt": "2026-12-30T17:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How fights over mates may have given walruses their tusks",
+      "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+      "summary": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way o…",
+      "ts": 1798647601000,
+      "publishedAt": "2026-12-30T16:20:01.000Z"
+    },
+    {
+      "source": "Science News",
+      "title": "This year’s fossil finds make us glad we’re living in 2026",
+      "url": "https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs",
+      "summary": "A massive series of T. rex’s footprints is just one of the exciting artifacts researchers dug up this year.",
+      "ts": 1798646400000,
+      "publishedAt": "2026-12-30T16:00:00.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
@@ -201,6 +241,94 @@
       "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
       "ts": 1798627081000,
       "publishedAt": "2026-12-30T10:38:01.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression",
+      "url": "http://link.aps.org/doi/10.1103/5m48-dc9z",
+      "summary": "Author(s): Erenay Karacan, Isabel Nha Minh Le, Matteo D’Anna, Juan Carrasquilla, Christian B. Mendl, and Ivan Rojkov Variational compression protocols can significantly lower implementation overheads for encoding the tim…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Cosmological Hydrodynamical Simulations of Clustering Dark Energy with <span class=\"sc\">n</span>efertiti",
+      "url": "http://link.aps.org/doi/10.1103/rgxz-pmrb",
+      "summary": "Author(s): Linda Blot, Théo Gayoux, Fabian Schmidt, Pier Stefano Corasaniti, and Bastien de Ligondes We present the first cosmological simulations that consistently include nonlinear clustering dark energy evolved as a f…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Analytic Bootstrap of the Veneziano Amplitude",
+      "url": "http://link.aps.org/doi/10.1103/3fw8-s1ws",
+      "summary": "Author(s): Shi-Lin Wan and Shuang-Yong Zhou We analytically prove that the Veneziano amplitude is the unique outcome of a dual bootstrap based on dispersive sum rules, unitarity, and some additional stringy input. This s…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Study of ${K}_{S}^{0}{a}_{0}(980{)}^{0}$ and ${\\overline{K}}^{*}(892{)}^{0}η$ in the ${D}^{0}→{K}_{S}^{0}{π}^{0}η$ Decay",
+      "url": "http://link.aps.org/doi/10.1103/mkb4-lp67",
+      "summary": "Author(s): M. Ablikim et al. (BESIII Collaboration) We perform an amplitude analysis of the decay ${D}^{0}→{K}_{S}^{0}{π}^{0}η$ and measure its absolute branching fraction to be $(1.016±0.01{3}_{\\mathrm{stat}}±0.01{4}_{\\…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Experimental Realization of All-Optical Terahertz Attoclock",
+      "url": "http://link.aps.org/doi/10.1103/gfhj-fxnb",
+      "summary": "Author(s): Yanjun Gao, Yizhu Zhang, Yulin Chen, Jingjing Zhao, Meng Li, Xiaokun Liu, Yange Chen, Jiahui Guo, Kiyoshi Ueda, Ahai Chen, and Yuhai Jiang The attoclock is a powerful tool for probing ultrafast electron dynami…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Self-Consistent Phonon Spectral Functions and Thermal Transport beyond the Quasiparticle Approximation",
+      "url": "http://link.aps.org/doi/10.1103/5pdy-qx61",
+      "summary": "Author(s): Yi Xia Anharmonic lattice dynamics shapes phonon spectra and thermal transport, yet first-principles linewidth calculations typically assume phonon quasiparticles with sharply defined frequencies. Here, we int…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Polaron Self-Trapping Rates from First Principles",
+      "url": "http://link.aps.org/doi/10.1103/gfqd-7gq8",
+      "summary": "Author(s): Mark E. Turiansky, Joel B. Varley, Audrius Alkauskas, and Chris G. Van de Walle Polaron formation, also known as self-trapping, is a process akin to nonradiative carrier capture at point defects or impurities.…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Correlation versus Causation in Quantum Criticality",
+      "url": "http://link.aps.org/doi/10.1103/bwrj-7j4h",
+      "summary": "Author(s): Conrad Wichmann, Ryan Thorngren, and Ruben Verresen Correlation functions $⟨{O}_{1}(x){O}_{2}(0)⟩$ reveal scaling dimensions through spatial decay. We instead consider static susceptibility, i.e., the change i…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Defect-Driven Adaptive Pathway Selection at Reacting van der Waals Interfaces",
+      "url": "http://link.aps.org/doi/10.1103/yhg1-m3dz",
+      "summary": "Author(s): Weixiao Lin, Cheng Qian, Wenjun Cui, Weichao Lu, Zefan Xue, Zhencui Ge, Zhixiao Gao, Wen Zhao, Jinsong Wu, Gustaaf Van Tendeloo, Feng Ding, Xiahan Sang, and Zhengyi Fu Visualizing and controlling topotactic ch…",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Erratum: Transport and Temperature: Exact Spectrum and Drude Weight for the One-Dimensional Infinite-$U$ Hubbard Model [Phys. Rev. Lett. <b>137</b>, 166501 (2026)]",
+      "url": "http://link.aps.org/doi/10.1103/57fp-dg3l",
+      "summary": "Author(s): Shuo Liu, Yuhao Ma, Hitesh J. Changlani, Philip W. Phillips, and B. Andrei Bernevig [Phys. Rev. Lett. 137, 279901] Published Wed Dec 30, 2026",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Erratum: Revealing Actual Viscoelastic Relaxation Times in Capillary Breakup [Phys. Rev. Lett. <b>135</b>, 048201 (2025)]",
+      "url": "http://link.aps.org/doi/10.1103/7xh9-y1ql",
+      "summary": "Author(s): Nan Hu, Jonghyun Hwang, Tachin Ruangkriengsin, and Howard A. Stone [Phys. Rev. Lett. 137, 279902] Published Wed Dec 30, 2026",
+      "ts": 1798624800000,
+      "publishedAt": "2026-12-30T10:00:00.000Z"
     },
     {
       "source": "arXiv Physics",
@@ -671,134 +799,6 @@
       "title": "Nonlinear dynamics of 2D, PV-conserving fluid ITG with parallel coupling",
       "url": "https://arxiv.org/abs/2612.46889",
       "summary": "arXiv:2612.46889v1 Announce Type: new Abstract: A two-dimensional, three-component (2D3C) fluid ITG model, which retains the standard diamagnetic nonlinearity that admits zonal flow destabilization and the FLR nonlineari…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Towards dose on demand production of $^{18}$F radiopharmaceuticals via high-rep rate laser-driven accelerators and microfluidic systems",
-      "url": "https://arxiv.org/abs/2612.46931",
-      "summary": "arXiv:2612.46931v1 Announce Type: new Abstract: An experimental campaign was carried out to assess the production of $^{18}F$ for PET radiopharmaceuticals via irradiation, under controlled conditions, of a microfluidic c…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Efficient Generalized Kohn-Sham Density Functional Theory within an Orthogonalized Projector Augmented Wave Framework",
-      "url": "https://arxiv.org/abs/2612.46955",
-      "summary": "arXiv:2612.46955v1 Announce Type: new Abstract: We combine the orthogonalized projector augmented-wave (OPAW) method with an efficient approach to generalized Kohn-Sham density functional theory (GKS-DFT) that enables hy…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Rotational invariance in lattice Boltzmann models: From kinetic symmetry to directional errors",
-      "url": "https://arxiv.org/abs/2612.46994",
-      "summary": "arXiv:2612.46994v1 Announce Type: new Abstract: A lattice Boltzmann model can recover isotropic long-wave shear viscosity while assigning distinct decay rates to the two shear-wave polarizations. Rotational symmetry in d…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design",
-      "url": "https://arxiv.org/abs/2612.47011",
-      "summary": "arXiv:2612.47011v1 Announce Type: new Abstract: Can two cells of the same size cross a pore in the same time yet differ in viscosity? For a cell modelled as a Newtonian drop, a thicker lubricating film can offset a highe…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "On-site pair corrections for atoms and molecules in gausslet bases",
-      "url": "https://arxiv.org/abs/2612.47018",
-      "summary": "arXiv:2612.47018v1 Announce Type: new Abstract: The basis set dependence of the correlation energy of an atom is remarkably well reproduced by correlating just two electrons at a time. In the independent electron pair ap…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Effects of Rotor Speed Modulation on Hydraulic Performance and Internal Flow Structures in a Centrifugal Left Ventricular Assist Device",
-      "url": "https://arxiv.org/abs/2612.47025",
-      "summary": "arXiv:2612.47025v1 Announce Type: new Abstract: Rotor speed modulation has been introduced in centrifugal left ventricular assist devices (LVADs) to generate pulsatile flow. However, its effects on local flow and wall sh…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "SWERVE: An Open Repository for Research-grade GIC Measurement Data",
-      "url": "https://arxiv.org/abs/2612.47030",
-      "summary": "arXiv:2612.47030v1 Announce Type: new Abstract: Geomagnetically induced currents (GICs) are a byproduct of geomagnetic disturbances and have been known to cause disruptions to electric power systems at all latitudes. Acc…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Ground-state quantum beats at four times the Larmor frequency in spectrally filtered laser-induced fluorescence of $^{87}$Rb: a model evaluation of their potential for magnetometry",
-      "url": "https://arxiv.org/abs/2612.47066",
-      "summary": "arXiv:2612.47066v1 Announce Type: new Abstract: The coherence between the magnetic sublevels $m=-2$ and $m=+2$ of the $F=2$ ground-state level of $^{87}$Rb, the hexadecapole moment, gives rise to ground-state quantum bea…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Benchmark calculations for the ground state of the boron anion",
-      "url": "https://arxiv.org/abs/2612.47087",
-      "summary": "arXiv:2612.47087v1 Announce Type: new Abstract: Variational, nonrelativisitic energy, and scalar relativistic corrections are calculated for the ground state ($^3P_g$) of the boron anion, in the basis of explicitly corre…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
-      "url": "https://arxiv.org/abs/2612.47096",
-      "summary": "arXiv:2612.47096v1 Announce Type: new Abstract: High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion. Laser-plasma based accelerators pro…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Zero-Shell Imaging (ZSI): Microstructure-informed undersampling of diffusion MRI",
-      "url": "https://arxiv.org/abs/2612.47099",
-      "summary": "arXiv:2612.47099v1 Announce Type: new Abstract: Purpose: Diffusion MRI is sensitive to both the microstructure of elementary fiber bundles and their orientation distribution within an imaging voxel. Conventional acquisit…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Doping-Controlled Ultrafast Nonlinear Dynamics in Organic Conductive Polymers",
-      "url": "https://arxiv.org/abs/2612.47132",
-      "summary": "arXiv:2612.47132v1 Announce Type: new Abstract: Ultrafast control of refractive index is a key requirement for time-varying photonics, optical switching, and high-speed modulation. Epsilon-near-zero materials offer a pow…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Anisotropic Growth of Gold Nanorods through Competition between Surface Adatom Migration and Crystalline Incorporation",
-      "url": "https://arxiv.org/abs/2612.47135",
-      "summary": "arXiv:2612.47135v1 Announce Type: new Abstract: The anisotropic growth of gold nanorods (AuNRs) is commonly attributed to preferential Au deposition at their tips. Here, we propose an alternative mechanism in which growt…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Self-Consistent Theoretical Framework for Third-Order Nonlinear Susceptibility in CdSe/ZnS--MOF Quantum Dot Composites",
-      "url": "https://arxiv.org/abs/2511.02684",
-      "summary": "arXiv:2511.02684v2 Announce Type: cross Abstract: This work presents a fully theoretical and self consistent framework for calculating the third-order nonlinear susceptibility of CdSe/ZnS--MOF composite quantum dots. The…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Inversion of Characterization Data for Mixtures and Disordered Materials",
-      "url": "https://arxiv.org/abs/2612.45522",
-      "summary": "arXiv:2612.45522v1 Announce Type: cross Abstract: Recovering atomic-scale models from diffraction, scattering, or spectroscopy data is an ill-posed inverse problem that becomes increasingly degenerate as materials become…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
-      "url": "https://arxiv.org/abs/2612.45523",
-      "summary": "arXiv:2612.45523v1 Announce Type: cross Abstract: Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn …",
       "ts": 1798606800000,
       "publishedAt": "2026-12-30T05:00:00.000Z"
     }
