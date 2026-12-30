@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2026-12-29T18:36:47.210Z",
+  "updated": "2026-12-30T00:13:37.243Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders ha…",
+      "ts": 1798578359000,
+      "publishedAt": "2026-12-29T21:05:59.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "NASA",
       "title": "Dramatic, Colorful Scene in Orion A",
@@ -10,6 +19,33 @@
       "ts": 1798557782000,
       "publishedAt": "2026-12-29T15:23:02.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+      "ts": 1798545600000,
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States …",
+      "ts": 1798545600000,
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humani…",
+      "ts": 1798545600000,
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "IAEA News",
@@ -772,42 +808,6 @@
       "title": "From Maps to Metabolism: Historical Precedents and a Unified Critique of Computationalism",
       "url": "https://arxiv.org/abs/2611.06936",
       "summary": "arXiv:2611.06936v2 Announce Type: replace Abstract: Alexander Lerchner's recent work on the 'abstraction fallacy' argues that computational functionalism confuses physical processes with abstract descriptions, and that s…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Allosteric pathways revisited: conduction without a dominant path",
-      "url": "https://arxiv.org/abs/2612.25498",
-      "summary": "arXiv:2612.25498v3 Announce Type: replace Abstract: How an allosteric perturbation propagates, how that propagation relates to function, and whether a single pathway dominates remain unsettled. We revisit anisotropic the…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
-      "url": "https://arxiv.org/abs/2612.27676",
-      "summary": "arXiv:2612.27676v2 Announce Type: replace Abstract: Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions bet…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Microglia deliver the seeds and diffusion delivers most of the mass: a model of amyloid-$\\beta$ propagation into neural grafts",
-      "url": "https://arxiv.org/abs/2612.31598",
-      "summary": "arXiv:2612.31598v2 Announce Type: replace Abstract: When host microglia carry amyloid-$\\beta$ (A$\\beta$) into a neural graft, they bring material that could start a deposit. Must they also carry most of the A$\\beta$ that…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
-      "url": "https://arxiv.org/abs/2612.33516",
-      "summary": "arXiv:2612.33516v2 Announce Type: replace Abstract: Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Decip…",
       "ts": 1798520400000,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "categoryId": "bio"

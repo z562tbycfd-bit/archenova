@@ -1,7 +1,39 @@
 {
   "ok": true,
-  "updated": "2026-12-29T18:36:44.148Z",
+  "updated": "2026-12-30T00:13:34.606Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "New AI method turns rock scans into 3D models with less manual work",
+      "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+      "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The te…",
+      "ts": 1798587604000,
+      "publishedAt": "2026-12-29T23:40:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+      "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published…",
+      "ts": 1798580401000,
+      "publishedAt": "2026-12-29T21:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Why E.T. might use galactic stellar beacons to attract attention",
+      "url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+      "summary": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.",
+      "ts": 1798574402000,
+      "publishedAt": "2026-12-29T20:00:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
+      "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+      "summary": "The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a U.S.–Swedish research team with members from Chalmers University of…",
+      "ts": 1798569601000,
+      "publishedAt": "2026-12-29T18:40:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
@@ -233,6 +265,182 @@
       "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a ne…",
       "ts": 1798538401000,
       "publishedAt": "2026-12-29T10:00:01.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Logarithmic Negativity Typically Equals Exact Entanglement Cost",
+      "url": "http://link.aps.org/doi/10.1103/gbs1-pl4z",
+      "summary": "Author(s): Bowen Ouyang and Jonah Kudler-Flam Quantum entanglement plays a leading role in the modern understanding of physical systems, from quantum phases of matter to quantum gravity. In quantum information theory, on…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Assembling Extensive Quantum Fisher Information in Stabilizer Systems",
+      "url": "http://link.aps.org/doi/10.1103/64s5-yygs",
+      "summary": "Author(s): Arnau Lira-Solanilla, Sreemayee Aditya, Xhek Turkeshi, and Silvia Pappalardi We introduce a systematic framework to construct nonlocal observables with extensive quantum Fisher information (QFI) density in sta…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Fundamental Limits for Thermodynamic Control with Quantum Feedback",
+      "url": "http://link.aps.org/doi/10.1103/x67n-33gr",
+      "summary": "Author(s): Kaiyuan Ji, Gilad Gour, and Mark M. Wilde The study of feedback control inspired by Maxwell’s demon has yielded fundamental insights into the relationship between thermodynamics and information. However, its f…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Elusive Phase Transition in the Replica Limit of Monitored Systems",
+      "url": "http://link.aps.org/doi/10.1103/grg5-29g1",
+      "summary": "Author(s): Guido Giachetti and Andrea De Luca We study an exactly solvable model of monitored dynamics in a system of $N$ spin-$1/2$ particles with pairwise all-to-all noisy interactions, where each spin is continuously …",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Geometric Phase as a Diagnostic for Driven-Dissipative Oscillators",
+      "url": "http://link.aps.org/doi/10.1103/cr8h-jgjp",
+      "summary": "Author(s): Zeen Sun, Yuan Shen, Hai-Tao Ding, Yuancheng Zhan, and Leong-Chuan Kwek Driven-dissipative quantum oscillators lock their phase, deform their limit cycles, and undergo dissipative phase transitions, yet these …",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Near-Heisenberg-Limited Parallel Amplitude Estimation with Logarithmic-Depth Circuits",
+      "url": "http://link.aps.org/doi/10.1103/kj68-lpjp",
+      "summary": "Author(s): Kohei Oshio, Kaito Wada, and Naoki Yamamoto Quantum amplitude estimation is one of the core subroutines in quantum algorithms. This Letter gives a parallelized amplitude estimation algorithm that simultaneousl…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Higgsino Dark Matter Interpretation of the LUX-ZEPLIN 248 keV Nuclear-Recoil Event",
+      "url": "http://link.aps.org/doi/10.1103/4121-2r9z",
+      "summary": "Author(s): Katherine Freese and Dionysios P. Theodosopoulos We propose Higgsino dark matter as a potential interpretation of the 248 keV nuclear-recoil event of interest reported by the LUX-ZEPLIN (LZ) experiment. LZ stu…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Strong Constraints on Higgsino Dark Matter from Solar Capture",
+      "url": "http://link.aps.org/doi/10.1103/frdg-r6p9",
+      "summary": "Author(s): Maxim Pospelov and Harikrishnan Ramani Higgsino dark matter remains one of the most convincing dark matter candidates. It can exist in a “quasi-Dirac” regime, when the splitting between two Majorana components…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Inelastic Signatures of Electroweak Dark Matter",
+      "url": "http://link.aps.org/doi/10.1103/yw24-xqlk",
+      "summary": "Author(s): Juri Smirnov, Spencer Griffith, and John F. Beacom Minimal dark matter extended to include a Majorana and a Dirac multiplet coupled through the Higgs—the HC-MDM model—provides a compelling and predictive frame…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Geodesic Completeness of Anisotropic Cosmologies and the Null Energy Condition",
+      "url": "http://link.aps.org/doi/10.1103/39hz-qxzc",
+      "summary": "Author(s): Sebastian Garcia-Saenz, Junjie Hua, and Abbas M. Sherif We demonstrate that anisotropic spacetimes in general relativity described by the Bianchi-I class of metrics must be geodesically past-incomplete under t…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "First Measurement of Sub-GeV ${ν}_{μ}$ Charged-Current Coherent Pion Production on Argon in MicroBooNE",
+      "url": "http://link.aps.org/doi/10.1103/8g3v-qg33",
+      "summary": "Author(s): P. Abratenko et al. (MicroBooNE Collaboration) We report a measurement of the charged-current coherent pion production cross section on argon using the MicroBooNE liquid argon time projection chamber exposed t…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Revealing the ${D}_{0}^{*}(2300)$ Two-Pole Structure from Lattice Data and the SU(3) Limit",
+      "url": "http://link.aps.org/doi/10.1103/f7sx-dmgt",
+      "summary": "Author(s): Zejian Zhuang (庄泽坚), Fernando Gil-Domínguez, and Raquel Molina We perform an analysis of lattice QCD (LQCD) light-charmed (pseudoscalar) meson scattering data with unitarized chiral perturbation theory for the…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Optical Spectroscopy of $^{253,254}\\mathrm{Cf}$ Near the $N=152$ Neutron Shell: Implications for Kilonova Spectra",
+      "url": "http://link.aps.org/doi/10.1103/nntw-51l1",
+      "summary": "Author(s): Sebastian Berndt et al. We report on the experimental investigation of the californium isotopes $^{253,254}\\mathrm{Cf}$ by laser spectroscopy of two different atomic transitions at the RISIKO mass separator at…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Defect Assignment of the Clock Site in $^{229}\\mathrm{Th}:{\\text{CaF}}_{2}$",
+      "url": "http://link.aps.org/doi/10.1103/1z49-m1tn",
+      "summary": "Author(s): Daniel A. Rehn, Harry W. T. Morgan, Harris E. Mason, H. B. Tran Tan, Ricky Elwell, Igor M. Savukov, Michael J. Martin, Andrei Derevianko, and Eric R. Hudson The performance of solid-state $^{229}\\mathrm{Th}$ n…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Direct Tracking of O–O Bond Formation via Roaming in Excited ${\\mathrm{SO}}_{2}$",
+      "url": "http://link.aps.org/doi/10.1103/543b-zvzj",
+      "summary": "Author(s): Yupeng Liu, Peipei Ge, Min Li, Xiaoqing Hu, Yang Liu, Qinxian Su, Weibin Liu, Zhongyao Zhou, Yong Wu, Jianguo Wang, and Peixiang Lu Real-time observation of bond formation at the unimolecular level remains a f…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Mapping the Interband Berry Connection of an Optical Honeycomb Lattice through its Optical Response",
+      "url": "http://link.aps.org/doi/10.1103/hvxj-wbs3",
+      "summary": "Author(s): Shao-Wen Chang, Malte N. Schwarz, Erin G. Moloney, Ke Lin, and Dan M. Stamper-Kurn The interband Berry connection, which quantifies the relative geometry between two Bloch bands of a crystal, determines the st…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Kinetically Constrained Superradiance",
+      "url": "http://link.aps.org/doi/10.1103/qxyz-nsfy",
+      "summary": "Author(s): Luis Fernando dos Prazeres, Hossein Hosseinabadi, and Jamir Marino We introduce kinetically constrained superradiance, a form of cooperative emission in which interactions imprint configuration-dependent energ…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Phonon Band Connectivity-Driven Local Motif Formation at Domain Walls in ${\\mathbf{HfO}}_{\\mathbf{2}}$",
+      "url": "http://link.aps.org/doi/10.1103/21c5-txyj",
+      "summary": "Author(s): Hyun-Jae Lee, Pawan Kumar, and Jun Hee Lee Local atomic structures at ferroelectric domain walls and antiphase boundaries in ${\\text{HfO}}_{2}$ vary with the orientation and arrangement of neighboring domains,…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Multiple Layer-Selective Polar Charge Density Waves in ${\\mathrm{EuTe}}_{4}$",
+      "url": "http://link.aps.org/doi/10.1103/mpgf-tqzm",
+      "summary": "Author(s): Wen-Han Dong, Wenhui Duan, Yong Xu, and Peizhe Tang ${\\text{EuTe}}_{4}$ is a polar charge density wave (CDW) material, with giant thermal hysteresis and nonvolatile state switching under electric and optical f…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Topological Phenomena Protected by Diabolical Textures",
+      "url": "http://link.aps.org/doi/10.1103/b2lt-9m1c",
+      "summary": "Author(s): Sayantan Mandal, Neelima Pulletikurty, and Abhishodh Prakash We present a new class of topological phenomena in inhomogeneous systems arising from the adiabatic spatial embedding of parametrized families of qu…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Coherent Shear Wave in Crystalline Si upon Subthreshold Femtosecond Laser-Induced Excitation",
+      "url": "http://link.aps.org/doi/10.1103/jdf2-r5hr",
+      "summary": "Author(s): Angel Rodríguez-Fernández, Jan-Etienne Pudell, Roman Shayduk, James Wrigley, Alejandro Fraile-Gimeno, Wonhyuk Jo, Johannes Möller, Alexey Zozulya, Jörg Hallmann, Anders Madsen, Pablo Villanueva-Perez, Zdenek M…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "APS Physical Review Letters",
+      "title": "Far-from-Equilibrium Topological Phase Transition in One Dimension",
+      "url": "http://link.aps.org/doi/10.1103/r9m1-zhqf",
+      "summary": "Author(s): Ze-Min Huang, Gustav John, and Sebastian Diehl We uncover a mechanism for far-from-equilibrium topological phase transitions, via a one-dimensional compact phase model evolving deterministically from random in…",
+      "ts": 1798538400000,
+      "publishedAt": "2026-12-29T10:00:00.000Z"
     },
     {
       "source": "arXiv Physics",
@@ -591,214 +799,6 @@
       "title": "Excited-State Structural Relaxation of Point Defects from Analytic Particle-Particle Random Phase Approximation Gradients",
       "url": "https://arxiv.org/abs/2612.42352",
       "summary": "arXiv:2612.42352v1 Announce Type: new Abstract: Excited-state structural relaxation shapes the optical spectra of solid-state point defects but is difficult to predict for strongly correlated states. Here, we present ana…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Collaboration Patterns and Scientific Prosopography of Nobel Laureates",
-      "url": "https://arxiv.org/abs/2612.42387",
-      "summary": "arXiv:2612.42387v1 Announce Type: new Abstract: Scientific prizes recognize individuals, but most research is carried out in collaboration. How far the individuals recognized by the Nobel Prize are connected with one ano…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Design of de Laval nozzles for gas-phase molecular studies in uniform supersonic flow",
-      "url": "https://arxiv.org/abs/2612.42421",
-      "summary": "arXiv:2612.42421v1 Announce Type: new Abstract: A method for designing de Laval nozzles that generate uniform supersonic flows for gas-phase molecular studies at very low temperatures is presented. The design is tailored…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Opinion-conviction decoupling explains late-campaign electoral swings and how socio-technical counter-strategies neutralize them",
-      "url": "https://arxiv.org/abs/2612.42423",
-      "summary": "arXiv:2612.42423v1 Announce Type: new Abstract: Voters' core political convictions exhibit strong temporal stability, yet democratic elections can experience abrupt late-campaign volatility that confounds pre-election po…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transmission Lens for Ultrasound Focusing in Water",
-      "url": "https://arxiv.org/abs/2612.42427",
-      "summary": "arXiv:2612.42427v1 Announce Type: new Abstract: Ultrasound focusing is one of the key aspects in a large variety of industrial and biomedical applications. While approaches relying on active devices are well established,…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Solitary Waves in Gain-Managed Fibres with Engineered Nonlinearity: Temporal Compression, Spectral Evolution and Sensitivity",
-      "url": "https://arxiv.org/abs/2612.42446",
-      "summary": "arXiv:2612.42446v1 Announce Type: new Abstract: This study investigates solitary-wave propagation in gain-managed optical fibres with exponentially varying nonlinearity and constant group-velocity dispersion. Using an es…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Highly efficient optical structure embedded with a multilayered dielectric filter for noise reduction in NV center diamond",
-      "url": "https://arxiv.org/abs/2612.42453",
-      "summary": "arXiv:2612.42453v1 Announce Type: new Abstract: In this work, we present a diamond-based optical structure integrated with a multilayer dielectric filter designed to suppress excitation light source background noise duri…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Vision language model based calibration and prediction of RANS turbulence model coefficients",
-      "url": "https://arxiv.org/abs/2612.42465",
-      "summary": "arXiv:2612.42465v1 Announce Type: new Abstract: Classical Reynolds-averaged Navier-Stokes closures such as the Spalart-Allmaras model are calibrated on a few canonical flows and can lose accuracy beyond them. Bayesian op…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $\\beta$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky Barrier Diodes",
-      "url": "https://arxiv.org/abs/2612.42509",
-      "summary": "arXiv:2612.42509v1 Announce Type: new Abstract: Can autonomous AI agents replace expert-intensive workflows that rely on commercially licensed TCAD software to optimize semiconductor devices? To address this question, an…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dual curvilinear optical vortex beams with customized phase profiles",
-      "url": "https://arxiv.org/abs/2612.42544",
-      "summary": "arXiv:2612.42544v1 Announce Type: new Abstract: Conventional optical vortex beams are primarily suited to the manipulation of high-refractive-index particles, since their gradient force drives particles toward intensity …",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Spin--Orbit Dynamics and Angular Momentum Transfer in Structured Media",
-      "url": "https://arxiv.org/abs/2612.42568",
-      "summary": "arXiv:2612.42568v1 Announce Type: new Abstract: We develop a unified description of optical spin--orbit conversion and mechanical torque in structured media using the four-component optical Dirac equation. Combining the …",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Inferring Coupling and Screening Parameters of Two-Dimensional Yukawa Liquids from Single Snapshots using Convolutional Neural Networks and Radial Distribution Functions",
-      "url": "https://arxiv.org/abs/2612.42573",
-      "summary": "arXiv:2612.42573v1 Announce Type: new Abstract: We infer the coupling parameter $\\Gamma$ and screening parameter $\\kappa$ of a two-dimensional (2D) Yukawa liquid from single static snapshots with convolutional neural net…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Wide-Field Aberration Correction via Multi-Plate Representation of Imaging Lenses",
-      "url": "https://arxiv.org/abs/2612.42584",
-      "summary": "arXiv:2612.42584v1 Announce Type: new Abstract: Numerical back-propagation of measured complex optical fields can correct spatially varying aberrations, but requires an accurate and computationally efficient model of the…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Dimensional Crossover and Polarization Singularities in Gaussian Speckles",
-      "url": "https://arxiv.org/abs/2612.42589",
-      "summary": "arXiv:2612.42589v1 Announce Type: new Abstract: We study the crossover in unpolarized Gaussian speckle fields from paraxial to hemispherical regimes using a Gaussian transverse power spectrum controlled by a single param…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "High-Density Asymptotics of the Variational Two-Electron Reduced-Density-Matrix Method with PQG and $T_2'$ Conditions",
-      "url": "https://arxiv.org/abs/2612.42590",
-      "summary": "arXiv:2612.42590v1 Announce Type: new Abstract: The variational two-electron reduced-density-matrix (2-RDM) method minimizes the energy over 2-RDMs that satisfy necessary conditions for $N$-representability and gives a l…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Reviving Friedrich-Wintgen bound states in the continuum in vertically asymmetric photonic lattices through radiation-ratio matching",
-      "url": "https://arxiv.org/abs/2612.42620",
-      "summary": "arXiv:2612.42620v1 Announce Type: new Abstract: Friedrich-Wintgen bound states in the continuum (BICs) appear near avoided crossings of two guided modes in vertically symmetric photonic lattices, but these BICs turn into…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Survey of Impact Ionization Models for the Temperature Effects on Low-Gain Avalanche Diode Sensors",
-      "url": "https://arxiv.org/abs/2612.42647",
-      "summary": "arXiv:2612.42647v1 Announce Type: new Abstract: Low Gain Avalanche Diodes (LGAD) are silicon sensors capable of achieving excellent timing resolution due to their characteristic internal avalanche mechanism for signal am…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "From Perfect to Divergent Polarization Conversion in Parity-Duality-Symmetric Metasurfaces",
-      "url": "https://arxiv.org/abs/2612.42661",
-      "summary": "arXiv:2612.42661v1 Announce Type: new Abstract: Polarization, a fundamental degree of freedom of light, plays a central role in photonics. Yet achieving perfect polarization conversion through intrinsic symmetry constrai…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Scientific abstracts changed course as one generation of chatbots replaced another",
-      "url": "https://arxiv.org/abs/2612.42680",
-      "summary": "arXiv:2612.42680v1 Announce Type: new Abstract: A chatbot gives millions of writers the same wording habits, and its maker replaces it every year or two. From 2021 to late 2026, function words in scientific abstracts, no…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "LISA beam alignment mechanism: design, analysis, calibration and next steps",
-      "url": "https://arxiv.org/abs/2612.42689",
-      "summary": "arXiv:2612.42689v1 Announce Type: new Abstract: The active compensation of linear tilt-to-pathlength coupling terms can prevent angular jitter from degrading the science signal in (space-based) gravitational wave detecto…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Deep Learning of Kinetics-Preserving Reaction Coordinates",
-      "url": "https://arxiv.org/abs/2612.42690",
-      "summary": "arXiv:2612.42690v1 Announce Type: new Abstract: Coarse-graining is widely used to simulate large biomolecules where atomistic simulations are infeasible. Defining a coarse-grained (CG) model requires both a set of reacti…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Drift-Wave Turbulence in Strongly Coupled Dusty Plasma",
-      "url": "https://arxiv.org/abs/2612.42726",
-      "summary": "arXiv:2612.42726v1 Announce Type: new Abstract: Viscoelasticity gives a fluid a finite memory of its deformation and can modify coherent structures and turbulent fluctuations. Such memory is relevant to strongly coupled …",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Stochastic flight dynamics of slender and disc-shaped projectiles: A baguette versus naan throw-off",
-      "url": "https://arxiv.org/abs/2612.42734",
-      "summary": "arXiv:2612.42734v1 Announce Type: new Abstract: We examine how geometry and spin affect the range of thrown bodies by comparing a slender baguette with a disc-shaped naan launched with identical, randomly varied velociti…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Pulsating sources pushed by their own waves",
-      "url": "https://arxiv.org/abs/2612.42806",
-      "summary": "arXiv:2612.42806v1 Announce Type: new Abstract: Ginzburg and Frank showed that an oscillator emits, at negative frequency in its frame, the waves it overtakes, and is excited at the expense of its translation. We identif…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Constant-Potential Machine Learning Force Field with Explicit Charging Response",
-      "url": "https://arxiv.org/abs/2612.42846",
-      "summary": "arXiv:2612.42846v1 Announce Type: new Abstract: At electrochemical interfaces, the electrode potential controls charge accumulation and solvent structure. A force field can predict energies and forces accurately at indiv…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "CDI-LES: Interface-resolved LES of multiphase flows by integrating functional closure models with a conservative diffuse interface method",
-      "url": "https://arxiv.org/abs/2612.42870",
-      "summary": "arXiv:2612.42870v1 Announce Type: new Abstract: Large-Eddy Simulation (LES) of interfacial two-phase flows has been developed almost exclusively for sharp-interface methods, while its integration with diffuse-interface m…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transfer learning for photonic reservoir computing using a semiconductor laser",
-      "url": "https://arxiv.org/abs/2612.42886",
-      "summary": "arXiv:2612.42886v1 Announce Type: new Abstract: Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback. However, re-training of the output weights is required when …",
       "ts": 1798520400000,
       "publishedAt": "2026-12-29T05:00:00.000Z"
     }
