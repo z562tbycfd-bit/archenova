@@ -1,7 +1,71 @@
 {
   "ok": true,
-  "updated": "2026-12-31T10:21:23.556Z",
+  "updated": "2026-12-31T18:29:42.907Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as produc…",
+      "ts": 1798740001000,
+      "publishedAt": "2026-12-31T18:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+      "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+      "ts": 1798738801000,
+      "publishedAt": "2026-12-31T17:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts stil…",
+      "ts": 1798737603000,
+      "publishedAt": "2026-12-31T17:20:03.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "A cry of anger can sound like fear from one culture to another",
+      "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+      "summary": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came fr…",
+      "ts": 1798735201000,
+      "publishedAt": "2026-12-31T16:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table …",
+      "ts": 1798732801000,
+      "publishedAt": "2026-12-31T16:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other ma…",
+      "ts": 1798728001000,
+      "publishedAt": "2026-12-31T14:40:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+      "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+      "summary": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent all…",
+      "ts": 1798723202000,
+      "publishedAt": "2026-12-31T13:20:02.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although…",
+      "ts": 1798719601000,
+      "publishedAt": "2026-12-31T12:20:01.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "Physics-informed learning of molecular mechanics force fields from first principles",
@@ -735,70 +799,6 @@
       "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
       "url": "https://arxiv.org/abs/2612.47232",
       "summary": "arXiv:2612.47232v1 Announce Type: cross Abstract: We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We us…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model",
-      "url": "https://arxiv.org/abs/2612.47356",
-      "summary": "arXiv:2612.47356v1 Announce Type: cross Abstract: In some ant species, bursts of activity are highly synchronized across the colony, although isolated workers exhibit no comparable rhythmic behavior. We revisit an autoca…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Gapless Determinism: Determination without Predetermination",
-      "url": "https://arxiv.org/abs/2612.47365",
-      "summary": "arXiv:2612.47365v1 Announce Type: cross Abstract: If the past determines the present at every instant, must tomorrow's events already be fixed today? Not necessarily, even if every state is fixed in advance. We discuss t…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms",
-      "url": "https://arxiv.org/abs/2612.47369",
-      "summary": "arXiv:2612.47369v1 Announce Type: cross Abstract: We study the conical intersections (CIs) of the water molecule with variational quantum algorithms (VQAs), in a CAS(8,6)/6-31G** model mapped to 12 qubits and with noisel…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Electron hydrodynamics in materials from first principles",
-      "url": "https://arxiv.org/abs/2612.47405",
-      "summary": "arXiv:2612.47405v1 Announce Type: cross Abstract: First-principles calculations have transformed the study of electronic transport in materials, yet they have focused largely on the Ohmic regime, where collisions relax t…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
-      "url": "https://arxiv.org/abs/2612.47413",
-      "summary": "arXiv:2612.47413v1 Announce Type: cross Abstract: Heteroepitaxial oxide integration on silicon (001) substrates enables scalability while employing already-existing fabrication techniques. However, most oxides are thermo…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Early 3He arrival in a gradual solar energetic particle event linked to distinct impulsive origins and magnetic connectivity",
-      "url": "https://arxiv.org/abs/2612.47418",
-      "summary": "arXiv:2612.47418v1 Announce Type: cross Abstract: On May 16, 2025, Solar Orbiter, located 0.76 AU from the Sun, observed an unusual gradual solar energetic particle (SEP) event characterized by (1) the early arrival of t…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Designing and continuously developing a postgraduate module in mathematical and computational modelling: student-centred practice through the Covid-19 pandemic",
-      "url": "https://arxiv.org/abs/2612.47455",
-      "summary": "arXiv:2612.47455v1 Announce Type: cross Abstract: We reflect on the design and continuous development of a cross-disciplinary postgraduate module in mathematical and computational modelling over its first three editions …",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
-      "url": "https://arxiv.org/abs/2612.47489",
-      "summary": "arXiv:2612.47489v1 Announce Type: cross Abstract: Smoothed particle hydrodynamics (SPH) is a meshfree Lagrangian method well-suited for simulating friction extrusion (FE), a solid-state process involving large plastic de…",
       "ts": 1798693200000,
       "publishedAt": "2026-12-31T05:00:00.000Z"
     }

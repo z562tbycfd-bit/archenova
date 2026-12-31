@@ -1,7 +1,88 @@
 {
   "ok": true,
-  "updated": "2026-12-31T10:21:25.565Z",
+  "updated": "2026-12-31T18:29:44.351Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights…",
+      "ts": 1798736405000,
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "NASA",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Cen…",
+      "ts": 1798731500000,
+      "publishedAt": "2026-12-31T15:38:20.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "ESA",
+      "title": "Hera’s underlit view of rocky asteroids",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "summary": "This latest image from the European Space Agency’s Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle –…",
+      "ts": 1798725241000,
+      "publishedAt": "2026-12-31T13:54:01.000Z",
+      "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "ts": 1798718400000,
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Gaza farmers slowly return to damaged fields",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on a…",
+      "ts": 1798718400000,
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late night…",
+      "ts": 1798718400000,
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save …",
+      "ts": 1798718400000,
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+      "summary": "",
+      "ts": 1798715646000,
+      "publishedAt": "2026-12-31T11:14:06.000Z",
+      "categoryId": "energy-climate"
+    },
+    {
+      "source": "IAEA News",
+      "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine",
+      "summary": "",
+      "ts": 1798713244000,
+      "publishedAt": "2026-12-31T10:34:04.000Z",
+      "categoryId": "energy-climate"
+    },
     {
       "source": "MIT Technology Review",
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -391,6 +472,15 @@
     },
     {
       "source": "United Nations News",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+      "ts": 1798632000000,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
+    {
+      "source": "United Nations News",
       "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
       "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health aut…",
@@ -721,96 +811,6 @@
       "ts": 1798606800000,
       "publishedAt": "2026-12-30T05:00:00.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Structure-Preserving Universal Differential Equations for Epidemic Dynamics",
-      "url": "https://arxiv.org/abs/2611.23291",
-      "summary": "arXiv:2611.23291v2 Announce Type: replace-cross Abstract: A fitted epidemic model can reproduce an outbreak yet give the wrong invasion threshold. We study universal differential equations (UDEs) in which neural networks…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders ha…",
-      "ts": 1798578359000,
-      "publishedAt": "2026-12-29T21:05:59.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "NASA",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (Euro…",
-      "ts": 1798557782000,
-      "publishedAt": "2026-12-29T15:23:02.000Z",
-      "categoryId": "space"
-    },
-    {
-      "source": "United Nations News",
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
-      "ts": 1798545600000,
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "ts": 1798545600000,
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States …",
-      "ts": 1798545600000,
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "United Nations News",
-      "title": "Haitians want ‘future with hope’: UN deputy chief",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humani…",
-      "ts": 1798545600000,
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "categoryId": "global-governance"
-    },
-    {
-      "source": "IAEA News",
-      "title": "New IAEA Project Seeks to Transform Plastic Waste into Useful Materials and Fuels",
-      "url": "http://www.iaea.org/newscenter/news/new-iaea-project-seeks-to-transform-plastic-waste-into-useful-materials-and-fuels",
-      "summary": "The IAEA is inviting research organizations to join a new project that will test whether radiation can help convert hard-to-recycle plastic waste into useful materials.",
-      "ts": 1798538408000,
-      "publishedAt": "2026-12-29T10:00:08.000Z",
-      "categoryId": "energy-climate"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly …",
-      "ts": 1798538400000,
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "categoryId": "ai-compute"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week …",
-      "ts": 1798538400000,
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "categoryId": "ai-compute"
     }
   ],
   "categories": [
