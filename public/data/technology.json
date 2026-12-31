@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-30T21:53:05.029Z",
+  "updated": "2026-12-31T02:16:16.147Z",
   "items": [
     {
       "source": "NASA",
@@ -37,6 +37,15 @@
       "ts": 1798648392000,
       "publishedAt": "2026-12-30T16:33:12.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health aut…",
+      "ts": 1798632000000,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -799,15 +808,6 @@
       "title": "CellGemma-E4B degrades its baseline input on cross-cell drug responses",
       "url": "https://arxiv.org/abs/2612.44078",
       "summary": "arXiv:2612.44078v1 Announce Type: new Abstract: Perturbation foundation models aim to predict how individual cellular states respond to targeted drugs, yet standard evaluation metrics such as Pearson {\\Delta} conflate av…",
-      "ts": 1798520400000,
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Adding inputs and outputs to achieve parameter identifiability in linear compartmental models",
-      "url": "https://arxiv.org/abs/2612.44083",
-      "summary": "arXiv:2612.44083v1 Announce Type: new Abstract: Linear compartmental models are used heavily in many application areas, including pharmacology, cell biology, and ecology; and they typically involve many parameters. In a …",
       "ts": 1798520400000,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "categoryId": "bio"
