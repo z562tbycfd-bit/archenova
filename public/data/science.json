@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "updated": "2027-01-01T16:29:13.866Z",
+  "updated": "2027-01-01T22:35:58.976Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advance…",
+      "ts": 1798830006000,
+      "publishedAt": "2027-01-01T19:00:06.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "New imaging technology spots genes that shape soybean roots",
+      "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+      "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions…",
+      "ts": 1798830004000,
+      "publishedAt": "2027-01-01T19:00:04.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+      "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+      "summary": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri…",
+      "ts": 1798824001000,
+      "publishedAt": "2027-01-01T17:20:01.000Z"
+    },
     {
       "source": "Phys.org",
       "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
@@ -775,30 +799,6 @@
       "title": "Symmetry-Respecting Hamiltonian of Kelvin Waves: The Ultraviolet Origin of a Long-Standing Infrared Paradox",
       "url": "https://arxiv.org/abs/2612.49576",
       "summary": "arXiv:2612.49576v1 Announce Type: cross Abstract: The Kelvin-wave cascade has long been mired in controversy: Geometric symmetries dictate local energy transfer in wave-number space and a 17/5 spectrum, whereas an explic…",
-      "ts": 1798779600000,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Local-Environment Rouse Model for Copolymer Relaxation",
-      "url": "https://arxiv.org/abs/2612.49584",
-      "summary": "arXiv:2612.49584v1 Announce Type: cross Abstract: The Rouse model describes copolymers by giving each type of monomer its own friction. We simulate bead-spring melts in which the sequence changes the dynamics but not the…",
-      "ts": 1798779600000,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages",
-      "url": "https://arxiv.org/abs/2612.49637",
-      "summary": "arXiv:2612.49637v1 Announce Type: cross Abstract: The cost of high-fidelity computational fluid dynamics (CFD) simulations motivates temperature estimation with few training geometries. This study develops a quick temper…",
-      "ts": 1798779600000,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
-      "url": "https://arxiv.org/abs/2612.49638",
-      "summary": "arXiv:2612.49638v1 Announce Type: cross Abstract: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scrol…",
       "ts": 1798779600000,
       "publishedAt": "2027-01-01T05:00:00.000Z"
     }

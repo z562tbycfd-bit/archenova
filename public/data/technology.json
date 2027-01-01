@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2027-01-01T16:29:16.175Z",
+  "updated": "2027-01-01T22:36:02.461Z",
   "items": [
+    {
+      "source": "United Nations News",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep th…",
+      "ts": 1798804800000,
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "categoryId": "global-governance"
+    },
     {
       "source": "MIT Technology Review",
       "title": "Until breathing feels good",
@@ -799,15 +808,6 @@
       "title": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
       "url": "https://arxiv.org/abs/2610.36159",
       "summary": "arXiv:2610.36159v2 Announce Type: replace-cross Abstract: Functional near-infrared spectroscopy (fNIRS) offers a promising approach for monitoring the hemodynamic correlates of neural activity in naturalistic settings. H…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks",
-      "url": "https://arxiv.org/abs/2612.43045",
-      "summary": "arXiv:2612.43045v2 Announce Type: replace-cross Abstract: Food recommenders for phenylketonuria (PKU) must match personal taste while respecting strict limits on phenylalanine (PHE) and protein. We compare preference mod…",
       "ts": 1798693200000,
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "categoryId": "bio"
