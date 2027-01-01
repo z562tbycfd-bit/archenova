@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2027-01-01T07:56:22.518Z",
+  "updated": "2027-01-01T16:29:16.175Z",
   "items": [
+    {
+      "source": "MIT Technology Review",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he…",
+      "ts": 1798797600000,
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "categoryId": "ai-compute"
+    },
     {
       "source": "NASA",
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
@@ -802,15 +811,6 @@
       "ts": 1798693200000,
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "categoryId": "bio"
-    },
-    {
-      "source": "NASA",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Dougl…",
-      "ts": 1798662027000,
-      "publishedAt": "2026-12-30T20:20:27.000Z",
-      "categoryId": "space"
     }
   ],
   "categories": [

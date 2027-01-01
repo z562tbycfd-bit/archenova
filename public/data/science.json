@@ -1,7 +1,23 @@
 {
   "ok": true,
-  "updated": "2027-01-01T07:56:21.030Z",
+  "updated": "2027-01-01T16:29:13.866Z",
   "items": [
+    {
+      "source": "Phys.org",
+      "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+      "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking …",
+      "ts": 1798815601000,
+      "publishedAt": "2027-01-01T15:00:01.000Z"
+    },
+    {
+      "source": "Phys.org",
+      "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+      "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+      "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More …",
+      "ts": 1798809601000,
+      "publishedAt": "2027-01-01T13:20:01.000Z"
+    },
     {
       "source": "arXiv Physics",
       "title": "Squeezing flow in a poroelastic medium between a rigid particle and a plane",
@@ -783,22 +799,6 @@
       "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
       "url": "https://arxiv.org/abs/2612.49638",
       "summary": "arXiv:2612.49638v1 Announce Type: cross Abstract: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scrol…",
-      "ts": 1798779600000,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Information and Sensitivity Bounds in Nanoscale Electron Transport",
-      "url": "https://arxiv.org/abs/2612.49679",
-      "summary": "arXiv:2612.49679v1 Announce Type: cross Abstract: The energy distribution of electrons transmitted through a nanoscale conductor contains information about its electronic structure. We investigate how much of this inform…",
-      "ts": 1798779600000,
-      "publishedAt": "2027-01-01T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "Optimal sampling temperature for posterior estimation in a polymer probabilistic computer",
-      "url": "https://arxiv.org/abs/2612.49745",
-      "summary": "arXiv:2612.49745v1 Announce Type: cross Abstract: Sampling at a raised temperature and reweighting is a standard way to estimate expectations under a Boltzmann distribution. Which temperature makes the estimate of a whol…",
       "ts": 1798779600000,
       "publishedAt": "2027-01-01T05:00:00.000Z"
     }
