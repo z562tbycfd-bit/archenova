@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-31T18:29:44.351Z",
+  "updated": "2027-01-01T00:05:00.297Z",
   "items": [
     {
       "source": "NASA",
@@ -28,6 +28,15 @@
       "ts": 1798725241000,
       "publishedAt": "2026-12-31T13:54:01.000Z",
       "categoryId": "space"
+    },
+    {
+      "source": "United Nations News",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "ts": 1798718400000,
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "categoryId": "global-governance"
     },
     {
       "source": "United Nations News",
@@ -799,15 +808,6 @@
       "title": "Catastrophe-dispersion models in random and varying environments across generations",
       "url": "https://arxiv.org/abs/2605.04048",
       "summary": "arXiv:2605.04048v3 Announce Type: replace-cross Abstract: We study a class of branching processes in which the offspring distribution is not specified directly but is induced by a cycle of internal colony growth, catastr…",
-      "ts": 1798606800000,
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "Resolving superposition uncovers biological relationships encoded by deep learning models",
-      "url": "https://arxiv.org/abs/2606.31394",
-      "summary": "arXiv:2606.31394v3 Announce Type: replace-cross Abstract: Biological foundation models often excel at their original tasks. However, simple baselines have repeatedly outperformed them on others. Here we offer a geometric…",
       "ts": 1798606800000,
       "publishedAt": "2026-12-30T05:00:00.000Z",
       "categoryId": "bio"

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated": "2026-12-31T18:29:42.907Z",
+  "updated": "2027-01-01T00:04:57.426Z",
   "items": [
     {
       "source": "Phys.org",
@@ -65,6 +65,14 @@
       "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although…",
       "ts": 1798719601000,
       "publishedAt": "2026-12-31T12:20:01.000Z"
+    },
+    {
+      "source": "APS PRX",
+      "title": "Color Centers and Hyperbolic Phonon Polaritons in Hexagonal Boron Nitride: A New Platform for Quantum Optics",
+      "url": "http://link.aps.org/doi/10.1103/rst6-xnn4",
+      "summary": "Author(s): Jie-Cheng Feng, Johannes Eberle, Sambuddha Chattopadhyay, Johannes Knörzer, Eugene Demler, and Ataç İmamoğlu Hexagonal boron nitride color centers act as quantum sources of hyperbolic phonon polaritons for mid…",
+      "ts": 1798711200000,
+      "publishedAt": "2026-12-31T10:00:00.000Z"
     },
     {
       "source": "arXiv Physics",
@@ -791,14 +799,6 @@
       "title": "Full Boltzmann-equation model of electron transport in direct-gap Ge$_{1-x}$Sn$_x$ alloys: acoustic bottleneck of energy relaxation in the $\\Gamma$ valley and its removal by electron-electron scattering",
       "url": "https://arxiv.org/abs/2612.47201",
       "summary": "arXiv:2612.47201v1 Announce Type: cross Abstract: In direct-gap Ge$_{1-x}$Sn$_x$ alloys ($x\\gtrsim0.07$) the conduction-band minimum is the $\\Gamma$ valley, where intravalley optical-phonon scattering is forbidden and th…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "source": "arXiv Physics",
-      "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
-      "url": "https://arxiv.org/abs/2612.47232",
-      "summary": "arXiv:2612.47232v1 Announce Type: cross Abstract: We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We us…",
       "ts": 1798693200000,
       "publishedAt": "2026-12-31T05:00:00.000Z"
     }
