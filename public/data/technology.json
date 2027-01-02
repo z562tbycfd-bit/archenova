@@ -1,7 +1,16 @@
 {
   "ok": true,
-  "updated": "2027-01-02T03:10:10.265Z",
+  "updated": "2027-01-02T11:11:00.438Z",
   "items": [
+    {
+      "source": "NASA",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph …",
+      "ts": 1798866300000,
+      "publishedAt": "2027-01-02T05:05:00.000Z",
+      "categoryId": "space"
+    },
     {
       "source": "United Nations News",
       "title": "The tour guides who open the UN’s doors to the world",
@@ -799,15 +808,6 @@
       "title": "Interactively visualizing multilayer networks using MiRA and ggmira",
       "url": "https://arxiv.org/abs/2605.09597",
       "summary": "arXiv:2605.09597v3 Announce Type: replace-cross Abstract: Multilayer networks have become a common framework in ecology for representing systems whose interactions vary across space,time,or interaction type. However,visu…",
-      "ts": 1798693200000,
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "categoryId": "bio"
-    },
-    {
-      "source": "arXiv q-bio",
-      "title": "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations",
-      "url": "https://arxiv.org/abs/2610.36159",
-      "summary": "arXiv:2610.36159v2 Announce Type: replace-cross Abstract: Functional near-infrared spectroscopy (fNIRS) offers a promising approach for monitoring the hemodynamic correlates of neural activity in naturalistic settings. H…",
       "ts": 1798693200000,
       "publishedAt": "2026-12-31T05:00:00.000Z",
       "categoryId": "bio"
